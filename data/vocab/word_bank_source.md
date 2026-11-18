@@ -775,7 +775,7 @@ Meat & Other Food Items
 ## Adverbs of Time
 
 | Transliteration | Arabic | English |
-| :---- | :---- | :---- |
+| :---- | ----- | :---- |
 | Halla | هلا | Now |
 | qabel / 2abel | قبل | Before |
 | Ba3ed | بعد | After |
@@ -784,6 +784,9 @@ Meat & Other Food Items
 | Kamaan Shwai | كمان شوي | In a little while / A bit more |
 | waqet / wa2et | وقت | Time |
 | la-wa2et taweel | لوقت طويل | For a long time |
+| fatra | فترة | A while / period of time |
+| mudde/a | مدة | A period of time / time length  |
+| 2addaish muddet | قديش مدة | How long (time) is … |
 | la-wa2et 2aseer | لوقت قصير | For a short time |
 | Ba3dain | بعدين | Later / then |
 | Min zamaan | من زمان | A long time ago |
@@ -1134,6 +1137,8 @@ Meat & Other Food Items
 | Lu3beh | Al3aab | **لعبة / ألعاب** | Game |
 | Reyaada | Reyaadaat | **رياضة / رياضات** | Sport |
 | Shaare3 | Shawaare3 | **شارع / شوارع** | Street |
+| Mqass / m2ass | m2assaat | **مقص** | Scissors  |
+| 3eed milaad | A3yaad milaad | **عيد ميلاد** | Birtday  |
 | Seyyara | Seyyaraat | **سيارة / سيارات** | Car |
 | Ktaab | Kutub | **كتاب / كتب** | Book |
 | Eshi | Ashya2 | **اشي / أشياء** | Thing / something |
@@ -1174,7 +1179,9 @@ Meat & Other Food Items
 | 5abar  | a5baar  | **خبر** | Piece of news \- news |
 | Zakar  | zukoor | **ذكر** | Male  |
 | ensaan | naas | **إنسان** | Human |
-|  |  |  |  |
+| 7arb | 7roob | **حرب** | War  |
+| 7ayaat / 7ayaah (f) |  | **حياة** | Life  |
+| Masee7i/yye | masee7iyeen/aat | **مسيحي** | Christian  |
 
 ## Sentence Toolbox 
 
@@ -1239,6 +1246,7 @@ Meat & Other Food Items
 | nafs  | نفس | Same |
 | la7aal | لحال | a lone / on its own |
 | sa7  | صح | True / correct / right |
+| mazboo6/a | مضبوط  | Correct / right  |
 | 8ala6 | غلط | Wrong / incorrect |
 | Ba3ad | بعض | Each other |
 | Ma3 ba3ad | مع بعض | Together |
@@ -2361,7 +2369,7 @@ This small group has a unique conjugation style:
 ## Travel 
 
 | Transliteration | Plural / Forms | Arabic | English |
-| :---- | :---- | :---- | :---- |
+| :---- | :---- | ----- | :---- |
 | **Basaafer** | — | بسافر | I travel |
 | **Ba6eer** | — | بطير | I fly |
 | **6eer / i / u** | — | طير/ي/وا | Fly (command) / go away / vanish quickly |
@@ -2369,6 +2377,7 @@ This small group has a unique conjugation style:
 | **Bawsal** | — | بوصل | I arrive |
 | **Bazoor** | — | بزور | I visit |
 | **Basawwer** | — | بصور | I take a photo (photograph) |
+| **Ta9weer** |  | تصوير | Photography (noun) |
 | **Banbese6** | — | بنبسط | I get happy / enjoy myself |
 | **Enbese6** | m: Enbese6 f: Enbes6i p: Enbes6u | انبسط | Enjoy / be happy (command) |
 | **Byebse6** | — | بيبسط | It causes happiness / makes someone happy |
@@ -2516,6 +2525,16 @@ This small group has a unique conjugation style:
 | **Keef sert/i** | كيف صرت  | How are you since (something happened) |
 | **Shu el-a5baar** | شو الأخبار | What’s the news / what’s up / how’s it going  |
 | **Shu el-farq bein** | شو الفرق بين | What’s the difference between  |
+| **la7za** | لحظة | One moment wait a moment |
+
+### Arabic sound expressions 
+
+| Sound | Arabic | English equivalence  |
+| :---- | ----- | :---- |
+| A77 / A77u / a77i | أحح/و/ي | Said when feeling cold  |
+| Ya33 / ya33u / ya33i | يع/و/ي | Eeew / when something is disgusting  |
+| a55 | أخ | When something hurts  |
+| yamma | يما | Said when startled or scared  |
 
 ## Animals
 
