@@ -1,39 +1,13 @@
 {
  "about": "Scored rows that need an independent audio or human check before they count in any verified total. Record each check in data/accuracy/verifications.json (append-only: uid, method audio|human, reviewer, verdict confirmed|rejected|changed, evidence {t_start, t_end, quote}, confidence, at).",
- "count": 41,
+ "count": 40,
  "by_date": {
-  "2026-09-26": 1,
   "2026-11-10": 11,
   "2026-11-11": 4,
   "2026-11-16": 18,
   "2026-11-17": 7
  },
  "rows": [
-  {
-   "uid": "FA-bd5ae37e",
-   "date": "2026-09-26",
-   "t": "00:57",
-   "t_amal": "01:01",
-   "kind": "vocab-A",
-   "tier": 1,
-   "bucket": null,
-   "medi_said": "Uh, كيف حالك؟",
-   "amal_said": "So I don't know if you remember، بس this doesn't have an equivalent in English. كيف صرتي؟ كيف صارت؟",
-   "wrong": "كيف حالك",
-   "right": "كيف صارت / كيف صرتي",
-   "why_check": [
-    "decided by the third reader alone, in one pass only"
-   ],
-   "check": "audio or human",
-   "stage": "waiting for Amal (the two AIs disagree)",
-   "second_judge": {
-    "reviewer": "codex gpt-6-astra",
-    "verdict": "unsure",
-    "reason": "Amal introduces «كيف صارت؟» before Medi's response, so her subsequent explanation does not clearly establish a correction. The independent transcriptions leave his alleged «كيف حالك؟» unclear, including «كيف واد؟», which could be a clarification request."
-   },
-   "listen_from": "00:47",
-   "listen_to": "01:21"
-  },
   {
    "uid": "FA-bd4c8869",
    "date": "2026-11-10",
