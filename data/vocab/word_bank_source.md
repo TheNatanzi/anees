@@ -4,10 +4,10 @@
 
 | Transliteration | Plural | Arabic | English |
 | ----- | ----- | ----- | ----- |
-| 5utbe | — | خطبة | Engagement |
+| 5utbe | 5utbaat | خطبة | Engagement |
 | 5ateeb | 5utaba? | خطيب | Fiancé |
 | 5ateebe | — | خطيبة | Fiancée |
-| 3urus | — | عرس | Wedding |
+| 3urus | A3raas  | عرس | Wedding |
 | 3aroos | — | عروس | Bride |
 | 3arees | — | عريس | Groom |
 | 3ersaan | — | عرسان | Bride and groom |
@@ -15,101 +15,6 @@
 | 5aatem | 5awaatem | خاتم | Ring |
 | Shahar 3asal | — | شهر عسل | Honeymoon |
 | Ana batjawwaz |  | أنا بتجوز | I get married  |
-
-## Miscellaneous 
-
-| Transliteration | Plural | Arabic | English |
-| ----- | ----- | ----- | ----- |
-| Mashroo3 | Mashaaree3 | مشروع | Project |
-| Daafe3 | — | دافع | Motive / Motivation |
-| 7aafez | — | حافز | Incentive / Motivation |
-| Dareebe | Daraayeb | ضريبة | Tax |
-| 7arb | — | حرب | War |
-
-| Mitshajje3 | Mitshajje3a (feminine) | متشجع | Motivated |
-| :---- | :---- | :---- | :---- |
-| Waade7 | Waad7a (feminine) | واضح | Clear |
-| Bishakel 3aam | — | بشكل عام | In general / Generally |
-
-## Function (tool) words \+ “el” Combinations
-
-| Transliteration | Arabic | English |
-| ----- | ----- | ----- |
-| Awal | أول | First / beginning |
-| Awal \+ noun | أول \+ اسم | First / the first… |
-| Awal \+ el \+ noun | أول \+ الـ \+ اسم | The beginning of… |
-| El \+ noun \+ el \+ awal | الـ \+ اسم \+ الـ \+ أول | The first |
-| Oola | أولى | First (feminine) |
-| Aa5er | آخر | Last / end |
-| Aa5er \+ noun | آخر \+ اسم | Last / the last… |
-| Aa5er \+ el \+ noun | آخر \+ الـ \+ اسم | The end of… |
-| A5eer/e/a | أخير/ة | Last (adjective) |
-| El \+ noun \+ el \+ a5eer/e/a | الـ \+ اسم \+ الـ \+ أخير/ة | The last… |
-| Taani \+ noun | ثاني \+ اسم | Second / the second… |
-| El \+ noun \+ el \+ tani/e | الـ \+ اسم \+ الـ \+ ثاني/ة | The second / the other … |
-| Noun \+ tani/e | اسم \+ ثاني/ة | Another… / else |
-| 8eir \+ noun | غير \+ اسم | A different… |
-| El \+ noun \+ el \+ 8eir | الـ \+ اسم \+ الـ \+ غير | The different… |
-| Nafs \+ el \+ noun | نفس \+ الـ \+ اسم | The same… |
-| Nafs el-ishi | نفس الإشي | The same |
-| Kul \+ noun | كل \+ اسم | Every… |
-| Kul \+ el \+ noun | كل \+ الـ \+ اسم | All / the whole… |
-| El-kul | الكل | Everybody / all |
-| Farq i5tilaaf | فرق اختلاف  | Difference |
-| Shu el-farq | شو الفرق | What’s the difference  |
-
-| Transliteration | Plural | Arabic | English |
-| :---- | :---- | ----- | :---- |
-| Mayy |  | مي | water |
-| Akle |  | أكلة | A dish / a meal |
-| Irani |  | إيراني | Iranian |
-| Ana ba5rab |  | أنا بخرب | I break down / go bad (food: bye5rab \= it spoils) |
-| Ana ba5arreb |  | أنا بخرّب | I ruin / break (something) |
-| Amriki |  | أمريكي | American |
-| 3aks |  | عكس | Opposite (bel-3aks \= on the contrary) |
-| Ahel |  | أهل | Parents / family |
-| Koari |  | كوري | Korean |
-| Eh |  | إيه | yes |
-| Aimta |  | امتى | When? (question) |
-| Janoob |  | جنوب | south |
-| Tarjame |  | ترجمة | translation |
-| Iyyah |  | إياه | It / him (object: biddna iyyah \= we want it) |
-| 3arabi |  | عربي | Arabic / Arab |
-| Lissa |  | لسه | Still / not yet |
-| 3aalam |  | عالم | The world / people (el-3aalam) |
-| Kulliyyan |  | كليًا | Completely / fully |
-
-| Transliteration | Plural | Arabic | English |
-| ----- | ----- | ----- | ----- |
-| na3na3 | — | نعنع | Mint |
-| mumtaaz | — | ممتاز | Excellent |
-| 3eed milaadek | — | ميلادك | Your birthday |
-| jarrabet | — | جربت | I tried |
-| 5aTibti | — | خطيبتي | My fiancée |
-| 7araam | — | حرام | Poor thing (in expressions like يا حرام) |
-| jarrib | — | جرّب | Try |
-| ya 7araam | — | يا حرام | Poor thing / What a pity |
-| wa-a5eeran | — | وأخيرًا | Finally |
-| iḍaafe | iḍaafaat | إضافة | Addition / The possessive construct |
-| dawrak | adwaar | دورك | Your turn |
-| aah | — | آه | Yes / Ah |
-| aaha | — | — | I see / Aha |
-| Tayyib | — | طيب | Okay / Fine |
-| tamaam | — | تمام | Okay / Perfect |
-| maa | — | ما | Not |
-| laa | — | لا | No |
-| mitshajje3 | mitshajje3een | متشجع | Motivated / Encouraged |
-| a5eer / a5eera | — | أخير / أخيرة | Last / Final |
-| barnaamejna | — | برنامجنا | Our program |
-| ḍeef | ḍuyoof | ضيف | Guest |
-| qaanoon | qawaaneen | قانون | Rule / Law |
-| el-far2 | — | الفرق | The difference |
-| ikhtilaaf | ikhtilaafaat | اختلاف | Difference / Disagreement |
-| laffe | laffaat | لفة | A drive / A ride around |
-| keef ṣirti | — | كيف صرتي | How have you been since? / How have you changed? |
-| bil-miyye | — | بالمية | Percent |
-| 3ala el-a8lab | — | على الأغلب | Most likely |
-| shofeer | shofeereyeh | شوفير | Driver / Chauffeur |
 
 # Introductions, greetings , and Pleasantries 
 
@@ -322,7 +227,7 @@
 ### Vegetables
 
 | Arabic | Transliteration | English |
-| :---- | :---- | :---- |
+| ----- | :---- | :---- |
 | فاصوليا | Fasulia | Beans |
 | بنجر | Banjar | Beet |
 | فلفل حلو | Felfel 7ilu | Bell pepper |
@@ -356,11 +261,12 @@
 | سبانخ | sabane5 | spinach |
 | بندورة | Bandora | tomato |
 | كوسا | Kusa | zucchini |
+| نعنع  | na3na3 | Mint |
 
 Meat & Other Food Items
 
 | Arabic | Transliteration | English |
-| :---- | :---- | :---- |
+| ----- | :---- | :---- |
 | لحم عجل | La7em 3ejel | Beef |
 | جاج | Jaj | Chicken |
 | صدف محار صغير / صدف | Sadaf ma7ar s8eir / sadaf | Clams |
@@ -379,6 +285,8 @@ Meat & Other Food Items
 | جمبري | Gambari | Shrimp |
 | شوربة | Shoraba | Soup |
 | حبش | 7abash | Turkey |
+| مكسرات | Mukassaraat | Nutts  |
+| فستق حلبي | Fustu2 7alabi | Pistachio  |
 
 ## Adjectives
 
@@ -707,7 +615,7 @@ Meat & Other Food Items
 ## Professions 
 
 | Transliteration | Plural | Arabic (S / Pl) | English |
-| :---- | :---- | :---- | :---- |
+| :---- | :---- | ----- | :---- |
 | Sayyed | Saada | **سيد / سادة** | Mr. / Sir |
 | Sit | Sittaat | **ست / ستات** | Mrs. / Ms. |
 | Doktoar / Doktora | Dakaatrah | **دكتور/ة / دكاترة** | Doctor |
@@ -726,6 +634,7 @@ Meat & Other Food Items
 | Kwafair / a | Kwafaireen | **كوافير/ة / كوافيرين** | Hairdresser |
 | Mu8anni / ye | Mu8anneen | **مغني/ة / مغنين** | Singer |
 | 6aaleb / a | 6ullaab | **طالب/ة / طلاب** | Student |
+| shuffair  sawaaq/2 | Shufariyye sawaa2een | **شوفير سواق**  |   driver  |
 
 ## Body Parts
 
@@ -791,7 +700,7 @@ Meat & Other Food Items
 ## Nature 
 
 | Transliteration | Plural | Arabic (S / Pl) | English |
-| :---- | :---- | :---- | :---- |
+| :---- | :---- | ----- | :---- |
 | 6abee3a | — | **طبيعة** | Nature |
 | Sama |  | **سما / سماوات** | Sky |
 | Shams |  | **شمس / شموس** | Sun |
@@ -820,6 +729,7 @@ Meat & Other Food Items
 | Sa5ra | S5oor | **صخرة / صخور** | Rock |
 | 7ajar | 7jaar | **حجر / حجار** | Stone |
 | Bustaan | Basateen | **بستان / بساتين** | Orchard / Garden |
+| sa7ra | sa7raat | **صحراء** | Desert  |
 
 ## Places
 
@@ -1261,6 +1171,10 @@ Meat & Other Food Items
 | daafe3  | Dawaafe3 | **دافع** | Motivation |
 | ser | asraar | **سر** | Secret  |
 | Sbaa7a |  | **سباحة** | Swimming (noun) |
+| 5abar  | a5baar  | **خبر** | Piece of news \- news |
+| Zakar  | zukoor | **ذكر** | Male  |
+| ensaan | naas | **إنسان** | Human |
+|  |  |  |  |
 
 ## Sentence Toolbox 
 
@@ -1335,6 +1249,9 @@ Meat & Other Food Items
 | 7awaalain | حوالين | Around / surrounding  |
 | Aktar … | أكثر … | The most |
 | Haada hu | هذا هو | That’s it  |
+| bilmiyye/a | بالمية | Percentage  |
+| 3ala8lab | عالأغلب | Most likely  |
+|  |  |  |
 
 ## Command Tense 
 
@@ -2592,6 +2509,13 @@ This small group has a unique conjugation style:
 | **6a3em** | طعم | لTaist / flavore  |
 | **ree7a**  | ريحة | Smell  |
 | **Bishakel 3aam** | بشكل عام | In general  |
+| **Yaa 7araam**  | يا حرام | Poor you / what a pity  |
+| **mumtaaz** | ممتاز | Excellent / perfect  |
+| **wa-a5eeran** | وأخيراً  | Finally |
+| **dorak**  | دورك | Your turn  |
+| **Keef sert/i** | كيف صرت  | How are you since (something happened) |
+| **Shu el-a5baar** | شو الأخبار | What’s the news / what’s up / how’s it going  |
+| **Shu el-farq bein** | شو الفرق بين | What’s the difference between  |
 
 ## Animals
 
@@ -2606,6 +2530,9 @@ This small group has a unique conjugation style:
 | **7maar** | 7ameer | حمار | Donkey |
 | **5aroof** | 5erfaan | خروف | Sheep |
 | **7ayye/a** | 7ayaaya | حية | Snake |
+| **5anzeer** | 5anazeer | خنزير | Pig  |
+| **Samak**  | samak | سمك | Fish (general) |
+| **Samake/a** | samakaat | سمكة | Fish |
 | **Tair** | tyoor | طير | Bird |
 | **3asfoor** | 3asaafeer | عصفور | Small bird / sparrow |
 | **7ashara** | 7asharaat | حشرة | Insect |
@@ -2628,6 +2555,7 @@ This small group has a unique conjugation style:
 | **7adee2et el-7aywaanaat** | 7adaaye2 el-7aywaanaat  | حديقة الحيوانات | The zoo |
 | **8azaal** | 8uzlaan | غزال | Deer |
 | **Albaan** |  | ألبان | Dairy |
+| **deil** | dyool | ذيل | Tale  |
 
 ## Grammar Terminology 
 
@@ -2662,7 +2590,12 @@ This small group has a unique conjugation style:
 | Ana baraaje3 | — | أنا براجع | I review |
 | Ana 7aafez | — | أنا حافظ | I have something memorized / know it by heart |
 | Daafe3 | dawaafe3 | دافع | Motivation |
-| Mu7aadase/a | mu7aadasaat | محادثة | Conversation practice  |
+| Mu7aadase/a | Mu7aadasat | محادثة | Conversation |
+| Misaal / mithaal  | amsile/a | مثال | Example |
+| Idaafa |   | إضافة | Addition |
+| qaanoon  | qawaneen | قانون | Rule / law  |
+| Lu8a  | Lu8aat  | لغة | Language  |
+|  |  |  |  |
 
 ## Causative Verbs
 
@@ -2807,6 +2740,7 @@ This small group has a unique conjugation style:
 | Ana batDaaya2 min | أنا بتضايق من | I get annoyed / upset by something |
 | Ana baz3al 3ala | أنا بزعل على | I feel sad for someone / feel upset about a loss |
 | Ana batDaaya2 3ala | أنا بتضايق على | I feel upset about / for someone, depending on context |
+| Ana bat2assaf la / min | أنا بتأسف لَ / من | I appologize to  |
 
 ## Function (tool) words
 
