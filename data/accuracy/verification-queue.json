@@ -1,13 +1,35 @@
 {
  "about": "Scored rows that need an independent audio or human check before they count in any verified total. Record each check in data/accuracy/verifications.json (append-only: uid, method audio|human, reviewer, verdict confirmed|rejected|changed, evidence {t_start, t_end, quote}, confidence, at).",
- "count": 40,
+ "count": 41,
  "by_date": {
+  "2026-10-27": 1,
   "2026-11-10": 11,
   "2026-11-11": 4,
   "2026-11-16": 18,
   "2026-11-17": 7
  },
  "rows": [
+  {
+   "uid": "FA-d11dd16d",
+   "date": "2026-10-27",
+   "t": "23:36",
+   "t_amal": "23:38",
+   "kind": "vocab-A",
+   "tier": 1,
+   "bucket": null,
+   "medi_said": "So صار لها فتحة--",
+   "amal_said": "فترة.",
+   "wrong": "فتحة",
+   "right": "فترة",
+   "why_check": [
+    "reader confidence low"
+   ],
+   "check": "audio or human",
+   "stage": "needs the second judge (audio)",
+   "second_judge": null,
+   "listen_from": "23:26",
+   "listen_to": "23:58"
+  },
   {
    "uid": "FA-bd4c8869",
    "date": "2026-11-10",
