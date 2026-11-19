@@ -1,12 +1,12 @@
 {
  "about": "Scored rows that need an independent audio or human check before they count in any verified total. Record each check in data/accuracy/verifications.json (append-only: uid, method audio|human, reviewer, verdict confirmed|rejected|changed, evidence {t_start, t_end, quote}, confidence, at).",
- "count": 7,
+ "count": 8,
  "by_date": {
   "2026-10-27": 1,
   "2026-11-10": 1,
   "2026-11-11": 1,
   "2026-11-16": 2,
-  "2026-11-17": 2
+  "2026-11-17": 3
  },
  "rows": [
   {
@@ -160,6 +160,27 @@
    },
    "listen_from": "07:37",
    "listen_to": "08:12"
+  },
+  {
+   "uid": "FA-4ab473d6",
+   "date": "2026-11-17",
+   "t": "44:27",
+   "t_amal": "44:30",
+   "kind": "vocab-A",
+   "tier": 2,
+   "bucket": null,
+   "medi_said": "عناكيب",
+   "amal_said": "Ana akab. [laughs]",
+   "wrong": "عناكيب",
+   "right": "عناكب",
+   "why_check": [
+    "reader confidence low"
+   ],
+   "check": "audio or human",
+   "stage": "needs the second judge (audio)",
+   "second_judge": null,
+   "listen_from": "44:17",
+   "listen_to": "44:50"
   },
   {
    "uid": "FA-fdfd3ec4",
