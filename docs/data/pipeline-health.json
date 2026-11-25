@@ -2,10 +2,10 @@
  "about": "Is the hourly robot publishing? Written by scripts/pipeline_health.py (publish guard + hourly job); read by js/stale.js. stalled = no hourly publish for more than 2 h while work waits.",
  "last_publish_utc": "2026-11-18T04:21:49Z",
  "last_publish_sha": "528bf2a8e85e7130b3f9805311fd8ee777d58e7e",
- "last_block_reason": "review_done: no finished review (settled audit) for 2026-11-24; lesson_type_read: type not read yet (LS-01: the same-day reader, review_lesson.py step 2b, writes data/lesson-work/lesson-types/<date>.json): 2026-11-24; lesson_ledger: exit 1: 2026-11-17: Word Bank audit has 289 Correct, the ledger 267 | 2026-11-24: Word Bank audit has 215 Correct, the ledger 214 | ledger: FAIL 27 problem(s); accu...",
- "last_block_utc": "2026-11-25T03:31:10Z",
+ "last_block_reason": "review_done: no finished review (settled audit) for 2026-11-24; lesson_type_read: type not read yet (LS-01: the same-day reader, review_lesson.py step 2b, writes data/lesson-work/lesson-types/<date>.json): 2026-11-24; lesson_ledger: exit 1: 2026-11-16: Word Bank audit has 351 Correct, the ledger 313 | 2026-11-17: Word Bank audit has 289 Correct, the ledger 267 | ledger: FAIL 22 problem(s); accu...",
+ "last_block_utc": "2026-11-25T04:21:55Z",
  "first_block_reason": "lesson_ledger: exit 1: 2026-11-16: Word Bank audit has 351 Correct, the ledger 313 | 2026-11-17: Word Bank audit has 296 Correct, the ledger 272 | ledger: FAIL 22 problem(s); accuracy_gates: exit 1: ...OBLEM 2026-11-16: Lessons words.right=313 but the Word Bank audit has 351 Correct | PROBLEM 2026-11-17: Lessons words.right=272 but the Word Bank audit has 296 Correct | accuracy check: 22 proble...",
- "blocked_since_utc": "2026-11-20T04:22:04Z",
+ "blocked_since_utc": "2026-11-20T04:25:07Z",
  "open_failures": [
   "refresh:2026-11-24: audit_word_bank_reliability.cjs exit 1: ]; build_lessons_page_data.py exit 1: ]; review_lesson.py 2026-11-24 exit 1",
   "rehear-pages: build_lessons_page_data.py (second listen status) exit 1: ]",
@@ -18,8 +18,8 @@
   "100 blocked push(es) since the last publish",
   "second listen not applied: 2026-10-26, 2026-11-16, 2026-11-24"
  ],
- "hours_since_publish": 167.2,
+ "hours_since_publish": 168.0,
  "stalled": true,
- "generated_at": "2026-11-25T03:31:10Z",
+ "generated_at": "2026-11-25T04:21:55Z",
  "plain_reason": "the lesson ledger check failed"
 }
