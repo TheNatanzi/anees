@@ -96,3 +96,21 @@ def test_snapshot_fallback_writes_nothing(monkeypatch, tmp_path):
     monkeypatch.setattr(sys, "argv", ["import_vocab.py"])
     IV.main()
     assert sorted(p.name for p in tmp_path.iterdir()) == ["doc_markdown_2026-09-04.md"]
+
+
+def test_am12_published_list_keeps_removed_words_a_past_lesson_used():
+    """2026-11-18: the Doc lost 43 words (tamaam, ma, la ...) that 537 past Word Bank uses point at; docs/data/words.json
+    dropped them and the Word Bank audit / Lessons page / ledger disagreed. A removed word stays on the published list,
+    marked archived, while a past lesson uses it; a word never used is not kept; a word put back comes from the Doc."""
+    row = lambda k: {f: (k if f == "key" else "") for f in IV.PUBLIC_FIELDS}
+    public = [row("shanta"), row("ahel")]
+    prev = [row("shanta"), row("tamAm"), row("unused")]
+    items, archive = IV.with_history(public, prev, {}, used_keys={"tamAm", "shanta"}, today="2026-11-18")
+    keys = [w["key"] for w in items]
+    assert keys == ["shanta", "ahel", "tamAm"]
+    assert items[-1]["archived"] is True and items[-1]["archived_at"] == "2026-11-18"
+    assert set(archive) == {"tamAm", "unused"}
+    # Amal puts tamAm back: the Doc row wins and it leaves the archive; the archive survives a run with no previous list
+    items2, archive2 = IV.with_history(public + [row("tamAm")], [], archive, used_keys={"tamAm"})
+    assert [w["key"] for w in items2] == ["shanta", "ahel", "tamAm"] and "archived" not in items2[-1]
+    assert set(archive2) == {"unused"}

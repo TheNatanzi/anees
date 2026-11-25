@@ -448,6 +448,10 @@ def check_ai_model(root, raw):
                 continue
             if r.get("run_id") in ex:
                 continue
+            # no model answered (0 tokens, no response model: e.g. the plan's weekly-limit reply, 2026-11-24): nothing ran,
+            # so there is no model to check. Lines written before track.Run.claude marked these "error" still say "ok".
+            if not r.get("gen_ai.response.model") and not any((r.get("usage") or {}).get(k) for k in ("input_tokens", "output_tokens")):
+                continue
             n += 1
             req, resp = r.get("gen_ai.request.model"), r.get("gen_ai.response.model")
             if not resp:

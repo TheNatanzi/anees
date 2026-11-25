@@ -267,6 +267,12 @@ class Run(dict):
                 self.set(params={"num_turns": parsed["num_turns"]})
             if not parsed.get("is_json"):
                 self.set(params={"output": "not json"})
+            # 2026-11-24: "You've hit your weekly limit" came back as a JSON reply with no model and 0 tokens; the run was
+            # logged "ok" and check_rules AI-model blocked the publish ("no response model logged"). No model answered,
+            # so the run is an error, not an ok inference.
+            used = any((parsed.get("usage") or {}).get(k) for k in ("input_tokens", "output_tokens"))
+            if parsed.get("is_error") or (parsed.get("is_json") and not parsed.get("response_model") and not used):
+                self.set(status="error", error_type=self.get("error_type") or ("claude_error" if parsed.get("is_error") else "no_answer"))
         except Exception:
             pass
         return self

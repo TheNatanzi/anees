@@ -411,6 +411,44 @@ def live_source(label, from_file):
     return bool(from_file) or not str(label).endswith('(snapshot; no live source configured)')
 
 
+PUBLIC_FIELDS = ('key', 'arabizi', 'arabic', 'english', 'plural', 'topic', 'subtopic', 'match_loose', 'match_skeleton', 'arabic_norm', 'aliases')
+ARCHIVE = VOCAB / 'archived_words.json'
+EVIDENCE = DOCS_DATA / 'word-bank-evidence.json'
+
+
+def with_history(public, prev_items, archive, used_keys, today=None):
+    """AM-12 history kept on the published list too. 2026-11-18 Amal's Doc lost its "Function (tool) words + el
+    Combinations" section (43 words: tamaam, ma, la, aah ...) and docs/data/words.json dropped them, but 537 past
+    Word Bank uses still point at those keys: the Word Bank audit failed its catalog check (779 integrity failures) and
+    the Lessons page/ledger silently stopped counting them (11-17: Word Bank audit 289 Correct, ledger 267). A word that
+    leaves the Doc is kept in `archive` (data/vocab/archived_words.json) and stays on the published list, marked
+    archived, while a past lesson uses it; a word Amal puts back comes from the Doc again. Returns (items, archive)."""
+    today = today or datetime.date.today().isoformat()
+    keys = {w['key'] for w in public}
+    archive = {k: v for k, v in (archive or {}).items() if k not in keys}
+    for p in prev_items or []:
+        if p.get('key') and p['key'] not in keys and p['key'] not in archive:
+            archive[p['key']] = {**{k: p.get(k) for k in PUBLIC_FIELDS}, 'archived': True, 'archived_at': today}
+    kept = [archive[k] for k in sorted(archive) if k in used_keys]
+    return list(public) + kept, archive
+
+
+def _json(path, default):
+    try:
+        return json.loads(Path(path).read_text(encoding='utf-8').lstrip('﻿'))
+    except (OSError, ValueError):
+        return default
+
+
+def write_public(words, snap):
+    """docs/data/words.json = the Doc's words + archived words a past lesson still uses (with_history)."""
+    prev = _json(DOCS_DATA / 'words.json', {}).get('items') or []
+    used = {e.get('word_key') for e in _json(EVIDENCE, {}).get('events') or []}
+    items, archive = with_history([{k: w[k] for k in PUBLIC_FIELDS} for w in words], prev, _json(ARCHIVE, {}), used)
+    io.open(ARCHIVE, 'w', encoding='utf-8').write(json.dumps(archive, ensure_ascii=False, indent=1, sort_keys=True) + '\n')
+    io.open(DOCS_DATA / 'words.json', 'w', encoding='utf-8').write(json.dumps({k: v for k, v in snap.items() if k != 'items'} | {'items': items}, ensure_ascii=False))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--file'); ap.add_argument('--dry', action='store_true'); ap.add_argument('--json-only', action='store_true')
@@ -436,7 +474,7 @@ def main():
     VOCAB.mkdir(parents=True, exist_ok=True); DOCS_DATA.mkdir(parents=True, exist_ok=True)
     snap = {'doc_id': DOC_ID, 'source': label, 'exported': datetime.datetime.now().isoformat(timespec='seconds'), 'rows': len(rows), 'words': len(words), 'merged_duplicates': merged, 'items': words}
     io.open(VOCAB / 'words.json', 'w', encoding='utf-8').write(json.dumps(snap, ensure_ascii=False, indent=0))
-    io.open(DOCS_DATA / 'words.json', 'w', encoding='utf-8').write(json.dumps({k: v for k, v in snap.items() if k != 'items'} | {'items': [{k: w[k] for k in ('key', 'arabizi', 'arabic', 'english', 'plural', 'topic', 'subtopic', 'match_loose', 'match_skeleton', 'arabic_norm', 'aliases')} for w in words]}, ensure_ascii=False))
+    write_public(words, snap)
     print(f'source: {label}\nrows: {len(rows)}  words: {len(words)}  merged duplicates: {merged}  topics: {len({w["topic"] for w in words})}  subtopics: {len({(w["topic"], w["subtopic"]) for w in words})}')
     # Rebuild the source-linked Word Bank forms from this exact export, not a stale snapshot.
     import subprocess
