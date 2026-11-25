@@ -111,16 +111,24 @@ def fix(fails, log, dry=False):
                                timeout=TIMEOUT_S, env={**os.environ, 'PYTHONIOENCODING': 'utf-8', 'ANEES_RAW': raw})
             parsed = track.parse_claude_output(r.stdout)
             run.claude(parsed)
-            out = (parsed.get('text') or r.stdout or '') + (r.stderr or '')
+            out = (parsed.get('text') or r.stdout or '') + (r.stderr or '') + ('\n[exit %s]' % r.returncode if r.returncode else '')
     except subprocess.TimeoutExpired:
         out = 'timed out after %d min' % (TIMEOUT_S // 60)
     except Exception as e:  # noqa: BLE001
         out = 'claude -p failed: %s %s' % (type(e).__name__, str(e)[:200])
-    lines = [x for x in out.splitlines() if re.match(r'\s*(NOT )?FIXED\b', x)] or [out.strip()[-300:]]
+    secs = int(time.time() - t0)
+    lines = [x for x in out.splitlines() if re.match(r'\s*(NOT )?FIXED\b', x)]
+    st = load()
+    if not lines and secs < 120:
+        # 2026-11-25: from 11-18 on every try ended in 0 s with no answer and still used up the day's 2 tries, so nothing
+        # was fixed for a week. A run that never really ran does not count; what it printed is kept to diagnose.
+        if st.get('tries'):
+            st['tries'] = st['tries'][:-1]
+        log('auto-fix: claude -p did not run (%d s): %s' % (secs, (out.strip() or 'no output')[-300:].replace('\n', ' ')))
     for x in lines:
         log('auto-fix:', x.strip()[:300])
-    st = load()
-    st['last'] = {'at': now().isoformat(timespec='seconds'), 'secs': int(time.time() - t0), 'failures': fails, 'result': lines}
+    st['last'] = {'at': now().isoformat(timespec='seconds'), 'secs': secs, 'failures': fails, 'result': lines,
+                  'raw_tail': out.strip()[-1500:]}
     save(st)
     return lines
 
