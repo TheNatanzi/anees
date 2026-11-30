@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:59:34-08:00",
+ "updated": "2026-11-29T17:57:43-08:00",
  "rule": "GR-18",
  "about": "Grammar corrections Amal made that fit no existing rule. Each is a proposed new rule for Medi's yes or no; nothing here is scored until he says yes. Built by scripts/full_audit_build.py from the audit rows and data/lesson-work/full-audit/proposed-buckets.json.",
  "proposals": [
@@ -1299,6 +1299,58 @@
      "bucket": "PROPOSE",
      "confidence": "high",
      "why": "How a verb is done takes bi + noun (bisur3a), not the adjective سريعة; Amal recast بسرعة and he repeated it.",
+     "also_counted_as": []
+    }
+   ]
+  },
+  {
+   "id": "P-FA-01e2de3d",
+   "name": null,
+   "proposed_rule": "'Some (people) of' a group = kam 7ada min + the group (kam 7ada min 3eilti), not kam + the group noun.",
+   "family": null,
+   "from": "audit-2026-09-26 row FA-01e2de3d (no bucket fits)",
+   "medi": null,
+   "moments": [
+    {
+     "uid": "FA-01e2de3d",
+     "date": "2026-11-28",
+     "t": "07:53",
+     "t_amal": "08:15",
+     "medi_said": "أه، كم عيلتي؟",
+     "amal_said": "كم حدا من عيلتي؟",
+     "chat": "kam 7ada min 3ailti aja 3ala beit ahli",
+     "wrong": "كم عيلتي",
+     "right": "كم حدا من عيلتي",
+     "kind": "grammar-propose",
+     "bucket": "PROPOSE",
+     "confidence": "high",
+     "why": "He said kam 3eilti for 'some of my family'; Amal asked 'some of what?' then recast kam 7ada min 3eilti and he confirmed 'some people of my family?' - Yes.",
+     "also_counted_as": []
+    }
+   ]
+  },
+  {
+   "id": "P-FA-6fe9f966",
+   "name": null,
+   "proposed_rule": "An adjective matches its noun in number too: a singular noun takes a singular adjective (akel mu5talef, not akel mu5talfeen).",
+   "family": null,
+   "from": "audit-2026-09-26 row FA-6fe9f966 (no bucket fits)",
+   "medi": null,
+   "moments": [
+    {
+     "uid": "FA-6fe9f966",
+     "date": "2026-11-28",
+     "t": "09:43",
+     "t_amal": "09:51",
+     "medi_said": "أه، ما أكل إيراني مختلفين.",
+     "amal_said": "أكل.",
+     "chat": "u akel irani mu5talef",
+     "wrong": "مختلفين",
+     "right": "مختلف",
+     "kind": "grammar-propose",
+     "bucket": "PROPOSE",
+     "confidence": "medium",
+     "why": "Plural adjective mu5talfeen on the singular noun akel; Amal stressed أكل and he fixed it at 09:52 to أكل مختلف. No bucket covers number agreement of adjectives (A8 is gender only).",
      "also_counted_as": []
     }
    ]

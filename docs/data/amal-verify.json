@@ -1,7 +1,7 @@
 {
  "about": "Rows two AIs disagree on (Claude readers: a mistake Amal signalled; Codex, listening to an independent transcription of the audio: not so, or cannot tell). Built by scripts/codex_rejudge.py. Amal answers on the Tutor page; her 'Correction is correct' makes the row a scored mistake, her reason drops it (scripts/apply_amal_audit_rulings.py).",
- "built": "2026-11-29T17:15:01-08:00",
- "count": 8,
+ "built": "2026-11-29T18:09:06-08:00",
+ "count": 9,
  "items": [
   {
    "id": "verify:FA-d11dd16d",
@@ -170,6 +170,27 @@
    "codex_verdict": "rejected",
    "audio": "lessons/2026-11-24/audio/lesson.mp3#t=2176,2209",
    "sec": 2186.0
+  },
+  {
+   "id": "verify:FA-02e1263c",
+   "uid": "FA-02e1263c",
+   "date": "2026-11-28",
+   "t": "53:07",
+   "t_amal": "53:12",
+   "kind": "grammar",
+   "bucket": "A3",
+   "tier": null,
+   "medi_said": "So أحبك.",
+   "amal_said": "أهتك.",
+   "chat": "2a77tek sayy2a kteer",
+   "wrong": "أحبك",
+   "right": "أحتك (2a77tek)",
+   "english": "your cough",
+   "readers_say": "'Your cough': 2a77a + -ek needs the -t (2a77tek); engine wrote أحبك for his 2a77ak, and at 53:23 he still said أحك; the tutor recast أهتك (=2a77tek).",
+   "codex_says": "The learner tracks are garbled, while both mixed transcriptions show a ت-bearing form before the tutor’s «أحتك». Her repetition alone cannot establish that he omitted ت; the clearly explicit correction concerns «سيئ / سيئة».",
+   "codex_verdict": "unsure",
+   "audio": "lessons/2026-11-28/audio/lesson.mp3#t=3177,3213",
+   "sec": 3187.0
   }
  ],
  "answered": [
