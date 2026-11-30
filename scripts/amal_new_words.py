@@ -567,10 +567,20 @@ def taught_unjudged(date, repo=None):
             if v.get("date") == date}
     wp = os.path.join(repo, "docs", "data", "words.json")
     W = json.load(open(wp, encoding="utf-8")) if os.path.exists(wp) else {"items": []}
+    # A word with no by-meaning row that is the same word as one of her new-word cards is linked to that card on the
+    # page (taught_build, "no by-meaning row yet: a card of the same word still links"), so it is not unasked. Before,
+    # the gate ignored the cards: 2026-11-28 مهروسة (11:24) sat on the مهروسه card the page showed, yet review_lesson
+    # failed "1 unjudged" and the reader would not add a duplicate row.
+    cp = os.path.join(repo, "docs", "data", "amal-new-words.json")
+    cards = [c for c in ((json.load(open(cp, encoding="utf-8")) if os.path.exists(cp) else {}).get("items") or [])
+             if c.get("source") != "glue"]
+
+    def on_card(e):
+        return any(word_marks.same(p, {"arabic": c.get("arabic"), "arabizi": c.get("arabizi")}) for p in _parts(e) for c in cards)
     out = []
     for x in (r.get("taught_words") or []) + (r.get("taught") or []):
         e = {"arabic": x.get("arabic"), "latin": x.get("latin")}
-        if _tkey(e["arabic"], e["latin"]) not in have and not in_doc(e, W):
+        if _tkey(e["arabic"], e["latin"]) not in have and not in_doc(e, W) and not on_card(e):
             out.append(x)
     return out
 

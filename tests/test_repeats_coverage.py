@@ -187,7 +187,12 @@ const h=J('house_spelling.json').items||{};const w=(J('words.json').items||[]).m
 const r=require(path.join(R,'js','word-bank-arabizi.js')).create(w,J('word-bank-catalog.json'),J('arabizi-extra.json'),{scope:'lessons',snap:true});
 console.log(JSON.stringify(['على. بدير بالي takes على.','من','مع','تسعة'].map(s=>r(s).text)));""" % json.dumps(os.path.join(ROOT, "docs"))
     out = subprocess.run([node, "-e", js], capture_output=True, text=True, encoding="utf-8", check=True).stdout.strip()
-    assert json.loads(out) == ["3ala. badir baali takes 3ala.", "min", "Ma3", "tes3ah"]
+    # بالي has no one-word row of hers; it is taken from her first Doc phrase that has it (lexicon: first row wins). Her Doc
+    # spells it both ways ("Ana badir baali", "Jaay 3ala bali"); the 2026-11-29 Doc export put "Jaay 3ala bali" first, so the
+    # piece now reads "bali" (was "baali"). Either is her own spelling; what AZ-14 guards is على -> 3ala and من -> min.
+    got = json.loads(out)
+    assert got[0] in ("3ala. badir baali takes 3ala.", "3ala. badir bali takes 3ala."), got[0]
+    assert got[1:] == ["min", "Ma3", "tes3ah"]
 
 
 def test_pg_40_every_arabic_line_of_10_08_has_its_english_under_it():

@@ -203,8 +203,14 @@ def test_claude_run_must_log_its_model_and_match_the_pin(tmp_path):
     w(tmp_path / "data" / "runs" / "2026-09.jsonl", json.dumps(dict(base, **{"gen_ai.request.model": "claude-opus-5-5",
                                                                            "gen_ai.response.model": "claude-other"})) + "\n")
     assert cr.check_ai_model(tmp_path, None)["status"] == "fail"
+    # 2026-11-25 (check_rules.check_ai_model): a line with no response model AND no tokens is a run where nothing
+    # answered (the plan's weekly-limit reply) and is skipped; a run that used tokens but logged no model still fails
     w(tmp_path / "data" / "runs" / "2026-09.jsonl", json.dumps(dict(base, **{"gen_ai.request.model": None,
                                                                            "gen_ai.response.model": None})) + "\n")
+    assert cr.check_ai_model(tmp_path, None)["status"] == "pass"
+    w(tmp_path / "data" / "runs" / "2026-09.jsonl", json.dumps(dict(base, **{"gen_ai.request.model": None,
+                                                                           "gen_ai.response.model": None,
+                                                                           "usage": {"input_tokens": 120, "output_tokens": 40}})) + "\n")
     assert cr.check_ai_model(tmp_path, None)["status"] == "fail"
     # Medi 2026-10-11 'exmpt': a run a person exempted by run_id with a reason is skipped; the run log stays as it is
     w(tmp_path / "data" / "runs" / "exempt.json", json.dumps({"runs": [{"run_id": "r", "reason": "debug alias call"}]}))

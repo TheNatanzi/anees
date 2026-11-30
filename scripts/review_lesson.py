@@ -398,6 +398,10 @@ def main():
         before = os.path.getmtime(fx) if os.path.exists(fx) else 0
         r = py(os.path.join(HERE, "misheard_check.py"), d, check=False)
         if r.returncode == 0 and os.path.exists(fx) and os.path.getmtime(fx) != before:
+            # the grammar use counter reads the same fixed lines (lesson_turns.page_lines), before the page data (GR-37
+            # order). 2026-11-28: the page showed 00:03:44 صرت (TR-31) while grammar-usage.json still quoted the engine's
+            # ثرت - the counter last ran before this fix - and test_final_approval_2026_10_05 failed on 7 uses
+            py(os.path.join(HERE, "detect_grammar_usage.py"), check=False)
             py(os.path.join(HERE, "build_lessons_page_data.py"), check=False)
     # 1 prep (one lesson): ALWAYS rewrite the transcript dump, Amal's sheet and the buckets from today's data (it used to
     # run only when <date>.txt was missing, so a grown transcript or a new rule never reached the readers)

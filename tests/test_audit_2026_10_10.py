@@ -118,6 +118,12 @@ def test_ws_36_his_question_about_her_words_quotes_them():
 def test_ws_37_his_sounds_find_her_word():
     """His ق / غ / ء are one sound (Farsi; her 2 is ق), the engine's ذ / ظ and ت / ط swap, a long a written in."""
     words = json.load(open(os.path.join(ROOT, "docs", "data", "words.json"), encoding="utf-8"))["items"]
+    # 2026-11-18 her Doc lost its "Function (tool) words" section, with مي Mayy (water); no past Word Bank use points at
+    # it, so it is in data/vocab/archived_words.json but not on the published list. The long-a check (ماي -> her مي)
+    # still runs on her archived row.
+    if not any(w.get("key") == "maI" for w in words):
+        arch = json.load(open(os.path.join(ROOT, "data", "vocab", "archived_words.json"), encoding="utf-8"))
+        words = words + [arch["maI"]]
     K = WC.Keys(words)
     K.sound = True
     for w, k in (("أوي", "2awi"), ("بوذة", "buzah"), ("بوذتي", "buzah"), ("مابسوت", "mabsU6"), ("ماي", "maI"), ("أكلب", "a8lab"), ("الشاطئ", "sha6")):

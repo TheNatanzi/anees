@@ -63,7 +63,11 @@ TUTOR_START, TUTOR_END = "<!--tutor-added:start-->", "<!--tutor-added:end-->"
 
 
 def tutor_section(bs):
-    e = lambda x: _html.escape(str(x or ""), quote=True)  # noqa: E731
+    # PG-33: her rule text can quote an AI reader's "Amal said ..." (A17 2026-11-28); on screen she is "the tutor"
+    import sys as _sys
+    _sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from screen_names import screen_text as _scr
+    e = lambda x: _html.escape(_scr(str(x or "")), quote=True)  # noqa: E731
     if not bs:
         return ""
     arts = []
