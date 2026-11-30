@@ -660,9 +660,10 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Majroo7/a | مجروح/ة | Hurt |
 | mishtaaq/2/a la  | مشتااق لَ | Missing / longing |
 | Ma7rooj/e/a | محروج/ة | Emberrassed |
-| Mfalwez/e | مفلوز/ة | Having the flu (adjective \+ progressive) |
-| Mrashe7/a | مرشح/ة | Having a cold (adjective \+ progressive) |
+| Mfalwez/e | مفلوز/ة | Having the flu (adjective \+ current state) |
+| Mrashe7/a | مرشح/ة | Having a cold (adjective \+ current state) |
 | Sakraan/e/a | سكران/ة | Drunk |
+| Marid/a | مريض/ة | Sick |
 
 ## People Adjectives / Traits 
 
@@ -1100,6 +1101,12 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Ana bankeser | أنا بنكسر | I get broken  |
 | Ana batjawwaz | أنا بتجوز | I get married  |
 | Ana Baskar | أنا بسكر | I get drunk |
+| Ana bamrad | أنا بمرض | I get sick |
+| Ana bafalwez | أنا بفلوز | I get the flu |
+| Ana barashe7 | أنا برشح | I catch a cold |
+| Ana baqu77 / ba2u77 | أنا بقح | I cough |
+| Ana ba3tos | أنا بعطس | I sneeze |
+| Ana ba6eeb | أنا بطيب | I get better / recover / heal (from illness or injury) |
 
 	
 
@@ -2349,7 +2356,9 @@ This small group has a unique conjugation style:
 | Ana batDaaya2 min | أنا بتضايق من | I get annoyed / upset by something |
 | Ana baz3al 3ala | أنا بزعل على | I feel sad for someone / feel upset about a loss |
 | Ana batDaaya2 3ala | أنا بتضايق على | I feel upset about / for someone, depending on context |
-| Ana bat2assaf la / min | أنا بتأسف لَ / من | I appologize to  |
+| Ana bat2assaf la / min | أنا بتأسف لَ / من | I apologize to |
+| Ana basaa3ed fi | أنا بساعد في | I help with (a task or activity) |
+| Ana ba7ess fi / bi- | أنا بحس في / بـ | I feel / sense (something); I feel for / empathize with (someone) |
 
 ## Grammar Terminology 
 
@@ -3012,4 +3021,6 @@ Meat & Other Food Items
 | Rashe7 |  | **رشح** | A cold |
 | 7araara |  | **حرارة** | Fever (temperature) |
 | Dawa (M) | Adwiye/a | **دوا / أدوية** | Medicine / Medicines |
+| Mashroo3 | Masharee3 | **مشروع / مشاريع** | Project |
+| Dareebe/a | Daraayeb | **ضريبة / ضرائب** | Tax |
 
