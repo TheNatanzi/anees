@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:27:13-08:00",
+ "updated": "2026-11-29T19:13:57-08:00",
  "method": "    python scripts/build_lessons_page_data.py            -> docs/data/lessons.json + docs/data/lessons/<date>.json\n    python scripts/build_lessons_page_data.py --dump D   -> print a condensed transcript of lesson D (for reading)\n\nEverything is on the LESSON CLOCK = the audio the lesson page plays (docs/lessons/<date>/audio/...).\nWord timings come from the raw engine files, put on that clock by calibrating against the page itself:\nevery page line carries data-t (its first word's time on the page audio) and data-row\n(<source>:row:<index into that source's Scribe words>), so offset = data-t - words[index].start, which is\nconstant per track (checked: spread < 0.02 s).\n\nSources per lesson (C:/dev/anees/data/lessons/<date>/):\n  per-speaker Scribe (scribe_Medi.json / scribe_Amal.json [+ scribe_Amal_seg33.json on 09-15])  09-11 .. 09-23 except 09-18\n  one diarized Scribe (scribe.json), speaker taken from the page line each word falls in         09-18\n  words_labeled.json (already on the lesson clock, speaker labelled)                              08-25, 09-04, 09-05\n  nothing with word timings (page has line start times only)                                       09-10 -> timing metrics null\n  + data/backfill/gapfill/<date>/gapfill_<side>.json: a side whose track was empty, recovered from the mixed Meet\n    recording or the person's own late-transcribed track (scripts/fill_meet_gaps.py); its lines join the turns tagged\n    gap_fill + source (+ from_meet for Meet lines), its words join the timings.\n\nWord scores run the Word Bank page's own JS (scripts/lessons_page_node.cjs) so they count exactly like it.\nGrammar mistakes = the 2026-09-24 hand sweep (data/grammar-sweep-2026-09-24.json), speaking rows in an\napproved bucket (docs/data/grammar-buckets.json) + unfiled rows in NEW-B18 (approved as B18).\nGrammar uses = docs/data/grammar-usage.json (owned by another worker; read at build time).\nLesson types are Claude's reading of each lesson (LESSON_TYPES by hand, else the same-day reader's\ndata/lesson-work/lesson-types/<date>.json - LS-01), marked type_source 'claude-read'.\nNo paid APIs, nothing re-transcribed. Missing data -> null + a note, never a guess.",
  "definitions": {
   "start_local": "When the recording started, local time with offset. From the Meet recording's tracks.json, its folder name, or source.json. Null if none of these exist.",
@@ -16631,9 +16631,9 @@
     "verified_pct": null
    },
    "grammar": {
-    "uses": 196,
+    "uses": 197,
     "mistakes": 29,
-    "pct": 85.7,
+    "pct": 85.8,
     "estimate": false,
     "scored_mistakes": 28,
     "unscored_mistakes": 1,
@@ -16643,13 +16643,13 @@
     "denominator": {
      "valid": false,
      "reasons": [
-      "13 slips are in rules the counter found 0 uses of in this lesson",
+      "15 slips are in rules the counter found 0 uses of in this lesson",
       "11 rules have more slips than counted uses (A3, B13, B17, B18, B3, B7, B8, D2)"
      ],
      "uses": 170,
      "slips": 29,
      "slips_latin": 6,
-     "slips_in_zero_use_rules": 13,
+     "slips_in_zero_use_rules": 15,
      "rules_slips_over_uses": [
       "A3",
       "B13",
@@ -16888,7 +16888,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-11-24.json",
-    "marks": 495,
+    "marks": 498,
     "conflicts": 4,
     "resolved": 0,
     "needs_medi": 1,
@@ -17167,49 +17167,49 @@
     ]
    },
    "words": {
-    "unique": 112,
-    "right": 231,
-    "wrong": 7,
+    "unique": 111,
+    "right": 227,
+    "wrong": 8,
     "partial": 12,
-    "pct": 94.8,
-    "scored": 250,
-    "audit_wrong": 7,
-    "audit_partial": 3,
-    "not_on_sheet": 6,
+    "pct": 94.3,
+    "scored": 247,
+    "audit_wrong": 8,
+    "audit_partial": 4,
+    "not_on_sheet": 7,
     "rehear_word_conflicts": 0,
-    "unique_rows": 108,
-    "eligible": 250,
+    "unique_rows": 107,
+    "eligible": 247,
     "excluded": 0,
     "pending": 0,
-    "eligible_pct": 94.8,
+    "eligible_pct": 94.3,
     "excluded_why": {},
     "verified_pct": null
    },
    "grammar": {
-    "uses": 156,
-    "mistakes": 17,
-    "pct": 89.1,
+    "uses": 151,
+    "mistakes": 18,
+    "pct": 88.1,
     "estimate": false,
-    "scored_mistakes": 17,
+    "scored_mistakes": 18,
     "unscored_mistakes": 0,
-    "eligible": 17,
+    "eligible": 18,
     "excluded": 0,
-    "pending": 1,
+    "pending": 3,
     "denominator": {
      "valid": false,
      "reasons": [
       "4 slips are in rules the counter found 0 uses of in this lesson",
-      "4 rules have more slips than counted uses (A3, A9, B18, B2)"
+      "4 rules have more slips than counted uses (A3, B18, B2, B8)"
      ],
-     "uses": 141,
-     "slips": 17,
+     "uses": 134,
+     "slips": 18,
      "slips_latin": 8,
      "slips_in_zero_use_rules": 4,
      "rules_slips_over_uses": [
       "A3",
-      "A9",
       "B18",
-      "B2"
+      "B2",
+      "B8"
      ]
     },
     "verified_pct": null
@@ -17462,9 +17462,9 @@
      "t": "59:31"
     }
    ],
-   "coverage": "25:40-29:16 and 55:43-1:01:51 are Latin-transliterated (Medi); word identity is rough there. Heavy crosstalk 15:27-17:34 (influenza stretch garbled: 'in palace', 'Buy a friend'). 14:15 '10 و12' / 14:19 English garble = his time answer (chat: el-saa3a tentain u tult); not scorable. 23:10 'أنا يكبرون' got Amal's 'No' but the word is unreadable - not filed. 09:12-09:31 he asked the word for the bird turkey (Amal: حبش); 'Turkey' is listed as a name for this lesson, so not filed as a didn't-know. 21:54 سلامة / صحة: he offered both before Amal's صحة (self-fix, not filed). 22:03 لما مريض -> 22:08 لما يكون self-fix. No echo-candidates file for 2026-11-28. Engine: 53:07 أحبك = his 2a77ak; 42:58 الخارطة = دكاترة (Amal then 'ممتاز'). / No echo-candidates file for 2026-11-28. Long Latin-transliterated stretches 25:40-31:00 and 55:43-1:01:51 (his conjugation drills; vowel slips like maradat/mardat and t/6, 3 drops treated as S4). 09:12-09:30 Turkey (bird) -> Amal حبش: left out because 'Turkey' is listed as a name for this lesson. 21:54 'سلامة for صحة' read as an 'X or Y?' question, not a slip. 42:53-43:01 الخارطة = engine for دكاترة (Amal's plural answer). 14:03 'اثنتان' and 14:15 '10 و12' look like engine garble of the month/time (chat: e7daesh; tentain u tult). 07:14 'أمير فيرده', 17:18-17:34, 34:15-34:36 garbled crosstalk. Repeats of Amal's fixes (11:22/11:33/12:01 مفرومة, 15:10, 21:07, 47:22, 57:18 etc.) not scored again.",
+   "coverage": "Latin-transliterated stretches: 25:40-30:27 (marad drill) and 55:54-1:01:20. Many pronunciation-only (S4) slips skipped: ط->ت in بطيب/طبت, ع dropped in بعطس/عيادة, a77 forms. 14:09-14:20 time answer garbled (engine '10 و12', her chat 'el-saa3a tentain u tult'): not filed. 38:16 'طريق أو في طري؟' was a question, not filed. 'Turkey' at 09:26 is the bird (sheet row 'turkey | 7abash'), not the country name. Echo candidates checked: 'Wait what؟', 'I want', 'Huh?', 'Is if,' are real English; no Arabic sound-alikes. Self-fixes skipped: 07:33 كان->كنت, 22:03 لما مريض->لما يكون, 32:44 واحدة->مرة, 1:00:24 biheb->bihebu. 53:07 أحبك = engine for 2a77ek. / 25:40-30:30 and 55:43-1:01:54 are Latin-transliterated by the engine. Engine guesses: 08:30 هذا = حدا; 09:36 طبخ likely حبش; 32:00/39:49 'My followers / the followers' = mfalwez; 42:58/43:01 الخارطة probably الدكاترة (plural drill, not scored); 53:07/53:13 أحبك = 2a77tak; 10:05/11:42/38:37/40:40 كم مرة = kaman marra. Echo candidates reviewed: none are sound-alikes of Arabic. Skipped as S4: 41:57 أياده (3iyaade), 43:22 بتيب, 54:38 بطوطسي, 31:21 رشيح. Self-fix skipped: 22:03 لما مريض -> 22:08 لما يكون. Questions skipped: 38:16 طريق أو في طري (Amal: على الطريق), 33:52 basakir. Turkey at 09:12 is the bird, not the country name.",
    "notes": [
-    "1 moment(s) wait for Medi (counted as before until he picks): 59:26."
+    "one ledger (LS-11): 1 moment(s) where two judges disagreed were settled by the existing rules: 59:26 Word Bank said right, Amal said no to that word: her no counts."
    ],
    "page": "lessons/2026-11-28.html",
    "detail": "data/lessons/2026-11-28.json",
@@ -17477,73 +17477,42 @@
    "counts": {
     "turns": 1025,
     "chat_lines": 50,
-    "vocab_errors": 16,
-    "vocab_correct": 240,
-    "grammar_errors": 17,
+    "vocab_errors": 19,
+    "vocab_correct": 235,
+    "grammar_errors": 18,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
-     "wrong": 7,
-     "half": 3,
-     "off_list": 6
+     "wrong": 8,
+     "half": 4,
+     "off_list": 7
     }
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-11-28.json",
-    "marks": 434,
+    "marks": 438,
     "conflicts": 2,
-    "resolved": 0,
-    "needs_medi": 1,
+    "resolved": 1,
+    "needs_medi": 0,
     "mode": "on",
-    "items": [
-     {
-      "id": "C1q-85142405df",
-      "kind": "C1q",
-      "t": 3565.76,
-      "mmss": "59:26",
-      "line": "Atis.",
-      "question": "Was «Atis» wrong here?",
-      "options": [
-       "wrong",
-       "other",
-       "none"
-      ],
-      "now": "once, as the slip (one utterance, one judgment, WS-39), until Amal answers",
-      "also": [],
-      "a": {
-       "by": "word-bank",
-       "verdict": "right",
-       "word": "Atis",
-       "word_key": "3ates"
-      },
-      "b": {
-       "by": "readers",
-       "verdict": "wrong",
-       "wrong": "Atis",
-       "fix": "عطسة",
-       "bucket": null,
-       "signal": "recast"
-      },
-      "ask": "amal"
-     }
-    ]
+    "items": []
    },
    "release": {
     "status": "not verified",
     "reasons": [
-     "reader agreement: pass 1 55.2 %; 2 consecutive passes at >= 95 % are needed",
+     "reader agreement: pass 1 60.3 %; 2 consecutive passes at >= 95 % are needed",
      "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3726 s) compared with a second model",
-     "checks: 1 scored rows need an audio or human check (0 words, 1 grammar)"
+     "checks: 3 scored rows need an audio or human check (0 words, 3 grammar)"
     ],
     "agreement": {
      "status": "withheld",
      "passes": [
       {
        "pass": 1,
-       "r1": 50,
-       "r2": 43,
-       "agreed": 32,
-       "disputed": 26,
-       "agreement_pct": 55.2
+       "r1": 53,
+       "r2": 45,
+       "agreed": 35,
+       "disputed": 23,
+       "agreement_pct": 60.3
       }
      ],
      "between": [],

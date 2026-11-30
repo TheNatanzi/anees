@@ -112547,29 +112547,6 @@
         "audit_created": true
       }
     },
-    "eb9b775f0d3611b4ef6df01b2fa4e738b10e5fc08574269dfae7abe83485f899": {
-      "expected": {
-        "source_sha256": "0a87b9e067e85a230b3c9f17b9d566868d8e38eb61b3cf5c6d5e7397d4ae9b72",
-        "row_id": "anees-20261128-recall-medi:row:1709",
-        "word_key": "marad",
-        "text": "marad.",
-        "t_start": 1490.317276405,
-        "t_end": 1490.777276405,
-        "assessment": "unresolved",
-        "reason": "Tutor cue/repetition or recall language needs contextual adjudication; not automatically an error"
-      },
-      "changes": {
-        "audit_by": "Claude audit 2026-09-28",
-        "reviewer": "Claude audit 2026-09-28",
-        "audit_run": "2026-09-28-vocab-unresolved-audit",
-        "audit_bin": "open",
-        "audit_kind": "question",
-        "audit_note": "",
-        "contextual_audit": true,
-        "audit_question": "Not classified by the audit: Tutor cue/repetition or recall language needs contextual adjudication; not automatically an error",
-        "audit_created": true
-      }
-    },
     "f0ea58e566e7a063a743c0fd565c16c246ae187c2712354f726341fee1277ed7": {
       "expected": {
         "source_sha256": "0a87b9e067e85a230b3c9f17b9d566868d8e38eb61b3cf5c6d5e7397d4ae9b72",
@@ -146976,6 +146953,30 @@
         "entry_id": "ana bAji:past"
       }
     },
+    "e4e35fad79638657b9a846ad93abb73d156daf35d612dae18c560a85b3e08122": {
+      "expected": {
+        "source_sha256": "0a87b9e067e85a230b3c9f17b9d566868d8e38eb61b3cf5c6d5e7397d4ae9b72",
+        "row_id": "anees-20261128-recall-medi:row:513",
+        "word_key": "akel",
+        "text": "أكل",
+        "t_start": 591.9472764049999,
+        "t_end": 592.4272764049999,
+        "assessment": "helped",
+        "reason": "Same vocabulary supplied by Amal within 15 seconds; repetition is practice, not independent credit"
+      },
+      "changes": {
+        "assessment": "helped",
+        "reason": "Repeat of the tutor's fix of a counted slip at 09:50 («أكل.»): not credited, not a mistake (WS-31)",
+        "by": "word-coverage",
+        "rule": "WS-31",
+        "immediate_repeat": true,
+        "repeat": true,
+        "repeat_of": {
+          "t": 590.73,
+          "text": "أكل."
+        }
+      }
+    },
     "607d45eb6bd4c4ed9d9966e7b6e8c11f7b9c139dce4de519c01dfb9021810551": {
       "expected": {
         "source_sha256": "0a87b9e067e85a230b3c9f17b9d566868d8e38eb61b3cf5c6d5e7397d4ae9b72",
@@ -146988,12 +146989,16 @@
         "reason": "Isolated production; insufficient evidence of independent contextual success"
       },
       "changes": {
-        "assessment": "independent",
-        "reason": "Word he said on his own (WS-30: a word said alone counts like any other) (WS-30)",
+        "assessment": "helped",
+        "reason": "Repeat of the tutor's fix of a counted slip at 09:50 («أكل.»): not credited, not a mistake (WS-31)",
         "by": "word-coverage",
-        "rule": "WS-30",
-        "classification": "lexical",
-        "vocab_points": 1
+        "rule": "WS-31",
+        "immediate_repeat": true,
+        "repeat": true,
+        "repeat_of": {
+          "t": 590.73,
+          "text": "أكل."
+        }
       }
     },
     "79bacd8193617c1faa0514ff49142ddd46aaa270b586580e5289a7e84c3440c4": {
@@ -147329,6 +147334,30 @@
         "rule": "WS-30",
         "classification": "lexical",
         "vocab_points": 1
+      }
+    },
+    "eb9b775f0d3611b4ef6df01b2fa4e738b10e5fc08574269dfae7abe83485f899": {
+      "expected": {
+        "source_sha256": "0a87b9e067e85a230b3c9f17b9d566868d8e38eb61b3cf5c6d5e7397d4ae9b72",
+        "row_id": "anees-20261128-recall-medi:row:1709",
+        "word_key": "marad",
+        "text": "marad.",
+        "t_start": 1490.317276405,
+        "t_end": 1490.777276405,
+        "assessment": "unresolved",
+        "reason": "Tutor cue/repetition or recall language needs contextual adjudication; not automatically an error"
+      },
+      "changes": {
+        "assessment": "helped",
+        "reason": "He says the tutor's words back (24:42 «مرضى.»): a repeat, not credited, not a mistake (WS-31)",
+        "by": "word-coverage",
+        "rule": "WS-31",
+        "immediate_repeat": true,
+        "repeat": true,
+        "repeat_of": {
+          "t": 1482.46,
+          "text": "مرضى."
+        }
       }
     },
     "5c68f4e60b074854d29a2f4c844b03c0859c636c6315a8942bbe73340d287fd9": {
@@ -495592,7 +495621,7 @@
             "timeline_end": 571.81
           }
         ],
-        "reason": "He says the tutor's words back (09:29 «حبش.»): a repeat, not credited, not a mistake (WS-31)",
+        "reason": "Repeat of the tutor's fix of a counted slip at 09:29 («حبش.»): not credited, not a mistake (WS-31)",
         "rule": "WS-31",
         "classification": "lexical",
         "coverage": true,
@@ -496839,7 +496868,7 @@
         "text": "راح",
         "original_text": "أخ... What? راح يكون عندي,",
         "match_method": "word_coverage",
-        "assessment": "independent",
+        "assessment": "helped",
         "assessment_status": "provisional",
         "spoken": true,
         "wording_status": "asr",
@@ -496854,11 +496883,16 @@
             "timeline_end": 1265.03
           }
         ],
-        "reason": "Her question used the word; he used it in his own new answer (3+ words)",
-        "rule": "WS-30",
+        "reason": "Repeat of the tutor's fix of a counted slip at 21:00 («راح»): not credited, not a mistake (WS-31)",
+        "rule": "WS-31",
         "classification": "lexical",
         "coverage": true,
-        "vocab_points": 1
+        "immediate_repeat": true,
+        "repeat": true,
+        "repeat_of": {
+          "t": 1260.11,
+          "text": "راح"
+        }
       },
       "by": "word-coverage"
     },
@@ -496885,7 +496919,7 @@
         "text": "يكون",
         "original_text": "أخ... What? راح يكون عندي,",
         "match_method": "word_coverage",
-        "assessment": "independent",
+        "assessment": "helped",
         "assessment_status": "provisional",
         "spoken": true,
         "wording_status": "asr",
@@ -496900,11 +496934,16 @@
             "timeline_end": 1265.03
           }
         ],
-        "reason": "Word he said on his own (WS-30: a word said alone counts like any other)",
-        "rule": "WS-30",
+        "reason": "Repeat of the tutor's fix of a counted slip at 21:00 («راح»): not credited, not a mistake (WS-31)",
+        "rule": "WS-31",
         "classification": "lexical",
         "coverage": true,
-        "vocab_points": 1,
+        "immediate_repeat": true,
+        "repeat": true,
+        "repeat_of": {
+          "t": 1260.11,
+          "text": "راح"
+        },
         "entry_id": "ana bakUn:future"
       },
       "by": "word-coverage"
@@ -496932,7 +496971,7 @@
         "text": "عندي",
         "original_text": "أخ... What? راح يكون عندي,",
         "match_method": "word_coverage",
-        "assessment": "independent",
+        "assessment": "helped",
         "assessment_status": "provisional",
         "spoken": true,
         "wording_status": "asr",
@@ -496947,11 +496986,16 @@
             "timeline_end": 1265.03
           }
         ],
-        "reason": "Word he said on his own (WS-30: a word said alone counts like any other)",
-        "rule": "WS-30",
+        "reason": "Repeat of the tutor's fix of a counted slip at 21:00 («راح»): not credited, not a mistake (WS-31)",
+        "rule": "WS-31",
         "classification": "lexical",
         "coverage": true,
-        "vocab_points": 1
+        "immediate_repeat": true,
+        "repeat": true,
+        "repeat_of": {
+          "t": 1260.11,
+          "text": "راح"
+        }
       },
       "by": "word-coverage"
     },
@@ -496993,15 +497037,15 @@
             "timeline_end": 1268.71
           }
         ],
-        "reason": "Repeat of the tutor's fix of a counted slip at 21:01 («يكون عندي.»): not credited, not a mistake (WS-31)",
+        "reason": "Repeat of the tutor's fix of a counted slip at 21:00 («راح»): not credited, not a mistake (WS-31)",
         "rule": "WS-31",
         "classification": "lexical",
         "coverage": true,
         "immediate_repeat": true,
         "repeat": true,
         "repeat_of": {
-          "t": 1261.99,
-          "text": "يكون عندي."
+          "t": 1260.11,
+          "text": "راح"
         }
       },
       "by": "word-coverage"
@@ -497044,7 +497088,7 @@
             "timeline_end": 1268.71
           }
         ],
-        "reason": "Repeat of the tutor's fix of a counted slip at 21:01 («يكون عندي.»): not credited, not a mistake (WS-31)",
+        "reason": "Repeat of the tutor's recast of his line at 21:01 («يكون عندي.»): not credited, not a mistake (WS-31)",
         "rule": "WS-31",
         "classification": "lexical",
         "coverage": true,
@@ -497096,7 +497140,7 @@
             "timeline_end": 1268.71
           }
         ],
-        "reason": "Repeat of the tutor's fix of a counted slip at 21:01 («يكون عندي.»): not credited, not a mistake (WS-31)",
+        "reason": "Repeat of the tutor's recast of his line at 21:01 («يكون عندي.»): not credited, not a mistake (WS-31)",
         "rule": "WS-31",
         "classification": "lexical",
         "coverage": true,
@@ -497424,7 +497468,7 @@
             "timeline_end": 1424.49
           }
         ],
-        "reason": "He says the tutor's words back (23:41 «مرشح. You said it.»): a repeat, not credited, not a mistake (WS-31)",
+        "reason": "Repeat of the tutor's fix of a counted slip at 23:41 («مرشح. You said it.»): not credited, not a mistake (WS-31)",
         "rule": "WS-31",
         "classification": "lexical",
         "coverage": true,
@@ -500612,7 +500656,7 @@
             "timeline_end": 3438.52
           }
         ],
-        "reason": "He says the tutor's words back (57:16 «مرشحة.»): a repeat, not credited, not a mistake (WS-31)",
+        "reason": "Repeat of the tutor's fix of a counted slip at 57:16 («مرشحة.»): not credited, not a mistake (WS-31)",
         "rule": "WS-31",
         "classification": "lexical",
         "coverage": true,

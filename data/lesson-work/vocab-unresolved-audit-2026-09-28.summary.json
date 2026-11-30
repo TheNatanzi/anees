@@ -2,56 +2,56 @@
  "reviewer": "Claude audit 2026-09-28",
  "version": "2026-09-28-vocab-unresolved-audit",
  "before": {
-  "medi_events_report": 6394,
-  "unresolved_or_on_hold": 2576,
+  "medi_events_report": 6815,
+  "unresolved_or_on_hold": 2789,
   "by_report_group": {
-   "repeat": 655,
+   "repeat": 674,
    "wrongword": 125,
-   "wording": 731,
+   "wording": 777,
    "grammar": 81,
-   "other": 190,
-   "clar": 26,
-   "noamal": 6,
-   "isolated": 472,
-   "hold": 61,
-   "cue": 229
+   "other": 192,
+   "clar": 28,
+   "noamal": 7,
+   "isolated": 575,
+   "hold": 62,
+   "cue": 268
   }
  },
  "after": {
-  "still_unresolved_or_on_hold_raw_flag": 2618,
-  "genuinely_open": 975,
+  "still_unresolved_or_on_hold_raw_flag": 2834,
+  "genuinely_open": 1146,
   "bins": {
    "no_evidence:transcript_unclear": 14,
-   "no_evidence:tutor_audio_missing": 2,
-   "not_counted:clarification": 38,
-   "not_counted:echo": 377,
+   "no_evidence:tutor_audio_missing": 3,
+   "not_counted:clarification": 40,
+   "not_counted:echo": 380,
    "not_counted:farsi": 1,
-   "not_counted:filler": 79,
-   "not_counted:form_not_on_list": 34,
+   "not_counted:filler": 81,
+   "not_counted:form_not_on_list": 35,
    "not_counted:grammar": 114,
-   "not_counted:not_this_word": 158,
+   "not_counted:not_this_word": 157,
    "not_counted:quote": 53,
-   "not_counted:repeat": 773,
-   "open:question": 978,
+   "not_counted:repeat": 810,
+   "open:question": 1149,
    "settled:helped": 9,
    "settled:incorrect": 5,
    "settled:independent": 229
   }
  },
- "audited_events": 2864,
+ "audited_events": 3080,
  "sources": {
   "rule:farsi": 1,
-  "rule:filler": 78,
+  "rule:filler": 80,
   "hand": 451,
-  "rule:stutter": 569,
-  "rule:restart": 27,
-  "mech:flagged": 734,
+  "rule:stutter": 605,
+  "rule:restart": 28,
+  "mech:flagged": 738,
   "mech:sep18": 26,
-  "mech:form": 32,
-  "mech:noamal": 2,
-  "mech:unclassified": 944
+  "mech:form": 33,
+  "mech:noamal": 3,
+  "mech:unclassified": 1115
  },
- "scored_events_now_not_counted": 250,
+ "scored_events_now_not_counted": 254,
  "unscored_events_now_scored": 223,
  "rules": {
   "farsi_turns": [
@@ -288,16 +288,6 @@
    },
    {
     "date": "2026-11-17",
-    "who": "Medi",
-    "t": 2958.4,
-    "end": 2960.78,
-    "signals": [
-     "w:رو"
-    ],
-    "source": "lesson page"
-   },
-   {
-    "date": "2026-11-17",
     "who": "Amal",
     "t": 3718.91,
     "end": 3720.15,
@@ -305,20 +295,30 @@
      "w:بابا"
     ],
     "source": "lesson page"
+   },
+   {
+    "date": "2026-11-24",
+    "who": "Medi",
+    "t": 3318.85,
+    "end": 3319.69,
+    "signals": [
+     "che"
+    ],
+    "source": "lesson page"
    }
   ],
   "farsi_events": 1,
   "and_events": {
-   "located": 161,
+   "located": 163,
    "real_and": 83,
-   "filler": 78,
+   "filler": 80,
    "not_located": 1
   },
-  "and_fillers_that_were_scored": 34,
-  "restart_pairs": 34,
-  "restart_drops_that_were_scored": 32,
-  "stutter_events_collapsed": 569,
-  "stutter_drops_that_were_scored": 119,
+  "and_fillers_that_were_scored": 36,
+  "restart_pairs": 35,
+  "restart_drops_that_were_scored": 33,
+  "stutter_events_collapsed": 605,
+  "stutter_drops_that_were_scored": 123,
   "duplicate_records": 0
  },
  "clips": {
@@ -434,6 +434,12 @@
    },
    "2026-11-17": {
     "clip ok": 294
+   },
+   "2026-11-24": {
+    "clip ok": 233
+   },
+   "2026-11-28": {
+    "clip ok": 221
    }
   },
   "missing": [
@@ -526,12 +532,12 @@
  ],
  "log": {
   "hand_verdict_overridden_by_rule:filler": 7,
-  "unclassified": 1080,
+  "unclassified": 1264,
   "restart_overrode_hand_settled": 2,
   "stutter_overrode_hand_settled": 5
  },
  "reset": {
-  "removed": 1529,
+  "removed": 1629,
   "restored": 1063
  }
 }

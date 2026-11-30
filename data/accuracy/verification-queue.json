@@ -1,6 +1,6 @@
 {
  "about": "Scored rows that need an independent audio or human check before they count in any verified total. Record each check in data/accuracy/verifications.json (append-only: uid, method audio|human, reviewer, verdict confirmed|rejected|changed, evidence {t_start, t_end, quote}, confidence, at).",
- "count": 9,
+ "count": 11,
  "by_date": {
   "2026-10-27": 1,
   "2026-11-10": 1,
@@ -8,7 +8,7 @@
   "2026-11-16": 2,
   "2026-11-17": 2,
   "2026-11-24": 1,
-  "2026-11-28": 1
+  "2026-11-28": 3
  },
  "rows": [
   {
@@ -238,6 +238,48 @@
    },
    "listen_from": "52:57",
    "listen_to": "53:32"
+  },
+  {
+   "uid": "FA-c5c15533",
+   "date": "2026-11-28",
+   "t": "54:01",
+   "t_amal": "54:07",
+   "kind": "grammar",
+   "tier": null,
+   "bucket": "D1",
+   "medi_said": "So سوت علا، no سوت، ... no سوت علا، right؟",
+   "amal_said": "عالي، بصوت عالي. بصوت عالي.",
+   "wrong": "سوت",
+   "right": "بصوت",
+   "why_check": [
+    "decided by the third reader alone, in one pass only"
+   ],
+   "check": "audio or human",
+   "stage": "needs the second judge (audio)",
+   "second_judge": null,
+   "listen_from": "53:51",
+   "listen_to": "54:27"
+  },
+  {
+   "uid": "FA-21add73d",
+   "date": "2026-11-28",
+   "t": "1:00:21",
+   "t_amal": "1:00:24",
+   "kind": "grammar",
+   "tier": null,
+   "bucket": "A9",
+   "medi_said": "So kulil Amriki",
+   "amal_said": "أمريكيين.",
+   "wrong": "kulil Amriki",
+   "right": "kul el-amrikyeen",
+   "why_check": [
+    "decided by the third reader alone, in one pass only"
+   ],
+   "check": "audio or human",
+   "stage": "needs the second judge (audio)",
+   "second_judge": null,
+   "listen_from": "1:00:11",
+   "listen_to": "1:00:44"
   }
  ]
 }

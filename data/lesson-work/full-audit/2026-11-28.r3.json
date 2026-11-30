@@ -1,38 +1,18 @@
 {
  "date": "2026-11-28",
  "reader": "r3",
- "note": "Lesson is mostly sickness vocab (cough, cold, flu, sneeze, recover, drunk). Long Latin-transliterated stretches 25:40-30:30 and 55:40-1:01:20. Merged pairs: D7+D20 (mrashe7), D9+D21 (byet7arrak), D15 r2 piece = D16, D3+D4 (mafroome repeat).",
+ "note": "D13 r2 piece = D14 (A8 sayy2a); D13 kept as r1's A3 2a77tek. D16 (vocab عالي) and D23 (grammar bi-) are two pieces of the 54:01 moment. D17 is the A9 plural piece distinct from A32 (A11). Engine writes 2a77a as أه/أها. 'Turkey' at 09:26 is the bird (حبش), not the country.",
  "rulings": [
   {
    "id": "D1",
-   "verdict": "keep",
-   "row": {
-    "id": "1128-r3-1",
-    "t": "09:43",
-    "t_amal": "09:51",
-    "medi_said": "أه، ما أكل إيراني مختلفين.",
-    "amal_said": "أكل.",
-    "chat": "u akel irani mu5talef",
-    "wrong": "مختلفين",
-    "right": "مختلف",
-    "kind": "grammar",
-    "tier": null,
-    "bucket": "PROPOSE",
-    "bucket2": null,
-    "mode": "speaking",
-    "signal": "prompt-then-fix",
-    "confidence": "medium",
-    "why": "Plural adjective mu5talfeen on the singular noun akel; Amal stressed أكل and he fixed it at 09:52 to أكل مختلف. No bucket covers number agreement of adjectives (A8 is gender only).",
-    "english": "Mom made different Iranian food.",
-    "proposed_rule": "An adjective matches its noun in number too: a singular noun takes a singular adjective (akel mu5talef, not akel mu5talfeen)."
-   },
-   "why": "Both readers saw the same slip; transcript supports it. A8 is gender only and A7 is word order, so PROPOSE (GR-18) rather than forcing A7."
+   "verdict": "drop",
+   "why": "Duplicate of A1 (cough taught at 04:00/06:25) and mid-sentence help: he was reaching for the word just taught; the engine writes 2a77a as أه/أها throughout (06:31, 19:50), so he may have been saying it. Not a separate slip."
   },
   {
    "id": "D2",
    "verdict": "keep",
    "row": {
-    "id": "1128-r3-2",
+    "id": "1128-8",
     "t": "11:02",
     "t_amal": "11:16",
     "medi_said": "Do you guys say بطاطا مفرومة or no?",
@@ -47,151 +27,117 @@
     "mode": "speaking",
     "signal": "asked",
     "confidence": "high",
-    "why": "He ASKED whether mashed potatoes is batata mafroome; Amal supplied mahroose - a didn't-know question, not a slip.",
-    "english": "mashed potatoes"
+    "why": "He asked as a question whether mashed potatoes is بطاطا مفرومة (ground); Amal supplied مهروسة. A question = didn't-know, tier 0; his later real use at 12:01 is A7 (tier 1).",
+    "english": "Do you say mashed potatoes as batata mafrooma?"
    },
-   "why": "11:02 is a question ('do you guys say ... or no?'), so tier 0 / asked. His later wrong use after her fix is D3."
+   "why": "Tier 0: posed as a question ('do you guys say X or no?'), so asked/didn't-know; the tier-1 use is agreed A7 at 12:01."
   },
   {
    "id": "D3",
+   "verdict": "drop",
+   "why": "Same moment as D2 (GR-28): he repeated مفرومة 6 s after her مهروسة and she repeated it once; one row, the first (D2). His real later use is A7."
+  },
+  {
+   "id": "D4",
    "verdict": "keep",
    "row": {
-    "id": "1128-r3-3",
-    "t": "11:22",
-    "t_amal": "11:24",
-    "medi_said": "بطاطا مفرومة.",
-    "amal_said": "مهروس mashed. مهروسة for feminine.",
+    "id": "1128-10",
+    "t": "13:29",
+    "t_amal": "13:33",
+    "medi_said": "المفضل لي. المفضل لي الشيندي.",
+    "amal_said": "عندا شو؟",
     "chat": null,
-    "wrong": "مفرومة",
-    "right": "مهروسة",
-    "kind": "vocab-A",
+    "wrong": "المفضل لي",
+    "right": "المفضل عندي",
+    "kind": "grammar-B",
+    "tier": null,
+    "bucket": "A23",
+    "bucket2": null,
+    "mode": "speaking",
+    "signal": "none",
+    "confidence": "low",
+    "why": "'My favourite' calqued as el-mufaddal li; A23 uses 3ind + person. Her 'عندا شو؟' is garbled and not a clear recast, so treated as let pass.",
+    "english": "My favourite is ..."
+   },
+   "why": "Real A23 calque, but her reply is not a readable recast of عندي, so grammar-B."
+  },
+  {
+   "id": "D5",
+   "verdict": "keep",
+   "row": {
+    "id": "1128-11",
+    "t": "14:03",
+    "t_amal": null,
+    "medi_said": "ثمانية وعشرين، اثنتان، ألفين وستة وعشرين.",
+    "amal_said": null,
+    "chat": "yoam el-sabt, tamanya u 3eshreen e7daesh, alfain u sitte u 3eshreen",
+    "wrong": "اثنتان",
+    "right": "إحدعش",
+    "kind": "vocab-B",
     "tier": 1,
     "bucket": null,
     "bucket2": null,
     "mode": "speaking",
-    "signal": "recast",
+    "signal": "none",
     "confidence": "low",
-    "why": "Right after her مهروسة at 11:16 he said مفرومة (ground) again and she re-fixed it; his 11:47 line 'I was gonna say then it's بطاطا مفرومة؟' shows he really kept mafroome. GR-32: a wrong repeat she re-fixes is its own slip. Low: engine may be echoing.",
-    "english": "mashed potatoes"
+    "why": "The month is November (her chat e7daesh); engine wrote اثنتان (two). He may have said تشرين التاني (Levantine November), which the engine could write this way - then no error. No voiced signal; for Amal's review.",
+    "english": "the 28th of November 2026"
    },
-   "why": "Real: his 11:47 line confirms he held on to مفرومة, and she re-fixed at 11:24."
-  },
-  {
-   "id": "D4",
-   "verdict": "drop",
-   "why": "Duplicate of D3: same wrong phrase (مفرومة for mashed) said again at 12:01; Amal's 12:16 'so بطاطا مهروسة' is a wrap-up, not a new fix - one row (the 11:22 one)."
-  },
-  {
-   "id": "D5",
-   "verdict": "drop",
-   "why": "Cannot be verified: Amal voiced nothing (her 14:09 reply is about the time) and only her chat has e7daesh; GR-19 chat alone is not a correction, and whether he said a wrong month number or the engine garbled it is unknown."
+   "why": "Wrong month word is vocab, not E4 grammar; vocab-B low because the engine may have heard تشرين التاني."
   },
   {
    "id": "D6",
    "verdict": "keep",
    "row": {
-    "id": "1128-r3-4",
-    "t": "17:51",
-    "t_amal": "17:53",
-    "medi_said": "I don't know.",
-    "amal_said": "Influenza.",
-    "chat": "enfluanza",
-    "wrong": "(no answer)",
-    "right": "إنفلونزا",
-    "kind": "vocab-A",
-    "tier": 0,
-    "bucket": null,
+    "id": "1128-15",
+    "t": "15:27",
+    "t_amal": "15:39",
+    "medi_said": "الكلمة شـ، شـ-- كان جديد؟",
+    "amal_said": "جداد، yes.",
+    "chat": null,
+    "wrong": "كان جديد",
+    "right": "جداد",
+    "kind": "grammar",
+    "tier": null,
+    "bucket": "A9",
     "bucket2": null,
     "mode": "speaking",
-    "signal": "asked",
-    "confidence": "high",
-    "why": "Amal asked the noun of mfalwez (17:41 'What's the noun?'); he said 'I don't know' and she supplied Influenza - a didn't-know.",
-    "english": "influenza (the flu)"
+    "signal": "recast",
+    "confidence": "low",
+    "why": "Asking if the words were new he used singular جديد; Amal answered with the plural جداد. Cross-talk on both lines makes it uncertain.",
+    "english": "Were the words new?"
    },
-   "why": "Transcript 17:41-17:53 shows her question, his 'I don't know', her answer."
+   "why": "Her جداد is a voiced plural right after his singular; low because of cross-talk."
   },
   {
    "id": "D7",
    "verdict": "keep",
    "row": {
-    "id": "1128-r3-5",
-    "t": "23:38",
-    "t_amal": "23:42",
-    "medi_said": "امش, امراهقه. I forgot the word.",
-    "amal_said": "مرشح. You said it.",
-    "chat": "ana mrashe7 = I have a cold",
-    "wrong": "امراهقه",
-    "right": "مرشح",
+    "id": "1128-20",
+    "t": "23:10",
+    "t_amal": "23:13",
+    "medi_said": "أنا يكبرون.",
+    "amal_said": "No. How do you say I have a flu?",
+    "chat": null,
+    "wrong": "أنا يكبرون",
+    "right": "أنا مفلوز",
     "kind": "vocab-A",
     "tier": 1,
     "bucket": null,
     "bucket2": null,
     "mode": "speaking",
-    "signal": "recast",
-    "confidence": "medium",
-    "why": "For 'I have a cold' (m- form) he tried امراهقه (engine; a non-word) and said he forgot; Amal supplied مرشح and said 'You said it' (he had heard rashe7 at 22:40). Same target as his 23:10 try (D20), one row.",
-    "english": "I have a cold"
+    "signal": "explicit-no",
+    "confidence": "low",
+    "why": "Asked for the common way to say he has a flu/cold (like مفلوز), he said something the engine wrote يكبرون and Amal said No. Engine may have garbled his word.",
+    "english": "I have the flu"
    },
-   "why": "Real attempt at mrashe7 that failed; she supplied it. Tier 1 (non-word attempt) since he tried the word and she says he knew it."
+   "why": "Voiced 'No' to his attempt; low because the engine line is garbled."
   },
   {
    "id": "D8",
    "verdict": "keep",
    "row": {
-    "id": "1128-r3-6",
-    "t": "25:52",
-    "t_amal": "25:53",
-    "medi_said": "huwa marad.",
-    "amal_said": "Mm. Internal flip. ... مرض.",
-    "chat": "huwwe mered, heyye, merdat, humme merdu",
-    "wrong": "marad",
-    "right": "mered (مرض)",
-    "kind": "grammar",
-    "tier": null,
-    "bucket": "B5",
-    "bucket2": null,
-    "mode": "speaking",
-    "signal": "named-rule",
-    "confidence": "low",
-    "why": "She asked for the past of the internal-flip verb bamrad; he said marad (the noun), she answered 'Mm. Internal flip.' and gave مرض, chat mered. Low: the gap is vowel quality only and the Arabic script cannot show it.",
-    "english": "he got sick"
-   },
-   "why": "Her 'Internal flip' right after his marad is a voiced nudge; consistent with agreed A14 (maradat -> mredti, B5)."
-  },
-  {
-   "id": "D9",
-   "verdict": "keep",
-   "row": {
-    "id": "1128-r3-7",
-    "t": "36:17",
-    "t_amal": null,
-    "medi_said": "كل البيت ي-يتحرك، يتحرك.",
-    "amal_said": "Well, well, well...",
-    "chat": "lamma ana a3tus, kul el-beit byet7arrak",
-    "wrong": "يتحرك",
-    "right": "بيتحرك",
-    "kind": "grammar-B",
-    "tier": null,
-    "bucket": "B4b",
-    "bucket2": "B1",
-    "mode": "speaking",
-    "signal": "none",
-    "confidence": "low",
-    "why": "After the lamma clause the main verb takes b- back (her chat byet7arrak); he said yet7arrak twice and she let it pass. Low: the engine may have dropped the b-.",
-    "english": "When I sneeze the whole house shakes."
-   },
-   "why": "Same slip r2 wrote as D21; kept once here at the line holding يتحرك. B4b is the closest fit (b- returning after a b-drop clause; lamma drop is B3)."
-  },
-  {
-   "id": "D10",
-   "verdict": "drop",
-   "why": "Not a slip: he was mid-sentence ('حكالنا أنو' trailing off) and Amal finished the thought with 'حكلنا عنه' - help on the way (Medi 2026-10-01 rule). 7akaalna enno is a fine start."
-  },
-  {
-   "id": "D11",
-   "verdict": "keep",
-   "row": {
-    "id": "1128-r3-8",
+    "id": "1128-27",
     "t": "37:27",
     "t_amal": null,
     "medi_said": "بعيد كتير من سان، سان فرانسيسكو.",
@@ -206,69 +152,93 @@
     "mode": "speaking",
     "signal": "none",
     "confidence": "low",
-    "why": "Levantine ba3eed takes 3an (far from); he used min and Amal let it pass. Low: ba3eed min is heard in some dialects.",
-    "english": "Los Angeles is very far from San Francisco."
+    "why": "ba3eed takes 3an (far from); he used min. Amal let it pass; my reading (min is heard in some dialects).",
+    "english": "very far from San Francisco"
    },
-   "why": "Let-pass row; unscored until Amal rules."
+   "why": "Plausible let-pass preposition slip; grammar-B low."
+  },
+  {
+   "id": "D9",
+   "verdict": "keep",
+   "row": {
+    "id": "1128-29",
+    "t": "41:42",
+    "t_amal": "41:50",
+    "medi_said": "الـ مكـ-مكـ-مكتب الـ، الـ مكـ-- yeah مكتوب الـ دوكـ-دكتور",
+    "amal_said": "شو اسم مكتب الدكتور؟ إله اسم.",
+    "chat": "3iyaade aw mustashfa",
+    "wrong": "الـ مكتب الـ دكتور",
+    "right": "مكتب الدكتور",
+    "kind": "grammar-B",
+    "tier": null,
+    "bucket": "A2",
+    "bucket2": null,
+    "mode": "speaking",
+    "signal": "none",
+    "confidence": "low",
+    "why": "Idafa: first word takes no el-. His الـ may be hesitation filler (S5); Amal's مكتب الدكتور was her question for the name, not a fix, so let pass.",
+    "english": "the doctor's office"
+   },
+   "why": "Kept low as grammar-B: her line reuses the right idafa but its job was asking for عيادة, and his الـ may be filler."
+  },
+  {
+   "id": "D10",
+   "verdict": "drop",
+   "why": "Not a language error: he echoed her word يكون while thinking, then gave a wrong content answer (المريض); Amal fixed the meaning ('you are the patient'), not the b-."
+  },
+  {
+   "id": "D11",
+   "verdict": "keep",
+   "row": {
+    "id": "1128-31",
+    "t": "42:53",
+    "t_amal": "42:59",
+    "medi_said": "ده عشان أستطيع أقولها، ده.",
+    "amal_said": "جرب كمان مرة. ... دكاترة.",
+    "chat": "doctor --- dakaatra",
+    "wrong": "(plural of دكتور)",
+    "right": "دكاترة",
+    "kind": "vocab-A",
+    "tier": 0,
+    "bucket": null,
+    "bucket2": null,
+    "mode": "speaking",
+    "signal": "asked",
+    "confidence": "medium",
+    "why": "Asked the plural of دكتور he could not produce it (engine garbled; then الخارطة); Amal supplied دكاترة. Didn't-know.",
+    "english": "doctors"
+   },
+   "why": "Didn't-know, she supplied دكاترة."
   },
   {
    "id": "D12",
    "verdict": "keep",
    "row": {
-    "id": "1128-r3-9",
-    "t": "42:53",
-    "t_amal": "42:56",
-    "medi_said": "ده عشان أستطيع أقولها، ده.",
-    "amal_said": "جرب كمان مرة. ... دكاترة.",
-    "chat": "doctor --- dakaatra",
-    "wrong": "ده عشان أستطيع أقولها، ده",
-    "right": "دكاترة",
-    "kind": "grammar",
+    "id": "1128-33",
+    "t": "49:14",
+    "t_amal": null,
+    "medi_said": "را تتيب.",
+    "amal_said": "Mhm.",
+    "chat": "inshallah ra7 t6eebi",
+    "wrong": "تتيب",
+    "right": "تطيبي",
+    "kind": "grammar-B",
     "tier": null,
-    "bucket": "A9b",
+    "bucket": "B18",
     "bucket2": null,
     "mode": "speaking",
-    "signal": "prompt-then-fix",
+    "signal": "none",
     "confidence": "low",
-    "why": "Amal asked the plural of دكتور; his first try (engine garbled) got 'try again', his second (engine wrote الخارطة) was followed at 42:59 by her دكاترة. Low: what he actually said is not readable.",
-    "english": "doctors (plural)"
+    "why": "Her typed line has feminine t6eebi; he said masc t6eeb and she let it pass. The prompt 'you' may be generic, so low.",
+    "english": "Hopefully you will recover"
    },
-   "why": "Her 'جرب كمان مرة' is a voiced 'no'; she then supplied the broken plural."
+   "why": "Possible gender slip she let pass; chat alone is not a correction, so grammar-B low."
   },
   {
    "id": "D13",
-   "verdict": "drop",
-   "why": "Not an error: Amal's prompt (47:09) was a generic 'you will recover', so masculine t6eeb is fine; the feminine t6eebi exists only in her chat (GR-19), and she answered 'Mhm'."
-  },
-  {
-   "id": "D14",
    "verdict": "keep",
    "row": {
-    "id": "1128-r3-10",
-    "t": "49:50",
-    "t_amal": "49:53",
-    "medi_said": "بكاس، right؟ بكوس.",
-    "amal_said": "بسكر. It's like بسكر بس without doubling the ك. بسكر.",
-    "chat": "baskar = I get drunk",
-    "wrong": "بكاس",
-    "right": "بسكر",
-    "kind": "vocab-A",
-    "tier": 2,
-    "bucket": null,
-    "bucket2": null,
-    "mode": "speaking",
-    "signal": "recast",
-    "confidence": "medium",
-    "why": "For 'I get drunk' (the verb he met at 34:09) he produced bakaas / bakoos; Amal recast بسكر and explained. Separate from A20 (كسلان for the adjective sakraan).",
-    "english": "I get drunk"
-   },
-   "why": "Distinct target from agreed A20 (adjective vs verb); she voiced the fix."
-  },
-  {
-   "id": "D15",
-   "verdict": "keep",
-   "row": {
-    "id": "1128-r3-11",
+    "id": "1128-37",
     "t": "53:07",
     "t_amal": "53:12",
     "medi_said": "So أحبك.",
@@ -283,18 +253,18 @@
     "mode": "speaking",
     "signal": "recast",
     "confidence": "medium",
-    "why": "'Your cough': 2a77a + -ek needs the -t (2a77tek); engine wrote أحبك for his 2a77ak, and at 53:23 he still said أحك; Amal recast أهتك (=2a77tek).",
+    "why": "'Your cough' is 2a77a + ek = 2a77tek with the feminine -t; engine wrote أحبك, Amal answered أهتك (2a77tek), and his 53:23 أحك (2a77ek) confirms he dropped the -t.",
     "english": "your cough"
    },
-   "why": "Kept r1's piece. r2's piece at this moment (سية -> سيئة) is the same as D16 and is kept there."
+   "why": "r1's piece is the A3 -t slip; r2's piece at this moment (سيئة) is the same row as D14."
   },
   {
-   "id": "D16",
+   "id": "D14",
    "verdict": "keep",
    "row": {
-    "id": "1128-r3-12",
+    "id": "1128-38",
     "t": "53:15",
-    "t_amal": "53:22",
+    "t_amal": "53:18",
     "medi_said": "سية كتير.",
     "amal_said": "So أها، did you say سيئ؟ ... سيئة.",
     "chat": "2a77tek sayy2a kteer",
@@ -305,196 +275,90 @@
     "bucket": "A8",
     "bucket2": null,
     "mode": "speaking",
-    "signal": "recast",
+    "signal": "prompt-then-fix",
     "confidence": "high",
-    "why": "2a77a is feminine; Amal asked 'did you say sayye2?', he said yes, and she gave sayy2a.",
-    "english": "Your cough is very bad."
+    "why": "2a77a is feminine so 'bad' is sayy2a; Amal asked 'did you say سيئ?', he said yeah, she gave سيئة.",
+    "english": "very bad"
    },
-   "why": "Both readers wrote it (r2 under D15); transcript 53:15-53:22 is clear."
+   "why": "Both readers saw this (r2 under D13); clear A8."
+  },
+  {
+   "id": "D15",
+   "verdict": "keep",
+   "row": {
+    "id": "1128-39",
+    "t": "53:23",
+    "t_amal": null,
+    "medi_said": "سية-- اه، سية أحك كتير.",
+    "amal_said": null,
+    "chat": "2a77tek sayy2a kteer",
+    "wrong": "سية أحك كتير",
+    "right": "أحتك سيئة كتير",
+    "kind": "grammar-B",
+    "tier": null,
+    "bucket": "A7",
+    "bucket2": null,
+    "mode": "speaking",
+    "signal": "none",
+    "confidence": "low",
+    "why": "Adjective goes after the noun; he put سية before أحك right after her fix and she did not voice it (her chat has the right order).",
+    "english": "your cough is very bad"
+   },
+   "why": "New piece (word order) she let pass; low since it is a restart right after her fix."
+  },
+  {
+   "id": "D16",
+   "verdict": "keep",
+   "row": {
+    "id": "1128-34",
+    "t": "54:01",
+    "t_amal": "54:07",
+    "medi_said": "So سوت علا، no سوت، اه-- no سوت علا، right؟",
+    "amal_said": "عالي، بصوت عالي. بصوت عالي.",
+    "chat": "inti bte3tusi bisoat 3aali",
+    "wrong": "سوت علا",
+    "right": "صوت عالي",
+    "kind": "vocab-A",
+    "tier": 1,
+    "bucket": null,
+    "bucket2": null,
+    "mode": "speaking",
+    "signal": "recast",
+    "confidence": "medium",
+    "why": "He used علا for عالي; her first word was عالي; sheet: 'loud/high volume | Soat 3aali | صوت عالي'. The missing bi- is D23.",
+    "english": "loudly"
+   },
+   "why": "Two pieces at one moment: the word (علا->عالي, vocab) here and the missing بـ (D23, grammar D1)."
   },
   {
    "id": "D17",
    "verdict": "keep",
    "row": {
-    "id": "1128-r3-13",
-    "t": "54:01",
-    "t_amal": "54:07",
-    "medi_said": "So سوت علا، no سوت، اه ви-- no سوت علا، right؟",
-    "amal_said": "عالي، بصوت عالي. بصوت عالي.",
-    "chat": "inti bte3tusi bisoat 3aali",
-    "wrong": "سوت علا",
-    "right": "بصوت عالي",
+    "id": "1128-49",
+    "t": "1:00:21",
+    "t_amal": "1:00:24",
+    "medi_said": "So kulil Amriki",
+    "amal_said": "أمريكيين.",
+    "chat": "kul el-amrikyeen",
+    "wrong": "kulil Amriki",
+    "right": "kul el-amrikyeen",
     "kind": "grammar",
     "tier": null,
-    "bucket": "D1",
+    "bucket": "A9",
     "bucket2": null,
     "mode": "speaking",
     "signal": "recast",
     "confidence": "medium",
-    "why": "'Loudly' needs bi- (bisoat 3aali); Amal added it twice and he repeated بصوت علي. The adjective form علا -> عالي is agreed A23; this row is only the missing bi-.",
-    "english": "loudly"
+    "why": "He fixed the kul el- order himself but kept singular Amriki; Amal supplied the plural أمريكيين. The A11 piece is A32.",
+    "english": "all the Americans"
    },
-   "why": "A different piece from A23 (the preposition, not the adjective form)."
+   "why": "Different piece from A32 (A11 kul el-): here only the plural is fixed."
   },
   {
    "id": "D18",
    "verdict": "keep",
    "row": {
-    "id": "1128-r3-14",
-    "t": "57:14",
-    "t_amal": "57:17",
-    "medi_said": "Amrish, um, Amshiri ha.",
-    "amal_said": "مرشحة.",
-    "chat": "inti lissa mrash7a",
-    "wrong": "Amshiri",
-    "right": "مرشحة",
-    "kind": "vocab-A",
-    "tier": 2,
-    "bucket": null,
-    "bucket2": null,
-    "mode": "speaking",
-    "signal": "recast",
-    "confidence": "medium",
-    "why": "After her 56:28 hint (root رشح, m- form) he built Amshiri instead of the feminine mrash7a; Amal recast مرشحة. Agreed A24 (56:06 Andy Ayana) was a different wrong word; GR-32: a new wrong try she re-fixes is its own slip.",
-    "english": "Are you still having a cold?"
-   },
-   "why": "Real second wrong form after her hint; she voiced the fix."
-  },
-  {
-   "id": "D19",
-   "verdict": "keep",
-   "row": {
-    "id": "1128-r3-15",
-    "t": "10:56",
-    "t_amal": "10:59",
-    "medi_said": "What was, what was ground meat again?",
-    "amal_said": "لحمة مفرومة.",
-    "chat": null,
-    "wrong": null,
-    "right": "لحمة مفرومة",
-    "kind": "vocab-A",
-    "tier": 0,
-    "bucket": null,
-    "bucket2": null,
-    "mode": "speaking",
-    "signal": "asked",
-    "confidence": "high",
-    "why": "He asked how to say ground meat; Amal supplied la7me mafroome - a didn't-know.",
-    "english": "ground meat"
-   },
-   "why": "Clear how-do-you-say question answered by Amal."
-  },
-  {
-   "id": "D20",
-   "verdict": "drop",
-   "why": "Duplicate of D7: same target (I have a cold = mrashe7, the m- form) in the same exchange 23:02-23:42; her 'No' at 23:13 redirects to the flu, and the engine line يكبرون is unreadable. One row, kept at D7 where she supplied the word."
-  },
-  {
-   "id": "D21",
-   "verdict": "drop",
-   "why": "Duplicate of D9 (same يتحرك -> بيتحرك moment, 35:53 vs 36:17)."
-  },
-  {
-   "id": "D22",
-   "verdict": "keep",
-   "row": {
-    "id": "1128-r3-16",
-    "t": "38:16",
-    "t_amal": "38:18",
-    "medi_said": "طريق أو في طري؟",
-    "amal_said": "على الطريق.",
-    "chat": "7awaali arba3 sa3aat 3ala 3l-6aree2",
-    "wrong": null,
-    "right": "على الطريق",
-    "kind": "vocab-A",
-    "tier": 0,
-    "bucket": null,
-    "bucket2": null,
-    "mode": "speaking",
-    "signal": "asked",
-    "confidence": "low",
-    "why": "Amal prompted 'On the road.'; he asked 'tari2 or fi tari2?' and she supplied 3ala el-6aree2 - a didn't-know question, not a slip.",
-    "english": "on the road"
-   },
-   "why": "A question, so tier 0 only; low because it is close to a preposition question rather than a word."
-  },
-  {
-   "id": "D23",
-   "verdict": "keep",
-   "row": {
-    "id": "1128-r3-17",
-    "t": "41:42",
-    "t_amal": "41:58",
-    "medi_said": "مكـ-مكتب الـ، الـ مكـ-- yeah مكتوب الـ دوكـ-دكتور أو الـ...",
-    "amal_said": "شو اسم مكتب الدكتور؟ إله اسم. ... عيادة.",
-    "chat": "3iyaade aw mustashfa",
-    "wrong": null,
-    "right": "عيادة",
-    "kind": "vocab-A",
-    "tier": 0,
-    "bucket": null,
-    "bucket2": null,
-    "mode": "speaking",
-    "signal": "asked",
-    "confidence": "medium",
-    "why": "He went round the word with 'doctor's office'; Amal said it has a name and supplied عيادة (sheet: clinic / doctor's office | 3iyaade | عيادة).",
-    "english": "clinic"
-   },
-   "why": "Circumlocution then her supply at 41:58 - didn't-know."
-  },
-  {
-   "id": "D24",
-   "verdict": "keep",
-   "row": {
-    "id": "1128-r3-18",
-    "t": "46:57",
-    "t_amal": "47:00",
-    "medi_said": "طبت، طبتي، تبتو، تبتنا.",
-    "amal_said": "Okay.",
-    "chat": "6ebet, 6ebti, 6ebtu, 6ebna",
-    "wrong": "تبتنا",
-    "right": "طبنا",
-    "kind": "grammar-B",
-    "tier": null,
-    "bucket": "B5",
-    "bucket2": null,
-    "mode": "speaking",
-    "signal": "none",
-    "confidence": "low",
-    "why": "For e7na past he added -t- before -na (6ebtna, twice); the form is 6ebna (her chat); Amal only said Okay.",
-    "english": "we recovered"
-   },
-   "why": "Let-pass row; said twice at 46:57-46:59, so not an engine one-off."
-  },
-  {
-   "id": "D25",
-   "verdict": "keep",
-   "row": {
-    "id": "1128-r3-19",
-    "t": "58:58",
-    "t_amal": "59:00",
-    "medi_said": "Hold on. Batab?",
-    "amal_said": "بطيب.",
-    "chat": "ba6eeb = I recover from sickness",
-    "wrong": "Batab",
-    "right": "بطيب",
-    "kind": "vocab-A",
-    "tier": 2,
-    "bucket": null,
-    "bucket2": null,
-    "mode": "speaking",
-    "signal": "recast",
-    "confidence": "medium",
-    "why": "For 'I get better' he put b- on the past stem 6aab (ba6ab); Amal recast ba6eeb (sheet: i get better | Ba6eeb).",
-    "english": "I get better"
-   },
-   "why": "She voiced the right form immediately."
-  },
-  {
-   "id": "D26",
-   "verdict": "keep",
-   "row": {
-    "id": "1128-r3-20",
+    "id": "1128-53",
     "t": "1:01:51",
     "t_amal": null,
     "medi_said": "Bishukran.",
@@ -509,10 +373,92 @@
     "mode": "speaking",
     "signal": "none",
     "confidence": "low",
-    "why": "The reply to سلامتك is allah ysallmak, which he gave at 52:36 when Amal drilled it; here he answered (bi)shukran and she let it pass. Low: end-of-call goodbye, shukran is not rude.",
-    "english": "(reply to 'get well')"
+    "why": "Reply to سلامتك is الله يسلمك (he gave it himself at 52:36); he answered (bi)shukran and she let it pass. My reading.",
+    "english": "(reply to 'take care')"
    },
-   "why": "Let-pass row for Amal's review only."
+   "why": "Let-pass vocab-B low for Amal's review."
+  },
+  {
+   "id": "D19",
+   "verdict": "keep",
+   "row": {
+    "id": "1128-14",
+    "t": "17:51",
+    "t_amal": "17:53",
+    "medi_said": "I don't know.",
+    "amal_said": "Influenza.",
+    "chat": "enfluanza",
+    "wrong": "(noun for flu)",
+    "right": "إنفلونزا",
+    "kind": "vocab-A",
+    "tier": 0,
+    "bucket": null,
+    "bucket2": null,
+    "mode": "speaking",
+    "signal": "asked",
+    "confidence": "medium",
+    "why": "She asked for the noun behind مفلوز; he said I don't know and she supplied Influenza (sheet: 'flu | Enfluanza | إنفلونزا').",
+    "english": "the flu"
+   },
+   "why": "Clear didn't-know."
+  },
+  {
+   "id": "D20",
+   "verdict": "drop",
+   "why": "Not a didn't-know: 'أها إيش؟' is the engine for his guess a77ait? (asked as a question); Amal answered عطحت (a77ait, = his form) and moved straight on to إنت. He produced it."
+  },
+  {
+   "id": "D21",
+   "verdict": "keep",
+   "row": {
+    "id": "1128-20",
+    "t": "25:52",
+    "t_amal": "25:53",
+    "medi_said": "huwa marad.",
+    "amal_said": "Mm. Internal flip. ... مرض.",
+    "chat": "huwwe mered, heyye, merdat, humme merdu",
+    "wrong": "marad",
+    "right": "mered",
+    "kind": "grammar",
+    "tier": null,
+    "bucket": "B5",
+    "bucket2": null,
+    "mode": "speaking",
+    "signal": "named-rule",
+    "confidence": "low",
+    "why": "Past of بمرض flips the inner vowels (mered); she named 'internal flip' and gave مرض. Close to pronunciation, so low.",
+    "english": "he got sick"
+   },
+   "why": "She named the rule and recast; vowel-only so low."
+  },
+  {
+   "id": "D22",
+   "verdict": "drop",
+   "why": "Amal said 'مرضنا. Yeah.' and moved on - the Yeah confirms him; engine 'Maradat na'am' likely is his maradna. Not a proven slip."
+  },
+  {
+   "id": "D23",
+   "verdict": "keep",
+   "row": {
+    "id": "1128-35",
+    "t": "54:01",
+    "t_amal": "54:07",
+    "medi_said": "So سوت علا، no سوت، ... no سوت علا، right؟",
+    "amal_said": "عالي، بصوت عالي. بصوت عالي.",
+    "chat": "inti bte3tusi bisoat 3aali",
+    "wrong": "سوت",
+    "right": "بصوت",
+    "kind": "grammar",
+    "tier": null,
+    "bucket": "D1",
+    "bucket2": null,
+    "mode": "speaking",
+    "signal": "recast",
+    "confidence": "medium",
+    "why": "'Loudly' needs بـ: بصوت عالي; she said it twice and he repeated بصوت علي at 54:12. The word piece is D16.",
+    "english": "loudly"
+   },
+   "why": "Separate grammar piece (bi-) from D16's word."
   }
  ],
  "added": [],
