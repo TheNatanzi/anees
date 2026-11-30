@@ -1,7 +1,7 @@
 {
  "about": "Rows two AIs disagree on (Claude readers: a mistake Amal signalled; Codex, listening to an independent transcription of the audio: not so, or cannot tell). Built by scripts/codex_rejudge.py. Amal answers on the Tutor page; her 'Correction is correct' makes the row a scored mistake, her reason drops it (scripts/apply_amal_audit_rulings.py).",
- "built": "2026-11-29T16:18:35-08:00",
- "count": 7,
+ "built": "2026-11-29T17:15:01-08:00",
+ "count": 8,
  "items": [
   {
    "id": "verify:FA-d11dd16d",
@@ -149,6 +149,27 @@
    "codex_verdict": "unsure",
    "audio": "lessons/2026-11-17/audio/lesson.mp3#t=3438,3471",
    "sec": 3448.0
+  },
+  {
+   "id": "verify:FA-0a587b11",
+   "uid": "FA-0a587b11",
+   "date": "2026-11-24",
+   "t": "36:26",
+   "t_amal": "36:28",
+   "kind": "vocab-A",
+   "bucket": null,
+   "tier": 2,
+   "medi_said": "It's بجوز، right?",
+   "amal_said": "بتجوز.",
+   "chat": null,
+   "wrong": "بجوز",
+   "right": "بتجوز",
+   "english": "I get married",
+   "readers_say": "He knew there was a verb for 'get married' and offered بجوز; she gave بتجوز (sheet: i get married | Ana batjawwaz | أنا بتجوز) - wrong form of a known word, missing the t.",
+   "codex_says": "No clear correction at 36:28: the tutor’s «بتجوز» answers his confirmation question, and the mixed dialect transcription gives his original word as «بتجوز» too. The explicit correction later concerns «حدا» with a plural verb, not this claimed missing ت.",
+   "codex_verdict": "rejected",
+   "audio": "lessons/2026-11-24/audio/lesson.mp3#t=2176,2209",
+   "sec": 2186.0
   }
  ],
  "answered": [

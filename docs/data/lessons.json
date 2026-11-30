@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:21:28-08:00",
+ "updated": "2026-11-29T17:36:46-08:00",
  "method": "    python scripts/build_lessons_page_data.py            -> docs/data/lessons.json + docs/data/lessons/<date>.json\n    python scripts/build_lessons_page_data.py --dump D   -> print a condensed transcript of lesson D (for reading)\n\nEverything is on the LESSON CLOCK = the audio the lesson page plays (docs/lessons/<date>/audio/...).\nWord timings come from the raw engine files, put on that clock by calibrating against the page itself:\nevery page line carries data-t (its first word's time on the page audio) and data-row\n(<source>:row:<index into that source's Scribe words>), so offset = data-t - words[index].start, which is\nconstant per track (checked: spread < 0.02 s).\n\nSources per lesson (C:/dev/anees/data/lessons/<date>/):\n  per-speaker Scribe (scribe_Medi.json / scribe_Amal.json [+ scribe_Amal_seg33.json on 09-15])  09-11 .. 09-23 except 09-18\n  one diarized Scribe (scribe.json), speaker taken from the page line each word falls in         09-18\n  words_labeled.json (already on the lesson clock, speaker labelled)                              08-25, 09-04, 09-05\n  nothing with word timings (page has line start times only)                                       09-10 -> timing metrics null\n  + data/backfill/gapfill/<date>/gapfill_<side>.json: a side whose track was empty, recovered from the mixed Meet\n    recording or the person's own late-transcribed track (scripts/fill_meet_gaps.py); its lines join the turns tagged\n    gap_fill + source (+ from_meet for Meet lines), its words join the timings.\n\nWord scores run the Word Bank page's own JS (scripts/lessons_page_node.cjs) so they count exactly like it.\nGrammar mistakes = the 2026-09-24 hand sweep (data/grammar-sweep-2026-09-24.json), speaking rows in an\napproved bucket (docs/data/grammar-buckets.json) + unfiled rows in NEW-B18 (approved as B18).\nGrammar uses = docs/data/grammar-usage.json (owned by another worker; read at build time).\nLesson types are Claude's reading of each lesson (LESSON_TYPES by hand, else the same-day reader's\ndata/lesson-work/lesson-types/<date>.json - LS-01), marked type_source 'claude-read'.\nNo paid APIs, nothing re-transcribed. Missing data -> null + a note, never a guess.",
  "definitions": {
   "start_local": "When the recording started, local time with offset. From the Meet recording's tracks.json, its folder name, or source.json. Null if none of these exist.",
@@ -12169,17 +12169,17 @@
    },
    "words": {
     "unique": 142,
-    "right": 250,
+    "right": 251,
     "wrong": 8,
     "partial": 12,
     "pct": 94.8,
-    "scored": 270,
+    "scored": 271,
     "audit_wrong": 8,
     "audit_partial": 0,
     "not_on_sheet": 4,
     "rehear_word_conflicts": 0,
     "unique_rows": 131,
-    "eligible": 270,
+    "eligible": 271,
     "excluded": 0,
     "pending": 0,
     "eligible_pct": 94.8,
@@ -12485,7 +12485,7 @@
     "turns": 1127,
     "chat_lines": 43,
     "vocab_errors": 12,
-    "vocab_correct": 262,
+    "vocab_correct": 263,
     "grammar_errors": 28,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
@@ -12496,7 +12496,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-10-30.json",
-    "marks": 652,
+    "marks": 653,
     "conflicts": 6,
     "resolved": 2,
     "needs_medi": 0,
@@ -16189,7 +16189,7 @@
     "unique_rows": 138,
     "eligible": 304,
     "excluded": 0,
-    "pending": 2,
+    "pending": 1,
     "eligible_pct": 96.9,
     "excluded_why": {},
     "verified_pct": null
@@ -16420,7 +16420,7 @@
     "reasons": [
      "reader agreement: pass 1 68.8 %; 2 consecutive passes at >= 95 % are needed",
      "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3768 s) compared with a second model",
-     "checks: 3 scored rows need an audio or human check (2 words, 1 grammar)"
+     "checks: 2 scored rows need an audio or human check (1 words, 1 grammar)"
     ],
     "agreement": {
      "status": "withheld",
@@ -16613,43 +16613,43 @@
    },
    "words": {
     "unique": 116,
-    "right": 216,
-    "wrong": 10,
-    "partial": 16,
-    "pct": 92.6,
-    "scored": 242,
-    "audit_wrong": 10,
+    "right": 214,
+    "wrong": 13,
+    "partial": 14,
+    "pct": 91.7,
+    "scored": 241,
+    "audit_wrong": 13,
     "audit_partial": 6,
-    "not_on_sheet": 3,
+    "not_on_sheet": 5,
     "rehear_word_conflicts": 0,
     "unique_rows": 112,
-    "eligible": 242,
+    "eligible": 241,
     "excluded": 0,
-    "pending": 5,
-    "eligible_pct": 92.6,
+    "pending": 1,
+    "eligible_pct": 91.7,
     "excluded_why": {},
     "verified_pct": null
    },
    "grammar": {
-    "uses": 194,
-    "mistakes": 26,
-    "pct": 87.1,
+    "uses": 196,
+    "mistakes": 29,
+    "pct": 85.7,
     "estimate": false,
-    "scored_mistakes": 25,
+    "scored_mistakes": 28,
     "unscored_mistakes": 1,
-    "eligible": 26,
+    "eligible": 29,
     "excluded": 0,
-    "pending": 7,
+    "pending": 0,
     "denominator": {
      "valid": false,
      "reasons": [
-      "10 slips are in rules the counter found 0 uses of in this lesson",
-      "9 rules have more slips than counted uses (A3, B13, B17, B18, B3, B7, D2, D4)"
+      "13 slips are in rules the counter found 0 uses of in this lesson",
+      "11 rules have more slips than counted uses (A3, B13, B17, B18, B3, B7, B8, D2)"
      ],
      "uses": 170,
-     "slips": 26,
+     "slips": 29,
      "slips_latin": 6,
-     "slips_in_zero_use_rules": 10,
+     "slips_in_zero_use_rules": 13,
      "rules_slips_over_uses": [
       "A3",
       "B13",
@@ -16657,8 +16657,10 @@
       "B18",
       "B3",
       "B7",
+      "B8",
       "D2",
       "D4",
+      "D5",
       "D7"
      ]
     },
@@ -16858,9 +16860,9 @@
      "t": "52:44"
     }
    ],
-   "coverage": "Whole file read. echo-candidates/2026-11-24.json does not exist (no echo/take_verb/chat_pairs check possible). 39:07-47:29 Medi speaks Arabic in Latin letters. Engine slips: 20:16 'hotel' = 3utle (chat 'heyye hoan 3indha 3utle'); 18:16/18:43 شربت = shorabet; 18:48 قدرة = 5udra; 30:11 سهلي ~ si77i (treated as engine/self-fix); 31:56 والعدش = kul addaish; 32:12/33:16 تسأل لك = saarlek; 45:02 kulit = kunt; 49:05/49:37 قدرت = 7adart; 25:15 'عمان مراس وال' and 34:59-35:16 'ده هيك تيي / هدرتي' unreadable; 02:28/03:02 'واجهة' unclear (skipped); 19:15 بيروت = engine. 06:29 أيام كتير ماضي = repeat of the 02:00 phrase already fixed (one row). 49:29 repeated الـ آخر season after her fix (not refixed, not a new row). Drill turns (mfalwez/mrashe7 recall) kept to one row each. / Whole file read. Heavy engine noise: 'hotel'(20:16) = 3utle per her chat (not an error); 'Komada','Wayne son two','عمان مراس وال'(25:15, not Amman),'بيروت؟'(19:15) engine/garble; 'issue'(47:19)=ishi; 'flowers'=mfalwez; 'دلت'(15:04)=dallat accent (not a slip); 'قدرة مختلفين'(18:48)=5udra mu5talefeen, 'قدرت'(49:05/49:37)=حضرت, 'كلني'(57:24) unclear; 'واجهة/واجه' (02:28, 10:51) engine for وجع. Left out: قبل أيام question (02:35), season (tier 3 pre-ruled, Amal says we say season), كلماتهم سهلين (she rephrased), 'He khalatni' (English he for she, 39:25), واحدة (05:21 self-fix), long English stretches 42:19-44:15 and 47:48-49:05. echo: Komada = وصلت (37:29); Wayne son two = وين وصلتو (37:04); والعدش = كل قديش (31:56); امفالزنا = مفلوز (25:57).",
+   "coverage": "39:07-41:53 and 44:25-47:30 are Latin-transliterated stretches (engine wrote Medi's Arabic in Latin). Engine slips: 31:56 'والعدش' = kul addaish (Amal: 'you said كل قديش'); 32:12/33:16 'تسأل لي/لك' = saarli/saarlek; 33:50 'بتتعلمني' = btet3allami; 45:02 'kulit' = kunt; 18:48 'قدرة' = 5udra; 49:05/49:37 'قدرت' = 7adart; 20:16 'hotel' likely = 3utle (her chat 3indha 3utle), not scored; 19:15 'بيروت' and 25:15 'عمان مراس وال' are engine noise, not the place names. Echo: 'flowers' (30:38) = mfalwez; 'Wayne son two' (37:04) = wein wseltu (her line, listening). 10:51 'أنا كمان واجه كل جسمي' unclear (waja3 kul jismi?), left out. 06:29 'أيام كتير ماضي' is the same wrong phrase she fixed at 02:28, not a new row. Self-fixes left out: 01:37 حلق->حلقي, 06:38 bimattar->past, 17:22 soup->شوربة, 39:09 khalina->khalatni, 41:46 bahis->bazun. 49:21 فصل vs season: she said people say season, both used; a question, not a slip. 41:58-42:09 kalimat vs kelmaat = dialect sound (S4), left out. / Latin-transliterated stretch 39:09-47:35 (Medi Arabic written in Latin letters). English-only stretches 42:19-44:30, 47:40-48:55. Engine garbage left out: 02:28/03:02 'بيوجع واجهة' (unclear), 02:51 'أيام ما الـ مؤدين' (= el-ayaam el-maadyeen, garbled), 25:15 'عمان مراس وال', 34:52-35:16 'ده هيك تيي / بح dar / هدرتي', 57:24 'كلني', 57:58 'أنا يسرك'. echo: 'hotel' (20:16) = 3utle (her chat heyye hoan 3indha 3utle); 'flowers' (30:38) = mfalwez; 'سهلي' (30:11) = si77i (healthy, her chat akel si77i; she accepted); 'تسأل لك' (32:12, 33:16) = صارلك (her echo at 32:54); 'والعدش' (31:56) = kul addaish (her echo 'you said كل قديش'); 'قدرت' (49:05, 49:37) = 7adart; 'He khalatni' (39:16) = heyye 5allatni; 'بيروت' (19:15) is the engine, not a slip. Skipped: 07:40 'It's just مطر?' (question about the rule), 07:54 مترات vs مطرت (stress the ط = S4), 23:56 'كما ما' (= kaman marra), 35:53 / 50:54 rule questions, 54:42 ain vs hamza (meta). No tier-3 rows: headphones, speaker, soup, electrolytes, reality TV, subtitles, issue, drama not on her sheet; season approved by her (49:24). 'يوم الأربع' (13:35, 15:11) for الأربعاء treated as S4 dropped ع/ا.",
    "notes": [
-    "grammar: 1 of the 26 slips are in rules no counter can see his right uses of (the console's Unscored rules, e.g. B18); they are listed and counted as slips but left out of grammar.pct.",
+    "grammar: 1 of the 29 slips are in rules no counter can see his right uses of (the console's Unscored rules, e.g. B18); they are listed and counted as slips but left out of grammar.pct.",
     "1 moment(s) wait for Medi (counted as before until he picks): 50:33."
    ],
    "page": "lessons/2026-11-24.html",
@@ -16874,33 +16876,34 @@
    "counts": {
     "turns": 1031,
     "chat_lines": 55,
-    "vocab_errors": 19,
-    "vocab_correct": 226,
-    "grammar_errors": 26,
+    "vocab_errors": 24,
+    "vocab_correct": 222,
+    "grammar_errors": 29,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
-     "wrong": 10,
+     "wrong": 13,
      "half": 6,
-     "off_list": 3
+     "off_list": 5
     }
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-11-24.json",
-    "marks": 492,
-    "conflicts": 5,
+    "marks": 495,
+    "conflicts": 4,
     "resolved": 0,
     "needs_medi": 1,
     "mode": "on",
     "items": [
      {
-      "id": "C1q-fe5be34940",
+      "id": "C1q-78045dd33d",
       "kind": "C1q",
       "t": 3032.91,
       "mmss": "50:33",
       "line": "لا واحدة مرة.",
-      "question": "Was «واحدة» wrong here?",
+      "question": "Which of the student's words was wrong here?",
       "options": [
-       "wrong",
+       "لا",
+       "واحدة",
        "other",
        "none"
       ],
@@ -16914,9 +16917,9 @@
       },
       "b": {
        "by": "readers",
-       "verdict": "wrong",
-       "wrong": "واحدة مرة",
-       "fix": "أول مرة",
+       "verdict": "not-scored",
+       "wrong": "لا واحدة مرة",
+       "fix": "لأول مرة",
        "bucket": null,
        "signal": "prompt-then-fix"
       },
@@ -16927,21 +16930,20 @@
    "release": {
     "status": "not verified",
     "reasons": [
-     "reader agreement: pass 1 52.6 %; 2 consecutive passes at >= 95 % are needed",
-     "coverage: no source audit of the raw audio for this lesson (run scripts/source_audit.py)",
+     "reader agreement: pass 1 68.4 %; 2 consecutive passes at >= 95 % are needed",
      "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3486 s) compared with a second model",
-     "checks: 12 scored rows need an audio or human check (5 words, 7 grammar)"
+     "checks: 1 scored rows need an audio or human check (1 words, 0 grammar)"
     ],
     "agreement": {
      "status": "withheld",
      "passes": [
       {
        "pass": 1,
-       "r1": 66,
-       "r2": 62,
-       "agreed": 40,
-       "disputed": 36,
-       "agreement_pct": 52.6
+       "r1": 69,
+       "r2": 73,
+       "agreed": 54,
+       "disputed": 25,
+       "agreement_pct": 68.4
       }
      ],
      "between": [],
@@ -16970,6 +16972,190 @@
      "_lesson_s": 3486.0,
      "first_t": 19.12,
      "last_t": 3480.39,
+     "missing": [],
+     "holes": [],
+     "missing_s": 0,
+     "hole_s": 0,
+     "covered_pct": 100.0
+    }
+   }
+  },
+  {
+   "date": "2026-11-28",
+   "start_local": "2026-11-28T15:07:37-07:00",
+   "start_source": "tracks.json (recording start = page-audio 0:00)",
+   "source": {
+    "attribution": "per-speaker-tracks",
+    "timing": "engine"
+   },
+   "duration_min": 62.1,
+   "type": "free-speak",
+   "review_mode": null,
+   "type_why": "Not read yet: default until the same-day reader (review_lesson.py, scripts/lesson_type_read.py) reads this lesson. The publish guard blocks while this shows.",
+   "type_source": "claude-read",
+   "type_read_by": null,
+   "words": {
+    "unique": 104,
+    "right": 229,
+    "wrong": 0,
+    "partial": 9,
+    "pct": 98.1,
+    "scored": 238,
+    "audit_wrong": 0,
+    "audit_partial": 0,
+    "rehear_word_conflicts": 0,
+    "unique_rows": 100,
+    "eligible": 238,
+    "excluded": 0,
+    "pending": 0,
+    "eligible_pct": 98.1,
+    "excluded_why": {},
+    "verified_pct": null
+   },
+   "grammar": {
+    "uses": 141,
+    "mistakes": 0,
+    "pct": 100.0,
+    "estimate": false,
+    "scored_mistakes": 0,
+    "unscored_mistakes": 0,
+    "eligible": 0,
+    "excluded": 0,
+    "pending": 0,
+    "denominator": {
+     "valid": true,
+     "reasons": [],
+     "uses": 141,
+     "slips": 0,
+     "slips_latin": 0,
+     "slips_in_zero_use_rules": 0,
+     "rules_slips_over_uses": []
+    },
+    "verified_pct": null
+   },
+   "talk": {
+    "medi_s": 943.0,
+    "amal_s": 809.1,
+    "speak_pct": 53.8,
+    "listen_pct": 46.2,
+    "window": [
+     0.0,
+     3714.4
+    ]
+   },
+   "fillers": {
+    "count": 107,
+    "per_min": 6.81,
+    "top": [
+     [
+      "uh",
+      56
+     ],
+     [
+      "um",
+      24
+     ],
+     [
+      "آ",
+      12
+     ],
+     [
+      "آآ",
+      4
+     ],
+     [
+      "mm",
+      3
+     ],
+     [
+      "اه",
+      3
+     ]
+    ],
+    "in_turns": 108,
+    "comparable": true
+   },
+   "latency": {
+    "median_s": 1.41,
+    "p75_s": 2.34,
+    "n": 263
+   },
+   "flow": {
+    "wpm": 75.7,
+    "n_turns": 151,
+    "arabic_words": 447
+   },
+   "new_words": [],
+   "taught": [],
+   "taught_words": [],
+   "coverage": null,
+   "notes": [],
+   "page": "lessons/2026-11-28.html",
+   "detail": "data/lessons/2026-11-28.json",
+   "rehear": {
+    "status": "pending",
+    "since": "2026-11-30",
+    "label": "Second listen: pending",
+    "tip": "The second AI listen of your microphone (Gemini) has not been run for the transcript of this lesson yet. The transcript is ElevenLabs only."
+   },
+   "counts": {
+    "turns": 1025,
+    "chat_lines": 50,
+    "vocab_errors": 0,
+    "vocab_correct": 238,
+    "grammar_errors": 0,
+    "grammar_not_counted": 0,
+    "vocab_errors_split": {
+     "wrong": 0,
+     "half": 0,
+     "off_list": 0
+    }
+   },
+   "ledger": {
+    "file": "data/lesson-work/ledger/2026-11-28.json",
+    "marks": 400,
+    "conflicts": 0,
+    "resolved": 0,
+    "needs_medi": 0,
+    "mode": "on",
+    "items": []
+   },
+   "release": {
+    "status": "not verified",
+    "reasons": [
+     "reader agreement: no reader pass; 2 consecutive passes at >= 95 % are needed",
+     "coverage: no source audit of the raw audio for this lesson (run scripts/source_audit.py)",
+     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3726 s) compared with a second model"
+    ],
+    "agreement": {
+     "status": "withheld",
+     "passes": [],
+     "between": [],
+     "threshold_pct": 95.0
+    },
+    "asr": {
+     "model_compared_excerpts": 0,
+     "model_compared_s": 0,
+     "lesson_s": 3726.0,
+     "human_listened_s": 0,
+     "reviewed": false
+    }
+   },
+   "coverage_by_person": {
+    "Medi": {
+     "_lesson_s": 3726.0,
+     "first_t": 189.68,
+     "last_t": 3713.72,
+     "missing": [],
+     "holes": [],
+     "missing_s": 0,
+     "hole_s": 0,
+     "covered_pct": 100.0
+    },
+    "Amal": {
+     "_lesson_s": 3726.0,
+     "first_t": 208.02,
+     "last_t": 3712.78,
      "missing": [],
      "holes": [],
      "missing_s": 0,
