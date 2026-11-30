@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-30T05:04:03-08:00",
+ "updated": "2026-11-30T05:19:03-08:00",
  "result": "pass",
  "source": "amal trigger",
- "checked_commit": "6fdd4cabf6db",
- "secs": 162.8,
+ "checked_commit": "8cbaef56b743",
+ "secs": 161.4,
  "checks": [
   {
    "id": "step_failures",
@@ -73,7 +73,7 @@
    "id": "lesson_ledger",
    "required": true,
    "ok": true,
-   "secs": 7.1,
+   "secs": 6.8,
    "what": "LS-11 one lesson ledger: every number on Lessons, Word Bank and Grammar is a count over the marked transcript; every producer item is one mark; every disagreement is settled by a rule or listed for Medi",
    "detail": "ledger: OK"
   },
@@ -89,7 +89,7 @@
    "id": "check_numbers",
    "required": true,
    "ok": true,
-   "secs": 4.0,
+   "secs": 3.9,
    "what": "every number shown on every page is recomputed from raw and matches",
    "detail": "numbers: OK 1381 checks"
   },
@@ -97,7 +97,7 @@
    "id": "check_rules",
    "required": true,
    "ok": true,
-   "secs": 6.1,
+   "secs": 6.0,
    "what": "the standing rules (RULES.md + Medi's rules) hold in the data (worker D, eng-audit-d)",
    "detail": "...5 checked) | PASS block  AMAL-onsite         0  Amal's pages and Tutor data link only to Anees itself (no claude.ai, Google Docs/Drive or other login-only site)"
   },
@@ -129,23 +129,23 @@
    "id": "tests_py",
    "required": true,
    "ok": true,
-   "secs": 110.9,
+   "secs": 109.8,
    "what": "fast offline tests on the committed data (no network, no paid API)",
-   "detail": ".................. [ 94%] | .......................................................                  [100%] | 987 passed, 1 skipped, 3 xfailed in 106.34s (0:01:46)"
+   "detail": ".................. [ 94%] | .......................................................                  [100%] | 987 passed, 1 skipped, 3 xfailed in 104.28s (0:01:44)"
   },
   {
    "id": "tests_node",
    "required": true,
    "ok": true,
-   "secs": 6.6,
+   "secs": 6.4,
    "what": "page math tests (FSRS, word bank, flashcard stats, the guard's own status line)",
-   "detail": "ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 6545.6174"
+   "detail": "ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 6327.5609"
   },
   {
    "id": "rehear_rows",
    "required": true,
    "ok": true,
-   "secs": 8.4,
+   "secs": 8.2,
    "what": "every Gemini re-hear row (TR-22, by: gemini-rehear) changes exactly its own line to its planned text and no other line, on the page builder's own lines; a lesson marked 'Second listen: applied' holds exactly its plan's rows (PG-27)",
    "detail": "rehear rows: OK"
   },
@@ -161,7 +161,7 @@
    "id": "data_freshness",
    "required": false,
    "ok": true,
-   "secs": 0.0,
+   "secs": 0.5,
    "what": "the pages are not older than their newest source (raw lessons, Amal trigger, last publish)",
    "detail": "every lesson in the raw archive is on the site; Amal trigger, Amal's word Doc and publishing are current"
   },
@@ -177,7 +177,7 @@
    "id": "foreign_script",
    "required": false,
    "ok": false,
-   "secs": 0.4,
+   "secs": 0.3,
    "what": "no transcript line shows the engine's language switch (Chinese/Japanese/Russian/Hebrew/Hindi letters) unfixed (TR-25; a warning only)",
    "detail": "exit 1: 2026-09-04 253.0 'را ー'; 2026-09-30 462.51 'хотим سا-- لـ سا-ساعين.'; 2026-10-28 817.16 'إنت 言 っ て أنا flipping ده بخرب one.'; 2026-10-30 4037.7 'السودا сода is قهوة، right? على، sorry، '; 2026-11-28 2564.5 'الممرض أو الـ دكتور، да.'; 2026-11-28 3240.91 'So سوت علا، no سوت، اه ви-- no سوت علا، '"
   }
