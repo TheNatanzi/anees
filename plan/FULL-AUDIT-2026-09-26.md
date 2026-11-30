@@ -6,14 +6,14 @@ Two independent readers per lesson, a third settles disagreements, reconciled wi
 
 | | count |
 |---|---|
-| Grammar fixes Amal voiced (A) | **1135** (sweep had 312) |
-| Grammar she let pass (B, to Amal) | 150 |
-| Grammar fixes that fit no rule (proposed new rules, unscored until Medi's yes - GR-18) | 39 |
-| Vocab fixes Amal voiced (A) | **526** (sweep had 147; lesson pages showed 23) |
-| - by tier (0 asked / 1 wrong word / 2 wrong form / 3 English-in-Arabic) | {'1': 259, '0': 176, '2': 126, '3': 8} |
+| Grammar fixes Amal voiced (A) | **1136** (sweep had 312) |
+| Grammar she let pass (B, to Amal) | 151 |
+| Grammar fixes that fit no rule (proposed new rules, unscored until Medi's yes - GR-18) | 37 |
+| Vocab fixes Amal voiced (A) | **529** (sweep had 147; lesson pages showed 23) |
+| - by tier (0 asked / 1 wrong word / 2 wrong form / 3 English-in-Arabic) | {'1': 260, '0': 177, '2': 127, '3': 8} |
 | Vocab she let pass (B, to Amal) | **45** by tier {'1': 32, '2': 8, '3': 5} |
 | Listening-drill misreads (kept apart) | 77 |
-| Rows the readers found that the sweep did not have | 1550 |
+| Rows the readers found that the sweep did not have | 1553 |
 | Sweep rows the readers did not list (kept) | 129 |
 | Machine audit already had | 105 |
 
@@ -59,7 +59,7 @@ Two independent readers per lesson, a third settles disagreements, reconciled wi
 | 2026-11-16 | 34 | 7 | 19 | 0 | 0 | 0 | 0 | 43.8 % |
 | 2026-11-17 | 30 | 4 | 11 | 1 | 0 | 0 | 0 | 68.8 % |
 | 2026-11-24 | 29 | 5 | 21 | 0 | 3 | 0 | 0 | 68.4 % |
-| 2026-11-28 | 17 | 3 | 16 | 0 | 0 | 0 | 0 | 55.2 % |
+| 2026-11-28 | 18 | 4 | 19 | 0 | 0 | 0 | 0 | 60.3 % |
 
 ## Reader passes (the loop)
 
@@ -101,7 +101,7 @@ Two independent readers per lesson, a third settles disagreements, reconciled wi
 - **2026-11-16**: pass 1: r1 79 r2 70 agreed 42 disputed 54 (43.8 %), r3 kept 41 dropped 13 -> 63 rows
 - **2026-11-17**: pass 1: r1 57 r2 55 agreed 44 disputed 20 (68.8 %), r3 kept 13 dropped 7 -> 48 rows
 - **2026-11-24**: pass 1: r1 69 r2 73 agreed 54 disputed 25 (68.4 %), r3 kept 16 dropped 9 -> 63 rows
-- **2026-11-28**: pass 1: r1 50 r2 43 agreed 32 disputed 26 (55.2 %), r3 kept 20 dropped 6 -> 38 rows
+- **2026-11-28**: pass 1: r1 53 r2 45 agreed 35 disputed 23 (60.3 %), r3 kept 18 dropped 5 -> 41 rows
 
 ## Grammar by bucket (A, speaking)
 
@@ -112,15 +112,15 @@ Two independent readers per lesson, a third settles disagreements, reconciled wi
 | A8 | gender on adjectives | 77 |
 | B5 | past tense | 76 |
 | B12 | make-X vs get-X | 63 |
-| A9 | plurals | 56 |
-| A7 | noun + adjective | 55 |
+| A7 | noun + adjective | 57 |
+| A9 | plurals | 55 |
 | D4 | endings on verbs | 49 |
-| D1 | prepositions | 47 |
+| D1 | prepositions | 48 |
 | B1 | present with b- | 45 |
 | A2 | idafa (possession) | 39 |
 | A1 | el- (the) | 39 |
-| PROPOSE | ? | 39 |
 | A4 | possessive endings | 37 |
+| PROPOSE | ? | 37 |
 | E1 | number + noun | 26 |
 | D3 | endings on prepositions | 25 |
 | B2 | b-drop after modals | 25 |
@@ -152,11 +152,11 @@ Two independent readers per lesson, a third settles disagreements, reconciled wi
 | C1 | no word for 'to be' | 7 |
 | A23 | mufaddal + 3ind | 6 |
 | B16 | kan laazem | 5 |
-| C6 | iza / lamma | 5 |
 | B7 | kaan + verb = used to / was doing | 5 |
 | E3 | time units, two-of and many-of | 5 |
 | A16 | 8eir: other / different, no el- | 5 |
 | A18 | hidden gender nouns | 5 |
+| C6 | iza / lamma | 4 |
 | A10b | demonstrative keeps el- | 4 |
 | A5 | chain possession | 4 |
 | A22 | a8lab and nafs + definite noun | 4 |
@@ -178,6 +178,7 @@ Two independent readers per lesson, a third settles disagreements, reconciled wi
 | B4 | the drop carries down a chain | 1 |
 | A27 | aa5er = last in order, maadi = past | 1 |
 | D7 | fi + ending for contains | 1 |
+| B4b | when the b- comes back | 1 |
 
 ## Sweep rows the readers did not list (kept, not dropped)
 
@@ -2568,45 +2569,48 @@ _39:07-41:53 and 44:25-47:30 are Latin-transliterated stretches (engine wrote Me
 
 ### 2026-11-28
 
-_25:40-29:16 and 55:43-1:01:51 are Latin-transliterated (Medi); word identity is rough there. Heavy crosstalk 15:27-17:34 (influenza stretch garbled: 'in palace', 'Buy a friend'). 14:15 '10 و12' / 14:19 English garble = his time answer (chat: el-saa3a tentain u tult); not scorable. 23:10 'أنا يكبرون' got Amal's 'No' but the word is unreadable - not filed. 09:12-09:31 he asked the word for the bird turkey (Amal: حبش); 'Turkey' is listed as a name for this lesson, so not filed as a didn't-know. 21:54 سلامة / صحة: he offered both before Amal's صحة (self-fix, not filed). 22:03 لما مريض -> 22:08 لما يكون self-fix. No echo-candidates file for 2026-11-28. Engine: 53:07 أحبك = his 2a77ak; 42:58 الخارطة = دكاترة (Amal then 'ممتاز'). / No echo-candidates file for 2026-11-28. Long Latin-transliterated stretches 25:40-31:00 and 55:43-1:01:51 (his conjugation drills; vowel slips like maradat/mardat and t/6, 3 drops treated as S4). 09:12-09:30 Turkey (bird) -> Amal حبش: left out because 'Turkey' is listed as a name for this lesson. 21:54 'سلامة for صحة' read as an 'X or Y?' question, not a slip. 42:53-43:01 الخارطة = engine for دكاترة (Amal's plural answer). 14:03 'اثنتان' and 14:15 '10 و12' look like engine garble of the month/time (chat: e7daesh; tentain u tult). 07:14 'أمير فيرده', 17:18-17:34, 34:15-34:36 garbled crosstalk. Repeats of Amal's fixes (11:22/11:33/12:01 مفرومة, 15:10, 21:07, 47:22, 57:18 etc.) not scored again._
+_Latin-transliterated stretches: 25:40-30:27 (marad drill) and 55:54-1:01:20. Many pronunciation-only (S4) slips skipped: ط->ت in بطيب/طبت, ع dropped in بعطس/عيادة, a77 forms. 14:09-14:20 time answer garbled (engine '10 و12', her chat 'el-saa3a tentain u tult'): not filed. 38:16 'طريق أو في طري؟' was a question, not filed. 'Turkey' at 09:26 is the bird (sheet row 'turkey | 7abash'), not the country name. Echo candidates checked: 'Wait what؟', 'I want', 'Huh?', 'Is if,' are real English; no Arabic sound-alikes. Self-fixes skipped: 07:33 كان->كنت, 22:03 لما مريض->لما يكون, 32:44 واحدة->مرة, 1:00:24 biheb->bihebu. 53:07 أحبك = engine for 2a77ek. / 25:40-30:30 and 55:43-1:01:54 are Latin-transliterated by the engine. Engine guesses: 08:30 هذا = حدا; 09:36 طبخ likely حبش; 32:00/39:49 'My followers / the followers' = mfalwez; 42:58/43:01 الخارطة probably الدكاترة (plural drill, not scored); 53:07/53:13 أحبك = 2a77tak; 10:05/11:42/38:37/40:40 كم مرة = kaman marra. Echo candidates reviewed: none are sound-alikes of Arabic. Skipped as S4: 41:57 أياده (3iyaade), 43:22 بتيب, 54:38 بطوطسي, 31:21 رشيح. Self-fix skipped: 22:03 لما مريض -> 22:08 لما يكون. Questions skipped: 38:16 طريق أو في طري (Amal: على الطريق), 33:52 basakir. Turkey at 09:12 is the bird, not the country name._
 
 | id | time | kind | tier/bucket | Medi said | Amal said | wrong -> right | why | conf | source |
 |---|---|---|---|---|---|---|---|---|---|
-| FA-ea92944f | 04:00 | vocab-A | tier 0 | شوية cough. | so أحا then is cough as a noun. أحا. | cough -> أحة (2a77a) | He had just said he should learn the word for cough and used English; Amal supplied 2a77a - a didn't-know. | high | r1+r2 |
-| FA-01e2de3d | 07:53 | grammar-propose | PROPOSE | أه، كم عيلتي؟ | كم حدا من عيلتي؟ | كم عيلتي -> كم حدا من عيلتي | He said kam 3eilti for 'some of my family'; Amal asked 'some of what?' then recast kam 7ada min 3eilti and he confirmed 'some people of my family?' - Yes. | high | r1+r2 |
-| FA-99818e16 | 08:38 | grammar | B18 | آجو على بيت، | It's still حدا، so. | آجو -> أجا | Subject kam 7ada is singular, he used the plural aju; Amal said 'It's still 7ada' and he fixed to aja ('that's right'). | high | r1+r2 |
-| FA-6fe9f966 | 09:43 | grammar-propose | PROPOSE | أه، ما أكل إيراني مختلفين. | أكل. | مختلفين -> مختلف | Plural adjective mu5talfeen on the singular noun akel; Amal stressed أكل and he fixed it at 09:52 to أكل مختلف. No bucket covers number agreement of adjectives (A8 is gender only). | medium | r3 |
-| FA-7aa2eef6 | 10:20 | grammar | B5 | أنا بد-- أنا بحب، أه، | I liked. | بحب -> حبيت | Answering 'what was the tastiest thing' (past) with present b7ebb; Amal said 'I liked.' in English and he changed to حبيت. | high | r1+r2 |
-| FA-d2454c5f | 10:56 | vocab-A | tier 0 | What was, what was ground meat again? | لحمة مفرومة. |  -> لحمة مفرومة | He asked how to say ground meat; Amal supplied la7me mafroome - a didn't-know. | high | r3 |
-| FA-733433de | 11:02 | vocab-A | tier 0 | Do you guys say بطاطا مفرومة or no? | We say بطاطا مهروسة. | بطاطا مفرومة -> بطاطا مهروسة | He ASKED whether mashed potatoes is batata mafroome; Amal supplied mahroose - a didn't-know question, not a slip. | high | r3 |
-| FA-853027e5 | 11:55 | grammar-B | C6 | ما بعرف إنه حطت، حطت، | ما بتعرف؟ | ما بعرف إنه -> ما بعرف إذا | 'I don't know whether she put (garlic)' needs iza (whether), not enno (that); Amal let it pass. | low | r1+r2 |
-| FA-4a9acfc1 | 12:41 | vocab-A | tier 0 | ما ستو. I always forget this word. | ما رأى. | ما ستو -> مرقة (mara2a) | He said he always forgets the word for sauce; Amal supplied mara2a (engine wrote ما رأى) - a didn't-know. | high | r1+r2 |
-| FA-d960fef8 | 13:29 | grammar-B | A23 | المفضل لي. [يضحك] المفضل لي الشيندي. | طيب، تــ، طيب. عندا شو؟ | المفضل لي -> المفضل عندي | 'My favorite' with MSA li instead of 3indi (A23 el-mufaddal 3indi); Amal's 'عندا شو؟' is unclear, so filed as let-pass. | low | r1+r2 |
-| FA-7a67474c | 14:47 | grammar | B8 | أنا بحب كتير لما عندنا شمس | لما؟ ... يكون عندنا. ... لما يكون عندنا. | لما عندنا شمس -> لما يكون عندنا شمس | Habitual 'when we have' needs ykoon 3indna; Amal prompted 'lamma?' then said yakoon 3indna and he repeated 'لما يكون عندنا شمس'. | high | r1+r2 |
-| FA-9683f84b | 15:27 | grammar | A9 | الكلمة شـ، شـ-- كان جديد؟ Yeah. | جداد، yes. | كان جديد -> جداد | Asking if the words were new he used singular kaan jdeed for the plural words; Amal answered جداد and he echoed جداد. Crosstalk, low. | low | r1+r2 |
-| FA-f55393c0 | 16:31 | grammar-B | B5 | ما بشوف، ما بشوف الـ... | خلص ما أنا will-- I'll delete it and add | ما بشوف -> ما شفت | He meant 'I probably didn't see (the set)' (past, as in his English) but used present ma bashoof; let pass. | medium | r1+r2 |
-| FA-994bf5df | 18:54 | grammar | B5 | أحي. | أحتتي. | أحي -> أحيتي | Past drill, inti form: he said 2a77i; Amal gave 2a77aiti and he later said أحيتي. | medium | r1+r2 |
-| FA-67bfa178 | 21:00 | grammar | B8 | بظن إنه راح عندي ... أخ... What? راح يكون عندي, | راح ... يكون عندي. | راح عندي -> راح يكون عندي | Future of 3indi needs ra7 ykoon 3indi; Amal prompted 'راح' and said 'يكون عندي' as he fixed it. | high | r1+r2 |
-| FA-38743bdb | 22:39 | vocab-A | tier 0 | شي, أشو, something like that. | Yeah. رشح. | أشو -> رشح | He could not recall 'a cold' ('I'm not gonna know these'); Amal supplied rashe7 - a didn't-know. | high | r1+r2 |
-| FA-48033065 | 26:46 | grammar | B5 | Inti maradat. Inti maradat. Inti maradarti. | مرضتي. | maradat -> مرضتي (mredti) | For inti he used the she-form maradat; Amal recast mredti and he repeated maradti. | high | r1+r2 |
-| FA-0e0fc1e7 | 27:33 | grammar | B1 | Ana maradat, maradat ktir. | لا. إنت بتمرض؟ Do you get sick a lot? | maradat -> bamrad | Asked 'do you get sick a lot?' (habit) he answered with a past form; Amal said 'لا' and re-asked with بتمرض; he then said ana bamrad. | high | r1+r2 |
-| FA-8593f97c | 29:13 | grammar | B8 | Bas il marad awi ktir. | عادةً المرض بيكون. | il marad awi ktir -> 3adatan el-marad bikoon 2awwi kteer | 'Usually the illness is very strong' needs bikoon; Amal recast 3aadatan el-marad bikoon and named the review topic 'bikoon with adjectives'. | high | r1+r2 |
-| FA-d386a0cd | 34:48 | vocab-A | tier 0 | And is it tosan? Or, um, um, impas. | عطسة. | tosan / impas -> عطسة | He did not know 'sneeze' (asked at 03:52 too); Amal supplied 3atsa / ba3tus. | high | r1+r2 |
-| FA-e8c02907 | 37:44 | vocab-A | tier 1 | إذن، إذن حوالين تسع. | حوالي أو حوالين؟ ... Approximately. ... So حوالي. | حوالين -> حوالي | 7awaalein (around/surroundings) is a different word from 7awaali (approximately); Amal asked which, said 'Approximately', 'So حوالي', and he switched. | high | r1+r2 |
-| FA-6207d082 | 47:17 | vocab-A | tier 0 | Uh, so I don't know how to say hopefully | إن شاء الله. |  -> إن شاء الله | He said he didn't know how to say hopefully; Amal supplied inshallah. | high | r1+r2 |
-| FA-4fa28500 | 49:42 | vocab-A | tier 1 | كسلان. | كسلان is lazy. | كسلان -> سكران | Asked for 'drunk' he said kaslaan (lazy); Amal told him kaslaan is lazy and gave sakraan. | high | r1+r2 |
-| FA-89ca9cbe | 49:50 | vocab-A | tier 2 | بكاس، right؟ بكوس. | بسكر. It's like بسكر بس without doubling the ك. بسكر. | بكاس -> بسكر | For 'I get drunk' (the verb he met at 34:09) he produced bakaas / bakoos; Amal recast بسكر and explained. Separate from A20 (كسلان for the adjective sakraan). | medium | r3 |
-| FA-c0e0ac80 | 51:32 | vocab-A | tier 0 | Is it, is it hamdillah or something? | يا حمد لله ... على السلامة. | hamdillah -> الحمد لله على السلامة | He did not know the phrase said to someone who recovered; Amal supplied 7amdellah 3ala el-salaame. | high | r1+r2 |
-| FA-02e1263c | 53:07 | grammar | A3 | So أحبك. | أهتك. | أحبك -> أحتك (2a77tek) | 'Your cough': 2a77a + -ek needs the -t (2a77tek); engine wrote أحبك for his 2a77ak, and at 53:23 he still said أحك; Amal recast أهتك (=2a77tek). | medium | r3 |
-| FA-50743c5f | 53:15 | grammar | A8 | سية كتير. | So أها، did you say سيئ؟ ... سيئة. | سية -> سيئة | 2a77a is feminine; Amal asked 'did you say sayye2?', he said yes, and she gave sayy2a. | high | r3 |
-| FA-605c0152 | 53:35 | grammar | A1 | على أياد. | العيادة. | على أياد -> على العيادة | The clinic needs el-; Amal recast العيادة and he repeated. | high | r1+r2 |
-| FA-986a1fce | 54:01 | vocab-A | tier 2 | So سوت علا، no سوت، اه ви-- no سوت علا، right؟ | عالي، بصوت عالي. بصوت عالي. | علا -> عالي | 'Loud' is 3aali (sheet: 'loud/high volume / Soat 3aali / صوت عالي'); he said 3ala; Amal gave 3aali. | medium | r1+r2 |
-| FA-743741ab | 56:06 | vocab-A | tier 1 | you Andy, right? Andy Ayana? | No، cold. | Andy Ayana -> مرشحة | For 'still having a cold' he said 3indik + a sickness word (Latin 'Ayana'), not the cold word; Amal said 'No, cold' and pointed him to rashe7. Latin transcription, word unclear. | medium | r1+r2 |
-| FA-2df89d23 | 57:53 | vocab-A | tier 2 | Bitshi, Bitshihi? Bitshishi. Bitshishishi. | بترشحي. [تضحك] ترشحي. | Bitshishi -> بترشحي | He failed to form the verb for 'you get a cold'; Amal gave betrash7i. | low | r1+r2 |
-| FA-578617b1 | 58:34 | vocab-A | tier 1 | Ana Bashra? | Sick مش cold. | Bashra -> bamrad | Asked 'I get sick' he said barsha7 (I get a cold); Amal: 'Sick, not cold', and he switched to bamrad. | high | r1+r2 |
-| FA-2e1b211f | 59:26 | vocab-A | tier 2 | Atis. | عطس. عطسة is a sneeze. عطس is sneez- sneezing. | Atis -> عطسة | Asked 'a sneeze' he gave 3atis (the sneezing noun); Amal said 3atsa is a sneeze. | medium | r1+r2 |
-| FA-7d36c9f0 | 1:00:11 | grammar | A11 | Il kul Amriki bihebu. | Call all the Americans | Il kul Amriki -> kul el-amrikyeen | 'All the Americans' is kul + el- + noun; he said el-kul; Amal said 'kul all the Americans' (English) and he changed to kulil Amriki. | medium | r1+r2 |
-| FA-daf21886 | 1:00:21 | grammar | A9 | So kulil Amriki | أمريكيين. | Amriki -> أمريكيين | 'All the Americans' needs the plural amrikiyyeen; Amal recast and he repeated Amrikiyin. | high | r1+r2 |
-| FA-fc9e4011 | 1:00:36 | grammar | A9 | sakran, sekryan, sek... | Yeah. How do you make it plural؟ | sakran -> sakraaneen | Subject is all Americans, so the adjective is plural; Amal asked 'how do you make it plural?' and he later said sekranin. | high | r1+r2 |
-| FA-9dfe608f | 1:00:56 | grammar | B18 | bihebu, um, biskar. | Yeah. هما. | biskar -> yeskaru | Verb for 'they' needs -u; Amal prompted 'هما' and he said biskaru. | high | r1+r2 |
-| FA-eef34036 | 1:01:03 | grammar | B2 | Biskar, biskaru. | يسكروا | biskaru -> يسكروا | After bi7ebbu the second verb drops b-; Amal recast yeskaru and he said 'Yes'. | high | r1+r2 |
+| FA-ea92944f | 04:00 | vocab-A | tier 0 | شوية cough. | You have to ask Rinat if they say بكح أو بأح. | cough -> بكح / أحا (2a77a) | He said at 03:52 he needs the word for cough, dropped English 'cough', and Amal taught بكح / أحا (sheet: 'a cough / coughing (noun) / Qa77a / قحة') - a didn't-know. | high | r1+r2 |
+| FA-99818e16 | 08:38 | grammar | B18 | كم هذا من عيلتي، أه، آجو على بيت، | It's still حدا، so. | آجو -> أجا | Subject is 7ada (one person, he), so the verb is aja not ajo; Amal pointed out 'it's still حدا' and he fixed it to أجا. | high | r1+r2 |
+| FA-724b0f45 | 09:26 | vocab-A | tier 0 | Does turkey start with an S? | حبش. | turkey -> حبش | He asked for the word for turkey the bird (Thanksgiving food, not the country Turkey); Amal supplied حبش (sheet: 'turkey / 7abash / حبش'). | high | r1+r2 |
+| FA-6fe9f966 | 09:43 | grammar | A7 | أه، ما أكل إيراني مختلفين. | أكل. | مختلفين -> مختلف | أكل is singular so its adjective is singular مختلف; Amal stressed أكل and he fixed it to أكل مختلف. | high | r1+r2 |
+| FA-52eea13b | 10:20 | grammar | B5 | أنا بد-- أنا بحب، أه، | I liked. | أنا بحب -> أنا حبيت | Answering what he liked most at the past dinner he used present بحب; Amal said 'I liked' and he switched to حبيت. | high | r1+r2 |
+| FA-733433de | 11:02 | vocab-A | tier 0 | Do you guys say بطاطا مفرومة or no? | We say بطاطا مهروسة. | بطاطا مفرومة -> بطاطا مهروسة | He asked as a question whether mashed potatoes is بطاطا مفرومة (ground); Amal supplied مهروسة. A question = didn't-know, tier 0; his later real use at 12:01 is A7 (tier 1). | high | r3 |
+| FA-2e81482f | 12:01 | vocab-A | tier 1 | بس، أه، حطت مفرومة في اليافة. ما بعرف. | طيب، so بطاطا مهروسة. | مفرومة -> مهروسة | He used مفرومة for mashed a third time after two fixes and Amal again said بطاطا مهروسة (new slip after her fix, GR-32 note); may be judged the same moment as 11:22. | low | r1+r2 |
+| FA-4a9acfc1 | 12:41 | vocab-A | tier 0 | ما ستو. I always forget this word. | ما رأى. | ما ستو -> مرقة (mara2a) | He said he always forgets the word; Amal supplied مرقة (engine: ما رأى), he repeated مرايا. | high | r1+r2 |
+| FA-d960fef8 | 13:29 | grammar-B | A23 | المفضل لي. المفضل لي الشيندي. | عندا شو؟ | المفضل لي -> المفضل عندي | 'My favourite' calqued as el-mufaddal li; A23 uses 3ind + person. Her 'عندا شو؟' is garbled and not a clear recast, so treated as let pass. | low | r3 |
+| FA-7a67474c | 14:47 | grammar | B8 | أنا بحب كتير لما عندنا شمس | يكون عندنا. | لما عندنا شمس -> لما يكون عندنا شمس | After lamma for a habit, 3indna needs ykoon; Amal asked لما؟ then said يكون عندنا and he said لما يكون عندنا شمس. | high | r1+r2 |
+| FA-f55393c0 | 16:31 | grammar-B | B5 | ما بشوف، ما بشوف الـ... |  | ما بشوف -> ما شفت | He meant 'I probably didn't see it' (past, he said I didn't see it in English) but used present ما بشوف; Amal moved on. | medium | r1+r2 |
+| FA-994bf5df | 18:54 | grammar | B5 | أحي. | أحتتي. | أحي -> أحيتي | For إنتي past he gave a bare form; she recast to a77aiti (again 19:01) and he used أحيتي at 19:39. | high | r1+r2 |
+| FA-16b03365 | 20:58 | grammar | B8 | بظن إنه راح عندي | راح ... يكون عندي. | راح عندي -> راح يكون عندي | Future of 3indi needs ykoon after ra7; Amal said راح / يكون عندي and he said راح يكون عندي. | high | r1+r2 |
+| FA-38743bdb | 22:39 | vocab-A | tier 0 | شي, أشو, something like that. | Yeah. رشح. | أشو -> رشح | He said he would not know 'a cold'; Amal supplied رشح (sheet: 'a cold / common cold / Rashe7'). | high | r1+r2 |
+| FA-50bd5830 | 23:38 | vocab-A | tier 0 | امش, امراهقه. I forgot the word. | مرشح. You said it. | امراهقه -> مرشح | He said he forgot the m-form for having a cold; Amal supplied مرشح. | high | r1+r2 |
+| FA-b28fb123 | 26:46 | grammar | B5 | Inti maradat. Inti maradat. Inti maradarti. | مرضتي. | Inti maradat -> مرضتي (mredti) | The inti past ending is -ti; he said maradat (the she-form) then maradarti, Amal gave مرضتي. | high | r1+r2 |
+| FA-7382f1a5 | 27:33 | grammar | B1 | Ana maradat, maradat ktir. | لا. إنت بتمرض؟ Do you get sick a lot? | Ana maradat ktir -> أنا بمرض | Asked إنت بتمرض كتير (habit) he answered with a past she-form maradat; Amal said لا and repeated بتمرض, he then said bamrad. | high | r1+r2 |
+| FA-8593f97c | 29:13 | grammar | B8 | Bas il marad awi ktir. | عادةً المرض بيكون. | il marad awi ktir -> 3adatan el-marad bikoon 2awwi kteer | A usual state (usually it is strong) needs bikoon; Amal recast with عادةً المرض بيكون and named bikoon with adjectives next. | high | r1+r2 |
+| FA-d386a0cd | 34:48 | vocab-A | tier 0 | And is it tosan? Or, um, um, impas. | بعطس is I sneeze. ... عطسة. | tosan / impas -> بعطس / عطسة | He asked at 03:52 for 'sneeze'; Amal taught بعطس and عطسة, he asked how to say it (sheet: 'a sneeze / 3atsa'). | high | r1+r2 |
+| FA-a16c7673 | 36:17 | grammar-B | B4b | كل البيت ي-يتحرك، يتحرك. |  | يتحرك -> بيتحرك | After the lamma clause the main verb gets its b- back (byet7arrak, as her chat has); he said يتحرك and she let it pass. | medium | r1+r2 |
+| FA-e8c02907 | 37:44 | vocab-A | tier 1 | آ، إذن، إذن حوالين تسع. | Approximately. ... So حوالي. | حوالين -> حوالي | Amal asked حوالي أو حوالين؟; he chose حوالين (surrounding) and she said 'Approximately. So حوالي' (sheet: 'around / approximately / 7awaali' vs 'around / surrounding / 7awaalain'). | high | r1+r2 |
+| FA-4947a9e6 | 47:17 | vocab-A | tier 0 | Uh, so I don't know how to say hopefully | إن شاء الله. | hopefully -> إن شاء الله | He said he doesn't know 'hopefully'; Amal supplied إن شاء الله. | high | r1+r2 |
+| FA-4fa28500 | 49:42 | vocab-A | tier 1 | سكنان، سك-- كسلان. | كسلان is lazy. | كسلان -> سكران | Asked for 'drunk' he said كسلان (lazy) and Amal told him it means lazy; sheet: 'drunk / Sakraan / سكران'. | high | r1+r2 |
+| FA-e5ce5651 | 49:50 | vocab-A | tier 2 | بكاس، right؟ بكوس. | بسكر. | بكاس / بكوس -> بسكر | He built the 'I get drunk' verb with the letters swapped (k-s instead of s-k-r); Amal gave بسكر (sheet: 'i get drunk / Baskar'). | medium | r1+r2 |
+| FA-c0e0ac80 | 51:32 | vocab-A | tier 0 | Is it, is it hamdillah or something? | يا حمد لله ... على السلامة. | hamdillah -> الحمد لله على السلامة | He could not recall the phrase said to someone who recovered and guessed hamdillah; Amal supplied الحمد لله على السلامة. | high | r1+r2 |
+| FA-02e1263c | 53:07 | grammar | A3 | So أحبك. | أهتك. | أحبك -> أحتك (2a77tek) | 'Your cough' is 2a77a + ek = 2a77tek with the feminine -t; engine wrote أحبك, Amal answered أهتك (2a77tek), and his 53:23 أحك (2a77ek) confirms he dropped the -t. | medium | r3 |
+| FA-50743c5f | 53:15 | grammar | A8 | سية كتير. | So أها، did you say سيئ؟ ... سيئة. | سية -> سيئة | 2a77a is feminine so 'bad' is sayy2a; Amal asked 'did you say سيئ?', he said yeah, she gave سيئة. | high | r3 |
+| FA-ce3f3fe8 | 53:23 | grammar-B | A7 | سية-- اه، سية أحك كتير. |  | سية أحك كتير -> أحتك سيئة كتير | Adjective goes after the noun; he put سية before أحك right after her fix and she did not voice it (her chat has the right order). | low | r3 |
+| FA-605c0152 | 53:35 | grammar | A1 | إنتي لازم تروحي على أياد. | العيادة. | على أياد -> على العيادة | After 3ala the place keeps el- (3ala el-3iyaade); he said على أياد and Amal said العيادة. | high | r1+r2 |
+| FA-c5c15533 | 54:01 | grammar | D1 | So سوت علا، no سوت، ... no سوت علا، right؟ | عالي، بصوت عالي. بصوت عالي. | سوت -> بصوت | 'Loudly' needs بـ: بصوت عالي; she said it twice and he repeated بصوت علي at 54:12. The word piece is D16. | medium | r3 |
+| FA-743741ab | 56:06 | vocab-A | tier 1 | you Andy, right? Andy Ayana? | No، cold. | Andy Ayana -> مرشحة | Asked 'are you still having a cold' he reached for 3indik/3ayyaane (sick) and Amal said 'No, cold' (sheet: 'having a cold / Mrashe7'). | medium | r1+r2 |
+| FA-7d00f207 | 57:14 | vocab-A | tier 2 | Amshiri ha. | مرشحة. | Amshiri -> مرشحة | He tried the m-form for a woman with a cold (Amrish / Amshiri) and Amal gave مرشحة. | medium | r1+r2 |
+| FA-2df89d23 | 57:53 | vocab-A | tier 2 | Bitshi, Bitshihi? Bitshishi. Bitshishishi. | بترشحي. [تضحك] ترشحي. | Bitshishi -> بترشحي | He could not form the 'you (f) catch a cold' verb from rashe7; Amal supplied بترشحي. | medium | r1+r2 |
+| FA-4a599f09 | 58:34 | vocab-A | tier 1 | Ana Bashra? | Sick مش cold. | Ana Bashra -> أنا بمرض | Asked 'I get sick' he said barsha7 (I catch a cold); Amal said 'Sick مش cold' and he switched to bamrad. | high | r1+r2 |
+| FA-0fc7671f | 58:58 | vocab-A | tier 2 | Batab? | بطيب. | Batab -> بطيب | For 'I recover' (present) he said batab, mixing in the past stem 6aab; Amal gave بطيب. | medium | r1+r2 |
+| FA-2e1b211f | 59:26 | vocab-A | tier 2 | Atis. | عطس. عطسة is a sneeze. عطس is sneez- sneezing. | Atis -> عطسة | Asked for 'a sneeze' he gave عطس (sneezing); she said عطسة is a sneeze; sheet: 'a sneeze / 3atsa' vs 'sneezing (noun) / 3ates'. | high | r1+r2 |
+| FA-7d36c9f0 | 1:00:11 | grammar | A11 | Il kul Amriki bihebu. | Call all the Americans ... أمريكيين. | Il kul Amriki -> كل الأمريكيين | 'All Americans' is kul + el- + plural; she rephrased 'all the Americans' and gave أمريكيين, he moved to kulil Amriki / Amrikiyin. | high | r1+r2 |
+| FA-21add73d | 1:00:21 | grammar | A9 | So kulil Amriki | أمريكيين. | kulil Amriki -> kul el-amrikyeen | He fixed the kul el- order himself but kept singular Amriki; Amal supplied the plural أمريكيين. The A11 piece is A32. | medium | r3 |
+| FA-fc9e4011 | 1:00:36 | grammar | A9 | sakran, sekryan, sek... | Yeah. How do you make it plural؟ | sakran -> sakraaneen | Plural subject needs the plural adjective; Amal asked how to make it plural and he got to sekranin. | high | r1+r2 |
+| FA-3d2e3639 | 1:00:55 | grammar | B18 | bah, bihebu, um, biskar. | Yeah. هما. | biskar -> يسكروا | Subject is the Americans (humma) so the verb needs -u; Amal said هما and he said biskaru. | high | r1+r2 |
+| FA-eef34036 | 1:01:03 | grammar | B2 | Biskar, biskaru. | يسكروا | biskaru -> يسكروا | After bi7ebbu the second verb drops its b-; he said biskaru and Amal gave يسكروا. | high | r1+r2 |
