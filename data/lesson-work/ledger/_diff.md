@@ -4,44 +4,44 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 
 | Lesson | Words % | Words scored | Grammar % | Slips | Uses | Conflicts (settled / Medi?) |
 |---|---|---|---|---|---|---|
-| 2026-08-25 | 89.9 -> **89.1** | 232 -> **216** | 85.9 | 33 | 213 | 3 / 1 |
-| 2026-09-04 | 92.2 -> **92.0** | 77 -> **75** | 66.4 -> **65.9** | 43 | 128 -> **126** | 0 / 0 |
-| 2026-09-05 | 92.3 -> **92.2** | 123 -> **122** | 76.6 | 37 | 154 | 1 / 1 |
-| 2026-09-10 | 92.0 -> **91.7** | 207 -> **211** | 80.5 | 43 | 221 | 2 / 2 |
-| 2026-09-11 | 93.5 -> **93.3** | 186 -> **179** | 79.1 -> **80.1** | 42 | 201 -> **211** | 3 / 0 |
-| 2026-09-14 | 97.2 -> **97.0** | 230 -> **219** | 79.0 | 44 | 210 | 1 / 1 |
-| 2026-09-15 | 96.0 -> **95.9** | 211 -> **206** | 78.2 -> **78.3** | 44 | 202 -> **203** | 1 / 0 |
-| 2026-09-16 | 93.9 | 189 -> **188** | 85.7 | 35 | 238 | 1 / 0 |
-| 2026-09-17 | 95.2 -> **95.0** | 147 -> **140** | 82.1 -> **82.8** | 37 | 207 -> **215** | 0 / 0 |
-| 2026-09-18 | 89.6 -> **89.0** | 72 -> **68** | 74.4 -> **73.8** | 33 | 125 -> **122** | 1 / 1 |
-| 2026-09-19 | 87.1 -> **86.7** | 85 -> **83** | 94.2 | 3 | 52 | 0 / 1 |
-| 2026-09-21 | 94.5 -> **93.9** | 480 -> **436** | 83.9 | 64 | 385 | 3 / 0 |
-| 2026-09-23 | 89.7 -> **88.9** | 175 -> **162** | 83.3 -> **83.4** | 39 | 234 -> **235** | 1 / 1 |
-| 2026-09-26 | 93.7 -> **93.5** | 373 -> **344** | 86.7 | 35 | 264 | 8 / 2 |
-| 2026-09-28 | 93.3 -> **92.8** | 270 -> **251** | 88.9 | 25 | 225 | 1 / 0 |
-| 2026-09-30 | 94.3 -> **93.8** | 228 -> **208** | 90.1 | 21 | 212 | 1 / 2 |
-| 2026-10-01 | 96.5 -> **96.2** | 216 -> **196** | 91.8 | 15 | 170 -> **171** | 0 / 0 |
-| 2026-10-02 | 95.6 -> **95.4** | 214 -> **207** | 86.6 | 27 | 201 | 3 / 1 |
-| 2026-10-05 | 95.1 -> **95.3** | 285 -> **275** | 88.8 | 24 | 215 -> **214** | 1 / 1 |
-| 2026-10-06 | 92.7 -> **92.2** | 220 -> **205** | 81.6 | 33 | 179 | 1 / 1 |
-| 2026-10-08 | 96.3 -> **96.1** | 254 -> **246** | 86.6 | 27 | 202 | 1 / 0 |
-| 2026-10-09 | 97.8 -> **97.7** | 320 -> **309** | 87.1 | 37 | 287 | 1 / 1 |
-| 2026-10-10 | 96.6 -> **96.5** | 290 -> **274** | 90.4 | 26 | 272 -> **271** | 0 / 0 |
-| 2026-10-12 | 96.6 -> **97.0** | 194 -> **181** | 85.7 | 32 | 224 -> **223** | 0 / 0 |
-| 2026-10-14 | 92.9 -> **94.4** | 260 -> **233** | 91.1 -> **91.2** | 17 | 169 -> **170** | 0 / 0 |
-| 2026-10-26 | 95.1 -> **96.1** | 294 -> **259** | 91.7 | 23 | 230 | 0 / 0 |
-| 2026-10-27 | 96.2 -> **96.0** | 223 -> **201** | 88.5 -> **88.6** | 23 | 192 -> **193** | 0 / 0 |
-| 2026-10-28 | 96.4 -> **96.1** | 182 -> **168** | 87.3 -> **87.6** | 22 | 173 -> **178** | 0 / 1 |
-| 2026-10-30 | 94.8 -> **95.3** | 270 -> **243** | 90.7 | 28 | 290 | 2 / 0 |
-| 2026-11-02 | 97.7 -> **97.6** | 263 -> **253** | 86.9 -> **87.2** | 35 | 229 -> **234** | 2 / 0 |
-| 2026-11-04 | 98.1 -> **98.0** | 268 -> **255** | 91.9 -> **91.8** | 27 | 209 -> **207** | 2 / 0 |
-| 2026-11-05 | 96.2 -> **95.9** | 117 -> **110** | 91.9 | 7 | 86 | 1 / 1 |
-| 2026-11-10 | 96.3 -> **96.0** | 323 -> **301** | 91.1 | 25 | 235 -> **237** | 2 / 1 |
-| 2026-11-11 | 98.1 -> **98.0** | 262 -> **247** | 88.0 | 26 | 200 | 1 / 2 |
-| 2026-11-12 | 97.6 -> **97.5** | 147 -> **138** | 87.4 | 25 | 175 -> **174** | 1 / 1 |
-| 2026-11-16 | 95.0 -> **94.4** | 372 -> **333** | 88.8 -> **88.9** | 36 | 295 -> **296** | 2 / 1 |
-| 2026-11-17 | 97.0 | 264 -> **279** | 90.1 -> **89.5** | 24 -> **30** | 213 -> **258** | 0 / 0 |
-| 2026-11-24 | None -> **98.0** | None -> **223** | None -> **100.0** | None -> **0** | None -> **179** | 0 / 0 |
+| 2026-08-25 | 89.9 -> **89.7** | 232 -> **229** | 85.9 -> **86.0** | 33 | 213 -> **214** | 3 / 1 |
+| 2026-09-04 | 92.2 -> **92.5** | 77 -> **80** | 66.4 | 43 | 128 | 0 / 0 |
+| 2026-09-05 | 92.3 -> **92.5** | 123 -> **127** | 76.6 | 37 | 154 | 1 / 1 |
+| 2026-09-10 | 92.0 -> **91.8** | 207 -> **213** | 80.5 | 43 | 221 | 2 / 1 |
+| 2026-09-11 | 93.5 -> **93.3** | 186 -> **180** | 79.1 -> **80.1** | 42 | 201 -> **211** | 5 / 0 |
+| 2026-09-14 | 97.2 | 230 | 79.0 -> **78.9** | 44 | 210 -> **209** | 1 / 1 |
+| 2026-09-15 | 96.0 -> **96.1** | 211 -> **217** | 78.2 -> **78.3** | 44 | 202 -> **203** | 1 / 0 |
+| 2026-09-16 | 93.9 -> **94.1** | 189 -> **204** | 85.7 | 35 | 238 | 2 / 1 |
+| 2026-09-17 | 95.2 -> **95.3** | 147 -> **149** | 82.1 -> **82.8** | 37 | 207 -> **215** | 0 / 0 |
+| 2026-09-18 | 89.6 | 72 | 74.4 -> **74.2** | 33 | 125 -> **124** | 1 / 1 |
+| 2026-09-19 | 87.1 | 85 | 94.2 | 3 | 52 | 0 / 1 |
+| 2026-09-21 | 94.5 -> **94.2** | 480 -> **458** | 83.9 -> **83.7** | 64 | 385 -> **381** | 3 / 0 |
+| 2026-09-23 | 89.7 -> **90.0** | 175 -> **180** | 83.3 -> **83.2** | 39 | 234 -> **232** | 1 / 1 |
+| 2026-09-26 | 93.7 -> **93.5** | 373 -> **367** | 86.7 -> **86.9** | 35 | 264 -> **267** | 8 / 2 |
+| 2026-09-28 | 93.3 | 270 | 88.9 | 25 | 225 | 1 / 0 |
+| 2026-09-30 | 94.3 -> **94.2** | 228 -> **223** | 90.1 | 21 | 212 | 1 / 2 |
+| 2026-10-01 | 96.5 -> **96.4** | 216 -> **209** | 91.8 | 15 | 170 -> **171** | 1 / 0 |
+| 2026-10-02 | 95.6 -> **95.5** | 214 -> **211** | 86.6 -> **86.4** | 27 | 201 -> **199** | 3 / 1 |
+| 2026-10-05 | 95.1 | 285 | 88.8 | 24 | 215 | 3 / 1 |
+| 2026-10-06 | 92.7 -> **92.6** | 220 -> **217** | 81.6 | 33 | 179 | 1 / 1 |
+| 2026-10-08 | 96.3 | 254 | 86.6 | 27 | 202 | 1 / 0 |
+| 2026-10-09 | 97.8 | 320 -> **315** | 87.1 | 37 | 287 | 1 / 1 |
+| 2026-10-10 | 96.6 -> **96.5** | 290 -> **287** | 90.4 | 26 | 272 -> **271** | 1 / 0 |
+| 2026-10-12 | 96.6 | 194 -> **192** | 85.7 -> **86.0** | 32 | 224 -> **229** | 0 / 0 |
+| 2026-10-14 | 92.9 -> **92.7** | 260 -> **262** | 91.1 -> **91.2** | 17 | 169 -> **171** | 0 / 0 |
+| 2026-10-26 | 95.1 | 294 | 91.7 | 23 | 230 | 0 / 0 |
+| 2026-10-27 | 96.2 -> **95.9** | 223 -> **230** | 88.5 -> **88.8** | 23 | 192 -> **197** | 0 / 0 |
+| 2026-10-28 | 96.4 -> **96.3** | 182 -> **178** | 87.3 -> **87.6** | 22 | 173 -> **178** | 0 / 1 |
+| 2026-10-30 | 94.8 | 270 | 90.7 | 28 | 290 -> **291** | 2 / 0 |
+| 2026-11-02 | 97.7 -> **97.8** | 263 -> **269** | 86.9 -> **87.2** | 35 | 229 -> **234** | 2 / 0 |
+| 2026-11-04 | 98.1 -> **97.7** | 268 -> **266** | 91.9 -> **91.6** | 27 | 209 -> **203** | 1 / 0 |
+| 2026-11-05 | 96.2 | 117 -> **118** | 91.9 | 7 | 86 | 1 / 1 |
+| 2026-11-10 | 96.3 -> **96.1** | 323 -> **319** | 91.1 | 25 | 235 | 2 / 1 |
+| 2026-11-11 | 98.1 -> **98.0** | 262 -> **254** | 88.0 -> **87.9** | 26 | 200 -> **199** | 1 / 2 |
+| 2026-11-12 | 97.6 -> **97.7** | 147 -> **149** | 87.4 | 25 | 175 -> **174** | 1 / 1 |
+| 2026-11-16 | 95.0 | 372 -> **378** | 88.8 -> **88.9** | 36 | 295 -> **296** | 2 / 1 |
+| 2026-11-17 | 97.0 -> **96.9** | 264 -> **304** | 90.1 -> **89.5** | 24 -> **30** | 213 -> **258** | 0 / 1 |
+| 2026-11-24 | None -> **92.6** | None -> **242** | None -> **87.1** | None -> **26** | None -> **194** | 0 / 1 |
 
 
 ## Conflicts
@@ -54,29 +54,34 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 - 2026-09-04 20:36 C1a both stand: محادثة (word-bank right) vs محادثة -> محادثة = conversation (readers asked) - he asked for another word: both stand
 - 2026-09-05 10:38 C1a both stand: كل (word-bank right) vs كل الناس -> الكل (readers asked) - he asked for another word: both stand
 - 2026-09-05 10:38 C1a both stand: الناس (word-bank right) vs كل الناس -> الكل (readers asked) - he asked for another word: both stand
+- 2026-09-05 16:00 C1a both stand: أو (word-bank right) vs إمبارح ليلة؟ أو ليلة إمبارح؟ -> ليلة امبارح (readers not-scored) - he asked for another word: both stand
 - 2026-09-05 16:00 C1a both stand: إمبارح (word-bank right) vs إمبارح ليلة؟ أو ليلة إمبارح؟ -> ليلة امبارح (readers not-scored) - he asked for another word: both stand
 - 2026-09-05 16:00 C1a both stand: إمبارح (word-bank right) vs إمبارح ليلة؟ أو ليلة إمبارح؟ -> ليلة امبارح (readers not-scored) - he asked for another word: both stand
 - 2026-09-05 16:00 C1a both stand: ليلة (word-bank right) vs إمبارح ليلة؟ أو ليلة إمبارح؟ -> ليلة امبارح (readers not-scored) - he asked for another word: both stand
-- 2026-09-05 16:00 C1a both stand: أو (word-bank right) vs إمبارح ليلة؟ أو ليلة إمبارح؟ -> ليلة امبارح (readers not-scored) - he asked for another word: both stand
 - 2026-09-05 20:32 C1q Medi?: ليلك (word-bank right) vs ليلك -> ليلتك (بليلتك) (readers not-scored) - which word of the phrase was wrong: Medi
 - 2026-09-05 42:57 C5 settled: الكلمة (word-bank right) vs الكلمة ->  (word-bank wrong) - one word counted right and wrong at once: counted once, as the slip
 - 2026-09-10 07:08 C1q Medi?: تلات (word-bank right) vs تلات إلا تلت -> تنتين إلا تلت (readers not-scored) - which word of the phrase was wrong: Medi
 - 2026-09-10 07:08 C1p both stand: تلت (word-bank right) vs تلات إلا تلت -> تنتين إلا تلت (readers not-scored) - slip elsewhere in the phrase: the word stays right
 - 2026-09-10 07:08 C1p both stand: إلا (word-bank right) vs تلات إلا تلت -> تنتين إلا تلت (readers not-scored) - slip elsewhere in the phrase: the word stays right
 - 2026-09-10 15:52 C3 settled: نزعجتي معي (use-counter use) vs معي -> مني (readers slip D2) - one turn was both a use and a slip of the same rule: one attempt, wrong
+- 2026-09-10 17:00 C1a both stand: أكتر (word-bank right) vs واحد أكتر -> كمان واحد (readers asked) - he asked for another word: both stand
 - 2026-09-10 17:01 C1a both stand: واحد (word-bank right) vs واحد أكتر -> كمان واحد (readers asked) - he asked for another word: both stand
 - 2026-09-10 29:46 C1 settled: سكرتي (word-bank right) vs سكرتي -> كسرتي (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
-- 2026-09-10 34:14 C1q Medi?: يسكر (word-bank right) vs يسكر -> اكسر (readers wrong) - which word of the phrase was wrong: Medi
 - 2026-09-11 06:30 C1 settled: مغني (word-bank right) vs مغني -> مغيمة (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
+- 2026-09-11 06:48 C1 settled: أكتر (word-bank right) vs أكتر -> كمان / تانية (my reading) (amal-tap wrong) - Word Bank said right, Amal said no to that word: her no counts
+- 2026-09-11 06:48 C1 settled: أكتر (word-bank right) vs أكتر -> كمان / تانية (my reading) (amal-tap wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-09-11 09:30 C2 settled: أنجم (readers wrong) vs أنجم -> نجوم (readers slip A9) - one slip was counted twice (word + grammar): counted once, as grammar
 - 2026-09-11 12:24 C1p both stand: الكلمة (word-bank right) vs تحت الكلمة -> آخر الكلمة (readers wrong) - slip elsewhere in the phrase: the word stays right
 - 2026-09-11 37:35 C1 settled: تنورك (word-bank right) vs تنورك -> فستانك (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-09-14 04:50 C1a both stand: فصل (word-bank right) vs فصل -> موسم (readers not-scored) - he asked for another word: both stand
+- 2026-09-14 06:20 C1a both stand: امريكي (word-bank right) vs امريكي -> أمريكا (readers not-scored) - he asked for another word: both stand
 - 2026-09-14 08:16 C2 settled: اسمي (readers wrong) vs اسمي -> أسماء (readers slip A9) - one slip was counted twice (word + grammar): counted once, as grammar
 - 2026-09-14 24:44 C1q Medi?: شاف (word-bank right) vs من شاف -> ناشف (readers wrong) - which word of the phrase was wrong: Medi
 - 2026-09-14 51:59 C1p both stand: أكثر (word-bank right) vs أكثر من هذا -> أكثر من هيك (readers wrong) - slip elsewhere in the phrase: the word stays right
 - 2026-09-15 1:02:41 C2 settled: أسامي (readers wrong) vs أسامي -> الأسماء (readers slip A1) - one slip was counted twice (word + grammar): counted once, as grammar
+- 2026-09-16 09:18 C1 settled: أكتر (word-bank right) vs واحد أكتر -> كمان واحد (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-09-16 09:18 C1p both stand: واحد (word-bank right) vs واحد أكتر -> كمان واحد (readers wrong) - slip elsewhere in the phrase: the word stays right
+- 2026-09-16 10:17 C1q Medi?: أكتر (word-bank right) vs واحد أكتر -> كمان واحد (readers wrong) - which word of the phrase was wrong: Medi
 - 2026-09-16 19:23 C1 settled: الشارع (word-bank right) vs الشارع -> الطريق (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-09-16 29:56 C2b both stand: [speaking foreign language] (readers asked) vs [speaking foreign language] is... Hold on -> wajja3tek (readers slip B5) - a different word and a wrong form in one word: both count
 - 2026-09-17 12:27 C1a both stand: زبال (word-bank right) vs زبال -> غبرة (readers not-scored) - he asked for another word: both stand
@@ -101,6 +106,7 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 - 2026-09-23 34:07 C1r both stand: سألت، (word-bank right) vs سألت -> طلبت (readers wrong) - the Word Bank's context review already settled it: unchanged
 - 2026-09-23 40:39 C1a both stand: بتذكّر (word-bank right) vs بتذكّر -> تذاكر = tickets (readers asked) - he asked for another word: both stand
 - 2026-09-23 50:24 C1q Medi?: الأسنان (word-bank right) vs الأسنان -> السنان (readers wrong) - which word of the phrase was wrong: Medi
+- 2026-09-23 58:34 C1a both stand: ساعتين (word-bank right) vs ساعتين (two hours away) -> بعيد ساعتين (readers asked) - he asked for another word: both stand
 - 2026-09-26 00:57 C1q Medi?: حالك (word-bank right) vs كيف حالك -> كيف صارت / كيف صرتي (readers not-scored) - which word of the phrase was wrong: Medi
 - 2026-09-26 08:31 C1 settled: أبدأك (word-bank right) vs أبدأك -> أبعتلك (readers not-scored) - Word Bank said right, Amal said no to that word: her no counts; her word is not on her list, so neither counts
 - 2026-09-26 10:09 C1r both stand: لازم (word-bank wrong) vs لازم أكتر guidance -> بيحتاج مساعدة (readers slip B2) - the Word Bank's context review already settled it: unchanged
@@ -121,8 +127,11 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 - 2026-09-28 17:03 C1a both stand: الأكثر (word-bank right) vs الأكثر إشي -> وزن (readers not-scored) - he asked for another word: both stand
 - 2026-09-28 54:36 C1a both stand: جمع (word-bank right) vs جمع صبية (unknown) -> صبايا (readers asked) - he asked for another word: both stand
 - 2026-09-30 07:21 C1q Medi?: سويت (word-bank right) vs سويت -> سقت (su2et; engine wrote سألت) (readers wrong) - which word of the phrase was wrong: Medi
+- 2026-09-30 08:17 C1p both stand: كنت (word-bank right) vs كنت بحمس -> كنت متحمس (readers wrong) - slip elsewhere in the phrase: the word stays right
 - 2026-09-30 37:24 C1 settled: مفتاح (word-bank right) vs مفتاح -> مفتوح (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-09-30 58:55 C1q Medi?: جزدان (word-bank right) vs جزدان -> شنتة سفر (readers wrong) - which word of the phrase was wrong: Medi
+- 2026-09-30 1:04:20 C1r both stand: هناك (word-bank right) vs هناك -> هذيك / هذاك (readers wrong) - the Word Bank's context review already settled it: unchanged
+- 2026-10-01 01:33 C1 settled: لسه (word-bank right) vs لسه -> لا (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-10-01 07:06 C1a both stand: حساب? (word-bank right) vs حساب -> بحسب (readers not-scored) - he asked for another word: both stand
 - 2026-10-02 09:44 C1 settled: وسفر (word-bank right) vs سفر -> أسافر (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-10-02 09:50 C1 settled: سفر. (word-bank right) vs سفر -> أسافر (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
@@ -132,6 +141,8 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 - 2026-10-05 03:49 C1r both stand: خريف، (word-bank right) vs خريف -> خروف (readers wrong) - the Word Bank's context review already settled it: unchanged
 - 2026-10-05 37:28 C1 settled: أكثر (word-bank right) vs أكثر -> أحسن (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-10-05 37:34 C1q Medi?: إشي. (word-bank right) vs إشي -> واحدة (readers wrong) - which word of the phrase was wrong: Medi
+- 2026-10-05 51:52 C1 settled: العربية (word-bank right) vs العربية -> العرب / العربيين (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
+- 2026-10-05 1:01:28 C1 settled: فرق (word-bank right) vs فرق -> مختلفين / غير (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-10-06 14:43 C1r both stand: عشرين (word-bank right) vs عشرين -> عشر (readers wrong) - the Word Bank's context review already settled it: unchanged
 - 2026-10-06 41:04 C1q Medi?: بدفع (word-bank right) vs بدفع -> بستعمل (readers wrong) - which word of the phrase was wrong: Medi
 - 2026-10-06 41:36 C1 settled: بدل (word-bank right) vs بدل -> بستعمل (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
@@ -143,20 +154,21 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 - 2026-10-09 1:05:03 C1r both stand: أحسن. (word-bank right) vs أحسن -> بتبسط أكتر (readers not-scored) - the Word Bank's context review already settled it: unchanged
 - 2026-10-10 08:43 C1a both stand: يوم (word-bank right) vs يوم الخميس -> الخميس الجاي (readers asked) - he asked for another word: both stand
 - 2026-10-10 08:45 C1a both stand: يوم الخميس. (word-bank right) vs يوم الخميس -> الخميس الجاي (readers asked) - he asked for another word: both stand
+- 2026-10-10 21:45 C1 settled: كليًا (word-bank right) vs كليًا -> بشكل عام (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-10-12 58:52 C1a both stand: بطلب (word-bank right) vs بطلب = go out -> بطلب = request / ask for (readers asked) - he asked for another word: both stand
 - 2026-10-26 07:09 C1p both stand: كتير (word-bank right) vs ما بيعمل كتير -> ما بيشتغل كتير (readers not-scored) - slip elsewhere in the phrase: the word stays right
 - 2026-10-26 07:12 C1p both stand: كتير (word-bank right) vs ما بيعمل كتير -> ما بيشتغل كتير (readers not-scored) - slip elsewhere in the phrase: the word stays right
 - 2026-10-28 05:02 C1q Medi?: بعيد (word-bank right) vs بعيد -> بقيم (readers wrong) - which word of the phrase was wrong: Medi
-- 2026-10-30 17:01 C1 settled: حدا (word-bank right) vs ولا حدا -> ولا إشي (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-10-30 17:01 C1p both stand: ولا (word-bank right) vs ولا حدا -> ولا إشي (readers wrong) - slip elsewhere in the phrase: the word stays right
+- 2026-10-30 17:01 C1 settled: حدا (word-bank right) vs ولا حدا -> ولا إشي (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-10-30 24:40 C1p both stand: بنات (word-bank right) vs بنات خطيبتي -> بنات أخوي (readers not-scored) - slip elsewhere in the phrase: the word stays right
+- 2026-10-30 24:41 C1r both stand: خطيبتي (word-bank right) vs بنات خطيبتي -> بنات أخوي (readers not-scored) - the Word Bank's context review already settled it: unchanged
 - 2026-10-30 41:59 C1 settled: الماضي (word-bank right) vs الماضي -> الجاي (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-10-30 56:40 C1r both stand: مزعوج. (word-bank right) vs مزعوج -> مزعج (readers wrong) - the Word Bank's context review already settled it: unchanged
 - 2026-11-02 21:44 C1p both stand: يوم (word-bank right) vs يوم الثلاث -> يوم الاثنين (readers wrong) - slip elsewhere in the phrase: the word stays right
 - 2026-11-02 24:10 C1 settled: بعصب (word-bank right) vs بعصب -> تضايقت (readers not-scored) - Word Bank said right, Amal said no to that word: her no counts; her word is not on her list, so neither counts
 - 2026-11-02 43:48 C1 settled: حفلة. (word-bank right) vs حفلة -> الحرب (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-11-04 10:01 C1 settled: إضافه (word-bank right) vs إضافه -> زيادة (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
-- 2026-11-04 23:41 C1 settled: المرة (word-bank right) vs أغلب المرة -> أغلب الوقت (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-11-04 23:41 C1p both stand: أغلب (word-bank partial) vs أغلب المرة -> أغلب الوقت (readers wrong) - slip elsewhere in the phrase: the word stays right
 - 2026-11-04 49:58 C1r both stand: مختلف. (word-bank right) vs طالب مختلف -> غير طالب (readers not-scored) - the Word Bank's context review already settled it: unchanged
 - 2026-11-05 02:10 C1 settled: مفتاح (word-bank right) vs مفتاح -> مرتاح (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
@@ -171,11 +183,19 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 - 2026-11-11 59:54 C1 settled: ولد (word-bank right) vs ولد عمي -> ابن عمي (readers not-scored) - Word Bank said right, Amal said no to that word: her no counts; her word is not on her list, so neither counts
 - 2026-11-12 04:43 C1q Medi?: بالليل (word-bank right) vs بالليل -> الليلة (readers wrong) - which word of the phrase was wrong: Medi
 - 2026-11-12 36:11 C1 settled: أي (word-bank right) vs أي أدج -> كل أدج (kul addaish) (readers not-scored) - Word Bank said right, Amal said no to that word: her no counts; her word is not on her list, so neither counts
+- 2026-11-16 04:20 C1a both stand: لا، (word-bank right) vs الـ-- لا، عذرًا -> عزومة (readers asked) - he asked for another word: both stand
 - 2026-11-16 26:26 C1q Medi?: زلمة. (word-bank right) vs زلمة -> ذكر (readers wrong) - which word of the phrase was wrong: Medi
 - 2026-11-16 27:20 C1 settled: طويل. (word-bank right) vs طويل -> عالي (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-11-16 45:42 C1 settled: كلبات (word-bank right) vs كلبات -> كلاب (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-11-16 46:39 C1r both stand: لازم (word-bank right) vs لازم -> بيحتاجوا (readers wrong) - the Word Bank's context review already settled it: unchanged
-- 2026-11-16 46:40 C1p both stand: كتير. (word-bank right) vs أشتغل كتير -> شغل كتير (readers wrong) - slip elsewhere in the phrase: the word stays right
+- 2026-11-16 46:39 C1r both stand: أشتغل (word-bank right) vs أشتغل كتير -> شغل كتير (readers not-scored) - the Word Bank's context review already settled it: unchanged
+- 2026-11-16 46:40 C1p both stand: كتير. (word-bank right) vs أشتغل كتير -> شغل كتير (readers not-scored) - slip elsewhere in the phrase: the word stays right
+- 2026-11-17 1:01:33 C1q Medi?: لا (word-bank right) vs لا فاتي -> فترة (readers wrong) - which word of the phrase was wrong: Medi
+- 2026-11-24 00:35 C1a both stand: بكون (word-bank right) vs بكون أحسن -> أحسن (readers asked) - he asked for another word: both stand
+- 2026-11-24 00:35 C1a both stand: أحسن. (word-bank right) vs بكون أحسن -> أحسن (readers asked) - he asked for another word: both stand
+- 2026-11-24 21:23 C1a both stand: فكر؟ (word-bank right) vs فكر -> أفكار (readers not-scored) - he asked for another word: both stand
+- 2026-11-24 50:33 C1q Medi?: واحدة (word-bank right) vs واحدة مرة -> أول مرة (readers wrong) - which word of the phrase was wrong: Medi
+- 2026-11-24 50:33 C1p both stand: مرة (word-bank right) vs واحدة مرة -> أول مرة (readers wrong) - slip elsewhere in the phrase: the word stays right
 
 ## Medi's corrections (PR-15)
 

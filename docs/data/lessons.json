@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24T20:26:17-08:00",
+ "updated": "2026-11-29T16:21:28-08:00",
  "method": "    python scripts/build_lessons_page_data.py            -> docs/data/lessons.json + docs/data/lessons/<date>.json\n    python scripts/build_lessons_page_data.py --dump D   -> print a condensed transcript of lesson D (for reading)\n\nEverything is on the LESSON CLOCK = the audio the lesson page plays (docs/lessons/<date>/audio/...).\nWord timings come from the raw engine files, put on that clock by calibrating against the page itself:\nevery page line carries data-t (its first word's time on the page audio) and data-row\n(<source>:row:<index into that source's Scribe words>), so offset = data-t - words[index].start, which is\nconstant per track (checked: spread < 0.02 s).\n\nSources per lesson (C:/dev/anees/data/lessons/<date>/):\n  per-speaker Scribe (scribe_Medi.json / scribe_Amal.json [+ scribe_Amal_seg33.json on 09-15])  09-11 .. 09-23 except 09-18\n  one diarized Scribe (scribe.json), speaker taken from the page line each word falls in         09-18\n  words_labeled.json (already on the lesson clock, speaker labelled)                              08-25, 09-04, 09-05\n  nothing with word timings (page has line start times only)                                       09-10 -> timing metrics null\n  + data/backfill/gapfill/<date>/gapfill_<side>.json: a side whose track was empty, recovered from the mixed Meet\n    recording or the person's own late-transcribed track (scripts/fill_meet_gaps.py); its lines join the turns tagged\n    gap_fill + source (+ from_meet for Meet lines), its words join the timings.\n\nWord scores run the Word Bank page's own JS (scripts/lessons_page_node.cjs) so they count exactly like it.\nGrammar mistakes = the 2026-09-24 hand sweep (data/grammar-sweep-2026-09-24.json), speaking rows in an\napproved bucket (docs/data/grammar-buckets.json) + unfiled rows in NEW-B18 (approved as B18).\nGrammar uses = docs/data/grammar-usage.json (owned by another worker; read at build time).\nLesson types are Claude's reading of each lesson (LESSON_TYPES by hand, else the same-day reader's\ndata/lesson-work/lesson-types/<date>.json - LS-01), marked type_source 'claude-read'.\nNo paid APIs, nothing re-transcribed. Missing data -> null + a note, never a guess.",
  "definitions": {
   "start_local": "When the recording started, local time with offset. From the Meet recording's tracks.json, its folder name, or source.json. Null if none of these exist.",
@@ -57,29 +57,29 @@
    "type_source": "claude-read",
    "type_read_by": "hand (LESSON_TYPES)",
    "words": {
-    "unique": 130,
-    "right": 188,
+    "unique": 136,
+    "right": 201,
     "wrong": 19,
     "partial": 9,
-    "pct": 89.1,
-    "scored": 216,
+    "pct": 89.7,
+    "scored": 229,
     "audit_wrong": 14,
     "audit_partial": 4,
     "not_on_sheet": 4,
     "first_read_cards": 2,
     "rehear_word_conflicts": 0,
-    "unique_rows": 122,
-    "eligible": 216,
+    "unique_rows": 128,
+    "eligible": 229,
     "excluded": 0,
     "pending": 0,
-    "eligible_pct": 89.1,
+    "eligible_pct": 89.7,
     "excluded_why": {},
     "verified_pct": null
    },
    "grammar": {
-    "uses": 213,
+    "uses": 214,
     "mistakes": 33,
-    "pct": 85.9,
+    "pct": 86.0,
     "estimate": false,
     "scored_mistakes": 30,
     "unscored_mistakes": 3,
@@ -95,7 +95,7 @@
       "9 slips are in rules the counter found 0 uses of in this lesson",
       "5 rules have more slips than counted uses (A12, A7, B16, B18, C12)"
      ],
-     "uses": 186,
+     "uses": 187,
      "slips": 33,
      "slips_latin": 5,
      "slips_in_zero_use_rules": 9,
@@ -189,7 +189,7 @@
     "turns": 623,
     "chat_lines": 0,
     "vocab_errors": 27,
-    "vocab_correct": 193,
+    "vocab_correct": 206,
     "grammar_errors": 33,
     "grammar_not_counted": 1,
     "vocab_errors_split": {
@@ -211,7 +211,7 @@
    ],
    "ledger": {
     "file": "data/lesson-work/ledger/2026-08-25.json",
-    "marks": 531,
+    "marks": 541,
     "conflicts": 5,
     "resolved": 3,
     "needs_medi": 1,
@@ -318,29 +318,29 @@
    "type_source": "claude-read",
    "type_read_by": "hand (LESSON_TYPES)",
    "words": {
-    "unique": 51,
-    "right": 65,
+    "unique": 55,
+    "right": 70,
     "wrong": 2,
     "partial": 8,
-    "pct": 92.0,
-    "scored": 75,
+    "pct": 92.5,
+    "scored": 80,
     "audit_wrong": 2,
     "audit_partial": 7,
     "not_on_sheet": 7,
     "first_read_cards": 0,
     "rehear_word_conflicts": 0,
-    "unique_rows": 49,
-    "eligible": 75,
+    "unique_rows": 53,
+    "eligible": 80,
     "excluded": 0,
     "pending": 0,
-    "eligible_pct": 92.0,
+    "eligible_pct": 92.5,
     "excluded_why": {},
     "verified_pct": null
    },
    "grammar": {
-    "uses": 126,
+    "uses": 128,
     "mistakes": 43,
-    "pct": 65.9,
+    "pct": 66.4,
     "estimate": false,
     "scored_mistakes": 43,
     "unscored_mistakes": 0,
@@ -353,18 +353,17 @@
     "denominator": {
      "valid": false,
      "reasons": [
-      "13 slips are in rules the counter found 0 uses of in this lesson",
-      "9 rules have more slips than counted uses (A10, A2, A3, A7, B18, B5, C10, C3)"
+      "12 slips are in rules the counter found 0 uses of in this lesson",
+      "8 rules have more slips than counted uses (A10, A2, A3, B18, B5, C10, C3, D2)"
      ],
-     "uses": 86,
+     "uses": 88,
      "slips": 43,
      "slips_latin": 24,
-     "slips_in_zero_use_rules": 13,
+     "slips_in_zero_use_rules": 12,
      "rules_slips_over_uses": [
       "A10",
       "A2",
       "A3",
-      "A7",
       "B18",
       "B5",
       "C10",
@@ -437,7 +436,7 @@
     {
      "key": "banbese6",
      "arabic": "بنبسط",
-     "english": "I get happy / enjoy myself",
+     "english": "I get happy / I get happy / enjoy myself",
      "t": null,
      "arabizi": "Banbese6"
     }
@@ -472,7 +471,7 @@
     "turns": 1395,
     "chat_lines": 0,
     "vocab_errors": 16,
-    "vocab_correct": 66,
+    "vocab_correct": 71,
     "grammar_errors": 43,
     "grammar_not_counted": 5,
     "vocab_errors_split": {
@@ -517,7 +516,7 @@
    ],
    "ledger": {
     "file": "data/lesson-work/ledger/2026-09-04.json",
-    "marks": 249,
+    "marks": 256,
     "conflicts": 1,
     "resolved": 0,
     "needs_medi": 0,
@@ -594,22 +593,22 @@
    "type_source": "claude-read",
    "type_read_by": "hand (LESSON_TYPES)",
    "words": {
-    "unique": 58,
-    "right": 110,
+    "unique": 62,
+    "right": 115,
     "wrong": 7,
     "partial": 5,
-    "pct": 92.2,
-    "scored": 122,
+    "pct": 92.5,
+    "scored": 127,
     "audit_wrong": 4,
     "audit_partial": 3,
     "not_on_sheet": 2,
     "first_read_cards": 0,
     "rehear_word_conflicts": 0,
-    "unique_rows": 50,
-    "eligible": 122,
+    "unique_rows": 54,
+    "eligible": 127,
     "excluded": 0,
     "pending": 0,
-    "eligible_pct": 92.2,
+    "eligible_pct": 92.5,
     "excluded_why": {},
     "verified_pct": null
    },
@@ -737,7 +736,7 @@
     "turns": 833,
     "chat_lines": 0,
     "vocab_errors": 12,
-    "vocab_correct": 112,
+    "vocab_correct": 117,
     "grammar_errors": 37,
     "grammar_not_counted": 1,
     "vocab_errors_split": {
@@ -748,7 +747,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-09-05.json",
-    "marks": 362,
+    "marks": 367,
     "conflicts": 8,
     "resolved": 1,
     "needs_medi": 1,
@@ -857,21 +856,21 @@
    "type_read_by": "hand (LESSON_TYPES)",
    "words": {
     "unique": 106,
-    "right": 191,
+    "right": 193,
     "wrong": 15,
     "partial": 5,
-    "pct": 91.7,
-    "scored": 211,
+    "pct": 91.8,
+    "scored": 213,
     "audit_wrong": 9,
     "audit_partial": 4,
     "not_on_sheet": 5,
     "first_read_cards": 1,
     "rehear_word_conflicts": 0,
     "unique_rows": 94,
-    "eligible": 211,
+    "eligible": 213,
     "excluded": 0,
     "pending": 0,
-    "eligible_pct": 91.7,
+    "eligible_pct": 91.8,
     "excluded_why": {},
     "verified_pct": null
    },
@@ -983,7 +982,7 @@
     "6 slip(s) here come from the first read only (5 grammar, 1 word): the new read did not write them again. They are counted until someone checks them, so Grammar % and Words % are not exact.",
     "2 slips may be counted twice (same slip written in Arabic and in English letters).",
     "one ledger (LS-11): 2 moment(s) where two judges disagreed were settled by the existing rules: 15:52 one turn was both a use and a slip of the same rule: one attempt, wrong; 29:46 Word Bank said right, Amal said no to that word: her no counts.",
-    "2 moment(s) wait for Medi (counted as before until he picks): 07:08; 34:14."
+    "1 moment(s) wait for Medi (counted as before until he picks): 07:08."
    ],
    "page": "lessons/2026-09-10.html",
    "detail": "data/lessons/2026-09-10.json",
@@ -998,7 +997,7 @@
     "turns": 970,
     "chat_lines": 0,
     "vocab_errors": 24,
-    "vocab_correct": 192,
+    "vocab_correct": 194,
     "grammar_errors": 43,
     "grammar_not_counted": 1,
     "vocab_errors_split": {
@@ -1027,10 +1026,10 @@
    ],
    "ledger": {
     "file": "data/lesson-work/ledger/2026-09-10.json",
-    "marks": 532,
+    "marks": 533,
     "conflicts": 7,
     "resolved": 2,
-    "needs_medi": 2,
+    "needs_medi": 1,
     "mode": "on",
     "items": [
      {
@@ -1060,36 +1059,6 @@
        "fix": "تنتين إلا تلت",
        "bucket": null,
        "signal": "prompt-then-fix"
-      },
-      "ask": "amal"
-     },
-     {
-      "id": "C1q-423cd216d4",
-      "kind": "C1q",
-      "t": 2054.2,
-      "mmss": "34:14",
-      "line": "Is it يسكر and يسكري؟",
-      "question": "Was «يسكر» wrong here?",
-      "options": [
-       "wrong",
-       "other",
-       "none"
-      ],
-      "now": "once, as the slip (one utterance, one judgment, WS-39), until Amal answers",
-      "also": [],
-      "a": {
-       "by": "word-bank",
-       "verdict": "right",
-       "word": "يسكر",
-       "word_key": "ana basaker"
-      },
-      "b": {
-       "by": "readers",
-       "verdict": "wrong",
-       "wrong": "يسكر",
-       "fix": "اكسر",
-       "bucket": null,
-       "signal": "explicit-no"
       },
       "ask": "amal"
      }
@@ -1165,18 +1134,18 @@
    "type_read_by": "hand (LESSON_TYPES)",
    "words": {
     "unique": 109,
-    "right": 165,
+    "right": 166,
     "wrong": 10,
     "partial": 4,
     "pct": 93.3,
-    "scored": 179,
+    "scored": 180,
     "audit_wrong": 7,
     "audit_partial": 2,
     "not_on_sheet": 1,
     "first_read_cards": 1,
     "rehear_word_conflicts": 0,
     "unique_rows": 103,
-    "eligible": 179,
+    "eligible": 180,
     "excluded": 0,
     "pending": 0,
     "eligible_pct": 93.3,
@@ -1286,7 +1255,7 @@
     "1 question(s) of the new read sit at a moment Amal already ruled on (06:48): they wait for Medi, not for her (owner-review.json).",
     "7 slip(s) here come from the first read only (6 grammar, 1 word): the new read did not write them again. They are counted until someone checks them, so Grammar % and Words % are not exact.",
     "2 slips may be counted twice (same slip written in Arabic and in English letters).",
-    "one ledger (LS-11): 3 moment(s) where two judges disagreed were settled by the existing rules: 06:30 Word Bank said right, Amal said no to that word: her no counts; 09:30 one slip was counted twice (word + grammar): counted once, as grammar; 37:35 Word Bank said right, Amal said no to that word: her no counts."
+    "one ledger (LS-11): 5 moment(s) where two judges disagreed were settled by the existing rules: 06:30 Word Bank said right, Amal said no to that word: her no counts; 06:48 Word Bank said right, Amal said no to that word: her no counts; 06:48 Word Bank said right, Amal said no to that word: her no counts; 09:30 one slip was counted twice (word + grammar): counted once, as grammar; 37:35 Word Bank said right, Amal said no to that word: her no counts."
    ],
    "page": "lessons/2026-09-11.html",
    "detail": "data/lessons/2026-09-11.json",
@@ -1301,7 +1270,7 @@
     "turns": 937,
     "chat_lines": 0,
     "vocab_errors": 13,
-    "vocab_correct": 167,
+    "vocab_correct": 168,
     "grammar_errors": 42,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
@@ -1322,9 +1291,9 @@
    ],
    "ledger": {
     "file": "data/lesson-work/ledger/2026-09-11.json",
-    "marks": 453,
-    "conflicts": 4,
-    "resolved": 3,
+    "marks": 456,
+    "conflicts": 6,
+    "resolved": 5,
     "needs_medi": 0,
     "mode": "on",
     "items": []
@@ -1541,29 +1510,29 @@
    "type_source": "claude-read",
    "type_read_by": "hand (LESSON_TYPES)",
    "words": {
-    "unique": 123,
-    "right": 211,
+    "unique": 128,
+    "right": 222,
     "wrong": 5,
     "partial": 3,
-    "pct": 97.0,
-    "scored": 219,
+    "pct": 97.2,
+    "scored": 230,
     "audit_wrong": 3,
     "audit_partial": 1,
     "not_on_sheet": 5,
     "first_read_cards": 2,
     "rehear_word_conflicts": 0,
-    "unique_rows": 112,
-    "eligible": 219,
+    "unique_rows": 117,
+    "eligible": 230,
     "excluded": 0,
     "pending": 0,
-    "eligible_pct": 97.0,
+    "eligible_pct": 97.2,
     "excluded_why": {},
     "verified_pct": null
    },
    "grammar": {
-    "uses": 210,
+    "uses": 209,
     "mistakes": 44,
-    "pct": 79.0,
+    "pct": 78.9,
     "estimate": false,
     "scored_mistakes": 44,
     "unscored_mistakes": 0,
@@ -1578,7 +1547,7 @@
       "7 slips are in rules the counter found 0 uses of in this lesson",
       "7 rules have more slips than counted uses (B12, B18, B2, B5, B7, C7, E1)"
      ],
-     "uses": 169,
+     "uses": 168,
      "slips": 44,
      "slips_latin": 8,
      "slips_in_zero_use_rules": 7,
@@ -1684,7 +1653,7 @@
     "turns": 996,
     "chat_lines": 45,
     "vocab_errors": 11,
-    "vocab_correct": 213,
+    "vocab_correct": 224,
     "grammar_errors": 44,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
@@ -1695,8 +1664,8 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-09-14.json",
-    "marks": 494,
-    "conflicts": 4,
+    "marks": 504,
+    "conflicts": 5,
     "resolved": 1,
     "needs_medi": 1,
     "mode": "on",
@@ -1802,21 +1771,21 @@
    "type_source": "claude-read",
    "type_read_by": "hand (LESSON_TYPES)",
    "words": {
-    "unique": 125,
-    "right": 194,
+    "unique": 128,
+    "right": 205,
     "wrong": 5,
     "partial": 7,
-    "pct": 95.9,
-    "scored": 206,
+    "pct": 96.1,
+    "scored": 217,
     "audit_wrong": 4,
     "audit_partial": 2,
     "first_read_cards": 0,
     "rehear_word_conflicts": 0,
-    "unique_rows": 115,
-    "eligible": 206,
+    "unique_rows": 118,
+    "eligible": 217,
     "excluded": 0,
     "pending": 0,
-    "eligible_pct": 95.9,
+    "eligible_pct": 96.1,
     "excluded_why": {},
     "verified_pct": null
    },
@@ -1951,7 +1920,7 @@
     "turns": 1025,
     "chat_lines": 72,
     "vocab_errors": 7,
-    "vocab_correct": 199,
+    "vocab_correct": 210,
     "grammar_errors": 44,
     "grammar_not_counted": 1,
     "vocab_errors_split": {
@@ -1972,7 +1941,7 @@
    ],
    "ledger": {
     "file": "data/lesson-work/ledger/2026-09-15.json",
-    "marks": 468,
+    "marks": 479,
     "conflicts": 1,
     "resolved": 1,
     "needs_medi": 0,
@@ -2094,24 +2063,24 @@
     ]
    },
    "words": {
-    "unique": 111,
-    "right": 174,
+    "unique": 113,
+    "right": 189,
     "wrong": 9,
-    "partial": 5,
-    "pct": 93.9,
-    "scored": 188,
+    "partial": 6,
+    "pct": 94.1,
+    "scored": 204,
     "audit_wrong": 7,
     "audit_partial": 4,
     "not_on_sheet": 1,
     "first_read_cards": 3,
     "rehear_word_conflicts": 0,
-    "unique_rows": 102,
-    "eligible": 181,
-    "excluded": 7,
+    "unique_rows": 104,
+    "eligible": 196,
+    "excluded": 8,
     "pending": 0,
-    "eligible_pct": 94.8,
+    "eligible_pct": 95.2,
     "excluded_why": {
-     "Medi's speech": 4,
+     "Medi's speech": 5,
      "his line": 3
     },
     "verified_pct": null
@@ -2325,7 +2294,8 @@
     "1 question(s) of the new read sit at a moment Amal already ruled on (46:42): they wait for Medi, not for her (owner-review.json).",
     "9 slip(s) here come from the first read only (6 grammar, 3 word): the new read did not write them again. They are counted until someone checks them, so Grammar % and Words % are not exact.",
     "1 slips may be counted twice (same slip written in Arabic and in English letters).",
-    "one ledger (LS-11): 1 moment(s) where two judges disagreed were settled by the existing rules: 19:23 Word Bank said right, Amal said no to that word: her no counts."
+    "one ledger (LS-11): 2 moment(s) where two judges disagreed were settled by the existing rules: 09:18 Word Bank said right, Amal said no to that word: her no counts; 19:23 Word Bank said right, Amal said no to that word: her no counts.",
+    "1 moment(s) wait for Medi (counted as before until he picks): 10:17."
    ],
    "page": "lessons/2026-09-16.html",
    "detail": "data/lessons/2026-09-16.json",
@@ -2340,7 +2310,7 @@
     "turns": 976,
     "chat_lines": 69,
     "vocab_errors": 14,
-    "vocab_correct": 175,
+    "vocab_correct": 191,
     "grammar_errors": 35,
     "grammar_not_counted": 1,
     "vocab_errors_split": {
@@ -2361,12 +2331,43 @@
    ],
    "ledger": {
     "file": "data/lesson-work/ledger/2026-09-16.json",
-    "marks": 470,
-    "conflicts": 3,
-    "resolved": 1,
-    "needs_medi": 0,
+    "marks": 487,
+    "conflicts": 5,
+    "resolved": 2,
+    "needs_medi": 1,
     "mode": "on",
-    "items": []
+    "items": [
+     {
+      "id": "C1q-df28eb5daa",
+      "kind": "C1q",
+      "t": 617.09,
+      "mmss": "10:17",
+      "line": "واحد أكتر.",
+      "question": "Was «أكتر» wrong here?",
+      "options": [
+       "wrong",
+       "other",
+       "none"
+      ],
+      "now": "both judgments count as before until Amal answers",
+      "also": [],
+      "a": {
+       "by": "word-bank",
+       "verdict": "right",
+       "word": "أكتر",
+       "word_key": "aktar~2"
+      },
+      "b": {
+       "by": "readers",
+       "verdict": "wrong",
+       "wrong": "واحد أكتر",
+       "fix": "كمان واحد",
+       "bucket": null,
+       "signal": "recast"
+      },
+      "ask": "amal"
+     }
+    ]
    },
    "release": {
     "status": "not verified",
@@ -2612,23 +2613,25 @@
     ]
    },
    "words": {
-    "unique": 94,
-    "right": 132,
+    "unique": 98,
+    "right": 141,
     "wrong": 6,
     "partial": 2,
-    "pct": 95.0,
-    "scored": 140,
+    "pct": 95.3,
+    "scored": 149,
     "audit_wrong": 6,
     "audit_partial": 1,
     "not_on_sheet": 1,
     "first_read_cards": 2,
     "rehear_word_conflicts": 0,
-    "unique_rows": 91,
-    "eligible": 140,
-    "excluded": 0,
+    "unique_rows": 95,
+    "eligible": 148,
+    "excluded": 1,
     "pending": 0,
-    "eligible_pct": 95.0,
-    "excluded_why": {},
+    "eligible_pct": 95.3,
+    "excluded_why": {
+     "Medi's speech": 1
+    },
     "verified_pct": null
    },
    "grammar": {
@@ -2840,7 +2843,7 @@
     "turns": 958,
     "chat_lines": 41,
     "vocab_errors": 8,
-    "vocab_correct": 133,
+    "vocab_correct": 142,
     "grammar_errors": 37,
     "grammar_not_counted": 1,
     "vocab_errors_split": {
@@ -2851,7 +2854,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-09-17.json",
-    "marks": 413,
+    "marks": 422,
     "conflicts": 1,
     "resolved": 0,
     "needs_medi": 0,
@@ -3014,29 +3017,29 @@
    "type_source": "claude-read",
    "type_read_by": "hand (LESSON_TYPES)",
    "words": {
-    "unique": 46,
-    "right": 59,
+    "unique": 48,
+    "right": 63,
     "wrong": 6,
     "partial": 3,
-    "pct": 89.0,
-    "scored": 68,
+    "pct": 89.6,
+    "scored": 72,
     "audit_wrong": 6,
     "audit_partial": 3,
     "not_on_sheet": 2,
     "first_read_cards": 4,
     "rehear_word_conflicts": 0,
-    "unique_rows": 42,
-    "eligible": 68,
+    "unique_rows": 44,
+    "eligible": 72,
     "excluded": 0,
     "pending": 0,
-    "eligible_pct": 89.0,
+    "eligible_pct": 89.6,
     "excluded_why": {},
     "verified_pct": null
    },
    "grammar": {
-    "uses": 122,
+    "uses": 124,
     "mistakes": 33,
-    "pct": 73.8,
+    "pct": 74.2,
     "estimate": false,
     "scored_mistakes": 32,
     "unscored_mistakes": 1,
@@ -3049,21 +3052,19 @@
     "denominator": {
      "valid": false,
      "reasons": [
-      "9 slips are in rules the counter found 0 uses of in this lesson",
-      "8 rules have more slips than counted uses (A12, B12, B18, B3, C2, D2, D6, E2)"
+      "7 slips are in rules the counter found 0 uses of in this lesson",
+      "6 rules have more slips than counted uses (A12, B12, B18, B3, D2, E2)"
      ],
-     "uses": 90,
+     "uses": 92,
      "slips": 33,
      "slips_latin": 21,
-     "slips_in_zero_use_rules": 9,
+     "slips_in_zero_use_rules": 7,
      "rules_slips_over_uses": [
       "A12",
       "B12",
       "B18",
       "B3",
-      "C2",
       "D2",
-      "D6",
       "E2"
      ]
     },
@@ -3174,7 +3175,7 @@
     "turns": 962,
     "chat_lines": 66,
     "vocab_errors": 11,
-    "vocab_correct": 59,
+    "vocab_correct": 63,
     "grammar_errors": 33,
     "grammar_not_counted": 1,
     "vocab_errors_split": {
@@ -3185,7 +3186,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-09-18.json",
-    "marks": 220,
+    "marks": 229,
     "conflicts": 4,
     "resolved": 1,
     "needs_medi": 1,
@@ -3292,23 +3293,23 @@
    "type_source": "claude-read",
    "type_read_by": "hand (LESSON_TYPES)",
    "words": {
-    "unique": 53,
-    "right": 70,
+    "unique": 55,
+    "right": 72,
     "wrong": 9,
     "partial": 4,
-    "pct": 86.7,
-    "scored": 83,
+    "pct": 87.1,
+    "scored": 85,
     "audit_wrong": 8,
     "audit_partial": 3,
     "not_an_error": 1,
     "not_on_sheet": 3,
     "first_read_cards": 3,
     "rehear_word_conflicts": 0,
-    "unique_rows": 53,
-    "eligible": 82,
+    "unique_rows": 55,
+    "eligible": 84,
     "excluded": 1,
     "pending": 0,
-    "eligible_pct": 87.8,
+    "eligible_pct": 88.1,
     "excluded_why": {
      "rejected on a human check by Amal": 1
     },
@@ -3402,7 +3403,7 @@
     "turns": 843,
     "chat_lines": 78,
     "vocab_errors": 15,
-    "vocab_correct": 71,
+    "vocab_correct": 73,
     "grammar_errors": 3,
     "grammar_not_counted": 1,
     "vocab_errors_split": {
@@ -3413,7 +3414,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-09-19.json",
-    "marks": 165,
+    "marks": 167,
     "conflicts": 3,
     "resolved": 0,
     "needs_medi": 1,
@@ -3582,30 +3583,30 @@
    "type_source": "claude-read",
    "type_read_by": "hand (LESSON_TYPES)",
    "words": {
-    "unique": 186,
-    "right": 404,
+    "unique": 196,
+    "right": 426,
     "wrong": 21,
     "partial": 11,
-    "pct": 93.9,
-    "scored": 436,
+    "pct": 94.2,
+    "scored": 458,
     "audit_wrong": 15,
     "audit_partial": 5,
     "not_an_error": 1,
     "not_on_sheet": 9,
     "first_read_cards": 4,
     "rehear_word_conflicts": 0,
-    "unique_rows": 178,
-    "eligible": 436,
+    "unique_rows": 188,
+    "eligible": 458,
     "excluded": 0,
     "pending": 0,
-    "eligible_pct": 93.9,
+    "eligible_pct": 94.2,
     "excluded_why": {},
     "verified_pct": null
    },
    "grammar": {
-    "uses": 385,
+    "uses": 381,
     "mistakes": 64,
-    "pct": 83.9,
+    "pct": 83.7,
     "estimate": false,
     "scored_mistakes": 62,
     "unscored_mistakes": 2,
@@ -3621,7 +3622,7 @@
       "9 slips are in rules the counter found 0 uses of in this lesson",
       "7 rules have more slips than counted uses (A12, B10, B16, B18, C11, C2, E1)"
      ],
-     "uses": 327,
+     "uses": 323,
      "slips": 64,
      "slips_latin": 17,
      "slips_in_zero_use_rules": 9,
@@ -3714,7 +3715,7 @@
     "turns": 1274,
     "chat_lines": 57,
     "vocab_errors": 35,
-    "vocab_correct": 410,
+    "vocab_correct": 432,
     "grammar_errors": 64,
     "grammar_not_counted": 2,
     "vocab_errors_split": {
@@ -3759,7 +3760,7 @@
    ],
    "ledger": {
     "file": "data/lesson-work/ledger/2026-09-21.json",
-    "marks": 969,
+    "marks": 986,
     "conflicts": 10,
     "resolved": 3,
     "needs_medi": 0,
@@ -3881,23 +3882,23 @@
     ]
    },
    "words": {
-    "unique": 90,
-    "right": 140,
+    "unique": 97,
+    "right": 158,
     "wrong": 14,
     "partial": 8,
-    "pct": 88.9,
-    "scored": 162,
+    "pct": 90.0,
+    "scored": 180,
     "audit_wrong": 14,
     "audit_partial": 7,
     "not_an_error": 1,
     "not_on_sheet": 1,
     "first_read_cards": 3,
     "rehear_word_conflicts": 0,
-    "unique_rows": 84,
-    "eligible": 154,
+    "unique_rows": 91,
+    "eligible": 172,
     "excluded": 8,
     "pending": 0,
-    "eligible_pct": 91.6,
+    "eligible_pct": 92.4,
     "excluded_why": {
      "Medi's speech": 2,
      "rejected on a human check by Amal": 2,
@@ -3906,9 +3907,9 @@
     "verified_pct": null
    },
    "grammar": {
-    "uses": 235,
+    "uses": 232,
     "mistakes": 39,
-    "pct": 83.4,
+    "pct": 83.2,
     "estimate": false,
     "scored_mistakes": 39,
     "unscored_mistakes": 0,
@@ -3924,7 +3925,7 @@
       "4 slips are in rules the counter found 0 uses of in this lesson",
       "5 rules have more slips than counted uses (A5, B12, B8, E1, E2)"
      ],
-     "uses": 200,
+     "uses": 197,
      "slips": 39,
      "slips_latin": 5,
      "slips_in_zero_use_rules": 4,
@@ -4068,7 +4069,7 @@
     "gap_fill": 266,
     "from_meet": 0,
     "vocab_errors": 22,
-    "vocab_correct": 141,
+    "vocab_correct": 159,
     "grammar_errors": 39,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
@@ -4079,8 +4080,8 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-09-23.json",
-    "marks": 475,
-    "conflicts": 4,
+    "marks": 490,
+    "conflicts": 5,
     "resolved": 1,
     "needs_medi": 1,
     "mode": "on",
@@ -4376,19 +4377,19 @@
     ]
    },
    "words": {
-    "unique": 171,
-    "right": 314,
+    "unique": 179,
+    "right": 334,
     "wrong": 15,
-    "partial": 15,
+    "partial": 18,
     "pct": 93.5,
-    "scored": 344,
+    "scored": 367,
     "audit_wrong": 13,
     "audit_partial": 1,
     "not_on_sheet": 11,
     "first_read_cards": 1,
     "rehear_word_conflicts": 0,
-    "unique_rows": 164,
-    "eligible": 343,
+    "unique_rows": 172,
+    "eligible": 366,
     "excluded": 1,
     "pending": 0,
     "eligible_pct": 93.4,
@@ -4398,9 +4399,9 @@
     "verified_pct": null
    },
    "grammar": {
-    "uses": 264,
+    "uses": 267,
     "mistakes": 35,
-    "pct": 86.7,
+    "pct": 86.9,
     "estimate": false,
     "scored_mistakes": 35,
     "unscored_mistakes": 0,
@@ -4416,7 +4417,7 @@
       "3 slips are in rules the counter found 0 uses of in this lesson",
       "4 rules have more slips than counted uses (A11, B18, B6, D4)"
      ],
-     "uses": 234,
+     "uses": 237,
      "slips": 35,
      "slips_latin": 1,
      "slips_in_zero_use_rules": 3,
@@ -4661,7 +4662,7 @@
     "turns": 1218,
     "chat_lines": 74,
     "vocab_errors": 27,
-    "vocab_correct": 328,
+    "vocab_correct": 351,
     "grammar_errors": 35,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
@@ -4682,7 +4683,7 @@
    ],
    "ledger": {
     "file": "data/lesson-work/ledger/2026-09-26.json",
-    "marks": 713,
+    "marks": 741,
     "conflicts": 15,
     "resolved": 8,
     "needs_medi": 2,
@@ -4899,23 +4900,23 @@
     ]
    },
    "words": {
-    "unique": 114,
-    "right": 229,
+    "unique": 118,
+    "right": 248,
     "wrong": 14,
     "partial": 8,
-    "pct": 92.8,
-    "scored": 251,
+    "pct": 93.3,
+    "scored": 270,
     "audit_wrong": 14,
     "audit_partial": 4,
     "not_an_error": 2,
     "not_on_sheet": 3,
     "first_read_cards": 1,
     "rehear_word_conflicts": 0,
-    "unique_rows": 111,
-    "eligible": 251,
+    "unique_rows": 115,
+    "eligible": 270,
     "excluded": 0,
     "pending": 0,
-    "eligible_pct": 92.8,
+    "eligible_pct": 93.3,
     "excluded_why": {},
     "verified_pct": null
    },
@@ -5150,7 +5151,7 @@
     "turns": 1082,
     "chat_lines": 28,
     "vocab_errors": 21,
-    "vocab_correct": 233,
+    "vocab_correct": 252,
     "grammar_errors": 25,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
@@ -5161,7 +5162,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-09-28.json",
-    "marks": 579,
+    "marks": 598,
     "conflicts": 4,
     "resolved": 1,
     "needs_medi": 0,
@@ -5419,22 +5420,22 @@
     ]
    },
    "words": {
-    "unique": 116,
-    "right": 192,
+    "unique": 117,
+    "right": 207,
     "wrong": 10,
     "partial": 6,
-    "pct": 93.8,
-    "scored": 208,
+    "pct": 94.2,
+    "scored": 223,
     "audit_wrong": 10,
     "audit_partial": 2,
     "not_on_sheet": 3,
     "first_read_cards": 3,
     "rehear_word_conflicts": 0,
-    "unique_rows": 113,
-    "eligible": 207,
+    "unique_rows": 114,
+    "eligible": 222,
     "excluded": 1,
     "pending": 0,
-    "eligible_pct": 94.2,
+    "eligible_pct": 94.6,
     "excluded_why": {
      "rejected on a human check by Amal": 1
     },
@@ -5586,7 +5587,7 @@
     "turns": 1067,
     "chat_lines": 30,
     "vocab_errors": 15,
-    "vocab_correct": 196,
+    "vocab_correct": 211,
     "grammar_errors": 21,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
@@ -5597,8 +5598,8 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-09-30.json",
-    "marks": 493,
-    "conflicts": 3,
+    "marks": 507,
+    "conflicts": 5,
     "resolved": 1,
     "needs_medi": 2,
     "mode": "on",
@@ -5883,23 +5884,23 @@
     ]
    },
    "words": {
-    "unique": 92,
-    "right": 182,
+    "unique": 95,
+    "right": 195,
     "wrong": 1,
     "partial": 13,
-    "pct": 96.2,
-    "scored": 196,
+    "pct": 96.4,
+    "scored": 209,
     "audit_wrong": 1,
     "audit_partial": 0,
     "not_on_sheet": 1,
     "rehear_word_conflicts": 0,
-    "unique_rows": 92,
-    "eligible": 191,
-    "excluded": 5,
+    "unique_rows": 95,
+    "eligible": 206,
+    "excluded": 3,
     "pending": 0,
-    "eligible_pct": 96.1,
+    "eligible_pct": 96.4,
     "excluded_why": {
-     "Amal not transcribed": 5
+     "Amal not transcribed": 3
     },
     "verified_pct": null
    },
@@ -6010,7 +6011,8 @@
    "coverage": "10:00-13:48 Medi on a work phone call in English (customer, rugs) - no lesson content. 19:49-23:14 connection drop (gap). 41:46 Medi line is an aside to someone else. 04:02 engine wrote الجو شوك = شوب (he repeats شوب at 04:06). 06:36/06:40 an earlier engine pass wrote مشجع for his repeat of her متشجع (pronunciation, not scored). Echo candidates checked: none is a sound-alike of Arabic (Maybe., Um, Uh-huh, The week's beginning = real English). Long English rule-discussion stretches 47:18-1:04:54 (awal / oola / taani / nafs / 8eir), with Latin-letter Arabic from Medi (awal tamreen, laffe, nafs ishi). No laazem_noun fix voiced (04:14 she only asked laazem ish?). / 10:00-13:48 Medi on a work phone call (English, skipped); 19:49-23:14 disconnect gap; 33:26 Medi '[foreign language]' (likely Farsi, unreadable); 55:00-1:00:00 stretch is Latin-transliterated Arabic (awal/oola/laffe drill). Many turns are English meta questions about the el- / awal / nafs / 8eir rules (not slips). Left out: 02:21 date 'واحدة وواحد' (he self-fixed to واحد before Amal's واحد), 03:13 ثمانية -> ثمان self-fix, 43:25 آل الزبون self-fixed to أسوأ زبون before Amal spoke, 45:11 اللي بحب أكتر إشي (Amal's 'No, no' was about starting with 'the one', she retracted; he added بحبه himself at 45:37), 39:54 المتأخر (Amal: both forms fine), 17:48 شغلها -> شغله self-fix, 47:53 / 1:01:44 / 1:01:52 rule questions. Echo candidates: none read as sound-alikes of Arabic (04:18 'air conditioning' is real English). Names: Amal, Hamad (brother), Ms. Gantz (customer) not counted.",
    "notes": [
     "timings: anees-20261001-recall-amal-seg1: page/engine offset spread 395.78s",
-    "grammar: 1 of the 15 slips are in rules no counter can see his right uses of (the console's Unscored rules, e.g. B18); they are listed and counted as slips but left out of grammar.pct."
+    "grammar: 1 of the 15 slips are in rules no counter can see his right uses of (the console's Unscored rules, e.g. B18); they are listed and counted as slips but left out of grammar.pct.",
+    "one ledger (LS-11): 1 moment(s) where two judges disagreed were settled by the existing rules: 01:33 Word Bank said right, Amal said no to that word: her no counts."
    ],
    "page": "lessons/2026-10-01.html",
    "detail": "data/lessons/2026-10-01.json",
@@ -6025,7 +6027,7 @@
     "turns": 936,
     "chat_lines": 32,
     "vocab_errors": 2,
-    "vocab_correct": 195,
+    "vocab_correct": 208,
     "grammar_errors": 15,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
@@ -6036,9 +6038,9 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-10-01.json",
-    "marks": 420,
-    "conflicts": 1,
-    "resolved": 0,
+    "marks": 435,
+    "conflicts": 2,
+    "resolved": 1,
     "needs_medi": 0,
     "mode": "on",
     "items": []
@@ -6335,29 +6337,29 @@
     ]
    },
    "words": {
-    "unique": 70,
-    "right": 195,
+    "unique": 73,
+    "right": 199,
     "wrong": 7,
     "partial": 5,
-    "pct": 95.4,
-    "scored": 207,
+    "pct": 95.5,
+    "scored": 211,
     "audit_wrong": 7,
     "audit_partial": 1,
     "not_on_sheet": 1,
     "first_read_cards": 0,
     "rehear_word_conflicts": 0,
-    "unique_rows": 67,
-    "eligible": 207,
+    "unique_rows": 70,
+    "eligible": 211,
     "excluded": 0,
     "pending": 0,
-    "eligible_pct": 95.4,
+    "eligible_pct": 95.5,
     "excluded_why": {},
     "verified_pct": null
    },
    "grammar": {
-    "uses": 201,
+    "uses": 199,
     "mistakes": 27,
-    "pct": 86.6,
+    "pct": 86.4,
     "estimate": false,
     "scored_mistakes": 27,
     "unscored_mistakes": 0,
@@ -6373,7 +6375,7 @@
       "2 slips are in rules the counter found 0 uses of in this lesson",
       "4 rules have more slips than counted uses (A15, A8, B2, E1)"
      ],
-     "uses": 176,
+     "uses": 174,
      "slips": 27,
      "slips_latin": 2,
      "slips_in_zero_use_rules": 2,
@@ -6520,7 +6522,7 @@
     "turns": 1003,
     "chat_lines": 44,
     "vocab_errors": 9,
-    "vocab_correct": 199,
+    "vocab_correct": 203,
     "grammar_errors": 27,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
@@ -6531,7 +6533,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-10-02.json",
-    "marks": 497,
+    "marks": 498,
     "conflicts": 5,
     "resolved": 3,
     "needs_medi": 1,
@@ -6779,26 +6781,26 @@
     ]
    },
    "words": {
-    "unique": 117,
-    "right": 257,
-    "wrong": 8,
+    "unique": 123,
+    "right": 266,
+    "wrong": 9,
     "partial": 10,
-    "pct": 95.3,
-    "scored": 275,
-    "audit_wrong": 8,
+    "pct": 95.1,
+    "scored": 285,
+    "audit_wrong": 9,
     "audit_partial": 1,
-    "not_on_sheet": 3,
+    "not_on_sheet": 2,
     "rehear_word_conflicts": 0,
-    "unique_rows": 112,
-    "eligible": 275,
+    "unique_rows": 118,
+    "eligible": 285,
     "excluded": 0,
     "pending": 0,
-    "eligible_pct": 95.3,
+    "eligible_pct": 95.1,
     "excluded_why": {},
     "verified_pct": null
    },
    "grammar": {
-    "uses": 214,
+    "uses": 215,
     "mistakes": 24,
     "pct": 88.8,
     "estimate": false,
@@ -6810,13 +6812,13 @@
     "denominator": {
      "valid": false,
      "reasons": [
-      "3 slips are in rules the counter found 0 uses of in this lesson",
+      "1 slips are in rules the counter found 0 uses of in this lesson",
       "2 rules have more slips than counted uses (A5, E2)"
      ],
-     "uses": 191,
+     "uses": 192,
      "slips": 24,
      "slips_latin": 4,
-     "slips_in_zero_use_rules": 3,
+     "slips_in_zero_use_rules": 1,
      "rules_slips_over_uses": [
       "A5",
       "E2"
@@ -6975,7 +6977,7 @@
    ],
    "coverage": "Whole file read. Long English rule-discussion stretches (15:09-20:20, 40:21-41:58, 43:03-47:17, 59:40-1:03:44). Latin-transliterated Medi Arabic 55:30-1:01:00 and several Amal lines (37:49-38:41). Engine notes: 13:10/13:55 كام على = kaman marra?; 40:21 قبيحة is likely bish3a (Amal 40:24 Why do you not forget bisha, chat bish3a) - no error; 52:17 نفس الـ issue = nafs el-ishi (chat nafs el-ishi); 03:31/03:36 أملكت likely عملت repeated after her prompt; بوع (07:10, 07:56) = bu2a3 with dropped ق (S4, not counted). Self-fixes skipped: 01:20 عندي->كان عندي, 14:09 لا->ما شفت, 14:19 جديد->جديدة, 16:19 مش->ما, 17:43 فكر->بفكر, 22:30 محلي->في محلي, 35:14 بدلي->بدلة, 48:52 يزعج->يزعل, 53:21 إجازة->اجتماع. Not slips: 46:45 يومي الأول (he misunderstood the prompt), 56:32 ru7na vs rawwa7na (she offered Or), 30:54 الشاطئ (MSA; شط not on her sheet). Echo candidates: none are Arabic sound-alikes; take_verb and laazem_noun empty. / Large English/meta stretches (09:07-10:02, 11:41-13:05, 15:20-20:10 quiz on the أغلب rule, 40:24-42:00, 1:03:16-1:03:44). 16:09-17:51 wrong quiz answers about whether أغلب takes ال are rule questions, not filed. 43:00-47:17 is a rule discussion (أول يومي vs يومي الأول). 54:56-1:02:58 he speaks in Latin letters (engine). 07:10 بوع = بقع with dropped ق (S4). 03:31/03:36 أملكت unclear (engine; chat em 5atibti 3emlatha). 22:10-22:37 Amal seemed to mishear (my workers); his في محلي was a self-fix. 48:52-49:03 يزعج then يزعل for 'saddening' (beyza33el) - engine cannot show the doubled ع; not filed. Echo candidates reviewed: all real English/fillers.",
    "notes": [
-    "one ledger (LS-11): 1 moment(s) where two judges disagreed were settled by the existing rules: 37:28 Word Bank said right, Amal said no to that word: her no counts.",
+    "one ledger (LS-11): 3 moment(s) where two judges disagreed were settled by the existing rules: 37:28 Word Bank said right, Amal said no to that word: her no counts; 51:52 Word Bank said right, Amal said no to that word: her no counts; 1:01:28 Word Bank said right, Amal said no to that word: her no counts.",
     "1 moment(s) wait for Medi (counted as before until he picks): 37:34."
    ],
    "page": "lessons/2026-10-05.html",
@@ -6991,20 +6993,20 @@
     "turns": 1051,
     "chat_lines": 36,
     "vocab_errors": 12,
-    "vocab_correct": 266,
+    "vocab_correct": 275,
     "grammar_errors": 24,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
-     "wrong": 8,
+     "wrong": 9,
      "half": 1,
-     "off_list": 3
+     "off_list": 2
     }
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-10-05.json",
-    "marks": 572,
-    "conflicts": 3,
-    "resolved": 1,
+    "marks": 584,
+    "conflicts": 5,
+    "resolved": 3,
     "needs_medi": 1,
     "mode": "on",
     "items": [
@@ -7236,21 +7238,21 @@
     ]
    },
    "words": {
-    "unique": 93,
-    "right": 185,
+    "unique": 95,
+    "right": 197,
     "wrong": 12,
     "partial": 8,
-    "pct": 92.2,
-    "scored": 205,
+    "pct": 92.6,
+    "scored": 217,
     "audit_wrong": 12,
     "audit_partial": 0,
     "not_on_sheet": 5,
     "rehear_word_conflicts": 0,
-    "unique_rows": 86,
-    "eligible": 205,
+    "unique_rows": 88,
+    "eligible": 217,
     "excluded": 0,
     "pending": 0,
-    "eligible_pct": 92.2,
+    "eligible_pct": 92.6,
     "excluded_why": {},
     "verified_pct": null
    },
@@ -7441,7 +7443,7 @@
     "turns": 1008,
     "chat_lines": 27,
     "vocab_errors": 17,
-    "vocab_correct": 193,
+    "vocab_correct": 205,
     "grammar_errors": 33,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
@@ -7452,7 +7454,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-10-06.json",
-    "marks": 452,
+    "marks": 464,
     "conflicts": 4,
     "resolved": 1,
     "needs_medi": 1,
@@ -7674,21 +7676,21 @@
     ]
    },
    "words": {
-    "unique": 105,
-    "right": 233,
+    "unique": 109,
+    "right": 241,
     "wrong": 6,
     "partial": 7,
-    "pct": 96.1,
-    "scored": 246,
+    "pct": 96.3,
+    "scored": 254,
     "audit_wrong": 6,
     "audit_partial": 6,
     "not_on_sheet": 5,
     "rehear_word_conflicts": 2,
-    "unique_rows": 103,
-    "eligible": 246,
+    "unique_rows": 107,
+    "eligible": 254,
     "excluded": 0,
     "pending": 0,
-    "eligible_pct": 96.1,
+    "eligible_pct": 96.3,
     "excluded_why": {},
     "verified_pct": null
    },
@@ -7936,7 +7938,7 @@
     "turns": 1159,
     "chat_lines": 64,
     "vocab_errors": 17,
-    "vocab_correct": 234,
+    "vocab_correct": 242,
     "grammar_errors": 27,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
@@ -7947,7 +7949,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-10-08.json",
-    "marks": 570,
+    "marks": 578,
     "conflicts": 1,
     "resolved": 1,
     "needs_medi": 0,
@@ -8176,21 +8178,21 @@
     ]
    },
    "words": {
-    "unique": 115,
-    "right": 300,
+    "unique": 119,
+    "right": 306,
     "wrong": 5,
     "partial": 4,
-    "pct": 97.7,
-    "scored": 309,
+    "pct": 97.8,
+    "scored": 315,
     "audit_wrong": 3,
     "audit_partial": 2,
     "not_on_sheet": 6,
     "rehear_word_conflicts": 1,
-    "unique_rows": 112,
-    "eligible": 309,
+    "unique_rows": 116,
+    "eligible": 315,
     "excluded": 0,
     "pending": 0,
-    "eligible_pct": 97.7,
+    "eligible_pct": 97.8,
     "excluded_why": {},
     "verified_pct": null
    },
@@ -8430,7 +8432,7 @@
     "turns": 1103,
     "chat_lines": 56,
     "vocab_errors": 13,
-    "vocab_correct": 302,
+    "vocab_correct": 308,
     "grammar_errors": 37,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
@@ -8441,7 +8443,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-10-09.json",
-    "marks": 748,
+    "marks": 754,
     "conflicts": 4,
     "resolved": 1,
     "needs_medi": 1,
@@ -8694,18 +8696,18 @@
     ]
    },
    "words": {
-    "unique": 106,
-    "right": 260,
+    "unique": 111,
+    "right": 272,
     "wrong": 5,
-    "partial": 9,
+    "partial": 10,
     "pct": 96.5,
-    "scored": 274,
+    "scored": 287,
     "audit_wrong": 5,
     "audit_partial": 2,
     "not_on_sheet": 3,
     "rehear_word_conflicts": 1,
-    "unique_rows": 101,
-    "eligible": 274,
+    "unique_rows": 106,
+    "eligible": 287,
     "excluded": 0,
     "pending": 0,
     "eligible_pct": 96.5,
@@ -8725,15 +8727,14 @@
     "denominator": {
      "valid": false,
      "reasons": [
-      "3 slips are in rules the counter found 0 uses of in this lesson",
-      "4 rules have more slips than counted uses (A3, C2, C9, E3)"
+      "2 slips are in rules the counter found 0 uses of in this lesson",
+      "3 rules have more slips than counted uses (C2, C9, E3)"
      ],
      "uses": 249,
      "slips": 26,
      "slips_latin": 12,
-     "slips_in_zero_use_rules": 3,
+     "slips_in_zero_use_rules": 2,
      "rules_slips_over_uses": [
-      "A3",
       "C2",
       "C9",
       "E3"
@@ -8843,7 +8844,8 @@
    "coverage": "Medi's lines between 35:37 and 37:12 are missing (only Amal's side, e.g. 'No, you said طريق التاني'). Much of 21:00-33:00 and 44:00-1:03:00 is Latin-letter Arabizi. 03:52-06:16 and 53:23-55:00 are English-only. Echo: 06:43 the echo file shows 'متحمّس for بكرا' (English 'for' dropped in the audit text). 06:57-08:04: Amal heard ما خططت as مخطط (planning) - a pronunciation/listening mix-up, not filed. 33:19 hadol hawaii imi il mufaddalin was right (Amal confirmed مفضلين), not filed. Pronunciation (S4) not filed: matlube/مقلوبة, طريا/طريق, hawaii/أواعي, befawwer/بيخوف, zahar/زغار, Shalina/خلينا. Self-fixes not filed: 00:46 بصوت، 10:09 واحدة، 15:52 كانت، 20:09 حلو، 39:31 بدنا، 42:18 على آخر الطريق، 52:21 ما تروحي، 55:27 زي الـ Halloween. 1:00:30 'Is it ishi iltani?' is a question, not filed. / 35:37-37:12 Medi's lines are missing (only Amal's prompts 'Before طريق', 'No', 'you said طريق التاني' survive); 1:00 summary stretch is mostly English. Latin-transliterated Medi stretches 22:13-34:11, 41:54-47:12, 54:58-1:03:14. Engine: 'Allah' = 3ala (41:54, 42:18, 43:28); 'Shalina' = 5allina; 'hawaii' = awaa3i; 'befawwer' = bey5awwef; 'taman' = kaman (45:13); 'Ma li one' = laymoon; 'el zahar' = el-z8aar; '10' at 16:18 = his number for two. 06:57 ما خططت was right - Amal misheard مخطط and confirmed ما خططت (08:04), not a slip. Self-fixes skipped: 00:46 بصوت عالي, 10:09 واحدة, 10:36 بنطلون أزرق, 20:09 حلو, 39:31 بدنا, 42:18 3ala aa5er, 52:21 تروحي, 55:27 el-Halloween. 26:11 matlube for ma2loobe and 35:01 طريا = S4. 19:10 سمك is likely English 'sumac' heard as fish. 1:00:30 'ishi iltani?' was a question (not scored).",
    "notes": [
     "timings: anees-20261010-recall-medi-seg1: page/engine offset spread 63.64s; anees-20261010-recall-amal-seg2821: page/engine offset spread 485.28s; anees-20261010-recall-medi-seg3474: page/engine offset spread 115.38s; anees-20261010-recall-amal-seg3762: page/engine offset spread 17.40s",
-    "1 word mark(s) an earlier review had scored are not scored now: the second listen no longer hears the word on that line, and nobody has looked yet (1:03:15)."
+    "1 word mark(s) an earlier review had scored are not scored now: the second listen no longer hears the word on that line, and nobody has looked yet (1:03:15).",
+    "one ledger (LS-11): 1 moment(s) where two judges disagreed were settled by the existing rules: 21:45 Word Bank said right, Amal said no to that word: her no counts."
    ],
    "page": "lessons/2026-10-10.html",
    "detail": "data/lessons/2026-10-10.json",
@@ -8858,7 +8860,7 @@
     "turns": 1060,
     "chat_lines": 41,
     "vocab_errors": 10,
-    "vocab_correct": 267,
+    "vocab_correct": 280,
     "grammar_errors": 26,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
@@ -8869,9 +8871,9 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-10-10.json",
-    "marks": 611,
-    "conflicts": 2,
-    "resolved": 0,
+    "marks": 627,
+    "conflicts": 3,
+    "resolved": 1,
     "needs_medi": 0,
     "mode": "on",
     "items": []
@@ -9229,30 +9231,30 @@
     ]
    },
    "words": {
-    "unique": 96,
-    "right": 174,
+    "unique": 103,
+    "right": 183,
     "wrong": 4,
-    "partial": 3,
-    "pct": 97.0,
-    "scored": 181,
+    "partial": 5,
+    "pct": 96.6,
+    "scored": 192,
     "audit_wrong": 4,
     "audit_partial": 2,
     "not_on_sheet": 5,
     "rehear_word_conflicts": 0,
-    "unique_rows": 91,
-    "eligible": 178,
+    "unique_rows": 98,
+    "eligible": 189,
     "excluded": 3,
     "pending": 0,
-    "eligible_pct": 96.9,
+    "eligible_pct": 96.6,
     "excluded_why": {
      "Amal not transcribed": 3
     },
     "verified_pct": null
    },
    "grammar": {
-    "uses": 223,
+    "uses": 229,
     "mistakes": 32,
-    "pct": 85.7,
+    "pct": 86.0,
     "estimate": false,
     "scored_mistakes": 32,
     "unscored_mistakes": 0,
@@ -9265,7 +9267,7 @@
       "12 slips are in rules the counter found 0 uses of in this lesson",
       "6 rules have more slips than counted uses (B18, B7, B8, C10, C2, E1)"
      ],
-     "uses": 191,
+     "uses": 197,
      "slips": 32,
      "slips_latin": 5,
      "slips_in_zero_use_rules": 12,
@@ -9431,7 +9433,7 @@
     "turns": 1009,
     "chat_lines": 53,
     "vocab_errors": 11,
-    "vocab_correct": 175,
+    "vocab_correct": 186,
     "grammar_errors": 32,
     "grammar_not_counted": 1,
     "vocab_errors_split": {
@@ -9442,7 +9444,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-10-12.json",
-    "marks": 500,
+    "marks": 522,
     "conflicts": 1,
     "resolved": 0,
     "needs_medi": 0,
@@ -9666,28 +9668,28 @@
     ]
    },
    "words": {
-    "unique": 110,
-    "right": 217,
-    "wrong": 10,
-    "partial": 6,
-    "pct": 94.4,
-    "scored": 233,
-    "audit_wrong": 10,
+    "unique": 117,
+    "right": 239,
+    "wrong": 15,
+    "partial": 8,
+    "pct": 92.7,
+    "scored": 262,
+    "audit_wrong": 15,
     "audit_partial": 0,
-    "not_on_sheet": 7,
+    "not_on_sheet": 2,
     "rehear_word_conflicts": 1,
-    "unique_rows": 102,
-    "eligible": 231,
+    "unique_rows": 109,
+    "eligible": 260,
     "excluded": 2,
     "pending": 0,
-    "eligible_pct": 94.8,
+    "eligible_pct": 93.1,
     "excluded_why": {
      "Medi not transcribed": 2
     },
     "verified_pct": null
    },
    "grammar": {
-    "uses": 170,
+    "uses": 171,
     "mistakes": 17,
     "pct": 91.2,
     "estimate": false,
@@ -9702,7 +9704,7 @@
       "6 slips are in rules the counter found 0 uses of in this lesson",
       "6 rules have more slips than counted uses (A15, A18, A22, B8, C3, C9)"
      ],
-     "uses": 156,
+     "uses": 157,
      "slips": 17,
      "slips_latin": 0,
      "slips_in_zero_use_rules": 6,
@@ -9965,18 +9967,18 @@
     "turns": 1142,
     "chat_lines": 45,
     "vocab_errors": 17,
-    "vocab_correct": 223,
+    "vocab_correct": 247,
     "grammar_errors": 17,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
-     "wrong": 10,
+     "wrong": 15,
      "half": 0,
-     "off_list": 7
+     "off_list": 2
     }
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-10-14.json",
-    "marks": 482,
+    "marks": 509,
     "conflicts": 0,
     "resolved": 0,
     "needs_medi": 0,
@@ -10221,21 +10223,21 @@
     ]
    },
    "words": {
-    "unique": 121,
-    "right": 248,
-    "wrong": 9,
-    "partial": 2,
-    "pct": 96.1,
-    "scored": 259,
-    "audit_wrong": 9,
+    "unique": 131,
+    "right": 276,
+    "wrong": 11,
+    "partial": 7,
+    "pct": 95.1,
+    "scored": 294,
+    "audit_wrong": 11,
     "audit_partial": 0,
-    "not_on_sheet": 5,
+    "not_on_sheet": 3,
     "rehear_word_conflicts": 0,
-    "unique_rows": 116,
-    "eligible": 259,
+    "unique_rows": 126,
+    "eligible": 294,
     "excluded": 0,
     "pending": 0,
-    "eligible_pct": 96.1,
+    "eligible_pct": 95.1,
     "excluded_why": {},
     "verified_pct": null
    },
@@ -10459,18 +10461,18 @@
     "turns": 1236,
     "chat_lines": 48,
     "vocab_errors": 14,
-    "vocab_correct": 250,
+    "vocab_correct": 283,
     "grammar_errors": 23,
     "grammar_not_counted": 1,
     "vocab_errors_split": {
-     "wrong": 9,
+     "wrong": 11,
      "half": 0,
-     "off_list": 5
+     "off_list": 3
     }
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-10-26.json",
-    "marks": 556,
+    "marks": 589,
     "conflicts": 2,
     "resolved": 0,
     "needs_medi": 0,
@@ -10810,28 +10812,28 @@
     ]
    },
    "words": {
-    "unique": 122,
-    "right": 190,
+    "unique": 129,
+    "right": 216,
     "wrong": 5,
-    "partial": 6,
-    "pct": 96.0,
-    "scored": 201,
+    "partial": 9,
+    "pct": 95.9,
+    "scored": 230,
     "audit_wrong": 5,
     "audit_partial": 0,
     "not_on_sheet": 2,
     "rehear_word_conflicts": 1,
-    "unique_rows": 115,
-    "eligible": 201,
+    "unique_rows": 122,
+    "eligible": 230,
     "excluded": 0,
     "pending": 1,
-    "eligible_pct": 96.0,
+    "eligible_pct": 95.9,
     "excluded_why": {},
     "verified_pct": null
    },
    "grammar": {
-    "uses": 193,
+    "uses": 197,
     "mistakes": 23,
-    "pct": 88.6,
+    "pct": 88.8,
     "estimate": false,
     "scored_mistakes": 22,
     "unscored_mistakes": 1,
@@ -10844,7 +10846,7 @@
       "3 slips are in rules the counter found 0 uses of in this lesson",
       "3 rules have more slips than counted uses (B18, E1, E6)"
      ],
-     "uses": 171,
+     "uses": 175,
      "slips": 23,
      "slips_latin": 0,
      "slips_in_zero_use_rules": 3,
@@ -11002,7 +11004,7 @@
     "turns": 1067,
     "chat_lines": 52,
     "vocab_errors": 7,
-    "vocab_correct": 196,
+    "vocab_correct": 225,
     "grammar_errors": 23,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
@@ -11013,7 +11015,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-10-27.json",
-    "marks": 469,
+    "marks": 507,
     "conflicts": 0,
     "resolved": 0,
     "needs_medi": 0,
@@ -11365,20 +11367,20 @@
     ]
    },
    "words": {
-    "unique": 103,
-    "right": 160,
+    "unique": 109,
+    "right": 170,
     "wrong": 5,
     "partial": 3,
-    "pct": 96.1,
-    "scored": 168,
+    "pct": 96.3,
+    "scored": 178,
     "audit_wrong": 5,
     "audit_partial": 0,
     "rehear_word_conflicts": 0,
-    "unique_rows": 96,
-    "eligible": 168,
+    "unique_rows": 102,
+    "eligible": 178,
     "excluded": 0,
     "pending": 0,
-    "eligible_pct": 96.1,
+    "eligible_pct": 96.3,
     "excluded_why": {},
     "verified_pct": null
    },
@@ -11653,7 +11655,7 @@
     "gap_fill": 23,
     "from_meet": 0,
     "vocab_errors": 5,
-    "vocab_correct": 163,
+    "vocab_correct": 173,
     "grammar_errors": 22,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
@@ -11664,7 +11666,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-10-28.json",
-    "marks": 405,
+    "marks": 419,
     "conflicts": 1,
     "resolved": 0,
     "needs_medi": 1,
@@ -12166,26 +12168,26 @@
     ]
    },
    "words": {
-    "unique": 137,
-    "right": 228,
+    "unique": 142,
+    "right": 250,
     "wrong": 8,
-    "partial": 7,
-    "pct": 95.3,
-    "scored": 243,
+    "partial": 12,
+    "pct": 94.8,
+    "scored": 270,
     "audit_wrong": 8,
     "audit_partial": 0,
     "not_on_sheet": 4,
     "rehear_word_conflicts": 0,
-    "unique_rows": 126,
-    "eligible": 243,
+    "unique_rows": 131,
+    "eligible": 270,
     "excluded": 0,
     "pending": 0,
-    "eligible_pct": 95.3,
+    "eligible_pct": 94.8,
     "excluded_why": {},
     "verified_pct": null
    },
    "grammar": {
-    "uses": 290,
+    "uses": 291,
     "mistakes": 28,
     "pct": 90.7,
     "estimate": false,
@@ -12200,7 +12202,7 @@
       "4 slips are in rules the counter found 0 uses of in this lesson",
       "3 rules have more slips than counted uses (B18, C11, E1)"
      ],
-     "uses": 265,
+     "uses": 266,
      "slips": 28,
      "slips_latin": 1,
      "slips_in_zero_use_rules": 4,
@@ -12483,7 +12485,7 @@
     "turns": 1127,
     "chat_lines": 43,
     "vocab_errors": 12,
-    "vocab_correct": 235,
+    "vocab_correct": 262,
     "grammar_errors": 28,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
@@ -12494,8 +12496,8 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-10-30.json",
-    "marks": 622,
-    "conflicts": 5,
+    "marks": 652,
+    "conflicts": 6,
     "resolved": 2,
     "needs_medi": 0,
     "mode": "on",
@@ -12699,21 +12701,21 @@
     ]
    },
    "words": {
-    "unique": 115,
-    "right": 245,
+    "unique": 125,
+    "right": 261,
     "wrong": 4,
     "partial": 4,
-    "pct": 97.6,
-    "scored": 253,
+    "pct": 97.8,
+    "scored": 269,
     "audit_wrong": 4,
     "audit_partial": 0,
     "not_on_sheet": 2,
     "rehear_word_conflicts": 3,
-    "unique_rows": 109,
-    "eligible": 253,
+    "unique_rows": 119,
+    "eligible": 269,
     "excluded": 0,
     "pending": 0,
-    "eligible_pct": 97.6,
+    "eligible_pct": 97.8,
     "excluded_why": {},
     "verified_pct": null
    },
@@ -12895,7 +12897,7 @@
     "turns": 1031,
     "chat_lines": 29,
     "vocab_errors": 6,
-    "vocab_correct": 249,
+    "vocab_correct": 265,
     "grammar_errors": 35,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
@@ -12906,7 +12908,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-11-02.json",
-    "marks": 589,
+    "marks": 606,
     "conflicts": 3,
     "resolved": 2,
     "needs_medi": 0,
@@ -13119,28 +13121,28 @@
     ]
    },
    "words": {
-    "unique": 104,
-    "right": 249,
-    "wrong": 4,
+    "unique": 111,
+    "right": 259,
+    "wrong": 5,
     "partial": 2,
-    "pct": 98.0,
-    "scored": 255,
+    "pct": 97.7,
+    "scored": 266,
     "audit_wrong": 4,
     "audit_partial": 0,
     "not_on_sheet": 4,
     "rehear_word_conflicts": 0,
-    "unique_rows": 98,
-    "eligible": 255,
+    "unique_rows": 105,
+    "eligible": 266,
     "excluded": 0,
     "pending": 0,
-    "eligible_pct": 98.0,
+    "eligible_pct": 97.7,
     "excluded_why": {},
     "verified_pct": null
    },
    "grammar": {
-    "uses": 207,
+    "uses": 203,
     "mistakes": 27,
-    "pct": 91.8,
+    "pct": 91.6,
     "estimate": false,
     "scored_mistakes": 17,
     "unscored_mistakes": 10,
@@ -13153,7 +13155,7 @@
       "11 slips are in rules the counter found 0 uses of in this lesson",
       "5 rules have more slips than counted uses (A14, A20, A21, A22, D2)"
      ],
-     "uses": 191,
+     "uses": 187,
      "slips": 27,
      "slips_latin": 1,
      "slips_in_zero_use_rules": 11,
@@ -13300,7 +13302,7 @@
    "coverage": "Whole file read. English-only stretches: 13:29-15:02 (election talk), 47:33-49:31 (other students), 55:29-56:07 (wedding planning). 17:13-23:30 and 26:50-29:43 are his English/Latin rule recap of awal/taani/8eir/nafs/aa5er (recap slips not scored except where she reacted). Echo candidates checked: none are sound-alikes of Arabic (If can. / Um / Ajwabe are English or his Latin). Engine notes: 54:18 أملها = عملها; 57:57 بنفتأ/بنطفأ = bnedfa3; 1:00:50 her تيار = طيارة; 52:54 أخذت may be the engine for a5a66et; 1:04:04 her 'استعمل وقت' unclear. 06:27 مش عدي = S4 (ع dropped), not counted. Names (Ramallah, Israel, Palestine, Egypt, Syria, Egyptian, Japan, اسباني) not flagged. 'boot' is her own sheet word (بوت), so not tier 3; 'cards'/'research' are not on her sheet, so skipped. / All of it read. Not rows: 07:00 مش عادي / عدي = ع dropped (S4 pronunciation); 03:57 صح vs مزبوط = her preference only; 04:57 ببيتي is fine; 05:25-05:57 relax / ارتاح: he used it right, her 'bad word' lines unclear; 13:40-14:38 names (Israel, Palestine, Egypt, Syria, Egyptian) not flagged; 26:50 نفس إشي vs نفس الإشي: she said both are said; 41:00 'il غير' question; 50:47 doctors: he self-fixed; 59:52-60:11 التاني then تاني طيارة self-fixed before her صح; 1:03:30 اسباني / اسبانيائي is a name; 1:01:07 متأخرين لا vs على: she said both work; 46:15-46:32 'ghayr anni ... ma مين بتحكي' too unclear to file. English words not on her sheet, not filed: boot, cards, fair, research, function words. Engine: 53:00 أخذت = أخطط (Amal asked قيسة أخذت), 54:51 بكرة = بكرهها (Amal 'make the ها more prominent', pronunciation), 58:06 بنطفأ ~ ندفع, 13:19 استعاش ~ إحداعش, 15:19 داكني uncertain. Echo candidates: echo: If can. = كانوا منيح?; echo: Ajwabe. = أجوبة. Chat lines mostly lag his voice; the 11:18 and 12:43 chat lines just write what he said right.",
    "notes": [
     "grammar: 10 of the 27 slips are in rules no counter can see his right uses of (the console's Unscored rules, e.g. B18); they are listed and counted as slips but left out of grammar.pct.",
-    "one ledger (LS-11): 2 moment(s) where two judges disagreed were settled by the existing rules: 10:01 Word Bank said right, Amal said no to that word: her no counts; 23:41 Word Bank said right, Amal said no to that word: her no counts."
+    "one ledger (LS-11): 1 moment(s) where two judges disagreed were settled by the existing rules: 10:01 Word Bank said right, Amal said no to that word: her no counts."
    ],
    "page": "lessons/2026-11-04.html",
    "detail": "data/lessons/2026-11-04.json",
@@ -13314,21 +13316,21 @@
    "counts": {
     "turns": 1150,
     "chat_lines": 37,
-    "vocab_errors": 8,
-    "vocab_correct": 251,
+    "vocab_errors": 9,
+    "vocab_correct": 261,
     "grammar_errors": 27,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
-     "wrong": 4,
+     "wrong": 5,
      "half": 0,
      "off_list": 4
     }
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-11-04.json",
-    "marks": 554,
-    "conflicts": 4,
-    "resolved": 2,
+    "marks": 564,
+    "conflicts": 3,
+    "resolved": 1,
     "needs_medi": 0,
     "mode": "on",
     "items": []
@@ -13523,21 +13525,21 @@
     ]
    },
    "words": {
-    "unique": 72,
-    "right": 104,
+    "unique": 75,
+    "right": 112,
     "wrong": 3,
     "partial": 3,
-    "pct": 95.9,
-    "scored": 110,
+    "pct": 96.2,
+    "scored": 118,
     "audit_wrong": 2,
     "audit_partial": 0,
     "not_on_sheet": 2,
     "rehear_word_conflicts": 0,
-    "unique_rows": 71,
-    "eligible": 110,
+    "unique_rows": 74,
+    "eligible": 118,
     "excluded": 0,
     "pending": 0,
-    "eligible_pct": 95.9,
+    "eligible_pct": 96.2,
     "excluded_why": {},
     "verified_pct": null
    },
@@ -13703,7 +13705,7 @@
     "turns": 488,
     "chat_lines": 17,
     "vocab_errors": 5,
-    "vocab_correct": 107,
+    "vocab_correct": 115,
     "grammar_errors": 7,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
@@ -13714,7 +13716,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-11-05.json",
-    "marks": 223,
+    "marks": 232,
     "conflicts": 2,
     "resolved": 1,
     "needs_medi": 1,
@@ -13939,26 +13941,26 @@
     ]
    },
    "words": {
-    "unique": 138,
-    "right": 285,
+    "unique": 147,
+    "right": 302,
     "wrong": 8,
-    "partial": 8,
-    "pct": 96.0,
-    "scored": 301,
+    "partial": 9,
+    "pct": 96.1,
+    "scored": 319,
     "audit_wrong": 8,
     "audit_partial": 1,
     "not_on_sheet": 1,
     "rehear_word_conflicts": 0,
-    "unique_rows": 129,
-    "eligible": 301,
+    "unique_rows": 138,
+    "eligible": 319,
     "excluded": 0,
     "pending": 1,
-    "eligible_pct": 96.0,
+    "eligible_pct": 96.1,
     "excluded_why": {},
     "verified_pct": null
    },
    "grammar": {
-    "uses": 237,
+    "uses": 235,
     "mistakes": 25,
     "pct": 91.1,
     "estimate": false,
@@ -13973,7 +13975,7 @@
       "11 slips are in rules the counter found 0 uses of in this lesson",
       "8 rules have more slips than counted uses (A10b, A12, B12, B13, B18, C2, E1, E7)"
      ],
-     "uses": 218,
+     "uses": 216,
      "slips": 25,
      "slips_latin": 0,
      "slips_in_zero_use_rules": 11,
@@ -14164,7 +14166,7 @@
     "turns": 1003,
     "chat_lines": 40,
     "vocab_errors": 10,
-    "vocab_correct": 292,
+    "vocab_correct": 310,
     "grammar_errors": 25,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
@@ -14175,7 +14177,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-11-10.json",
-    "marks": 615,
+    "marks": 634,
     "conflicts": 4,
     "resolved": 2,
     "needs_medi": 1,
@@ -14433,18 +14435,18 @@
     ]
    },
    "words": {
-    "unique": 123,
-    "right": 239,
+    "unique": 129,
+    "right": 246,
     "wrong": 2,
     "partial": 6,
     "pct": 98.0,
-    "scored": 247,
+    "scored": 254,
     "audit_wrong": 2,
     "audit_partial": 1,
     "not_on_sheet": 5,
     "rehear_word_conflicts": 0,
-    "unique_rows": 117,
-    "eligible": 245,
+    "unique_rows": 123,
+    "eligible": 252,
     "excluded": 2,
     "pending": 0,
     "eligible_pct": 98.4,
@@ -14455,9 +14457,9 @@
     "verified_pct": null
    },
    "grammar": {
-    "uses": 200,
+    "uses": 199,
     "mistakes": 26,
-    "pct": 88.0,
+    "pct": 87.9,
     "estimate": false,
     "scored_mistakes": 24,
     "unscored_mistakes": 2,
@@ -14470,7 +14472,7 @@
       "5 slips are in rules the counter found 0 uses of in this lesson",
       "6 rules have more slips than counted uses (A10, A27, B18, B4, B9, C7)"
      ],
-     "uses": 176,
+     "uses": 175,
      "slips": 26,
      "slips_latin": 2,
      "slips_in_zero_use_rules": 5,
@@ -14651,7 +14653,7 @@
     "turns": 978,
     "chat_lines": 34,
     "vocab_errors": 8,
-    "vocab_correct": 244,
+    "vocab_correct": 251,
     "grammar_errors": 26,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
@@ -14662,7 +14664,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-11-11.json",
-    "marks": 502,
+    "marks": 512,
     "conflicts": 4,
     "resolved": 1,
     "needs_medi": 2,
@@ -14985,21 +14987,21 @@
     ]
    },
    "words": {
-    "unique": 81,
-    "right": 133,
+    "unique": 87,
+    "right": 144,
     "wrong": 2,
     "partial": 3,
-    "pct": 97.5,
-    "scored": 138,
+    "pct": 97.7,
+    "scored": 149,
     "audit_wrong": 2,
     "audit_partial": 0,
     "not_on_sheet": 4,
     "rehear_word_conflicts": 0,
-    "unique_rows": 77,
-    "eligible": 138,
+    "unique_rows": 83,
+    "eligible": 149,
     "excluded": 0,
     "pending": 0,
-    "eligible_pct": 97.5,
+    "eligible_pct": 97.7,
     "excluded_why": {},
     "verified_pct": null
    },
@@ -15269,7 +15271,7 @@
     "turns": 948,
     "chat_lines": 59,
     "vocab_errors": 6,
-    "vocab_correct": 136,
+    "vocab_correct": 147,
     "grammar_errors": 25,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
@@ -15280,7 +15282,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-11-12.json",
-    "marks": 355,
+    "marks": 366,
     "conflicts": 2,
     "resolved": 1,
     "needs_medi": 1,
@@ -15552,21 +15554,21 @@
     ]
    },
    "words": {
-    "unique": 166,
-    "right": 309,
-    "wrong": 13,
-    "partial": 11,
-    "pct": 94.4,
-    "scored": 333,
-    "audit_wrong": 13,
+    "unique": 173,
+    "right": 352,
+    "wrong": 12,
+    "partial": 14,
+    "pct": 95.0,
+    "scored": 378,
+    "audit_wrong": 12,
     "audit_partial": 4,
-    "not_on_sheet": 2,
+    "not_on_sheet": 3,
     "rehear_word_conflicts": 0,
-    "unique_rows": 162,
-    "eligible": 333,
+    "unique_rows": 169,
+    "eligible": 378,
     "excluded": 0,
     "pending": 1,
-    "eligible_pct": 94.4,
+    "eligible_pct": 95.0,
     "excluded_why": {},
     "verified_pct": null
    },
@@ -15799,19 +15801,19 @@
     "turns": 1176,
     "chat_lines": 38,
     "vocab_errors": 19,
-    "vocab_correct": 316,
+    "vocab_correct": 362,
     "grammar_errors": 36,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
-     "wrong": 13,
+     "wrong": 12,
      "half": 4,
-     "off_list": 2
+     "off_list": 3
     }
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-11-16.json",
-    "marks": 710,
-    "conflicts": 5,
+    "marks": 756,
+    "conflicts": 7,
     "resolved": 2,
     "needs_medi": 1,
     "mode": "on",
@@ -16174,21 +16176,21 @@
     ]
    },
    "words": {
-    "unique": 134,
-    "right": 267,
+    "unique": 142,
+    "right": 290,
     "wrong": 5,
-    "partial": 7,
-    "pct": 97.0,
-    "scored": 279,
+    "partial": 9,
+    "pct": 96.9,
+    "scored": 304,
     "audit_wrong": 5,
     "audit_partial": 4,
     "not_on_sheet": 2,
     "rehear_word_conflicts": 1,
-    "unique_rows": 130,
-    "eligible": 279,
+    "unique_rows": 138,
+    "eligible": 304,
     "excluded": 0,
     "pending": 2,
-    "eligible_pct": 97.0,
+    "eligible_pct": 96.9,
     "excluded_why": {},
     "verified_pct": null
    },
@@ -16347,7 +16349,8 @@
    "coverage": "Homework review 06:29-11:52 (written answers). Echo: 46:18 'Is who?' / 46:20 'Yes, who' = يصحوا; 05:18 'Uh-huh' is a real أها; 13:58 'What's ground?' real English. 14:21 'thank you, Jerusalem' / 14:26 'Bethlehem accent' are names in English chatter. 03:26 'مامي لم بيقدر أوي' garbled, skipped. 19:06-19:39 ثايه/صاية = fish name (Persian saye), not vocab. 30:31-30:56 robber/thief: Amal's 'سرّع' unclear, skipped. 47:42-47:46 'So Basem takes'/'Billy got a call' garbled. 41:28 Amal 'No' then 'Type no' - his بتخوف الفار was right, not filed. 03:32 الجو شمس matches her sheet (الدنيا شمس), not filed. Question-style forks (04:55 تنين, 15:35 عندي/كان عندي, 26:41 بشتاق على?, 51:34 Allah?, 58:04 عن?) not filed. / Whole file read in order. Transcript clock differs from echo-candidates clock (echo t is seconds on another clock). Echo: 'Uh-huh.'/'Da?'/'Oh. Huh?'/'Bye.' etc. are real English or fillers; 'El shaara.' = el-shaara3 (الشارع) - engine wrote شجرة at 31:49; 'Masgood shukran' = مضبوط شكراً; 'Hassan' = حصان (horse) and Amal's حسن = حصن/huSun (plural), no error; 'Sanajib' = سناجب; engine garbles: 03:26 مامي لم بيقدر أوي, 23:18 أنا feel هدية, 25:47 بيلبس (probably repeat of بالغلط), 30:31 سرسور (S4, صرصور). Skipped on purpose: self-fixes before Amal (هذي->هذا 09:03, غير من->غير عن 09:13, أنا أمشي->أنا بمشي 03:50, عندي 38:27 'Oh no I don't need that', حيوانة->حيوانات 13:03, واحدة تاني 17:35 both forms fine); questions about a rule (05:34 صورة لـ?, 26:43 بشتاق takes على?, 51:34 بعت takes على?, 58:04 عن؟, 59:02 بشكي على vs لـ, 41:25 بتخوف takes ال) - Amal's لا answers noted here but not scored; both-forms-fine (10:13 شو الحشرة / أي حشرة; 17:35 التانية / واحدة تانية; 40:15 two orders of second favourite); homework spelling talk (عصافير 09:28, 'type no' 41:33, صورة 05:34); Persian fish name ثايه/صاية (19:06-19:41) left out as a name; 04:55 'You said it right the first time' (تنتين?) ambiguous and left out; 1:01:56 'بجرب. What does بابا take?' left out (unclear). Tier 3: no English-in-Arabic word found on her sheet that she let pass (glass=كاسة only; robber/thief, tail, nuts not on sheet). Latin-transliterated stretches: none. English-only stretches: 05:29-06:16, 12:05-12:23, 20:30-20:50, 36:19-37:30, 45:12-45:30 and similar.",
    "notes": [
     "grammar: 3 of the 30 slips are in rules no counter can see his right uses of (the console's Unscored rules, e.g. B18); they are listed and counted as slips but left out of grammar.pct.",
-    "1 word mark(s) an earlier review had scored are not scored now: the second listen no longer hears the word on that line, and nobody has looked yet (1:02:43)."
+    "1 word mark(s) an earlier review had scored are not scored now: the second listen no longer hears the word on that line, and nobody has looked yet (1:02:43).",
+    "1 moment(s) wait for Medi (counted as before until he picks): 1:01:33."
    ],
    "page": "lessons/2026-11-17.html",
    "detail": "data/lessons/2026-11-17.json",
@@ -16362,7 +16365,7 @@
     "turns": 1121,
     "chat_lines": 40,
     "vocab_errors": 11,
-    "vocab_correct": 270,
+    "vocab_correct": 295,
     "grammar_errors": 30,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
@@ -16373,12 +16376,44 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-11-17.json",
-    "marks": 623,
-    "conflicts": 0,
+    "marks": 653,
+    "conflicts": 1,
     "resolved": 0,
-    "needs_medi": 0,
+    "needs_medi": 1,
     "mode": "on",
-    "items": []
+    "items": [
+     {
+      "id": "C1q-3db059e2c5",
+      "kind": "C1q",
+      "t": 3692.57,
+      "mmss": "1:01:33",
+      "line": "Uh, it would be لا",
+      "question": "Which of the student's words was wrong here?",
+      "options": [
+       "لا",
+       "فاتي",
+       "other",
+       "none"
+      ],
+      "now": "both judgments count as before until Amal answers",
+      "also": [],
+      "a": {
+       "by": "word-bank",
+       "verdict": "right",
+       "word": "لا",
+       "word_key": "lA"
+      },
+      "b": {
+       "by": "readers",
+       "verdict": "wrong",
+       "wrong": "لا فاتي",
+       "fix": "فترة",
+       "bucket": null,
+       "signal": "recast"
+      },
+      "ask": "amal"
+     }
+    ]
    },
    "release": {
     "status": "not verified",
@@ -16444,45 +16479,188 @@
    "duration_min": 58.1,
    "type": "free-speak",
    "review_mode": null,
-   "type_why": "Not read yet: default until the same-day reader (review_lesson.py, scripts/lesson_type_read.py) reads this lesson. The publish guard blocks while this shows.",
+   "type_why": "Mostly conversation (00:19-58:00): his flu and what he ate and drank (00:19-31:49), then the Love is Blind Arabia show (32:00-54:20), with sickness words woven in - mfalwez (10:56 'mfalwez'), dawa ('it's just a new word', 26:46; 'We didn't take it before', 27:02) - and a closing word check (54:26-57:14). New words fill only ~15 of 58 min, so the main type is free-speak; 42:19-44:15 and 48:04-49:00 are English chat about the show (her own lines, still lesson).",
    "type_source": "claude-read",
-   "type_read_by": null,
+   "type_read_by": "claude -p (review_lesson.py)",
+   "summary": {
+    "headline": "Talk about his flu and Love is Blind; new sickness words (mfalwez, mrashe7, dawa) and sakraan / baskar",
+    "rules": [
+     {
+      "title": "Weather verbs in the past are feminine: ma66arat",
+      "pattern": "weather verb + -at (the sky is feminine)",
+      "bullets": [
+       "it rained = ma66arat, not ma6ar",
+       "the sky (sama) is feminine, so the verb is too",
+       "the noun matar = rain"
+      ],
+      "examples": [
+       {
+        "t": "07:56",
+        "line": "مطرت - it rained"
+       },
+       {
+        "t": "08:27",
+        "line": "we use feminine because we mean the sky"
+       }
+      ]
+     },
+     {
+      "title": "dawa is masculine: in fus7a it is dawaa2 (ends in hamza)",
+      "pattern": "word that was -aa2 in fus7a = masculine",
+      "bullets": [
+       "dawa = medicine, plural adwiyye",
+       "same: hawa (air), 8ada (lunch), 3asha (dinner)",
+       "exception: sama (sky) is feminine"
+      ],
+      "examples": [
+       {
+        "t": "27:20",
+        "line": "دوا - it's male because it's originally دواء"
+       },
+       {
+        "t": "27:38",
+        "line": "دوا، أدوية - medicine, medicines"
+       },
+       {
+        "t": "55:10",
+        "line": "هواء، غداء - air, lunch"
+       },
+       {
+        "t": "55:30",
+        "line": "سما - feminine, the exception"
+       }
+      ]
+     },
+     {
+      "title": "-aan adjective to verb: drop -aan, add ba-: sakraan -> baskar",
+      "pattern": "X-aan -> ba + X",
+      "bullets": [
+       "sakraan = drunk, baskar = I get drunk",
+       "same as ta3baan -> bat3ab, za3laan -> baz3al"
+      ],
+      "examples": [
+       {
+        "t": "52:44",
+        "line": "بسكر - get drunk"
+       },
+       {
+        "t": "57:04",
+        "line": "تعبان، بتعب. زعلان، بزعل"
+       }
+      ]
+     },
+     {
+      "title": "saarli + state + min = I have been ... since",
+      "pattern": "ana saarli + adjective + min + time",
+      "bullets": [
+       "addaish saarlak? = how long have you been?",
+       "put min (since) before the day"
+      ],
+      "examples": [
+       {
+        "t": "13:41",
+        "line": "ana saarli mfalwez min yoam el-arbi3aa - I've had the flu since Wednesday"
+       },
+       {
+        "t": "33:53",
+        "line": "addaish saarlek btet3allami 3arabi - how long have you been learning Arabic"
+       }
+      ]
+     },
+     {
+      "title": "kaan 3indi = I had (not kunt)",
+      "bullets": [
+       "having something in the past uses kaan 3indi",
+       "kunt is for 'I was'"
+      ],
+      "examples": [
+       {
+        "t": "04:19",
+        "line": "كان عندي حرارة - I had a fever"
+       },
+       {
+        "t": "20:04",
+        "line": "أنا كنت محظوظ - I was lucky"
+       }
+      ]
+     },
+     {
+      "title": "Verb + -hom then kulhom: bakrahhom kulhom",
+      "pattern": "verb + -hom + kulhom",
+      "bullets": [
+       "'I hate all of them' = bakrahhom kulhom, not bakrah kulhom",
+       "same: akalthom kulhom = I ate all of them"
+      ],
+      "examples": [
+       {
+        "t": "53:39",
+        "line": "بكرههم كلهم - I hate all of them"
+       },
+       {
+        "t": "54:10",
+        "line": "أكلتهم كلهم - I ate all of them"
+       }
+      ]
+     }
+    ],
+    "also": [
+     "No el- before awal: el-yoam awal yoam (09:30)",
+     "3ala telefoani = on my phone; b- would mean talking by phone (45:13)",
+     "Review: daarat baalha 3alayy, 5allatni, bakrah, waa7ad minhom",
+     "Closing word check 54:26-57:14: dawa, mfalwez, mrashe7, 7araara, sakraan",
+     "English chat about the show being dubbed (42:19-44:15) and its cast (48:04-49:00)"
+    ]
+   },
    "words": {
-    "unique": 107,
-    "right": 214,
-    "wrong": 0,
-    "partial": 9,
-    "pct": 98.0,
-    "scored": 223,
-    "audit_wrong": 0,
-    "audit_partial": 0,
+    "unique": 116,
+    "right": 216,
+    "wrong": 10,
+    "partial": 16,
+    "pct": 92.6,
+    "scored": 242,
+    "audit_wrong": 10,
+    "audit_partial": 6,
+    "not_on_sheet": 3,
     "rehear_word_conflicts": 0,
-    "unique_rows": 102,
-    "eligible": 223,
+    "unique_rows": 112,
+    "eligible": 242,
     "excluded": 0,
-    "pending": 0,
-    "eligible_pct": 98.0,
+    "pending": 5,
+    "eligible_pct": 92.6,
     "excluded_why": {},
     "verified_pct": null
    },
    "grammar": {
-    "uses": 179,
-    "mistakes": 0,
-    "pct": 100.0,
+    "uses": 194,
+    "mistakes": 26,
+    "pct": 87.1,
     "estimate": false,
-    "scored_mistakes": 0,
-    "unscored_mistakes": 0,
-    "eligible": 0,
+    "scored_mistakes": 25,
+    "unscored_mistakes": 1,
+    "eligible": 26,
     "excluded": 0,
-    "pending": 0,
+    "pending": 7,
     "denominator": {
-     "valid": true,
-     "reasons": [],
-     "uses": 179,
-     "slips": 0,
-     "slips_latin": 0,
-     "slips_in_zero_use_rules": 0,
-     "rules_slips_over_uses": []
+     "valid": false,
+     "reasons": [
+      "10 slips are in rules the counter found 0 uses of in this lesson",
+      "9 rules have more slips than counted uses (A3, B13, B17, B18, B3, B7, D2, D4)"
+     ],
+     "uses": 170,
+     "slips": 26,
+     "slips_latin": 6,
+     "slips_in_zero_use_rules": 10,
+     "rules_slips_over_uses": [
+      "A3",
+      "B13",
+      "B17",
+      "B18",
+      "B3",
+      "B7",
+      "D2",
+      "D4",
+      "D7"
+     ]
     },
     "verified_pct": null
    },
@@ -16540,9 +16718,151 @@
    },
    "new_words": [],
    "taught": [],
-   "taught_words": [],
-   "coverage": null,
-   "notes": [],
+   "taught_words": [
+    {
+     "latin": "el-ayaam el-maadyeen",
+     "arabic": "الأيام الماضية",
+     "english": "the last few days",
+     "t": "02:28"
+    },
+    {
+     "latin": "aa5er ayyaam",
+     "arabic": "آخر أيام",
+     "english": "the last days",
+     "t": "02:36"
+    },
+    {
+     "latin": "ma66arat",
+     "arabic": "مطرت",
+     "english": "it rained",
+     "t": "07:56"
+    },
+    {
+     "latin": null,
+     "arabic": "انفلونزا",
+     "english": "influenza, the bad flu",
+     "t": "10:21"
+    },
+    {
+     "latin": "mfalwez",
+     "arabic": "مفلوز",
+     "english": "having the flu",
+     "t": "10:56"
+    },
+    {
+     "latin": "mrashe7",
+     "arabic": "مرشح",
+     "english": "having a cold (he had forgotten it)",
+     "t": "11:22"
+    },
+    {
+     "latin": "addaish saarlak",
+     "arabic": "قديش صارلك",
+     "english": "how long have you been",
+     "t": "11:47"
+    },
+    {
+     "latin": "tle3et",
+     "arabic": "طلعت",
+     "english": "you went out",
+     "t": "14:27"
+    },
+    {
+     "latin": "3utle",
+     "arabic": "عطلة",
+     "english": "holiday, time off",
+     "t": "20:25"
+    },
+    {
+     "latin": "afkaari",
+     "arabic": "أفكاري",
+     "english": "my thoughts (afkaar = thoughts)",
+     "t": "21:25"
+    },
+    {
+     "latin": "maradi",
+     "arabic": "مرضي",
+     "english": "my sickness (marad = sickness)",
+     "t": "21:52"
+    },
+    {
+     "latin": "keef seret",
+     "arabic": "كيف صرت",
+     "english": "how are you now? (asking for an update after sickness)",
+     "t": "24:08"
+    },
+    {
+     "latin": "dawa",
+     "arabic": "دوا",
+     "english": "medicine",
+     "t": "27:16"
+    },
+    {
+     "latin": "adwiyye/a",
+     "arabic": "أدوية",
+     "english": "medicines (plural)",
+     "t": "27:38"
+    },
+    {
+     "latin": "si77i",
+     "arabic": "صحي",
+     "english": "healthy",
+     "t": "30:32"
+    },
+    {
+     "latin": "kul adaish",
+     "arabic": "كل قديش",
+     "english": "how often",
+     "t": "32:12"
+    },
+    {
+     "latin": "min aimta",
+     "arabic": "من إمتى",
+     "english": "since when",
+     "t": "32:37"
+    },
+    {
+     "latin": null,
+     "arabic": "أغلب",
+     "english": "most (of them)",
+     "t": "34:13"
+    },
+    {
+     "latin": "etjawwaz",
+     "arabic": "تجوز",
+     "english": "got married",
+     "t": "36:28"
+    },
+    {
+     "latin": "wein wseltu",
+     "arabic": "وين وصلتو",
+     "english": "where are you at (in the series)",
+     "t": "36:59"
+    },
+    {
+     "latin": "minhom",
+     "arabic": "منهم",
+     "english": "of them (waa7ad minhom = one of them)",
+     "t": "51:03"
+    },
+    {
+     "latin": "sakraan",
+     "arabic": "سكران",
+     "english": "drunk",
+     "t": "52:30"
+    },
+    {
+     "latin": "baskar",
+     "arabic": "بسكر",
+     "english": "get drunk",
+     "t": "52:44"
+    }
+   ],
+   "coverage": "Whole file read. echo-candidates/2026-11-24.json does not exist (no echo/take_verb/chat_pairs check possible). 39:07-47:29 Medi speaks Arabic in Latin letters. Engine slips: 20:16 'hotel' = 3utle (chat 'heyye hoan 3indha 3utle'); 18:16/18:43 شربت = shorabet; 18:48 قدرة = 5udra; 30:11 سهلي ~ si77i (treated as engine/self-fix); 31:56 والعدش = kul addaish; 32:12/33:16 تسأل لك = saarlek; 45:02 kulit = kunt; 49:05/49:37 قدرت = 7adart; 25:15 'عمان مراس وال' and 34:59-35:16 'ده هيك تيي / هدرتي' unreadable; 02:28/03:02 'واجهة' unclear (skipped); 19:15 بيروت = engine. 06:29 أيام كتير ماضي = repeat of the 02:00 phrase already fixed (one row). 49:29 repeated الـ آخر season after her fix (not refixed, not a new row). Drill turns (mfalwez/mrashe7 recall) kept to one row each. / Whole file read. Heavy engine noise: 'hotel'(20:16) = 3utle per her chat (not an error); 'Komada','Wayne son two','عمان مراس وال'(25:15, not Amman),'بيروت؟'(19:15) engine/garble; 'issue'(47:19)=ishi; 'flowers'=mfalwez; 'دلت'(15:04)=dallat accent (not a slip); 'قدرة مختلفين'(18:48)=5udra mu5talefeen, 'قدرت'(49:05/49:37)=حضرت, 'كلني'(57:24) unclear; 'واجهة/واجه' (02:28, 10:51) engine for وجع. Left out: قبل أيام question (02:35), season (tier 3 pre-ruled, Amal says we say season), كلماتهم سهلين (she rephrased), 'He khalatni' (English he for she, 39:25), واحدة (05:21 self-fix), long English stretches 42:19-44:15 and 47:48-49:05. echo: Komada = وصلت (37:29); Wayne son two = وين وصلتو (37:04); والعدش = كل قديش (31:56); امفالزنا = مفلوز (25:57).",
+   "notes": [
+    "grammar: 1 of the 26 slips are in rules no counter can see his right uses of (the console's Unscored rules, e.g. B18); they are listed and counted as slips but left out of grammar.pct.",
+    "1 moment(s) wait for Medi (counted as before until he picks): 50:33."
+   ],
    "page": "lessons/2026-11-24.html",
    "detail": "data/lessons/2026-11-24.json",
    "rehear": {
@@ -16554,35 +16874,76 @@
    "counts": {
     "turns": 1031,
     "chat_lines": 55,
-    "vocab_errors": 0,
-    "vocab_correct": 223,
-    "grammar_errors": 0,
+    "vocab_errors": 19,
+    "vocab_correct": 226,
+    "grammar_errors": 26,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
-     "wrong": 0,
-     "half": 0,
-     "off_list": 0
+     "wrong": 10,
+     "half": 6,
+     "off_list": 3
     }
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-11-24.json",
-    "marks": 437,
-    "conflicts": 0,
+    "marks": 492,
+    "conflicts": 5,
     "resolved": 0,
-    "needs_medi": 0,
+    "needs_medi": 1,
     "mode": "on",
-    "items": []
+    "items": [
+     {
+      "id": "C1q-fe5be34940",
+      "kind": "C1q",
+      "t": 3032.91,
+      "mmss": "50:33",
+      "line": "لا واحدة مرة.",
+      "question": "Was «واحدة» wrong here?",
+      "options": [
+       "wrong",
+       "other",
+       "none"
+      ],
+      "now": "both judgments count as before until Amal answers",
+      "also": [],
+      "a": {
+       "by": "word-bank",
+       "verdict": "right",
+       "word": "واحدة",
+       "word_key": "wa7ad"
+      },
+      "b": {
+       "by": "readers",
+       "verdict": "wrong",
+       "wrong": "واحدة مرة",
+       "fix": "أول مرة",
+       "bucket": null,
+       "signal": "prompt-then-fix"
+      },
+      "ask": "amal"
+     }
+    ]
    },
    "release": {
     "status": "not verified",
     "reasons": [
-     "reader agreement: no reader pass; 2 consecutive passes at >= 95 % are needed",
+     "reader agreement: pass 1 52.6 %; 2 consecutive passes at >= 95 % are needed",
      "coverage: no source audit of the raw audio for this lesson (run scripts/source_audit.py)",
-     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3486 s) compared with a second model"
+     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3486 s) compared with a second model",
+     "checks: 12 scored rows need an audio or human check (5 words, 7 grammar)"
     ],
     "agreement": {
      "status": "withheld",
-     "passes": [],
+     "passes": [
+      {
+       "pass": 1,
+       "r1": 66,
+       "r2": 62,
+       "agreed": 40,
+       "disputed": 36,
+       "agreement_pct": 52.6
+      }
+     ],
      "between": [],
      "threshold_pct": 95.0
     },

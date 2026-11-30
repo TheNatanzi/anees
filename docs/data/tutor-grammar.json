@@ -1,9 +1,161 @@
 {
  "rule": "AM-31",
- "updated": "2026-11-24T20:18:12-08:00",
+ "updated": "2026-11-29T16:22:37-08:00",
  "about": "Grammar the tutor added on her Tutor page: her words, Claude's rewrite as a rule with a letter-number, and her answer. Only her 'Yes, add it' adds the rule (scripts/tutor_grammar.py).",
- "waiting_for_tutor": 0,
+ "waiting_for_tutor": 2,
  "items": [
+  {
+   "sid": "heard-20261124-5704",
+   "text": "You take ان and then you add بي. Like تعبان، بتعب. زعلان، بزعل.",
+   "example": "",
+   "at": "2026-11-30T00:22:17+00:00",
+   "state": "proposed",
+   "versions": [
+    {
+     "grammar": true,
+     "id": "B21",
+     "family": "B",
+     "name": "-aan adjective to verb",
+     "one_line": "Many state adjectives that end in -aan have a matching verb: drop the -aan and add b- in front to get 'I get / become ...'.",
+     "formula": "X-aan -> ba-X (sakraan -> baskar)",
+     "examples": [
+      {
+       "arabizi": "",
+       "arabic": "قوليلي بتعب من هذا الدرس",
+       "english": "Tell me 'I get tired of this lesson'",
+       "hers": true,
+       "date": "2026-10-30",
+       "t": "54:28"
+      },
+      {
+       "arabizi": "",
+       "arabic": "أنا بزعل على الناس",
+       "english": "I get sad for people",
+       "hers": true,
+       "date": "2026-10-30",
+       "t": "1:01:02"
+      },
+      {
+       "arabizi": "",
+       "arabic": "أنا بزعل عليك",
+       "english": "I get upset for you / I feel sorry for you",
+       "hers": true,
+       "date": "2026-10-30",
+       "t": "1:00:01"
+      }
+     ],
+     "why": "She showed how to build the verb from the adjective (sakraan -> baskar) so the student can make new verbs on his own.",
+     "overlaps": {
+      "id": "B15",
+      "name": "participles",
+      "why": "Participles are state words too, but this rule turns an -aan adjective into a present verb."
+     },
+     "checked": {
+      "new": true,
+      "covered_by": null,
+      "why": "No existing rule or proposal teaches deriving the 'I get / become' verb (b- + root) from an -aan state adjective; B12 and B15 cover different derivations.",
+      "her_examples": 3,
+      "cost_usd": 0.022406
+     },
+     "v": 1,
+     "made_at": "2026-11-30T00:22:17+00:00",
+     "model": "claude-sonnet-5-5",
+     "cost_usd": null,
+     "asked": null,
+     "heard_run": "2026-11-24",
+     "readers": [
+      "a"
+     ]
+    }
+   ],
+   "heard": {
+    "date": "2026-11-24",
+    "t": "57:04",
+    "quote": "You take ان and then you add بي. Like تعبان، بتعب. زعلان، بزعل.",
+    "line": "بسكر. You take ان and then you add بي. Like تعبان، بتعب. زعلان، بزعل. هيك.",
+    "before": "Is it baskara؟"
+   }
+  },
+  {
+   "sid": "heard-20261124-5339",
+   "text": "بكره كلهم doesn't make sense. بكرههم makes sense. كلهم addition. بكرههم كلهم.",
+   "example": "",
+   "at": "2026-11-30T00:22:17+00:00",
+   "state": "proposed",
+   "versions": [
+    {
+     "grammar": true,
+     "id": "A30",
+     "family": "A",
+     "name": "verb + -hom then kulhom",
+     "one_line": "To say 'all of them' after a verb, put the -hom ending on the verb first and then add kulhom after it, not the verb + kulhom alone.",
+     "formula": "verb + -hom + kulhom",
+     "examples": [
+      {
+       "arabizi": "",
+       "arabic": "بكرههم كلهم",
+       "english": "I hate all of them",
+       "hers": true,
+       "date": "2026-11-24",
+       "t": "53:39"
+      },
+      {
+       "arabizi": "",
+       "arabic": "أكلتهم كلهم",
+       "english": "I ate all of them",
+       "hers": true,
+       "date": "2026-11-24",
+       "t": "54:10"
+      },
+      {
+       "arabizi": "",
+       "arabic": "أنا بكرههم كلهم",
+       "english": "I hate all of them",
+       "hers": true,
+       "date": "2026-11-24",
+       "t": "53:28"
+      },
+      {
+       "arabizi": "",
+       "arabic": "عشان نخلصهم كلهم",
+       "english": "so that we finish all of them",
+       "hers": true,
+       "date": "2026-09-28",
+       "t": "27:02"
+      }
+     ],
+     "why": "English says 'I hate all of them' with one object, so the student said bakrah kulhom; she explained the verb must carry -hom and kulhom is only an addition.",
+     "overlaps": {
+      "id": "A11",
+      "name": "kul: all vs every",
+      "why": "Both use kul, but A11 is about kul before a noun, not kulhom after a verb that already has -hom."
+     },
+     "checked": {
+      "new": true,
+      "covered_by": null,
+      "why": "A11 and P-A11-add cover kul + noun (all vs every), and D4 covers object endings on verbs, but none teaches putting -hom on the verb before adding kulhom.",
+      "her_examples": 4,
+      "cost_usd": 0.018842
+     },
+     "v": 1,
+     "made_at": "2026-11-30T00:22:17+00:00",
+     "model": "claude-sonnet-5-5",
+     "cost_usd": null,
+     "asked": null,
+     "heard_run": "2026-11-24",
+     "readers": [
+      "a"
+     ]
+    }
+   ],
+   "heard": {
+    "date": "2026-11-24",
+    "t": "53:39",
+    "quote": "بكره كلهم doesn't make sense. بكرههم makes sense. كلهم addition. بكرههم كلهم.",
+    "line": "reason. You wouldn't-- بكره كلهم doesn't make sense. بكرههم makes sense. كلهم addition. بكرههم كلهم. Or you could say",
+    "before": "آآ، you, you guys..."
+   }
+  },
   {
    "sid": "heard-20261116-3343",
    "text": "من أنواع الـ. What's، uh، plural of طير؟",
