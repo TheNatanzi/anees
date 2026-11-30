@@ -41,8 +41,8 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 | 2026-11-12 | 97.7 | 149 | 87.4 | 25 | 174 | 1 / 1 |
 | 2026-11-16 | 95.0 | 378 | 88.9 | 36 | 296 | 2 / 1 |
 | 2026-11-17 | 96.9 | 304 | 89.5 | 30 | 258 | 0 / 1 |
-| 2026-11-24 | 91.7 | 241 | 85.7 -> **85.8** | 29 | 196 -> **197** | 0 / 1 |
-| 2026-11-28 | 94.8 -> **94.3** | 250 -> **247** | 89.1 -> **88.1** | 17 -> **18** | 156 -> **151** | 1 / 0 |
+| 2026-11-24 | 91.7 | 241 | 85.8 | 29 | 197 | 0 / 1 |
+| 2026-11-28 | 94.3 -> **94.6** | 247 -> **241** | 88.1 -> **89.9** | 18 -> **15** | 151 -> **149** | 0 / 1 |
 
 
 ## Conflicts
@@ -196,8 +196,8 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 - 2026-11-24 30:58 C1a both stand: شهر (word-bank right) vs ام شهر -> مرشح (readers asked) - he asked for another word: both stand
 - 2026-11-24 50:33 C1q Medi?: واحدة (word-bank right) vs لا واحدة مرة -> لأول مرة (readers not-scored) - which word of the phrase was wrong: Medi
 - 2026-11-24 50:33 C1p both stand: مرة (word-bank right) vs لا واحدة مرة -> لأول مرة (readers not-scored) - slip elsewhere in the phrase: the word stays right
-- 2026-11-28 11:05 C1a both stand: بطاطا (word-bank right) vs بطاطا مفرومة -> بطاطا مهروسة (readers not-scored) - he asked for another word: both stand
-- 2026-11-28 59:26 C1 settled: Atis (word-bank right) vs Atis -> عطسة (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
+- 2026-11-28 11:05 C1a both stand: بطاطا (word-bank right) vs بطاطا مفرومة (question) -> بطاطا مهروسة (readers not-scored) - he asked for another word: both stand
+- 2026-11-28 59:26 C1q Medi?: Atis (word-bank right) vs Atis -> عطسة (readers wrong) - which word of the phrase was wrong: Medi
 
 ## Medi's corrections (PR-15)
 

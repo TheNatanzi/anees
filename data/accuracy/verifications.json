@@ -34048,6 +34048,456 @@
    },
    "at": "2026-11-29T18:09:03-08:00",
    "run_id": "cc27d534ac9947ff97973df3dd2e9c4c"
+  },
+  {
+   "uid": "FA-c5c15533",
+   "date": "2026-11-28",
+   "kind": "grammar",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "reason": "Medi's attempts lack بـ in «صوت عالي»; Amal immediately supplies «بصوت عالي» twice, and he repeats it. This supports the missing-preposition correction independently of pronunciation or spelling.",
+   "evidence": {
+    "t_start": 3231.0,
+    "t_end": 3267.0,
+    "quote": "Medi: «لا صوت أعلى»; Amal: «عالي، بصوت عالي … بصوت عالي»; Medi: «بصوت علي. Okay.»",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-28/FA-c5c15533_Medi_Medi_Natanzi-aac58292dd2.mp3",
+      "sha256": "730783f39389fa21d353fb845db53f62710e43528218c4b4477dc0cf6a071922",
+      "source": "Medi_Natanzi-aac58292dd27b869.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-28/FA-c5c15533_Amal_Amal_Abusrour-86d1a1b032.mp3",
+      "sha256": "719ab0a7b3ffc7a4ca1db24ddd8d876f79fc302c00b2dc405f373902e26fdea0",
+      "source": "Amal_Abusrour-86d1a1b0324d0966.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-28/FA-c5c15533_mixed_lesson.mp3",
+      "sha256": "eaf368b007af01902b6b9fe15fc9ce8c14b1050c243b481cd12738905dd2d0df",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "صوت صوت صوت صوت صوت صوت صوت صوت صوت صوت صوت صوت صوت صوت صوت صوت صوت صوت بأس بأس",
+     "Amal": "كثيراً وكيف تقول كثيراً؟ علي بصوت علي بصوت علي نعم اشتركوا في القناة",
+     "mixed": "كيف تقول كذلك بصوت صوت صوت صوت صوت صوت صوت صوت صوت صوت صوت صوت صوت حسناً إذن سنيز كان ... توقف"
+    }
+   },
+   "claim": {
+    "wrong": "سوت",
+    "right": "بصوت",
+    "bucket": "D1",
+    "tier": null
+   },
+   "at": "2026-11-29T20:37:56-08:00",
+   "run_id": "439cf21812a24e7992c0b84c0cf8bb60"
+  },
+  {
+   "uid": "FA-21add73d",
+   "date": "2026-11-28",
+   "kind": "grammar",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "reason": "The independent transcriptions preserve Medi's singular «كل الأمريكي», followed by Amal's plural correction «أمريكيين» and his repetition. His earlier self-fix of word order does not resolve this plural error.",
+   "evidence": {
+    "t_start": 3611.0,
+    "t_end": 3644.0,
+    "quote": "Medi: «سو كل الأمريكي»; Amal: «أمريكيين»; Medi: «أمريكيين، بيهبوا، يكونوا».",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-28/FA-21add73d_Medi_Medi_Natanzi-aac58292dd2.mp3",
+      "sha256": "bb2ac07f3fd371be4b4fc5a3e34c47cebd861dbfa896b5e4afb441440df3db4a",
+      "source": "Medi_Natanzi-aac58292dd27b869.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-28/FA-21add73d_Amal_Amal_Abusrour-86d1a1b032.mp3",
+      "sha256": "10e04088e58184bf6c49a7511fa5cfae7fd27c2aa4c29418a17e9edcbc49df19",
+      "source": "Amal_Abusrour-86d1a1b0324d0966.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-28/FA-21add73d_mixed_lesson.mp3",
+      "sha256": "995edd69f937bdbe6d9711d003d4c1768f1a677982e5dc8a1e4a7d54fc321f8d",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "لكل امريكي بيهبو يكون سو كل الامريكي بيهبو يكونو سكران سكريان سكريان سكريان",
+     "Amal": "كل all the Americans I'm Vicky Jane yeah how do we make it plural وكيف تفعلين ذلك؟",
+     "mixed": "الكل امريكي بيهبو كل الامريكيين بيهبو يبونو سكران نعم كيف تصنعها بطريقة تقليدية؟ ستراني وكيف تصنعها؟"
+    }
+   },
+   "claim": {
+    "wrong": "kulil Amriki",
+    "right": "kul el-amrikyeen",
+    "bucket": "A9",
+    "tier": null
+   },
+   "at": "2026-11-29T20:37:56-08:00",
+   "run_id": "439cf21812a24e7992c0b84c0cf8bb60"
+  },
+  {
+   "uid": "FA-561f842c",
+   "date": "2026-11-28",
+   "kind": "grammar",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "rejected",
+   "confidence": "medium",
+   "reason": "Self-fix: the dialect transcriptions show Medi reaching «مردنا» before Amal's «مرضنا، إيه». Her response supports confirmation of his completed answer rather than correction of a missing ـنا.",
+   "evidence": {
+    "t_start": 1618.0,
+    "t_end": 1655.0,
+    "quote": "Medi: «مريض، مريض، مريض نا»; mixed: «احنا، مرد، مردنا ... مردنا، إيه».",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-28/FA-561f842c_Medi_Medi_Natanzi-aac58292dd2.mp3",
+      "sha256": "2c42b1230f13cbfb57650a4a1aacb1e842c58d66456f405916f7cf63a767be45",
+      "source": "Medi_Natanzi-aac58292dd27b869.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-28/FA-561f842c_Amal_Amal_Abusrour-86d1a1b032.mp3",
+      "sha256": "8b02885d48933714c851ea3b3f421bcc5bb02c277e7ac667dabf8430990fbe34",
+      "source": "Amal_Abusrour-86d1a1b0324d0966.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-28/FA-561f842c_mixed_lesson.mp3",
+      "sha256": "091d4fb5120cde65b1b8d92835cee6c8a34b07e7951c5372cc36cb67444ef653",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "مرد مرد مرد مرد مرد مرد مرد مرد مرد مرد مرد مرد مرد مرد مردات مردات.",
+     "Amal": "مرضي انتو احنا مرضنا. أنت بتمرض كثير؟",
+     "mixed": "مرضي. انتو? انتي مرضتو. نيس. احنا? مرضنا. انتا بتمرض كتير? انت بتمرض كتير انا مردات مردات"
+    }
+   },
+   "claim": {
+    "wrong": "marad (for e7na)",
+    "right": "مرضنا",
+    "bucket": "B5",
+    "tier": null
+   },
+   "at": "2026-11-29T21:07:13-08:00",
+   "run_id": "362cacd51a084c7baa1764dcd3a4d6e6"
+  },
+  {
+   "uid": "FA-2abf19a8",
+   "date": "2026-11-28",
+   "kind": "vocab-A",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "rejected",
+   "confidence": "medium",
+   "reason": "Pronunciation only: Medi was already attempting the plural as «دكارتا / دكارته», and Amal supplied «دكاترة» after prompting another attempt. This supports a sound-order slip, not the claimed failure to know or retrieve the plural.",
+   "evidence": {
+    "t_start": 2563.0,
+    "t_end": 2599.0,
+    "quote": "Medi: «دكارتا» / «دكارته؟»; Amal: «جرب كمان مرة ... دكاترة».",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-28/FA-2abf19a8_Medi_Medi_Natanzi-aac58292dd2.mp3",
+      "sha256": "49ad58da71da7cac290bd0490aee065d7cb3bebf592af39000a7cc6ec9877fa9",
+      "source": "Medi_Natanzi-aac58292dd27b869.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-28/FA-2abf19a8_Amal_Amal_Abusrour-86d1a1b032.mp3",
+      "sha256": "046f3e2e08d00f22bb7aab81fe24f53c9a81e0cefe9b145d1d3ea12cb1b20745",
+      "source": "Amal_Abusrour-86d1a1b0324d0966.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-28/FA-2abf19a8_mixed_lesson.mp3",
+      "sha256": "ce99908545c333fa4e29581a10e9d78e0e637e8566f815455dc32c9556435b7f",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "الممارد والتكارثة. So I was trying to say the jam the تكارثة تكارثة شو كلمة بدك اشتركوا في القناة",
+     "Amal": "دكتور دكتور دكتور جرب كمان مرة دكاترة اوكي ممتاز اوكي الكلمة لن يكون مفيداً إلا بالنسبة للسرطان لكنه يستخدم كثيراً في السرطان وهو",
+     "mixed": "الممرض والدكارتا دكتور دكتور جمعشو شاي نصيب الجام جرب كمان مرة دكارتا دكاترة دكاترة اوكي ممتاز شو كلمة بتديك الكلمة لن يكون مفيداً إلا لصعوبة لكنه يستخدم كثيراً في الصعوبة وهو"
+    }
+   },
+   "claim": {
+    "wrong": "plural of دكتور (engine wrote الخارطة)",
+    "right": "دكاترة",
+    "bucket": null,
+    "tier": 0
+   },
+   "at": "2026-11-29T21:07:13-08:00",
+   "run_id": "362cacd51a084c7baa1764dcd3a4d6e6"
+  },
+  {
+   "uid": "FA-bd143fe6",
+   "date": "2026-11-28",
+   "kind": "vocab-A",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "rejected",
+   "confidence": "high",
+   "reason": "No correction: «شو كلمة بد بدك؟» introduces Amal's next teaching item; it does not show Medi asking how to express recovery. Amal introduces «بطيب» and explains it, without evidence of a failed retrieval.",
+   "evidence": {
+    "t_start": 2578.0,
+    "t_end": 2610.0,
+    "quote": "Medi: «شو كلمة بد بدك؟»; Amal: «الكلمة ... which is the verb بطيب».",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-28/FA-bd143fe6_Medi_Medi_Natanzi-aac58292dd2.mp3",
+      "sha256": "56253c129a7b32a41c4a2b068e88efd6b9f74bb6b6d296b24e77b7435b0a5d4b",
+      "source": "Medi_Natanzi-aac58292dd27b869.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-28/FA-bd143fe6_Amal_Amal_Abusrour-86d1a1b032.mp3",
+      "sha256": "cdfcaaf34a605d68bbe3f95e9ae899e1dd254316ce38f7f5614976c0b3c5aa17",
+      "source": "Amal_Abusrour-86d1a1b0324d0966.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-28/FA-bd143fe6_mixed_lesson.mp3",
+      "sha256": "c5c2c1d7a85fea874cd22164370140860cf0837353519b59aaea29b3d04a7b7e",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "كارتا تكاتفا شو كلمة بتك بطيب ترجمة نانسي قنقر",
+     "Amal": "بكاتره. اوكي ممتاز. اوكي الكلمة اس ما كنب يوزفول اذر دن فر سيكنس بس اس يوز الان سيكنس. which is the verb بطيب بطيب بطيب is when you get when you no longer are",
+     "mixed": "بكاترة بكاترة اوكي ممتاز شو كلمة بتيك الكلمة بطيب بطيب بطيب is when you get when you no longer are"
+    }
+   },
+   "claim": {
+    "wrong": "recover (new word)",
+    "right": "بطيب",
+    "bucket": null,
+    "tier": 0
+   },
+   "at": "2026-11-29T21:07:13-08:00",
+   "run_id": "362cacd51a084c7baa1764dcd3a4d6e6"
+  },
+  {
+   "uid": "FA-10cbb486",
+   "date": "2026-11-28",
+   "kind": "vocab-A",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "reason": "Both Medi-track transcriptions support «بكاس ... بكوس», followed by Amal supplying «بسكر» and Medi repeating it. This is a failed word retrieval, beyond a single-sound pronunciation slip.",
+   "evidence": {
+    "t_start": 2980.0,
+    "t_end": 3013.0,
+    "quote": "Medi: «بكاس، رايي؟ بكوس؟»; Amal: «بسكر»; Medi: «باسكار».",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-28/FA-10cbb486_Medi_Medi_Natanzi-aac58292dd2.mp3",
+      "sha256": "aa3aea2de10bb1455cc22b7a159093b8053718369b528247a7df96485449bc9d",
+      "source": "Medi_Natanzi-aac58292dd27b869.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-28/FA-10cbb486_Amal_Amal_Abusrour-86d1a1b032.mp3",
+      "sha256": "54db2d056f23ca6611958794d7df3f0493a573eb1e61ffdde0698dbece7c61b7",
+      "source": "Amal_Abusrour-86d1a1b0324d0966.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-28/FA-10cbb486_mixed_lesson.mp3",
+      "sha256": "4178368ec725cd0cf273e9116f8de57e664b4fc48604f208d9e20a9446d63914",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "كس كسلان. كسل بكس بكوس بسكار. بسكار بسكار. I can't remember star. Baskar. And then is is it السكران.",
+     "Amal": "قسلان is lazy بسكر it's like بسكر without doubling the K بسكر yes سكران شكرا",
+     "mixed": "كسلان. كسلان is لازي. بكس. بسكر. بسكر. It's like بسكر without doubling the K. بسكر. بسكر. بسكر. I can remember star. And then is is it سكران."
+    }
+   },
+   "claim": {
+    "wrong": "بكوس",
+    "right": "بسكر",
+    "bucket": null,
+    "tier": 1
+   },
+   "at": "2026-11-29T21:07:13-08:00",
+   "run_id": "362cacd51a084c7baa1764dcd3a4d6e6"
+  },
+  {
+   "uid": "FA-0fc7671f",
+   "date": "2026-11-28",
+   "kind": "vocab-A",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "reason": "The mixed dialect transcription supports «بطاب؟», followed immediately by Amal's «بطيب» and Medi's corrected repetition. This supports the claimed wrong present-tense stem, although the independent Medi track is partly garbled.",
+   "evidence": {
+    "t_start": 3528.0,
+    "t_end": 3560.0,
+    "quote": "Medi: «ب بطاب؟»; Amal: «بطيب»; Medi: «بطيب».",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-28/FA-0fc7671f_Medi_Medi_Natanzi-aac58292dd2.mp3",
+      "sha256": "d8097cdfdc83c7a4fe19a6196988e06a469d7503cdc3a68fe8d27c88c151ba48",
+      "source": "Medi_Natanzi-aac58292dd27b869.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-28/FA-0fc7671f_Amal_Amal_Abusrour-86d1a1b032.mp3",
+      "sha256": "f103c9e24a205614f13162ab3dc3c3d5f72f0df44e84ff2788a4ea80211de2f0",
+      "source": "Amal_Abusrour-86d1a1b0324d0966.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-28/FA-0fc7671f_mixed_lesson.mp3",
+      "sha256": "b5f76136cf492dd0bafd1d2ba5028acc35afd3425643c2edfe083aba3c5ea795",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "وفمبريت وفمبريت وفمبريت وفمبريت وفمبريت وفمبريت وفمبريت وفمبريت وفمبريت وفمبريت وفمبريت وفمبريت وفمبريت وفمبريت اه",
+     "Amal": "بمرض how do you get un-sick بطيب how do you say I got I recovered I got well طيب شو يعني cough اه",
+     "mixed": "بطيب طيب شو يعني كاف اه امم"
+    }
+   },
+   "claim": {
+    "wrong": "Batab",
+    "right": "بطيب",
+    "bucket": null,
+    "tier": 2
+   },
+   "at": "2026-11-29T21:07:13-08:00",
+   "run_id": "362cacd51a084c7baa1764dcd3a4d6e6"
+  },
+  {
+   "uid": "FA-2e1b211f",
+   "date": "2026-11-28",
+   "kind": "vocab-A",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "reason": "Amal echoes his answer as «عطس» and explicitly distinguishes it from «عطسة», the requested noun. This establishes a form distinction rather than merely a pronunciation correction.",
+   "evidence": {
+    "t_start": 3556.0,
+    "t_end": 3591.0,
+    "quote": "Amal: «عطس. عطسة is a sneeze. عطس is ... sneezing»; later: «عطسة».",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-28/FA-2e1b211f_Medi_Medi_Natanzi-aac58292dd2.mp3",
+      "sha256": "3435cc06fcb1356433277a56797333b40239a3ca40402145f4b2a0aa060f9949",
+      "source": "Medi_Natanzi-aac58292dd27b869.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-28/FA-2e1b211f_Amal_Amal_Abusrour-86d1a1b032.mp3",
+      "sha256": "6e873441510624f59eccb9186f2f44c67f333d5893afbf993640714685075320",
+      "source": "Amal_Abusrour-86d1a1b0324d0966.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-28/FA-2e1b211f_mixed_lesson.mp3",
+      "sha256": "af02daad07bd7e5c675a021bf125fc181f7076567686cadeedfaf2bec05637a2",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "أتس أتس أتس أتس أتس باتوس",
+     "Amal": "عطس عطس is a sneeze عطس is sneezing عطس How do I make it a verb؟ بحط اللي جرانك.",
+     "mixed": "كاف اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه ا باتوس. ابحثت لي درانك."
+    }
+   },
+   "claim": {
+    "wrong": "Atis",
+    "right": "عطسة",
+    "bucket": null,
+    "tier": 2
+   },
+   "at": "2026-11-29T21:07:13-08:00",
+   "run_id": "362cacd51a084c7baa1764dcd3a4d6e6"
+  },
+  {
+   "uid": "FA-d5b2f29d",
+   "date": "2026-11-28",
+   "kind": "grammar",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "reason": "Medi uses singular «سكران» after «بيحبوا يكونوا», and Amal explicitly prompts him to make it plural. The mixed dialect transcription records «سكرانين» after her prompt, supporting a prompted correction rather than an independent self-fix.",
+   "evidence": {
+    "t_start": 3622.0,
+    "t_end": 3658.0,
+    "quote": "Medi: «بيهبوا، يكونوا، ساكري، سكران، سكران». Amal: “How do you make it plural?” Medi: «سكرانين».",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-28/FA-d5b2f29d_Medi_Medi_Natanzi-aac58292dd2.mp3",
+      "sha256": "fe421d823806e46fab06e3666e3c8313b14c8ec215d2ea3274b31362551fd17d",
+      "source": "Medi_Natanzi-aac58292dd27b869.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-28/FA-d5b2f29d_Amal_Amal_Abusrour-86d1a1b032.mp3",
+      "sha256": "8fc3477254653bbd238a0211d1b401e8d4306ed8e27da0ca5cc3f8504f35fa23",
+      "source": "Amal_Abusrour-86d1a1b0324d0966.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-28/FA-d5b2f29d_mixed_lesson.mp3",
+      "sha256": "fa3e8cf106f1acfb456ed3f1c107a5c37e67c04591a9c43e95eb49db3b38ab0e",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "بيكي بيهب امريكيين بيهبو يفونو سك سكري سكران سكران سكري او سكراني اشتركوا في القناة",
+     "Amal": "انا ديكي جين نعم كيف نجعله بلورول وكيف تتصرف بفعل المشاك الفرب They like to get This is",
+     "mixed": "امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امريكي امري اشتركوا في القناة"
+    }
+   },
+   "claim": {
+    "wrong": "sakran",
+    "right": "سكرانين",
+    "bucket": "A9",
+    "tier": null
+   },
+   "at": "2026-11-29T21:07:24-08:00",
+   "run_id": "7691b5ae01fd4b3bb02b8efe7eead5ed"
   }
  ]
 }

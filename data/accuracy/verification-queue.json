@@ -214,72 +214,80 @@
    "listen_to": "36:48"
   },
   {
-   "uid": "FA-02e1263c",
+   "uid": "FA-561f842c",
    "date": "2026-11-28",
-   "t": "53:07",
-   "t_amal": "53:12",
+   "t": "27:08",
+   "t_amal": "27:15",
    "kind": "grammar",
    "tier": null,
-   "bucket": "A3",
-   "medi_said": "So أحبك.",
-   "amal_said": "أهتك.",
-   "wrong": "أحبك",
-   "right": "أحتك (2a77tek)",
+   "bucket": "B5",
+   "medi_said": "Uh, mar-marad. ... Maradat na'am.",
+   "amal_said": "مرضنا. Yeah.",
+   "wrong": "marad (for e7na)",
+   "right": "مرضنا",
    "why_check": [
-    "decided by the third reader alone, in one pass only",
-    "the transcript under it is disputed (engine wrote something else)"
+    "reader confidence low",
+    "decided by the third reader alone, in one pass only"
    ],
-   "check": "audio",
+   "check": "audio or human",
    "stage": "waiting for Amal (the two AIs disagree)",
    "second_judge": {
     "reviewer": "codex gpt-6-astra",
-    "verdict": "unsure",
-    "reason": "The learner tracks are garbled, while both mixed transcriptions show a ت-bearing form before Amal’s «أحتك». Her repetition alone cannot establish that he omitted ت; the clearly explicit correction concerns «سيئ / سيئة»."
+    "verdict": "rejected",
+    "reason": "Self-fix: the dialect transcriptions show Medi reaching «مردنا» before Amal's «مرضنا، إيه». Her response supports confirmation of his completed answer rather than correction of a missing ـنا."
    },
-   "listen_from": "52:57",
-   "listen_to": "53:32"
+   "listen_from": "26:58",
+   "listen_to": "27:35"
   },
   {
-   "uid": "FA-c5c15533",
+   "uid": "FA-2abf19a8",
    "date": "2026-11-28",
-   "t": "54:01",
-   "t_amal": "54:07",
-   "kind": "grammar",
-   "tier": null,
-   "bucket": "D1",
-   "medi_said": "So سوت علا، no سوت، ... no سوت علا، right؟",
-   "amal_said": "عالي، بصوت عالي. بصوت عالي.",
-   "wrong": "سوت",
-   "right": "بصوت",
+   "t": "42:53",
+   "t_amal": "42:59",
+   "kind": "vocab-A",
+   "tier": 0,
+   "bucket": null,
+   "medi_said": "ده عشان أستطيع أقولها، ده. ... الخارطة.",
+   "amal_said": "جرب كمان مرة. ... دكاترة.",
+   "wrong": "plural of دكتور (engine wrote الخارطة)",
+   "right": "دكاترة",
    "why_check": [
     "decided by the third reader alone, in one pass only"
    ],
    "check": "audio or human",
-   "stage": "needs the second judge (audio)",
-   "second_judge": null,
-   "listen_from": "53:51",
-   "listen_to": "54:27"
+   "stage": "waiting for Amal (the two AIs disagree)",
+   "second_judge": {
+    "reviewer": "codex gpt-6-astra",
+    "verdict": "rejected",
+    "reason": "Pronunciation only: Medi was already attempting the plural as «دكارتا / دكارته», and Amal supplied «دكاترة» after prompting another attempt. This supports a sound-order slip, not the claimed failure to know or retrieve the plural."
+   },
+   "listen_from": "42:43",
+   "listen_to": "43:19"
   },
   {
-   "uid": "FA-21add73d",
+   "uid": "FA-bd143fe6",
    "date": "2026-11-28",
-   "t": "1:00:21",
-   "t_amal": "1:00:24",
-   "kind": "grammar",
-   "tier": null,
-   "bucket": "A9",
-   "medi_said": "So kulil Amriki",
-   "amal_said": "أمريكيين.",
-   "wrong": "kulil Amriki",
-   "right": "kul el-amrikyeen",
+   "t": "43:08",
+   "t_amal": "43:10",
+   "kind": "vocab-A",
+   "tier": 0,
+   "bucket": null,
+   "medi_said": "شو كلمة بت-بتك؟ ... بتيب.",
+   "amal_said": "Which is the verb بطيب. ... I recover from sickness.",
+   "wrong": "recover (new word)",
+   "right": "بطيب",
    "why_check": [
     "decided by the third reader alone, in one pass only"
    ],
    "check": "audio or human",
-   "stage": "needs the second judge (audio)",
-   "second_judge": null,
-   "listen_from": "1:00:11",
-   "listen_to": "1:00:44"
+   "stage": "waiting for Amal (the two AIs disagree)",
+   "second_judge": {
+    "reviewer": "codex gpt-6-astra",
+    "verdict": "rejected",
+    "reason": "No correction: «شو كلمة بد بدك؟» introduces Amal's next teaching item; it does not show Medi asking how to express recovery. Amal introduces «بطيب» and explains it, without evidence of a failed retrieval."
+   },
+   "listen_from": "42:58",
+   "listen_to": "43:30"
   }
  ]
 }
