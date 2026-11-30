@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29T18:32:57-08:00",
+ "updated": "2026-11-29T19:35:03-08:00",
  "result": "pass",
- "source": "hourly: lessons 2026-11-28",
- "checked_commit": "8e5798645b66",
- "secs": 233.0,
+ "source": "amal trigger",
+ "checked_commit": "3727e9ba54b6",
+ "secs": 183.1,
  "checks": [
   {
    "id": "step_failures",
@@ -11,7 +11,7 @@
    "ok": false,
    "secs": 0.0,
    "what": "no build step failed in this run",
-   "detail": "review_lesson.py 2026-11-28 exit 1; build_lessons_page_data.py (second listen status) exit 1: ] (open since 2026-11-18T14:30, rehear-pages); review_lesson.py 2026-11-17 exit 1 (open since 2026-11-18T17:13, reread:2026-11-17)"
+   "detail": "review_lesson.py 2026-11-28 exit 1 (open since 2026-11-24T15:29, refresh:2026-11-24); review_lesson.py 2026-11-28 exit 1 (open since 2026-11-29T18:28, refresh:2026-11-28); build_lessons_page_data.py (second listen status) exit 1: ] (open since 2026-11-18T14:30, rehear-pages); review_lesson.py 2026-11-17 exit 1 (open since 2026-11-18T17:13, reread:2026-11-17)"
   },
   {
    "id": "clean_tree",
@@ -25,7 +25,7 @@
    "id": "json_data",
    "required": true,
    "ok": true,
-   "secs": 3.3,
+   "secs": 3.9,
    "what": "every docs/data JSON file parses and has its shape",
    "detail": "204 JSON files parse"
   },
@@ -33,7 +33,7 @@
    "id": "rule_registry",
    "required": true,
    "ok": true,
-   "secs": 2.2,
+   "secs": 2.0,
    "what": "every correction is a registry entry whose rule is proven: code + a guard test, or the readers' brief + a real moment (RULES.md S6, rules/registry.json)",
    "detail": "rule_registry: OK - 286 rules: enforced 194 (code 185, brief 9), written 72, moment-only 12, needs Medi 0, superseded 8"
   },
@@ -41,7 +41,7 @@
    "id": "lesson_coverage",
    "required": true,
    "ok": true,
-   "secs": 1.0,
+   "secs": 1.1,
    "what": "every lesson reaches every page (Lessons, Word Bank, Grammar, Progress, audio)",
    "detail": "all 39 lessons reach every page"
   },
@@ -65,7 +65,7 @@
    "id": "taught_words_cross_check",
    "required": true,
    "ok": true,
-   "secs": 0.9,
+   "secs": 1.0,
    "what": "every Tutor new word of a lesson is in its taught words (or says why not); no off-lesson window hides Amal teaching",
    "detail": "29 lesson type read(s) cover their Tutor new words; no off-lesson window has Amal teaching"
   },
@@ -73,7 +73,7 @@
    "id": "lesson_ledger",
    "required": true,
    "ok": true,
-   "secs": 10.6,
+   "secs": 9.5,
    "what": "LS-11 one lesson ledger: every number on Lessons, Word Bank and Grammar is a count over the marked transcript; every producer item is one mark; every disagreement is settled by a rule or listed for Medi",
    "detail": "ledger: OK"
   },
@@ -81,7 +81,7 @@
    "id": "accuracy_gates",
    "required": true,
    "ok": true,
-   "secs": 4.3,
+   "secs": 2.2,
    "what": "Lessons, Word Bank, Grammar and the audit agree; verified only above the 95% agreement bar",
    "detail": "accuracy check: OK"
   },
@@ -89,7 +89,7 @@
    "id": "check_numbers",
    "required": true,
    "ok": true,
-   "secs": 23.7,
+   "secs": 4.2,
    "what": "every number shown on every page is recomputed from raw and matches",
    "detail": "numbers: OK 1381 checks"
   },
@@ -97,7 +97,7 @@
    "id": "check_rules",
    "required": true,
    "ok": true,
-   "secs": 9.1,
+   "secs": 8.8,
    "what": "the standing rules (RULES.md + Medi's rules) hold in the data (worker D, eng-audit-d)",
    "detail": "...5 checked) | PASS block  AMAL-onsite         0  Amal's pages and Tutor data link only to Anees itself (no claude.ai, Google Docs/Drive or other login-only site)"
   },
@@ -105,15 +105,15 @@
    "id": "check_pages",
    "required": true,
    "ok": true,
-   "secs": 12.0,
+   "secs": 12.4,
    "what": "page health: links, audio clips, no blank numbers (worker F)",
-   "detail": "pages OK: 93 pages, every link, data file and clip resolves (0 references to unpublished clips play from the full lesson recording)"
+   "detail": "pages OK: 93 pages, every link, data file and clip resolves (10 references to unpublished clips play from the full lesson recording)"
   },
   {
    "id": "arabizi_gaps",
    "required": true,
    "ok": true,
-   "secs": 2.3,
+   "secs": 2.0,
    "what": "no Arabic-only word on the error cards (RULES.md S1)",
    "detail": "arabizi gaps on error cards and transcript lines: 0 words, 0 uses"
   },
@@ -121,31 +121,31 @@
    "id": "recordings_complete",
    "required": true,
    "ok": true,
-   "secs": 1.0,
+   "secs": 1.1,
    "what": "freshness: every recording of every lesson in the raw archive (ANEES_RAW) is transcribed - none dropped (rule TR-17)",
    "detail": "recordings: every recording of every lesson is transcribed"
   },
   {
    "id": "tests_py",
    "required": true,
-   "ok": false,
-   "secs": 145.7,
+   "ok": true,
+   "secs": 117.5,
    "what": "fast offline tests on the committed data (no network, no paid API)",
-   "detail": "exit 1: ...atch_the_pin | FAILED tests/test_taught_to_amal.py::test_AM_19_every_reader_taught_word_in_the_repo_is_judged | FAILED tests/test_final_approval_2026_10_05.py::test_the_grammar_use_counter_and_the_console_read_the_lines_the_pages_show | 7 failed, 980 passed, 1 skipped, 3 xfailed in 143.05s (0:02:23)"
+   "detail": ".................. [ 94%] | .......................................................                  [100%] | 987 passed, 1 skipped, 3 xfailed in 115.01s (0:01:55)"
   },
   {
    "id": "tests_node",
    "required": true,
    "ok": true,
-   "secs": 7.1,
+   "secs": 6.7,
    "what": "page math tests (FSRS, word bank, flashcard stats, the guard's own status line)",
-   "detail": "ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 6987.8811"
+   "detail": "ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 6662.4933"
   },
   {
    "id": "rehear_rows",
    "required": true,
    "ok": true,
-   "secs": 8.5,
+   "secs": 8.9,
    "what": "every Gemini re-hear row (TR-22, by: gemini-rehear) changes exactly its own line to its planned text and no other line, on the page builder's own lines; a lesson marked 'Second listen: applied' holds exactly its plan's rows (PG-27)",
    "detail": "rehear rows: OK"
   },
@@ -153,17 +153,17 @@
    "id": "review_freshness",
    "required": false,
    "ok": false,
-   "secs": 0.6,
+   "secs": 0.7,
    "what": "the two readers read the transcript the pages show now",
    "detail": "2026-10-05: transcript changed after the readers read it; 2026-10-06: transcript changed after the readers read it; 2026-10-08: transcript changed after the readers read it; 2026-10-09: transcript changed after the readers read it; 2026-10-10: transcript changed after the readers read it; 2026-10-12: transcript changed after the readers read it; 2026-10-14: transcript changed after the readers read it; 2026-10-27: transcript changed after the readers read it; 2026-10-28: transcript changed after the readers read it"
   },
   {
    "id": "data_freshness",
    "required": false,
-   "ok": false,
+   "ok": true,
    "secs": 0.0,
    "what": "the pages are not older than their newest source (raw lessons, Amal trigger, last publish)",
-   "detail": "Amal's answers last checked 2 h ago (scripts/amal_trigger.py: neither its 15-minute task nor the hourly fallback ran); nothing published for 223 h (140 blocked pushes; last: check_rules: exit 1: ... pinned runs use the pinned model (1294 checked) | PASS block  AI-paid-logged      0  Every paid)"
+   "detail": "every lesson in the raw archive is on the site; Amal trigger, Amal's word Doc and publishing are current"
   },
   {
    "id": "medi_corrections",
@@ -177,28 +177,26 @@
    "id": "foreign_script",
    "required": false,
    "ok": false,
-   "secs": 0.3,
+   "secs": 0.8,
    "what": "no transcript line shows the engine's language switch (Chinese/Japanese/Russian/Hebrew/Hindi letters) unfixed (TR-25; a warning only)",
    "detail": "exit 1: 2026-09-04 253.0 'را ー'; 2026-09-30 462.51 'хотим سا-- لـ سا-ساعين.'; 2026-10-28 817.16 'إنت 言 っ て أنا flipping ده بخرب one.'; 2026-10-30 4037.7 'السودا сода is قهوة، right? على، sorry، '; 2026-11-28 2564.5 'الممرض أو الـ دكتور، да.'; 2026-11-28 3240.91 'So سوت علا، no سوت، اه ви-- no سوت علا، '"
   }
  ],
  "warnings": [
-  "step_failures: review_lesson.py 2026-11-28 exit 1; build_lessons_page_data.py (second listen status) exit 1: ] (open since 2026-11-18T14:30, rehear-pages); review_lesson.py 2026-11-17 exit 1 (open since 2026-11-18T17:13, reread:2026-11-17)",
-  "tests_py: exit 1: ...atch_the_pin | FAILED tests/test_taught_to_amal.py::test_AM_19_every_reader_taught_word_in_the_repo_is_judged | FAILED tests/test_final_approval_2026_10_05.py::test_the_grammar_use_counter_and_the_console_read_the_lines_the_pages_show | 7 failed, 980 passed, 1 skipped, 3 xfailed in 143.05s (0:02:23)",
+  "step_failures: review_lesson.py 2026-11-28 exit 1 (open since 2026-11-24T15:29, refresh:2026-11-24); review_lesson.py 2026-11-28 exit 1 (open since 2026-11-29T18:28, refresh:2026-11-28); build_lessons_page_data.py (second listen status) exit 1: ] (open since 2026-11-18T14:30, rehear-pages); review_lesson.py 2026-11-17 exit 1 (open since 2026-11-18T17:13, reread:2026-11-17)",
   "review_freshness: 2026-10-05: transcript changed after the readers read it; 2026-10-06: transcript changed after the readers read it; 2026-10-08: transcript changed after the readers read it; 2026-10-09: transcript changed after the readers read it; 2026-10-10: transcript changed after the readers read it; 2026-10-12: transcript changed after the readers read it; 2026-10-14: transcript changed after the readers read it; 2026-10-27: transcript changed after the readers read it; 2026-10-28: transcript changed after the readers read it",
-  "data_freshness: Amal's answers last checked 2 h ago (scripts/amal_trigger.py: neither its 15-minute task nor the hourly fallback ran); nothing published for 223 h (140 blocked pushes; last: check_rules: exit 1: ... pinned runs use the pinned model (1294 checked) | PASS block  AI-paid-logged      0  Every paid)",
   "medi_corrections: exit 1: mirror older than 2 h (run: python scripts/medi_corrections.py pull)",
   "foreign_script: exit 1: 2026-09-04 253.0 'را ー'; 2026-09-30 462.51 'хотим سا-- لـ سا-ساعين.'; 2026-10-28 817.16 'إنت 言 っ て أنا flipping ده بخرب one.'; 2026-10-30 4037.7 'السودا сода is قهوة، right? على، sorry، '; 2026-11-28 2564.5 'الممرض أو الـ دكتور، да.'; 2026-11-28 3240.91 'So سوت علا، no سوت، اه ви-- no سوت علا، '"
  ],
  "last_block": {
-  "at": "2026-11-29T16:28:03-08:00",
-  "source": "hourly: tutor refresh",
+  "at": "2026-11-29T18:37:01-08:00",
+  "source": "lesson_pipeline: Lesson 2099-01-01: report page + clips",
   "outcome": "blocked",
-  "sha": "61b54e34e1d4e5ab1a3cb770734a503567920fae",
-  "reason": "check_rules: exit 1: ... pinned runs use the pinned model (1294 checked) | PASS block  AI-paid-logged      0  Every paid AI call since 2026-09-28 has a run line (791 checked) | PASS block  AMAL-onsite         0  Amal's pages and Tutor data link only to Anees itself (no claude.ai, Google Docs/Drive or other login-only site); check_pages: exit 1: pages NOT OK: 21 dead audio clip problems. First: lessons/2026-09-04.html: plays clips from data/word-bank-audit.json (1 missing, e.g. lessons/2026-09-04/clips/context-d4fd2f42d7f254d0.mp3) but does not load js/clip-fallback.js, so they are silent",
-  "secs": 240.7,
-  "commits_waiting": "241"
+  "sha": null,
+  "reason": "lesson_coverage: 39 gap(s): 2026-08-25 missing from: lesson audio (nothing committed under docs/lessons/<date>/audio/); 2026-09-04 missing from: lesson audio (nothing committed under docs/lessons/<date>/audio/); 2026-09-05 missing from: lesson audio (nothing committed under docs/lessons/<date>/audio/); 2026-09-10 missing from: lesson audio (nothing committed under docs/lessons/<date>/audio/); 2026-09-11 missing from: lesson audio (nothing committed under docs/lessons/<date>/audio/); 2026-09-14 missing from: lesson audio (nothing committed under docs/lessons/<date>/audio/) (+33 more)",
+  "secs": 4.8,
+  "commits_waiting": ""
  },
- "blocks_before_this_pass": 140,
+ "blocks_before_this_pass": 2,
  "note": "Written only when every required check passed, right before the push. When a check fails the hourly job does not publish, so this page keeps showing the last pass until the next one; the reason for a block is in the hourly log (C:/dev/anees/data/lessons/hourly.log) and in data/publish-guard/state.json on the PC, and appears here as \"last block\" once a later run passes."
 }
