@@ -32,7 +32,7 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 | 2026-10-26 | 95.1 | 294 | 91.7 | 23 | 230 | 0 / 0 |
 | 2026-10-27 | 96.2 -> **95.9** | 223 -> **230** | 88.5 -> **88.8** | 23 | 192 -> **197** | 0 / 0 |
 | 2026-10-28 | 96.4 -> **96.3** | 182 -> **178** | 87.3 -> **87.6** | 22 | 173 -> **178** | 0 / 1 |
-| 2026-10-30 | 94.8 | 270 | 90.7 | 28 | 290 -> **291** | 2 / 0 |
+| 2026-10-30 | 94.8 | 270 -> **271** | 90.7 | 28 | 290 -> **291** | 2 / 0 |
 | 2026-11-02 | 97.7 -> **97.8** | 263 -> **269** | 86.9 -> **87.2** | 35 | 229 -> **234** | 2 / 0 |
 | 2026-11-04 | 98.1 -> **97.7** | 268 -> **266** | 91.9 -> **91.6** | 27 | 209 -> **203** | 1 / 0 |
 | 2026-11-05 | 96.2 | 117 -> **118** | 91.9 | 7 | 86 | 1 / 1 |
@@ -41,7 +41,8 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 | 2026-11-12 | 97.6 -> **97.7** | 147 -> **149** | 87.4 | 25 | 175 -> **174** | 1 / 1 |
 | 2026-11-16 | 95.0 | 372 -> **378** | 88.8 -> **88.9** | 36 | 295 -> **296** | 2 / 1 |
 | 2026-11-17 | 97.0 -> **96.9** | 264 -> **304** | 90.1 -> **89.5** | 24 -> **30** | 213 -> **258** | 0 / 1 |
-| 2026-11-24 | None -> **92.6** | None -> **242** | None -> **87.1** | None -> **26** | None -> **194** | 0 / 1 |
+| 2026-11-24 | None -> **91.7** | None -> **241** | None -> **85.7** | None -> **29** | None -> **196** | 0 / 1 |
+| 2026-11-28 | None -> **94.8** | None -> **250** | None -> **89.1** | None -> **17** | None -> **156** | 0 / 1 |
 
 
 ## Conflicts
@@ -191,11 +192,12 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 - 2026-11-16 46:39 C1r both stand: أشتغل (word-bank right) vs أشتغل كتير -> شغل كتير (readers not-scored) - the Word Bank's context review already settled it: unchanged
 - 2026-11-16 46:40 C1p both stand: كتير. (word-bank right) vs أشتغل كتير -> شغل كتير (readers not-scored) - slip elsewhere in the phrase: the word stays right
 - 2026-11-17 1:01:33 C1q Medi?: لا (word-bank right) vs لا فاتي -> فترة (readers wrong) - which word of the phrase was wrong: Medi
-- 2026-11-24 00:35 C1a both stand: بكون (word-bank right) vs بكون أحسن -> أحسن (readers asked) - he asked for another word: both stand
-- 2026-11-24 00:35 C1a both stand: أحسن. (word-bank right) vs بكون أحسن -> أحسن (readers asked) - he asked for another word: both stand
 - 2026-11-24 21:23 C1a both stand: فكر؟ (word-bank right) vs فكر -> أفكار (readers not-scored) - he asked for another word: both stand
-- 2026-11-24 50:33 C1q Medi?: واحدة (word-bank right) vs واحدة مرة -> أول مرة (readers wrong) - which word of the phrase was wrong: Medi
-- 2026-11-24 50:33 C1p both stand: مرة (word-bank right) vs واحدة مرة -> أول مرة (readers wrong) - slip elsewhere in the phrase: the word stays right
+- 2026-11-24 30:58 C1a both stand: شهر (word-bank right) vs ام شهر -> مرشح (readers asked) - he asked for another word: both stand
+- 2026-11-24 50:33 C1q Medi?: واحدة (word-bank right) vs لا واحدة مرة -> لأول مرة (readers not-scored) - which word of the phrase was wrong: Medi
+- 2026-11-24 50:33 C1p both stand: مرة (word-bank right) vs لا واحدة مرة -> لأول مرة (readers not-scored) - slip elsewhere in the phrase: the word stays right
+- 2026-11-28 11:05 C1a both stand: بطاطا (word-bank right) vs بطاطا مفرومة -> بطاطا مهروسة (readers not-scored) - he asked for another word: both stand
+- 2026-11-28 59:26 C1q Medi?: Atis (word-bank right) vs Atis -> عطسة (readers wrong) - which word of the phrase was wrong: Medi
 
 ## Medi's corrections (PR-15)
 

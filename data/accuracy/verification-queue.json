@@ -1,13 +1,14 @@
 {
  "about": "Scored rows that need an independent audio or human check before they count in any verified total. Record each check in data/accuracy/verifications.json (append-only: uid, method audio|human, reviewer, verdict confirmed|rejected|changed, evidence {t_start, t_end, quote}, confidence, at).",
- "count": 20,
+ "count": 9,
  "by_date": {
   "2026-10-27": 1,
   "2026-11-10": 1,
   "2026-11-11": 1,
   "2026-11-16": 2,
-  "2026-11-17": 3,
-  "2026-11-24": 12
+  "2026-11-17": 2,
+  "2026-11-24": 1,
+  "2026-11-28": 1
  },
  "rows": [
   {
@@ -163,27 +164,6 @@
    "listen_to": "08:12"
   },
   {
-   "uid": "FA-4ab473d6",
-   "date": "2026-11-17",
-   "t": "44:27",
-   "t_amal": "44:30",
-   "kind": "vocab-A",
-   "tier": 2,
-   "bucket": null,
-   "medi_said": "عناكيب",
-   "amal_said": "Ana akab. [laughs]",
-   "wrong": "عناكيب",
-   "right": "عناكب",
-   "why_check": [
-    "reader confidence low"
-   ],
-   "check": "audio or human",
-   "stage": "needs the second judge (audio)",
-   "second_judge": null,
-   "listen_from": "44:17",
-   "listen_to": "44:50"
-  },
-  {
    "uid": "FA-fdfd3ec4",
    "date": "2026-11-17",
    "t": "57:28",
@@ -209,257 +189,55 @@
    "listen_to": "57:50"
   },
   {
-   "uid": "FA-da6a44b3",
+   "uid": "FA-0a587b11",
    "date": "2026-11-24",
-   "t": "03:41",
-   "t_amal": "03:43",
+   "t": "36:26",
+   "t_amal": "36:28",
    "kind": "vocab-A",
-   "tier": 1,
+   "tier": 2,
    "bucket": null,
-   "medi_said": "درجة.",
-   "amal_said": "بس temperature. مش degree. ... Heat. ... حرارة.",
-   "wrong": "درجة",
-   "right": "حرارة",
+   "medi_said": "It's بجوز، right?",
+   "amal_said": "بتجوز.",
+   "wrong": "بجوز",
+   "right": "بتجوز",
    "why_check": [
     "decided by the third reader alone, in one pass only"
    ],
    "check": "audio or human",
-   "stage": "needs the second judge (audio)",
-   "second_judge": null,
-   "listen_from": "03:31",
-   "listen_to": "04:03"
+   "stage": "waiting for Amal (the two AIs disagree)",
+   "second_judge": {
+    "reviewer": "codex gpt-6-astra",
+    "verdict": "rejected",
+    "reason": "No clear correction at 36:28: Amal’s «بتجوز» answers his confirmation question, and the mixed dialect transcription gives his original word as «بتجوز» too. The explicit correction later concerns «حدا» with a plural verb, not this claimed missing ت."
+   },
+   "listen_from": "36:16",
+   "listen_to": "36:48"
   },
   {
-   "uid": "FA-767be559",
-   "date": "2026-11-24",
-   "t": "18:05",
-   "t_amal": "18:09",
+   "uid": "FA-02e1263c",
+   "date": "2026-11-28",
+   "t": "53:07",
+   "t_amal": "53:12",
    "kind": "grammar",
    "tier": null,
    "bucket": "A3",
-   "medi_said": "Uh، شوربة جاج وبصة و...",
-   "amal_said": "شورى. ... شو را. ... شربت. (shorabet)",
-   "wrong": "شوربة جاج",
-   "right": "شوربت جاج",
+   "medi_said": "So أحبك.",
+   "amal_said": "أهتك.",
+   "wrong": "أحبك",
+   "right": "أحتك (2a77tek)",
    "why_check": [
+    "decided by the third reader alone, in one pass only",
     "the transcript under it is disputed (engine wrote something else)"
    ],
    "check": "audio",
-   "stage": "needs the second judge (audio)",
-   "second_judge": null,
-   "listen_from": "17:55",
-   "listen_to": "18:29"
-  },
-  {
-   "uid": "FA-02ba313c",
-   "date": "2026-11-24",
-   "t": "23:05",
-   "t_amal": "23:14",
-   "kind": "grammar",
-   "tier": null,
-   "bucket": "D4",
-   "medi_said": "إنه ما بقدر، uh، أعمله عمل، uh، كل شي.",
-   "amal_said": "عمل؟ ... It's the same ما بقدر أعمل إشي. I can't do anything.",
-   "wrong": "أعمله عمل",
-   "right": "أعمل إشي",
-   "why_check": [
-    "decided by the third reader alone, in one pass only"
-   ],
-   "check": "audio or human",
-   "stage": "needs the second judge (audio)",
-   "second_judge": null,
-   "listen_from": "22:55",
-   "listen_to": "23:34"
-  },
-  {
-   "uid": "FA-d6a932b8",
-   "date": "2026-11-24",
-   "t": "25:57",
-   "t_amal": "25:59",
-   "kind": "vocab-A",
-   "tier": 2,
-   "bucket": null,
-   "medi_said": "امفالزنا؟",
-   "amal_said": "مفلوز.",
-   "wrong": "امفالزنا",
-   "right": "مفلوز",
-   "why_check": [
-    "decided by the third reader alone, in one pass only"
-   ],
-   "check": "audio or human",
-   "stage": "needs the second judge (audio)",
-   "second_judge": null,
-   "listen_from": "25:47",
-   "listen_to": "26:19"
-  },
-  {
-   "uid": "FA-f8b0bffd",
-   "date": "2026-11-24",
-   "t": "26:12",
-   "t_amal": "26:16",
-   "kind": "vocab-A",
-   "tier": 1,
-   "bucket": null,
-   "medi_said": "Oh I don't remember. See امشفا، امشف something.",
-   "amal_said": "مرشح.",
-   "wrong": "امشف",
-   "right": "مرشح",
-   "why_check": [
-    "decided by the third reader alone, in one pass only"
-   ],
-   "check": "audio or human",
-   "stage": "needs the second judge (audio)",
-   "second_judge": null,
-   "listen_from": "26:02",
-   "listen_to": "26:36"
-  },
-  {
-   "uid": "FA-e3b28e9a",
-   "date": "2026-11-24",
-   "t": "30:18",
-   "t_amal": "30:20",
-   "kind": "grammar",
-   "tier": null,
-   "bucket": "D2",
-   "medi_said": "آآآ، من",
-   "amal_said": "Mm, over.",
-   "wrong": "من",
-   "right": "على",
-   "why_check": [
-    "decided by the third reader alone, in one pass only"
-   ],
-   "check": "audio or human",
-   "stage": "needs the second judge (audio)",
-   "second_judge": null,
-   "listen_from": "30:08",
-   "listen_to": "30:40"
-  },
-  {
-   "uid": "FA-3b5da61d",
-   "date": "2026-11-24",
-   "t": "41:53",
-   "t_amal": "41:58",
-   "kind": "grammar",
-   "tier": null,
-   "bucket": "B3",
-   "medi_said": "Uh, ana bazun inne yista'malu kalimat sahil.",
-   "amal_said": "إنه بيستعملوا. No. Yes.",
-   "wrong": "yista'malu",
-   "right": "بيستعملوا",
-   "why_check": [
-    "decided by the third reader alone, in one pass only"
-   ],
-   "check": "audio or human",
-   "stage": "needs the second judge (audio)",
-   "second_judge": null,
-   "listen_from": "41:43",
-   "listen_to": "42:18"
-  },
-  {
-   "uid": "FA-806ac2d7",
-   "date": "2026-11-24",
-   "t": "41:53",
-   "t_amal": "42:13",
-   "kind": "grammar",
-   "tier": null,
-   "bucket": "A8",
-   "medi_said": "yista'malu kalimat sahil.",
-   "amal_said": "So كلماتهم سهلين.",
-   "wrong": "kalimat sahil",
-   "right": "كلماتهم سهلين",
-   "why_check": [
-    "decided by the third reader alone, in one pass only"
-   ],
-   "check": "audio or human",
-   "stage": "needs the second judge (audio)",
-   "second_judge": null,
-   "listen_from": "41:43",
-   "listen_to": "42:33"
-  },
-  {
-   "uid": "FA-bf1ceaca",
-   "date": "2026-11-24",
-   "t": "45:02",
-   "t_amal": "45:07",
-   "kind": "grammar",
-   "tier": null,
-   "bucket": "D1",
-   "medi_said": "ana kulit fi telefoni.",
-   "amal_said": "Comment? Ala. ... I was on my phone.",
-   "wrong": "fi telefoni",
-   "right": "على تلفوني",
-   "why_check": [
-    "the transcript under it is disputed (engine wrote something else)"
-   ],
-   "check": "audio",
-   "stage": "needs the second judge (audio)",
-   "second_judge": null,
-   "listen_from": "44:52",
-   "listen_to": "45:27"
-  },
-  {
-   "uid": "FA-13a9a902",
-   "date": "2026-11-24",
-   "t": "46:58",
-   "t_amal": "47:03",
-   "kind": "grammar",
-   "tier": null,
-   "bucket": "A9",
-   "medi_said": "bas il, uh, Arabi",
-   "amal_said": "Arabiyan or Arab.",
-   "wrong": "il Arabi",
-   "right": "el-3arab",
-   "why_check": [
-    "decided by the third reader alone, in one pass only"
-   ],
-   "check": "audio or human",
-   "stage": "needs the second judge (audio)",
-   "second_judge": null,
-   "listen_from": "46:48",
-   "listen_to": "47:23"
-  },
-  {
-   "uid": "FA-b3793b6e",
-   "date": "2026-11-24",
-   "t": "50:21",
-   "t_amal": "50:25",
-   "kind": "vocab-A",
-   "tier": 1,
-   "bucket": null,
-   "medi_said": "لما يشوفوا ما بعد ... الـ--",
-   "amal_said": "بس each other.",
-   "wrong": "ما بعد",
-   "right": "بعض",
-   "why_check": [
-    "reader confidence low",
-    "decided by the third reader alone, in one pass only"
-   ],
-   "check": "audio or human",
-   "stage": "needs the second judge (audio)",
-   "second_judge": null,
-   "listen_from": "50:11",
-   "listen_to": "50:45"
-  },
-  {
-   "uid": "FA-289b6cd4",
-   "date": "2026-11-24",
-   "t": "57:02",
-   "t_amal": "57:04",
-   "kind": "vocab-A",
-   "tier": 2,
-   "bucket": null,
-   "medi_said": "Is it baskara؟",
-   "amal_said": "بسكر. You take ان and then you add بي.",
-   "wrong": "baskara",
-   "right": "بسكر",
-   "why_check": [
-    "decided by the third reader alone, in one pass only"
-   ],
-   "check": "audio or human",
-   "stage": "needs the second judge (audio)",
-   "second_judge": null,
-   "listen_from": "56:52",
-   "listen_to": "57:24"
+   "stage": "waiting for Amal (the two AIs disagree)",
+   "second_judge": {
+    "reviewer": "codex gpt-6-astra",
+    "verdict": "unsure",
+    "reason": "The learner tracks are garbled, while both mixed transcriptions show a ت-bearing form before Amal’s «أحتك». Her repetition alone cannot establish that he omitted ت; the clearly explicit correction concerns «سيئ / سيئة»."
+   },
+   "listen_from": "52:57",
+   "listen_to": "53:32"
   }
  ]
 }

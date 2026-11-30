@@ -1,20 +1,195 @@
+# Table of Contents
+
+Select a topic to open its tab, or a section to jump directly to its heading.
+
+## Foundations
+
+### [Latest Topic](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.0)
+
+[Newest Nouns](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.0#heading=h.v4vbisrnv5s1)
+
+[Health and Illness](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.0#heading=h.mqgq5nxknv8w)
+
+### [Introductions and Pleasantries](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.e86g5934mt30)
+
+[Introductions](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.e86g5934mt30#heading=h.uh47okd3udo8)
+
+[Greetings](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.e86g5934mt30#heading=h.ubjtu2o34zmc)
+
+[Pleasantries & Social expression](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.e86g5934mt30#heading=h.kbdq214vekli)
+
+### [Numbers](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.ppq3b9m8nx3u)
+
+### [Question Tools](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.ng8da46vrtel)
+
+### [Everyday Expressions](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.9hl9kqt1jurd)
+
+[Arabic sound expressions](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.9hl9kqt1jurd#heading=h.2xj396bwaaez)
+
+## Sentence Building
+
+### [Sentence Building Tools](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.pd9nhg5bx8c4)
+
+### [Function Words and Structures](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.z11mupxy2hqd)
+
+### [Quantity and Degree](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.i8s8m993kq9n)
+
+### [Adjectives](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.4ah2wn58ziiy)
+
+[Taste Adjectives](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.4ah2wn58ziiy#heading=h.159hlzf74vj3)
+
+[Shape/size Adjectives](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.4ah2wn58ziiy#heading=h.x29onrqiipqz)
+
+[Feelings / Emotions](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.4ah2wn58ziiy#heading=h.vltvf5nkd2uh)
+
+[People Adjectives / Traits](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.4ah2wn58ziiy#heading=h.k83uxxvwr3ah)
+
+[General Adjectives](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.4ah2wn58ziiy#heading=h.popujb3c8asj)
+
+[Colors](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.4ah2wn58ziiy#heading=h.5hhi7ol3su6x)
+
+### [Time and Calendar](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.yxqgrkc0b1tf)
+
+[Adverbs of Time](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.yxqgrkc0b1tf#heading=h.bzypfbe8ts32)
+
+[Times of Day](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.yxqgrkc0b1tf#heading=h.mmvpu5z1u2o1)
+
+[Clock](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.yxqgrkc0b1tf#heading=h.efyp004q7v6g)
+
+[Units of Time](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.yxqgrkc0b1tf#heading=h.qrjppc9lojy3)
+
+[Calendar](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.yxqgrkc0b1tf#heading=h.aoy6lrf0wdls)
+
+### [Location and Directions](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.6d0pu0lk7e24)
+
+## Verbs and Grammar
+
+### [Verbs](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.9l8mfp3z3wdp)
+
+### [Past Tense](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.vq81d4lgg4n6)
+
+[Normal verbs (3 consonants and more):](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.vq81d4lgg4n6#heading=h.cdwvsg8aos)
+
+[How Do We Turn Normal Verbs to Past?](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.vq81d4lgg4n6#heading=h.b67hwb5abvs6)
+
+[“A” internal flip](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.vq81d4lgg4n6#heading=h.41aqqkoxfrlw)
+
+[“E” Internal Flip](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.vq81d4lgg4n6#heading=h.nnd4r110i1kk)
+
+[2\. Middle Long Vowel Verbs Category](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.vq81d4lgg4n6#heading=h.ficdr0kj9v13)
+
+[How Do We Turn Middle Long Vowel Verbs into Past?](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.vq81d4lgg4n6#heading=h.ax69w0z75cti)
+
+[Notes:](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.vq81d4lgg4n6#heading=h.22gnyo635jwb)
+
+[“Oo” Middle Long Vowel Verbs](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.vq81d4lgg4n6#heading=h.lvy093w2v25h)
+
+["Ee” Middle Long Vowel](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.vq81d4lgg4n6#heading=h.s9alvt4shuat)
+
+[“Aa” Middle Long Vowel Verbs](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.vq81d4lgg4n6#heading=h.8ji27xosk52u)
+
+[3\. End Vowel and Short Verbs](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.vq81d4lgg4n6#heading=h.z3m035dlukss)
+
+[How Do We Turn Short and End Vowel Verbs into Past ?](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.vq81d4lgg4n6#heading=h.20i24fc1dz1c)
+
+[End Vowel Verbs](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.vq81d4lgg4n6#heading=h.58lz7xl0ykcg)
+
+[Short Verbs](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.vq81d4lgg4n6#heading=h.sronb0s6s4yg)
+
+[Irregular End Vowel Verbs](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.vq81d4lgg4n6#heading=h.7112weswyo7t)
+
+### [Imperative (Commands)](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.jdbqm898g5bj)
+
+### [Causative Verbs](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.suylz75l2qm3)
+
+[Doubled Middle](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.suylz75l2qm3#heading=h.2nw9uhd3zsbz)
+
+[T Causative Verbs](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.suylz75l2qm3#heading=h.lomkof5amb1j)
+
+[N Causative Verbs](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.suylz75l2qm3#heading=h.hexdsl2by1ev)
+
+### [Verb–Preposition Collocations](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.kqgqjpu1363y)
+
+### [Grammar Terminology](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.k8kjzhatceai)
+
+[Grammar terminology (vocabulary table)](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.k8kjzhatceai#heading=h.t1uhcnhld81x)
+
+## Thematic Vocabulary
+
+### [People, Family, and Professions](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.xhy20rywibp)
+
+[People](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.xhy20rywibp#heading=h.s4b473jwlkpw)
+
+[Family](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.xhy20rywibp#heading=h.c0zasimbxk2n)
+
+[Professions](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.xhy20rywibp#heading=h.olaqe0wgliew)
+
+### [Food and Drink](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.8s5vafutbs9v)
+
+[Breakfast & Snacks](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.8s5vafutbs9v#heading=h.m8ok92tx6bp5)
+
+[Fruits](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.8s5vafutbs9v#heading=h.gb0ei0qiwmkc)
+
+[Vegetables](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.8s5vafutbs9v#heading=h.bl3g2cymgv4t)
+
+### [Household Items](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.nqu2wnafjzpx)
+
+### [Body Parts and Clothing](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.1c0ts4thi2hj)
+
+[Body Parts](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.1c0ts4thi2hj#heading=h.26sy5obaayzg)
+
+[Clothing](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.1c0ts4thi2hj#heading=h.8ev136q2648a)
+
+### [Nature and Places](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.sl10sn8nutb0)
+
+[Nature](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.sl10sn8nutb0#heading=h.aj7rsm8k0wz7)
+
+[Places](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.sl10sn8nutb0#heading=h.wg7y2u8dx4gm)
+
+### [Animals](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.hr2sq8bcf7i7)
+
+### [Travel and Weather](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.ikwp4v5cd2t1)
+
+[Travel](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.ikwp4v5cd2t1#heading=h.3mazbmfuznyv)
+
+[Weather](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.ikwp4v5cd2t1#heading=h.d7lbcnv05htc)
+
+### [Wedding and Marriage](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.cs660krjczr5)
+
+## Miscellaneous
+
+### [Miscellaneous Nouns](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.44cmn819x1pi)
+
 # Newest Nouns 
 
-## Wedding \+ Marriage 
+## Health and Illness
 
 | Transliteration | Plural | Arabic | English |
-| ----- | ----- | ----- | ----- |
-| 5utbe | 5utbaat | خطبة | Engagement |
-| 5ateeb | 5utaba? | خطيب | Fiancé |
-| 5ateebe | — | خطيبة | Fiancée |
-| 3urus | A3raas  | عرس | Wedding |
-| 3aroos | — | عروس | Bride |
-| 3arees | — | عريس | Groom |
-| 3ersaan | — | عرسان | Bride and groom |
-| Badlet 3aroos | — | بدلة عروس | Bride's dress |
-| 5aatem | 5awaatem | خاتم | Ring |
-| Shahar 3asal | — | شهر عسل | Honeymoon |
-| Ana batjawwaz |  | أنا بتجوز | I get married  |
+| :---- | :---- | :---- | :---- |
+| Marad | Amraad | مرض / أمراض | Sickness / Illness / Disease |
+| Bamrad |  | بمرض | I get sick |
+| Marid/a |  | مريض/ة | Sick |
+| Enfluanza |  | إنفلونزا | Flu (fever, body aches, etc.) |
+| Mfalwez/e |  | مفلوز/ة | Having the flu (adjective \+ current state) |
+| Bafalwez |  | بفلوز | I get the flu |
+| Rashe7 |  | رشح | A cold / Common cold |
+| Barashe7 |  | برشح | I catch a cold |
+| Mrashe7/a |  | مرشح/ة | Having a cold (adjective \+ current state) |
+| 7araara |  | حرارة | Fever / Temperature |
+| Qa77a / 2a77a |  | قحة | A cough / Coughing (noun) |
+| Baqu77 / ba2u77 |  | بقح | I cough |
+| 3ates |  | عطس | Sneezing (noun) |
+| 3atsa |  | عطسة | A sneeze |
+| Ba3tos |  | بعطس | I sneeze |
+| Dawa (M) | Adwiye/a | دوا / أدوية | Medicine / Medicines |
+| Ba6eeb |  | بطيب | I get better / recover / heal (from illness or injury) |
+| Baskar |  | بسكر | I get drunk |
+| Sakraan/e/a |  | سكران/ة | Drunk |
+| Mustashfa | Mustashfayaat | مستشفى / مستشفيات | Hospital / Hospitals |
+| 3iyaade/a | 3iyaadaat | عيادة / عيادات | Clinic / Doctor’s office |
+| 9aidaliyye/a | 9aidaliyyaat | صيدلية / صيدليات | Pharmacy |
+| Doktoor/a | Dakaatra | دكتور/ة / دكاترة | Doctor / Doctors |
+| Mummared/a |  | ممرض/ة | Nurse |
 
 # Introductions, greetings , and Pleasantries 
 
@@ -166,127 +341,229 @@
 | ميتين | metein | two hundred |
 | ألفين | alfein | two thousand |
 
-## Food & Drink 
+## Question Tools
 
-### Breakfast & Snacks
-
-| Arabic | Transliteration | English |
+| Transliteration | Arabic | English |
 | :---- | :---- | :---- |
-| خبز | 5ubez | Bread |
-| زبدة | Zibdeh | Butter |
-| كورن فليكس | Corn Flicks | Cereal |
-| جوز هند | Joz hind | Coconut |
-| كريمة | Kraima | Cream |
-| أكل | Akel | Food |
-| عسل | 3asal | Honey |
-| بوظة | Buzah | Ice cream |
-| طاطلي / تاتلي | Ta6li / tatli | Jam |
-| خردل | 5ardal | Mustard |
-| زبدة الفستق | Zibdet Alfustu2 | Peanut butter |
-| فستق | Fustu2 | Peanuts |
-| بوشار | Bushar | Popcorn |
-| زبيب | Zbeeb | Raisin |
-| قرفة | 2erfeh | Sinamonn Cinnamon |
-| شاي | Shai | Tea |
-| خبزة | 5ubza | a loaf of bread |
-| بيضة | baida | an egg |
-| جبنة | Jebneh | cheese |
-| قهوة | Ahweh | coffee |
-| بيض | baid | eggs |
-| عصير | 3a9ir | juice |
-| حليب | 7alib | milk |
-| لبن | Laban | ourgat |
-| لبنة | labaneh | sower cream |
-| فطور | Ftur | tomatoBreakfast |
+| Shu | شو | What? |
+| Meen | مين | Who? |
+| Wain | وين | Where? |
+| Leish | ليش | Why? |
+| Keef | كيف | How? |
+| Emta | إمتى | When? |
+| Ay | أي | Which? |
+| Kam | كم | How many / How much? |
+| 2addaish | قديش | How much / How long? |
+| Kul 2addaish | كل قديش | How often? |
+| 2addaish sarlak / sarlek | قديش صارلك | How long have you been…? |
+| Min emta | من إمتى | Since when? |
+| La emta | لإمتى | Until when? |
+| La 2addaish | لقديش | For how long? |
+| Kam marra | كم مرة | How many times? |
+| Kam marra bil-usboo3 / bil-shaher / bil-sane | كم مرة بالأسبوع / بالشهر / بالسنة | How many times a week / month / year? |
+| Shu fi? | شو في | What’s wrong? What’s there? |
 
-### Fruits
+## Everyday Expressions 
 
-| Arabic | Transliteration | English |
-| :---- | :---- | :---- |
-| لوز | Loz | Almond |
-| تفاح | Tuffa7 | Apple |
-| مشمش | Meshmesh | Apricot |
-| موز | Moz | Banana |
-| توت | Toot | Berry |
-| كرز | Karaz | Cherries |
-| تين | Teen | Figs |
-| فواكه / فواكي | Fawakeh / fawaki | Fruits |
-| عنب | 3enab | Grapes |
-| لوز أخضر | Loz a5dar | Green almond |
-| ليمون | Laimoon | Lemon |
-| برتقال / بردقان | Burtuqal / Burd2an | Orange |
-| خوخ / خوخ | 5oa5 / Khoakh | Peach |
-| برقوق | Bar2u2 | Plum |
-| رمان | Rumman | Pomigranet |
-| فراولة | Farawla | Strawberry |
-| كلمنتينا | Kalamantina | Tangerine (Clementine) |
-| جوز | Joz | Walnut |
-| بطيخ / بطيخ | Batti5 / Battikh | Watermelon |
-| شمام | Shummam | cantilope |
+| Transliteration | Arabic | English |
+| ----- | ----- | ----- |
+| **Maashi** | ماشي | Sounds good / Okay / Alright |
+| **Ma3lesh** | معلش | It’s fine / Don’t worry about it / Never mind |
+| **Bahemm** | بهم | I matter |
+| **Beyhemm** | بيهم | It matters |
+| **Beyhemmni** | بيهمني | It matters to me |
+| **Wala yhemmak** | ولا يهمك | Don’t let it bother you / Don’t worry about it / You got it |
+| **Hay** | هي | Here is… |
+| **Hayyo** | هيو | Here it is |
+| **Hayni** | هيني | Here I am |
+| **Basee6** | بسيط | Simple |
+| **Basee6a** | بسيطة | Easy / Minor / Easily fixable / No worries |
+| **Sur3a** | سرعة | Speed |
+| **Bsur3a** | بسرعة | Quickly / Hurry up |
+| **Ra2ey** | رأي | Opinion |
+| **Bira2yi** | برأيي | In my opinion / I think |
+| **Bra2yi el-jaaj mish zaaki** | برأيي الجاج مش زاكي | In my opinion, the chicken isn’t good / I think the chicken isn’t tasty |
+| **Shu ra2yak/ek?** | شو رأيك؟ | What do you think? / What’s your opinion? |
+| **Shu ra2yak/ek \+ verb (no b-)** | شو رأيك \+ فعل | How about…? / What do you think about…? |
+| **Shu ra2yak ne7dar musalsal?** | شو رأيك نحضر مسلسل؟ | What do you think? / How about we watch a show? |
+| **Shu ra2yak/ek bi-/fi…?** | شو رأيك بـ…؟ / شو رأيك في…؟ | What do you think about…? / What’s your take on…? |
+| **Shu ra2yak bi-el-soora?** | شو رأيك بالصورة؟ | What do you think about the picture? |
+| **Bra2yak \+ verb (no b-)** | برأيك \+ فعل | Do you think…? / Do you think we should…? |
+| **Bra2yak laazem ne6la3?** | برأيك لازم نطلع؟ | Do you think we should go out? |
+| **Bra2yak ab3atlo resaale?** | برأيك أبعتله رسالة؟ | Do you think I should send him a message? |
+| **Shu maalak/ek?** | شو مالك؟ | What’s wrong with you? |
+| **Zabe6 / Byizbu6** | زبط / بيزبط | To work out / To work as planned / To be possible or permissible |
+| **Belzzab6 / Bezzab6** | بالضبط | Exactly |
+| **Qaṣd / Azd** | قصد | Intention / Meaning |
+| **Shu 2azdak/ek?** | شو قصدك؟ | What do you mean? |
+| **Azdi** | قصدي | I mean / What I mean is… |
+| **Bel2asd** | بالقصد | Intentionally / On purpose |
+| **Mish bel2asd** | مش بالقصد | Unintentionally / By accident |
+| **Mish azdi** | مش قصدي | I didn’t mean it / It wasn’t my intention |
+| **Wejhi 7ilu 3alaik/i** | وجهي حلو عليك | I bring good luck to you  |
+| **Akeed**  | أكيد | Deffinitely / surely |
+| **Mit2akked/e/a** | متأكد | Sure / certain |
+| **Shwai shwai** | شوي شوي | Slowly  |
+| **7asab** | حسب | It depends |
+| **Haiku ishi** | هيك اشي | Something like this / such a thing |
+| **Hada hu** | هاد هو | That’s it / that’s the one |
+| **6a3em** | طعم | لTaist / flavore  |
+| **ree7a**  | ريحة | Smell  |
+| **Bishakel 3aam** | بشكل عام | In general  |
+| **Yaa 7araam**  | يا حرام | Poor you / what a pity  |
+| **mumtaaz** | ممتاز | Excellent / perfect  |
+| **wa-a5eeran** | وأخيراً  | Finally |
+| **dorak**  | دورك | Your turn  |
+| **Keef sert/i** | كيف صرت  | How are you since (something happened) |
+| **Shu el-a5baar** | شو الأخبار | What’s the news / what’s up / how’s it going  |
+| **Shu el-farq bein** | شو الفرق بين | What’s the difference between  |
+| **la7za** | لحظة | One moment wait a moment |
 
-### Vegetables
+### Arabic sound expressions 
 
-| Arabic | Transliteration | English |
-| ----- | :---- | :---- |
-| فاصوليا | Fasulia | Beans |
-| بنجر | Banjar | Beet |
-| فلفل حلو | Felfel 7ilu | Bell pepper |
-| ملفوف | Malfuf | Cabbage |
-| جزر | Jazar | Carrots |
-| كرفس | Krafs | Celery |
-| ذرة | Durah | Corn |
-| خيار | 5iar | Cucumber |
-| باذنجان | Baitenjan | Eggplant |
-| تومة | Tomeh | Garlic |
-| كاسة | kaseh | Glass |
-| فلفل حراق / بهرا | Felfel Be7re2 / behre' | Hot pepper |
-| أكلت | Akalet | I ate |
-| شربت | Shrebet | I drank |
-| خس / خس | 5ass / khass | Latus |
-| ليمون | Laimun | Lemon |
-| فطر | Fiter | Mushroom |
-| زيت | Zait | Oil |
-| زيت زيتون | Zait zaitun | Olive oil |
-| زيتون | Zaitun | Olives |
-| بصل | basal | Onion |
-| فلفل | Felfel | Pepper |
-| صحن | Sa7en | Plate |
-| بطاطا / بطاطا | Ba6a6a / Batata | Potato |
-| فجل | Fejel | Radish |
-| ملح | Male7 | Salt |
-| سكر | Sukkar | Sugar |
-| خضرة / خضرة | 5udra / Khudra | Vegetables |
-| زهر | Zahar | cauliflower |
-| سلطة / سلتة | sala6a / salta | salad |
-| سبانخ | sabane5 | spinach |
-| بندورة | Bandora | tomato |
-| كوسا | Kusa | zucchini |
-| نعنع  | na3na3 | Mint |
+| Sound | Arabic | English equivalence  |
+| :---- | ----- | :---- |
+| A77 / A77u / a77i | أحح/و/ي | Said when feeling cold  |
+| Ya33 / ya33u / ya33i | يع/و/ي | Eeew / when something is disgusting  |
+| a55 | أخ | When something hurts  |
+| yamma | يما | Said when startled or scared  |
 
-Meat & Other Food Items
+## Sentence Toolbox 
 
-| Arabic | Transliteration | English |
-| ----- | :---- | :---- |
-| لحم عجل | La7em 3ejel | Beef |
-| جاج | Jaj | Chicken |
-| صدف محار صغير / صدف | Sadaf ma7ar s8eir / sadaf | Clams |
-| سلطعون | Salta3on | Crab |
-| عشا | 3asha | Dinner |
-| سمك | Samak | Fish |
-| لحمة مفرومة | La7meh mafrumeh | Ground beef |
-| لحم خروف | La7em 5aruf | Lamb |
-| عدس | 3adas | Lentil |
-| غدا | 8ada | Lunch |
-| لحمة | La7meh | Meat |
-| محار | Ma7ar | Oyster |
-| لحم خنزير | La7em 5anzir | Pork |
-| رز | Ruz | Rice |
-| نقانق / سجق | Na2ane2 / sujo2 | Sausage |
-| جمبري | Gambari | Shrimp |
-| شوربة | Shoraba | Soup |
-| حبش | 7abash | Turkey |
-| مكسرات | Mukassaraat | Nutts  |
-| فستق حلبي | Fustu2 7alabi | Pistachio  |
+| Transliteration | Arabic | English |
+| ----- | ----- | ----- |
+| U / W | و | And |
+| Aw | أو | Or |
+| ah | اه | Yes |
+| La / la2 | لا | no |
+| Bass | بس | But / Only / Just |
+| La2anno | لأنو | Because |
+| Ya3ni | يعني | I mean... / like / so |
+| Kamaan | كمان | Also / More / Too |
+| Marra | مرة | One time |
+| martain | مرتين | Twice / two times |
+| Marraat | مرات | Times / Sometimes |
+| Kaman marra | كمان مرة | One more time |
+| Kaman Shwai | كمان شوي | A bit more / In a little bit |
+| Kul | كل | Every / All |
+| kulshi | كلشي | Everything |
+| Kul yoam | كل يوم | Every day |
+| Kul 7ada / waa7ad | كل واحد/حدا | Every / each one |
+| Elkul | الكل | All / everyone |
+| Wla | ولا | No / nor |
+| wala eshi | ولا اشي | Nothing |
+| wala 7ada | ولا حدا | No one |
+| wala yoam | ولا يوم | No day |
+| Wala marra | ولا مرة | Never / not once |
+| Eshi | اشي | Something / a thing |
+| Ay | أي | Any / which |
+| Ay eshi | أي اشي | Anything |
+| Ay 7ada / waa7ad | أي حدا | Anyone |
+| Ay yoam | أي يوم | Any day |
+| Mumken / yemken | م/يمكن | Maybe / Might / May / Possible |
+| Iza | إذا | If |
+| ra7 | رح | Will |
+| Lamma | لما | When (Conditional) |
+| Enno | أنو | That (Connector) |
+| Juwwa | جوا | Inside |
+| Barra | برا | Outside |
+| Fi | في | In / There is |
+| Ma3 | مع | With |
+| Min | من | From |
+| 3an | عن | About |
+| 3ala | على | On / to / at |
+| la | لَ | For / to |
+| بِ | Bi | In/inside/at |
+| Shwai | شوي | A little / A bit |
+| Kteer | كتير | A lot / very |
+| 3aadatan / bil3aade | عادةً / بالعادة | Usually |
+| Sheklo | شكلو | Seems like / Looks like / Apparently  |
+| Jaay 3ala bali | جاي على بالي | I feel like / in the mood for |
+| Jadd / 3anjad  | جد / عن جد  | Seriously / Really |
+| 3ashaan | عشان | Because / For the sake of |
+| Heik | هيك | Like this / this way |
+| 3ashaan heik | عشان هيك | That’s why / therefore / because of this |
+| bidoon  | بدون | Without |
+| taani  | تاني | Other / else |
+| 8air | غير | Other / different / else |
+| Eshi taani/ 8air eshi | اشي تاني غير اشي | Something else |
+| nafs  | نفس | Same |
+| la7aal | لحال | a lone / on its own |
+| sa7  | صح | True / correct / right |
+| mazboo6/a | مضبوط  | Correct / right  |
+| 8ala6 | غلط | Wrong / incorrect |
+| Ba3ad | بعض | Each other |
+| Ma3 ba3ad | مع بعض | Together |
+| Ma ma3i/o… | ما معي/و… | There’s no … with me/him |
+| zayy | زي  | Like |
+| a8lab  | أغلب | Most |
+| 7awaali | حوالي | Around / approximately |
+| 7awaalain | حوالين | Around / surrounding  |
+| Aktar … | أكثر … | The most |
+| Haada hu | هذا هو | That’s it  |
+| bilmiyye/a | بالمية | Percentage  |
+| 3ala8lab | عالأغلب | Most likely  |
+|  |  |  |
+
+## Function (tool) words
+
+| Transliteration | Arabic | English |
+| ----- | ----- | ----- |
+| Awal | أول | First / beginning |
+| Awal \+ noun | أول \+ اسم | First / the first… |
+| Awal \+ el \+ noun | أول \+ الـ \+ اسم | The beginning of… |
+| El \+ noun \+ el \+ awal | الـ \+ اسم \+ الـ \+ أول | The first |
+| Oola | أولى | First (feminine) |
+| Awal \+ pronoun-ending noun | The beginning of my… |  |
+| Awal \+ noun \+ ili Pronoun-ending noun \+ el-awal/oola | My first… |  |
+| Aa5er | آخر | Last / end |
+| Aa5er \+ noun | آخر \+ اسم | Last / the last… |
+| Aa5er \+ el \+ noun | آخر \+ الـ \+ اسم | The end of… |
+| A5eer/e/a | أخير/ة | Last (adjective) |
+| El \+ noun \+ el \+ a5eer/e/a | الـ \+ اسم \+ الـ \+ أخير/ة | The last… |
+| Aa5er \+ pronoun \-ending noun | The end of my… |  |
+| Aa5er \+ noun \+ ili Pronoun-ending noun \+ el-a5eer/a | My last… |  |
+| Taani \+ noun | ثاني \+ اسم | Second / the second… |
+| El \+ noun \+ el \+ tani/e | الـ \+ اسم \+ الـ \+ ثاني/ة | The second / the other … |
+| Noun \+ tani/e | اسم \+ ثاني/ة | Another… / else |
+| 8eir \+ noun | غير \+ اسم | A different… |
+| El \+ noun \+ el \+ 8eir | الـ \+ اسم \+ الـ \+ غير | The different… |
+| Nafs \+ el \+ noun | نفس \+ الـ \+ اسم | The same… |
+| Nafs el-ishi | نفس الإشي | The same |
+| Kul \+ noun | كل \+ اسم | Every… |
+| Kul \+ el \+ noun | كل \+ الـ \+ اسم | All / the whole… |
+| El-kul | الكل | Everybody / all |
+| Farq i5tilaaf | فرق اختلاف  | Difference |
+| Shu el-farq | شو الفرق | What’s the difference  |
+| A8lab \+ el \+ noun | Most… / most of… |  |
+
+## Quantity / Degree Words
+
+| Transliteration | Arabic | English |
+| :---- | ----- | :---- |
+| Aktar | أكتر | More |
+| Aktar shee | أكتر شيء | The most |
+| Kteer | كتير | A lot / Very / Much |
+| Kaman | كمان | Some more / Also / Another / Too |
+| Shwai | شوي | A little / A bit |
+| Qaleel / 2aleel | قليل | A little / Few |
+| A2al | أقل | Less |
+| A2al shee | أقل شيء | The least |
+| Bas | بس | Only / Just / Enough |
+| 5alas | خلص | Enough / Finished |
+| Kul shee | كل شيء | Everything |
+| Wala shee | ولا شيء | Nothing |
+| Taqreeban / Ta2reeban | تقريباً | Almost / Approximately |
+| 7awaali | حوالي | Around / About |
+| Kam | كم | How many / How much |
+| Kul | كل | All / Every |
+| Nus | نص | Half |
+| Rube3 | ربع | Quarter |
+| Shwai shwai | شوي شوي | Bit by bit / Slowly |
+| a8lab | أغلب | Most  |
+| Noss | نص | half |
+| Tult | تلت | Third |
+| illa | إلا | Except |
 
 ## Adjectives
 
@@ -383,6 +660,9 @@ Meat & Other Food Items
 | Majroo7/a | مجروح/ة | Hurt |
 | mishtaaq/2/a la  | مشتااق لَ | Missing / longing |
 | Ma7rooj/e/a | محروج/ة | Emberrassed |
+| Mfalwez/e | مفلوز/ة | Having the flu (adjective \+ progressive) |
+| Mrashe7/a | مرشح/ة | Having a cold (adjective \+ progressive) |
+| Sakraan/e/a | سكران/ة | Drunk |
 
 ## People Adjectives / Traits 
 
@@ -494,284 +774,6 @@ Meat & Other Food Items
 | Faate7 / Faat7a | فاتح / فاتحة | Light (Color) |
 | 8aameq / 8aam2a | غامق / غامقة | Dark (Color) |
 
-### Household 
-
-| Transliteration | Plural  | Arabic (S / Pl) | English |
-| :---- | :---- | ----- | :---- |
-| Bait | Byoot | **بيت / بيوت** | House |
-| Shu8ul | Ash8aal | **شغل / أشغال** | Work |
-| Baab | Bwaab | **باب / أبواب** | Door |
-| Shubbaak | Shabaabeek | **شباك / شبابيك** | Window |
-| 8urfa | 8uraf | **غرفة / غرف** | Room |
-| Matba5 | Mataabe5 | **مطبخ / مطابخ** | Kitchen |
-| Tâwla | Taawlaat | **طاولة / طاولات** | Table |
-| Kursi | Karaasi | **كرسي / كراسي** | Chair |
-| Tallaja | Tallajaat | **تلاجة / تلاجات** | Fridge |
-| Freezer | Freezeraat | **فريزر / فريزرات** | Freezer |
-| 8aaz | 8aazaat | **غاز / غازات** | Stove |
-| Furun | Afraan | **فرن / أفران** | Oven |
-| Ma3la2a | Ma3aale2 | **معلقة / معالق** | Spoon |
-| Shoka | Shuwaak | **شوكة / شوك** | Fork |
-| Sekkeena | Sakaakeen | **سكينة / سكاكين** | Knife |
-| Sa7en | S7oon | **صحن / صحون** | Plate |
-| Kaasa | Kaasaat | **كاسة / كاسات** | Cup |
-| Sofa | Sofaat | **صوفا / صوفات** | Sofa |
-| Kanabaai | Kanabaayaat | **كنباي / كنبايات** | Sofa |
-| Tanjara | Tanaajer | **طنجرة / طناجر** | Pot |
-| Ma2la | Ma2aali | **مقلى / مقالي** | Pan |
-| Ma8rafa | Ma8aaref | **مغرفة / مغارف** | Spatula / Ladle |
-| Jaat | Jaataat | **جاط / جاطات** | Big bowl |
-| Siniyyeh | Sawaani | **صينية / صواني** | Flat sheet / Tray |
-| Zibdiyyeh | Zabaadi | **زبدية / زبادي** | Bowl |
-| Majla | Majaali | **مجلى / مجالي** | Sink |
-| Jali | — | **جلي** | Dishes (Mass noun) |
-| Jallaay | Jallaayaat | **جلاي / جلايات** | Dish washer |
-| 7anafiyyeh | 7anafiyyaat | **حنفية / حنفيات** | Faucet |
-| 5azaaneh | 5azaayen | **خزانة / خزائن** | Cupboard / Closet |
-| Jarrar | Jarraraat | **جرّار / جرارات** | Drawer |
-| Bashkeer | Bashaakeer | **بشكير / بشاكير** | Towel |
-| Ma7rameh | Ma7arem | **محرمة / محارم** | tissue / napkin |
-| Muftaa7 | Mafaatee7 | **مفتاح / مفاتيح** | Key |
-| Kanabaayeh | Kanabaayaat | **كنباي / كنبايات** | Sofa |
-| Ma5adda | Ma5addaat | **مخدّة / مخدات** | Pillow |
-| Tilfizyon | Tilfizyonaat | **تلفزيون / تلفزيونات** | TV |
-| Sijjade/a | Sajjaad / sijjadaat  | **سجادةة / سجاد** | Carpet |
-| 7ait | 7eetaan | **حيط / حيطان** | Wall |
-| Saala | Saalaat | **صالة / صالات** | Living room |
-| Salon | Salonaat | **صالون / صالونات** | Guest room |
-| Noam | — | **نوم** | Sleep (Noun) |
-| 8urfet noam | 8uraf noam | **غرفة نوم / غرف نوم** | A bedroom |
-| 8urfet El-noam | — | **غرفة النوم** | The bedroom |
-| Ta5t | T5oot | **تخت / تخوت** | Bed |
-| Dawwu | Dwaaw | **ضو / ضواو** | Light |
-| 7ammaam | 7ammaamaat | **حمام / حمامات** | Bathroom |
-| Mraayeh | Maraaya | **مراية / مرايا** | Mirror |
-| Kabbineh | Kabbinaat | **كبينة / كبينات** | Toilet seat |
-| Ma8saleh | Ma8aasel | **مغسلة / مغاسل** | Sink |
-| 8asil | — | **غسيل** | Laundry (Mass noun) |
-| 8assaaleh | 8assaalaat | **غسالة / غسالات** | Washing machine |
-| Furshayeh | Faraashi | **فرشاي / فراشي** | Brush |
-| Furshayet snan | Faraashi snan | **فرشاية سنان / فراشي سنان** | Tooth brush |
-| Ma3joon | — | **معجون** | Toothpaste |
-| Banio | Baniohaat | **بانيو / بانيوهات** | Bathtub |
-| Dush | Dushaat | **دوش / دوشات** | Showerhead |
-| Manshafeh | Manaashef | **منشفة / مناشف** | Big towel |
-| Bri2 | Abaaree2 | **بريق / أباريق** | Kettle |
-| Sallet zbaale | Silaal zbaale | **سلة زبالة / سلال** | Trash can |
-| Zbaale | — | **زبالة** | Trash |
-
-## People 
-
-| Transliteration | Plural  | Arabic (S / Pl) | English |
-| :---- | :---- | ----- | :---- |
-| Sha5s | Ash5aas | **شخص / أشخاص** | Person |
-| 7ada | — | **حدا** | Someone |
-| Wa7deh | — | **وحدة** | Female someone |
-| Sadeeq | Asdiqaa2 | **صديق / أصدقاء** | Friend |
-| Sâa7eb | S7aab | **صاحب / صحاب** | Friend/boyfriend |
-| saa7be/a | saa7baat  | **صاحبة / صاحبات** | Female friend |
-| Sadeeqa | Sadeeqaat | **صديقة / صديقات** | Female friend |
-| Jâar | Jeeraan | **جار / جيران** | Neighbour |
-| Jâara | Jâaraat | **جارة / جارات** | Female neighbour |
-| Walad | wlaad | **ولد / أولاد** | Boy / Child |
-| Benet | Banaat | **بنت / بنات** | Girl / Daughter |
-| Sâbiyyeh | Sabaya | **صبية / صبايا** | Young woman |
-| Shab | Shabaab | **شب / شباب** | Young man |
-| Mara | Neswaan | **مرة / نسوان** | Woman |
-| Zalameh | Zlaam | **زلمة / زلام** | Man |
-| 5ityaar | 5ataayra | **ختيار / ختيارة** | Old man |
-| 5ityaara | 5ityaaraat | **ختيارة / ختيارات** | Old woman |
-| Naas | — | **ناس** | People (Plural) |
-| Jamaa3a | Jamaa3aat | **جماعة / جماعات** | A group of people |
-
-## Family
-
-| Transliteration | Plural | Arabic (S / Pl) | English |
-| :---- | :---- | :---- | :---- |
-| Qareeb / 2areeb | Qaraayeb / 2araayeb | **قريب / قرايب** | Relative |
-| 3aileh | 3iyal  | **عيلة / عيل**  | Family |
-| Em | Emmayyaat | **أم / أميات** | Mother |
-| Ab / Abu | Abbayyaat | **أبو / أبيات** | Father |
-| A5 / A5u | E5we/a | **أخ / إخوة** | Brother |
-| U5t | 5awaat | **أخت / خوات** | Sister |
-| Sit | Sittaat | **ست / ستات** | Grandmother |
-| Seed | Syaad | **سيد / سياد** | Grandfather |
-| 3am | 3maam | **عم / عمامة** | Uncle (Paternal) |
-| 3ammeh | 3ammaat | **عمة / عمات** | Aunt (Paternal) |
-| 5aal | 5waal | **خال / خوال** | Uncle (Maternal) |
-| 5aaleh | 5aalaat | **خالة / خالات** | Aunt (Maternal) |
-| Eben | Walaad | **ابن / أبناء** | Son |
-| Benet | Banaat | **بنت / بنات** | Daughter |
-| Mara | Neswaan | **مرة / نسوان** | Wife / Woman |
-| Joaz / Zoaj | Jizaan | **جوز / جيزان** | Husband |
-| Eben 3am | Walaad 3am | **ابن عم / ولاد عم** | Cousin (Male, paternal) |
-| Bent 3am | Banaat 3am | **بنت عم / بنات عم** | Cousin (Female, paternal) |
-| Eben 5aal | Walaad 5aal | **ابن خال / ولاد خال** | Cousin (Male, maternal) |
-| Bent 5aal | Banaat 5aal | **بنت خال / بنات خال** | Cousin (Female, maternal) |
-| 7afeed | A7faad | **حفيد / أحفاد** | Grandson |
-| 7afeedeh | 7afeedaat | **حفيدة / حفيدات** | Granddaughter |
-| A7faad | — | **أحفاد** | Grandchildren (Plural) |
-
-## Professions 
-
-| Transliteration | Plural | Arabic (S / Pl) | English |
-| :---- | :---- | ----- | :---- |
-| Sayyed | Saada | **سيد / سادة** | Mr. / Sir |
-| Sit | Sittaat | **ست / ستات** | Mrs. / Ms. |
-| Doktoar / Doktora | Dakaatrah | **دكتور/ة / دكاترة** | Doctor |
-| Doctoar snan | Dakaatret snan | **دكتور سنان / دكاترة سنان** | Dentist |
-| Mummared / a | Mummaredoon / een | **ممرض/ة / ممرضين** | Nurse |
-| M3allem / e | M3allemeen | **معلم/ة / معلمين** | Teacher |
-| Ustaaz / a | Asatzeh | **أستاز/ة / أساتزة** | Professor / Teacher |
-| Muwazzaf / a | Muwazzafeen | **موظف/ة / موظفين** | Employee |
-| Saa7eb | S7aab | **صاحب / صحاب** | Owner |
-| Mudeer / a | Mudeereen / Mudaraa | **مدير/ة / مدراء** | Manager / Director |
-| Mu7aaseb / a | Mu7aasbeen | **محاسب/ة / محاسبين** | Accountant |
-| Muhandes / a | Muhandeseen | **مهندس/ة / مهندسين** | Engineer |
-| Mu7aami / ye | Mu7aameen | **محامي/ة / محامين** | Lawyer |
-| Zboon / e | Zabaayen | **زبون/ة / زباين** | Customer |
-| 7alla2 | 7alla2een | **حلاق / حلاقين** | Barber |
-| Kwafair / a | Kwafaireen | **كوافير/ة / كوافيرين** | Hairdresser |
-| Mu8anni / ye | Mu8anneen | **مغني/ة / مغنين** | Singer |
-| 6aaleb / a | 6ullaab | **طالب/ة / طلاب** | Student |
-| shuffair  sawaaq/2 | Shufariyye sawaa2een | **شوفير سواق**  |   driver  |
-
-## Body Parts
-
-| Transliteration | Plural | Arabic (S / Pl) | English |
-| :---- | :---- | :---- | :---- |
-| Raas | Rooos | **راس / رؤوس** | Head |
-| Sha3ar | — | **شعر** | Hair (Mass noun) |
-| 3aqel / 3a2el | 3qool / 32ool | **عقل / عقول** | Mind / Brain |
-| Daan (F) | Dinain | **دان / دنين** | Ear |
-| Wijeh | Wujooh | **وجه / وجوه** | Face |
-| 3ain (F) | 3yoon | **عين / عيون** | Eye |
-| Mun5aar | Mana5eer | **منخار / مناخير** | Nose |
-| Tomm | Tmaam | **تم / تمام** | Mouth |
-| Sin | Snaan | **سن / سنان** | Tooth |
-| Li7ye | Le7a | **لحية / لحى** | Beard |
-| 7aajeb | 7awaajeb | **حاجب / حواجب** | Eyebrow |
-| Jissem | aJsaam | **جسم / جسام** | Body |
-| Raqabe / Ra2abe | Raqabaat / Ra2abaat | **رقبة / رقبات** | Neck |
-| 7aleq / 7ale2 | 7looq / 7loo2 | **حلق / حلوق** | Throat |
-| Kitef | Ktaaf | **كتف / كتاف** | Shoulder |
-| Sâder | Sdoor | **صدر / صدور** | Chest |
-| Qalb / 2alb | Quloob / 2uloob | **قلب / قلوب** | Heart |
-| Bâ6en | B6oon | **بطن / بطون** | Stomach / Belly |
-| Dâher | Dhoor | **ضهر / ضهور** | Back |
-| Eed (F) | Eedain | **إيد / إيدين** | Hand / Arm |
-| Osba3 | Asaabe3 | **أصبع / أصابع** | Finger |
-| Ejer (F) | Ejrain | **إجر / إجرين** | Leg / Foot |
-| Ejrain | — | **إجرين** | Legs / Feet (Dual/Plural) |
-| Rukbe | Rukab | **ركبة / ركب** | Knee |
-
-## Clothing
-
-| Transliteration | Plural | Arabic (S / Pl) | English |
-| :---- | :---- | :---- | :---- |
-| Lebes | — | **لبس** | Clothing / To wear |
-| Awaa3i | — | **أواعي** | Clothes (Plural) |
-| Rasmi | rasmiyeen /aat | **رسمي** | Formal |
-| Qamees / 2amees | Qumsan / 2umsan | **قميص / قمصان** | Button shirt |
-| Blooze | Balayez | **بلوزة / بلايز** | Shirt / Blouse |
-| Kum | Kmaam | **كم / كمام** | Sleeve |
-| Noss kum | — | **نص كم** | Short sleeve |
-| Jakait | Jakaitaat | **جاكيت / جاكيتات** | Jacket |
-| Ban6aloan | Bana6eel / ban6aloanaat | **بنطلون / بنطلونات** | Pants |
-| Short | Shortaat | **شورت / شورتات** | Shorts |
-| Taqiyye / ta2iyye | Tawaaqi / tawa2i | **طاقية / طواقي** | Hat |
-| Naddaara | Naddaaraat | **نضارة / نضارات** | Glasses |
-| Nadaara shamsiyye | Naddaaraat shamsiyye | **نضارة شمسية / نضارات شمسية** | Sunglasses |
-| Qshaa6 / 2shaa6 | 2ushut | **قشاط / قشاطات** | Belt |
-| Ban6aloan ryaada | Bana6eel / Ban6aloanaat ryaada | **بنطلون رياضة / بنطلونات رياضة** | Sweatpants |
-| Bloozet ryaada | Balayez ryaada | **بلوزة رياضة / بلايز رياضة** | Sweatshirt |
-| Kalsaat | — | **كلسات** | Socks (Plural) |
-| Badle | Badlaat | **بدلة / بدلات** | Suit |
-| Boat | Bwaat | **بوت / بوات** | Sneakers / Boots |
-| Kundara | Kanaader | **كندرة / كنادر** | Formal shoes |
-| Fus6aan / fustaan | Fasateen | **فستان / فساتين** | Dress |
-| Tannoora | Tananeer | **تنورة / تنانير** | Skirt |
-| Juzdaan | Jazadeen | **جزدان / جزايدن** | Purse / Wallet |
-| Saa3a | Saa3aat | **ساعة / ساعات** | Watch |
-| Balbes | — | **بلبس** | I wear / I'm putting on |
-| Ba8ayyer | — | **بغير** | I change |
-| Bashla7 | — | **بشلح** | I undress |
-
-## Nature 
-
-| Transliteration | Plural | Arabic (S / Pl) | English |
-| :---- | :---- | ----- | :---- |
-| 6abee3a | — | **طبيعة** | Nature |
-| Sama |  | **سما / سماوات** | Sky |
-| Shams |  | **شمس / شموس** | Sun |
-| Qamar / 2amar |  | **قمر / أقمار** | Moon |
-| 8aime | 8yoom | **غيمة / غيوم** | Cloud |
-| Nejme | Nujoom | **نجمة / نجوم** | Star |
-| Ma6ar |  | **مطر / أمطار** | Rain |
-| Talj |  | **تلج / تلوج** | Snow |
-| Hawa | — | **هوا** | Air / Wind |
-| Ard | Aradi | **أرض / أراضي** | Ground / Land / Floor |
-| Traab | — | **تراب** | Soil / Dirt |
-| 7asheesh | — | **حشيش** | Grass |
-| Shajara | Shajar | **شجرة / شجر** | Tree |
-| Zri3a | — | **زريعة** | Plants (Domestic) |
-| Nabaat | Nabaataat | **نبات / نباتات** | Plants (General) |
-| Warda | Ward / Wrood | **وردة / ورد / ورود** | Flower |
-| Jabal | Jbaal | **جبل / جبال** | Mountain |
-| Ba7ar |  | **بحر / بحور** | Ocean / Sea |
-| Sha66 |  | **شط / شطوط** | Beach |
-| Bu7ayra | Bu7ayraat | **بحيرة / بحيرات** | Lake |
-| Naar |  | **نار / نيران** | Fire |
-| Manzar | Manaazer  | **منظر / مناظر** | View / Scenery |
-| Waraqa / 2a | Waraq / 2 | **ورقة / ورق** | Leaf |
-| 8aabe | 8aabaat | **غابة / غابات** | Forest |
-| Ramel | Rmaal | **رمل / رمال** | Sand |
-| Sa5ra | S5oor | **صخرة / صخور** | Rock |
-| 7ajar | 7jaar | **حجر / حجار** | Stone |
-| Bustaan | Basateen | **بستان / بساتين** | Orchard / Garden |
-| sa7ra | sa7raat | **صحراء** | Desert  |
-
-## Places
-
-| Transliteration | Plural | Arabic (S / Pl) | English |
-| :---- | :---- | :---- | :---- |
-| Makaan | Amaken | **مكان / أماكن** | Place |
-| Juwwa | — | **جوا** | Inside |
-| Barra | — | **برا** | Outside |
-| Ba6la3 | — | **بطلع** | I go out |
-| Dawle | Duwal | **دولة / دول** | Country |
-| Madeena | Mudun | **مدينة / مدن** | City |
-| Qarya | Qariaat / qura  | **قرية / قرى** | Village |
-| Madrasa | Madaares | **مدرسة / مدارس** | School |
-| Jaam3a | Jaam3aat | **جامعة / جامعات** | University |
-| Mustashfa | Mustashfayaat | **مستشفى / مستشفيات** | Hospital |
-| 3eyaada | 3eyaadaat | **عيادة / عيادات** | Doctor's clinic |
-| Maktab | Makaateb | **مكتب / مكاتب** | Office |
-| Sharika | Sharikaat | **شركة / شركات** | Company |
-| Ma63am | Ma6aa3em | **مطعم / مطاعم** | Restaurant |
-| 9aidaliyya | 9aidaliyyaat | **صيدلية / صيدليات** | Pharmacy |
-| Otail | Otailaat | **أوتيل / أوتيلات** | Hotel |
-| Muntazah | Muntazahaat | **منتزه / منتزهات** | Park |
-| 7adeeqa / 7adee2a | 7adaa2eq | **حديقة / حدائق** | Garden |
-| 6ariq / 6aree2 | 6uruq / 6uru2 | **طريق / طرق** | Road / way / route |
-| 3ala el-6aree2 | — | **على الطريق** | On the road / way |
-| Ma7al | Ma7allaat | **محل / محلات** | Store / Shop |
-| Supermarket | Supermarketaat | **سوبرماركت / سوبرماركتات** | Supermarket |
-| Dukkaan | Dakaakeen | **دكان / دكاكين** | Groceries Store |
-| Mall | Mallaat | **مول / مولات** | Mall |
-| Salon | Salonaat | **صالون / صالونات** | Hair Salon |
-| 7afle | 7aflaat | **حفلة / حفلات** | Party |
-| 3azoome | 3azaayem  | **عزومة / عزومات** | House gathering / Invitation |
-| Shaare3 | Shawaare3 | **شارع / شوارع** | Street |
-| 3emaara | 3emaaraat | **عمارة / عمارات** | Building |
-| Mabna | Mabaani | **مبنى / مباني** | Building |
-| Gym | Gymaat | **جم / جمات** | Gym |
-| Sa7et el-bait | Saa7aat el-bait | **ساحة البيت / ساحات البيت** | House yard |
-| Berke | Birak | **بركة / برك** | Pool |
-| Bank | Bnook  | **بنك / بنوك** | Bank |
-| Balkoane | Balkoanaat | **بلكونة / بلكونات** | Balcony |
-| Manzar | Manaazer  | **منظر / مناظر** | View |
-
 ## Adverbs of Time
 
 | Transliteration | Arabic | English |
@@ -786,7 +788,7 @@ Meat & Other Food Items
 | la-wa2et taweel | لوقت طويل | For a long time |
 | fatra | فترة | A while / period of time |
 | mudde/a | مدة | A period of time / time length  |
-| 2addaish muddet | قديش مدة | How long (time) is … |
+| 2addaish muddet | قديش مدة | How long is …? / What is the duration of …? |
 | la-wa2et 2aseer | لوقت قصير | For a short time |
 | Ba3dain | بعدين | Later / then |
 | Min zamaan | من زمان | A long time ago |
@@ -927,34 +929,6 @@ Meat & Other Food Items
 | 3enwaan | عنوان | Address |
 | Hayy | هي | Here’s |
 | 7awalain | حوالين | Around / surrounding |
-
-## Quantity / Degree Words
-
-| Transliteration | Arabic | English |
-| :---- | ----- | :---- |
-| Aktar | أكتر | More |
-| Aktar shee | أكتر شيء | The most |
-| Kteer | كتير | A lot / Very / Much |
-| Kaman | كمان | Some more / Also / Another / Too |
-| Shwai | شوي | A little / A bit |
-| Qaleel / 2aleel | قليل | A little / Few |
-| A2al | أقل | Less |
-| A2al shee | أقل شيء | The least |
-| Bas | بس | Only / Just / Enough |
-| 5alas | خلص | Enough / Finished |
-| Kul shee | كل شيء | Everything |
-| Wala shee | ولا شيء | Nothing |
-| Taqreeban / Ta2reeban | تقريباً | Almost / Approximately |
-| 7awaali | حوالي | Around / About |
-| Kam | كم | How many / How much |
-| Kul | كل | All / Every |
-| Nus | نص | Half |
-| Rube3 | ربع | Quarter |
-| Shwai shwai | شوي شوي | Bit by bit / Slowly |
-| a8lab | أغلب | Most  |
-| Noss | نص | half |
-| Tult | تلت | Third |
-| illa | إلا | Except |
 
 ## Verbs List
 
@@ -1125,255 +1099,9 @@ Meat & Other Food Items
 | Ana bakser  | أنا بكسر | I break something(physically) |
 | Ana bankeser | أنا بنكسر | I get broken  |
 | Ana batjawwaz | أنا بتجوز | I get married  |
+| Ana Baskar | أنا بسكر | I get drunk |
 
 	
-
-## Random Nouns 
-
-| Transliteration | Plural | Arabic (S / Pl) | English |
-| :---- | ----- | ----- | :---- |
-| Su2aal | As2ila | **سؤال / أسئلة** | Question |
-| Dars | Droos | **درس / دروس** | Lesson |
-| Lu3beh | Al3aab | **لعبة / ألعاب** | Game |
-| Reyaada | Reyaadaat | **رياضة / رياضات** | Sport |
-| Shaare3 | Shawaare3 | **شارع / شوارع** | Street |
-| Mqass / m2ass | m2assaat | **مقص** | Scissors  |
-| 3eed milaad | A3yaad milaad | **عيد ميلاد** | Birtday  |
-| Seyyara | Seyyaraat | **سيارة / سيارات** | Car |
-| Ktaab | Kutub | **كتاب / كتب** | Book |
-| Eshi | Ashya2 | **اشي / أشياء** | Thing / something |
-| Wala eshi | — | **ولا اشي** | Nothing |
-| Wala 7ada | — | **ولا حدا** | No one |
-| Soat | Aswaat | **صوت / أصوات** | Sound / Voice |
-| Waraqa / 2a | Waraq / 2 | **ورقة / ورق** | Paper / Sheet |
-| Noa3 | Anwaa3 | **نوع / أنواع** | Type / kind |
-| 7aal | — | **حال** | Self |
-| 7aal | A7waal | **حال / أحوال** | State / Condition |
-| La7aal | — | **لحال** | Alone / on one's own |
-| Ijaaza | Ijaazaat | **إجازة / إجازات** | Vacation |
-| 3utle | 3u6laat | **عطلة / عطلات** | Holiday / day off |
-| Musaa3ada | Musaa3adaat | **مساعدة / مساعدات** | Help |
-| Risaale | Rasaayel  | **رسالة / رسائل** | Message / Letter |
-| Mishwaar | MAshaweer  | **مشوار / مشاوير** | Outing |
-| Ijtemaa3 | Ijtemaa3aat | **اجتماع / اجتماعات** | Meeting |
-| 5u66a | 5u6a6 | **خطة / خطط** | Plan |
-| Ma9aari | — | **مصاري** | Money (Plural) |
-| 7saab | 7saabaat | **حساب / حسابات** | Check / Bill / Account |
-| U8niyye | A8aani | **أغنية / أغاني** | Song |
-| Kezbe | Kezbaat | **كذبة / كذبات** | A lie |
-| El-kezeb | — | **الكذب** | Lying |
-| Buq3a / 23a | Buqa3 / 2a3 | **بقعة / بقع** | Stain |
-| Kahraba | — | **كهربا** | Electricity |
-| Banzeen | — | **بنزين** | Car gas |
-| Azme | Azmaat | **أزمة / أزمات** | Crisis / Traffic jam |
-| Tamreen | Tamaareen | **تمرين / تمارين** | Exercise |
-| Tariqa / 2a | 6uruq / 6uru2 | **طريقة / طرق** | Way / Method |
-| Waajeb | Waajebaat | **واجب / واجبات** | Homework / Duty |
-| Wa7eed | Wa7eedeen | **وحيد / وحيدين** | Only / Lonely |
-| Hadiyye | Hadaya | **هدية / هدايا** | Gift |
-| 5aime/a | 8eyam | **خيمة** | Tent |
-| ta5yeem |  | **تخييم** | Camping |
-| daafe3  | Dawaafe3 | **دافع** | Motivation |
-| ser | asraar | **سر** | Secret  |
-| Sbaa7a |  | **سباحة** | Swimming (noun) |
-| 5abar  | a5baar  | **خبر** | Piece of news \- news |
-| Zakar  | zukoor | **ذكر** | Male  |
-| ensaan | naas | **إنسان** | Human |
-| 7arb | 7roob | **حرب** | War  |
-| 7ayaat / 7ayaah (f) |  | **حياة** | Life  |
-| Masee7i/yye | masee7iyeen/aat | **مسيحي** | Christian  |
-
-## Sentence Toolbox 
-
-| Transliteration | Arabic | English |
-| ----- | ----- | ----- |
-| U / W | و | And |
-| Aw | أو | Or |
-| Bass | بس | But / Only / Just |
-| La2anno | لأنو | Because |
-| Ya3ni | يعني | I mean... / like / so |
-| Kamaan | كمان | Also / More / Too |
-| Marra | مرة | One time |
-| martain | مرتين | Twice / two times |
-| Marraat | مرات | Times / Sometimes |
-| Kam marra | كم مرة | How many times |
-| Kaman marra | كمان مرة | One more time |
-| Kaman Shwai | كمان شوي | A bit more / In a little bit |
-| Kul | كل | Every / All |
-| kulshi | كلشي | Everything |
-| Kul yoam | كل يوم | Everyday |
-| Kul 7ada / waa7ad | كل واحد/حدا | Every / each one |
-| Elkul | الكل | All / everyone |
-| Wla | ولا | No / nor |
-| wala eshi | ولا اشي | Nothing |
-| wala 7ada | ولا حدا | No one |
-| wala yoam | ولا يوم | No day |
-| Wala marra | ولا مرة | Never / not once |
-| Eshi | اشي | Something / a thing |
-| Ay | أي | Any / which |
-| Ay eshi | أي اشي | Anything |
-| Ay 7ada / waa7ad | أي حدا | Anyone |
-| Ay yoam | أي يوم | Any day |
-| Mumken / yemken | م/يمكن | Maybe / Might / May / Possible |
-| Iza | إذا | If |
-| ra7 | رح | Will |
-| Lamma | لما | When (Conditional) |
-| Enno | أنو | That (Connector) |
-| Juwwa | جوا | Inside |
-| Barra | برا | Outside |
-| Fi | في | In / There is |
-| Kam | كم | How much / many |
-| Ma3 | مع | With |
-| Min | من | From |
-| 3an | عن | About |
-| 3ala | على | On / to / at |
-| la | لَ | For / to |
-| بِ | Bi | In/inside/at |
-| Shwai | شوي | A little / A bit |
-| Kteer | كتير | A lot / very |
-| 3aadatan / bil3aade | عادةً / بالعادة | Usually |
-| Sheklo | شكلو | Seems like / Looks like / Apparently  |
-| Jaay 3ala bali | جاي على بالي | I feel like / in the mood for |
-| Jadd / 3anjad  | جد / عن جد  | Seriously / Really |
-| 3ashaan | عشان | Because / For the sake of |
-| Heik | هيك | Like this / this way |
-| 3ashaan heik | عشان هيك | That’s why / therefore / because of this |
-| bidoon  | بدون | Without |
-| Shu fi? | شو في | What’s wrong? What’s there? |
-| taani  | تاني | Other / else |
-| 8air | غير | Other / different / else |
-| Eshi taani/ 8air eshi | اشي تاني غير اشي | Something else |
-| nafs  | نفس | Same |
-| la7aal | لحال | a lone / on its own |
-| sa7  | صح | True / correct / right |
-| mazboo6/a | مضبوط  | Correct / right  |
-| 8ala6 | غلط | Wrong / incorrect |
-| Ba3ad | بعض | Each other |
-| Ma3 ba3ad | مع بعض | Together |
-| Ma ma3i/o… | ما معي/و… | There’s no … with me/him |
-| zayy | زي  | Like |
-| a8lab  | أغلب | Most |
-| 7awaali | حوالي | Around / approximately |
-| 7awaalain | حوالين | Around / surrounding  |
-| Aktar … | أكثر … | The most |
-| Haada hu | هذا هو | That’s it  |
-| bilmiyye/a | بالمية | Percentage  |
-| 3ala8lab | عالأغلب | Most likely  |
-|  |  |  |
-
-## Command Tense 
-
-| Transliteration (M / F / Plural) | Arabic | English |
-| :---- | ----- | :---- |
-| Kul / kuli / kulu | كل/ي/وا | Eat |
-| Eshrab / eshrabi / eshrabu | اشرب/ي/وا | Drink |
-| 7ebb / 7ebbi / 7ebbu | حب/ي/وا | Like |
-| E3mel / e3meli / e3melu | اعمل/ي/وا | Make / do |
-| E7ki / e7ki / e7ku | احكي/ي/وا | Speak / talk |
-| Fakker / fakkri / fakkru | فكر/ي/وا | Think |
-| E3ref / e3refi / e3refu | اعرف/ي/وا | Know |
-| Edrus / edrusi / edrusu | ادرس/ي/وا | Study |
-| Eshte8el / eshte8li / eshte8lu | اشتغل/ي/وا | Work |
-| Ektub / ektubi / ektubu | اكتب/ي/وا | Write |
-| Eqra2 / eqra2i / e2ra2u | اقرأ/ي/وا | Read |
-| Ersum / ersumi / ersumu | ارسم/ي/وا | Draw |
-| Emshi / emshi / emshu | امشي/ي/وا | Walk |
-| Etbu5 / etbu5i / etbu5u | اطبخ/ي/وا | Cook |
-| Ejli / ejli / ejlu | اجلي | Wash dishes |
-| 7ott / 7otti / 7ottu | حط/ي/وا | Put |
-| E2li / e2li / e2lu | اقلي/ي/وا | Fry |
-| Roo7 / roo7i / roo7u | روح/ي/وا | Go |
-| A3ti / a3ti / a3tu | اعطي/ي/وا | Give |
-| E7re2 / e7ra2i / e7ra2u | احرق/ي/وا | Burn |
-| 5ud / 5udi / 5udu | خد/ي/وا | Take |
-| Naam / naami / naamu | نام/ي/وا | Sleep |
-| E8sel / e8sli / e8selu | اغسل/ي/وا | Wash |
-| et7ammam / et7ammami / et7ammamu | تحمّم/ي/وا | Shower |
-| Es7a / es7i / es7u | اصحى/ي/وا | Wake up |
-| E3od / e3odi / e3odu | اقعد/ي/وا | Sit |
-| Isma3 / isma3i / isma3u | اسمع/ي/وا | Listen |
-| Shoof / shoofi / shoofu | شوف/ي/وا | See |
-| Ta3aal / ta3ali / ta3alu | تعال/ي/وا | Come |
-| 7ess / 7essi / 7essu | حس/ي/وا | Feel |
-| Esta3mel / ista5dem | استعمل / استخدم | Use |
-| Bee3 / bee3i / bee3u | بيع/ي/وا | Sell |
-| Eshteri / eshteri / eshteru | اشتري/ي/وا | Buy |
-| Sawwi / sawwi / sawwu | سوي/ي/وا | Do / make |
-| Soo2 / soo2i / soo2u | سوق/ي/وا | Drive |
-| et3allam / et3allami / et3allamu | تعلّم/ي/وا | Learn |
-| Es2al / es2ali / es2alu | اسأل/ي/وا | Ask |
-| estanna / estanni / estannu | استنى/ي/وا | Wait |
-| El3ab / el3abi / el3abu | العب/ي/وا | Play |
-| efham / efhami / efhamu | افهم/ي/وا | Understand |
-| Shemm / shemmi / shemmu | شم/ي/وا | Smell |
-| etzakkar / etzakari / etzakkaru | تذكر/ي/وا | Remember |
-| Jeeb / jeebi / jeebu | جيب/ي/وا | Bring |
-| Saa3ed / saa3di / saa3du | ساعد/ي/وا | Help |
-| Laa2i / laa2i / laa2u | لاقي/ي/وا | Find |
-| Ebda / Ballesh | ابدا / بلّش | Start |
-| Wa2ef / wa2fi / wa2fu | وقف/ي/وا | Stop / stand up |
-| 5alles / 5allsi / 5allsu | خلّص/ي/وا | Finish |
-| Wajje3 / wajj3i / wajj3u | وجّع/ي/وا | Hurt |
-| 2oss / 2ossi / 2ossu | قص/ي/وا | Cut |
-| Efta7 / efta7i / efta7u | افتح/ي/وا | Open |
-| Sakker / sakkri / sakkeru | سكّر/ي/وا | Close |
-| Ed7ak / ed7aki / ed7aku | اضحك/ي/وا | Smile / Laugh |
-| Liff / liffi / liffu | لف/ي/وا | Turn |
-| Emsek / emseki / emseku | امسك/ي/وا | Hold |
-| Ertaa7 / ertaa7i / ertaa7u | ارتاح/ي/وا | Relax |
-| 5alleek / 5alleeki / 5alleeku | خليك/ي/و | Stay |
-| Jahhez / Jahhzzi / Jahhzu | حضّر/ي/وا | Prepare |
-| Insa / insi / insu | انسَ/ي/وا | Forget |
-| etmarran / etmarrani / etmarranu | تمرّن/ي/وا | Exercise |
-| Kun / kuni / kunu | كن/ي/وا | Be |
-| Sir / siri / siru | صير/ي/وا | Become |
-| Elbis / elbesi / elbesu | البس/ي/وا | Wear |
-| Eshla7 / eshla7i / eshla7u | شلح/ي/وا | Undress |
-| 8ayyer / 8ayyri / 8ayyru | غيّر/ي/وا | Change |
-| Etla3 / etli3i / etlu3u | اطلع/ي/وا | Go out/up |
-| Da77k / da77ki / da7ku | ضحّك/ي/وا | Make someone laugh |
-| Zahhe2 / zahh2i / zahh2u | زهّق/ي/وا | Bore |
-| Salli / salli / sallu | سلّي/ي/وا | Entertain |
-| Jannin / jannini / janninu | جنّن/ي/وا | Drive someone crazy |
-| 5alli / 5alli / 5allu | خلّي/ي/وا | Let |
-| Eshra7 / eshra7i / eshra7u | اشرح/ي/وا | Explain |
-| E3zem / e3zemi / e3zemu | عزّم/ي/وا | Invite |
-| Naddef / naddfi / naddfu | نظّف/ي/وا | Clean |
-| Ratteb / rattbi / rattbu | رتّب/ي/وا | Organize |
-| Zonn / zonni / zannu | ظن/ي/وا | Assume |
-| etlob / etlobi / etlobu | اطلب/ي/وا | Request / order |
-| 7ukk / 7ukki / 7ukku | حك/ي/وا | Scratch |
-| ekrah / ekrahi / ekrahu | اكره/ي/وا | Hate |
-| Jaawweb / jaawwebi / jaawwebu | جاوب/ي/وا | Answer |
-| Rudd / ruddi / ruddu | رد/ي/وا | Respond |
-| Dall / dalli / dallu | ضل/ي/وا | Stay / keep on |
-| Renn / renni / rennu | اتصل/ي/وا | Call |
-| Eb3at / eb3ati / eb3atu | ابعت/ي/وا | Send |
-| 5a66et / 5a66eti / 5a66etu | خطّط/ي/وا | Plan |
-| E5tar / e5tari / e5taru | اختار/ي/وا | Choose |
-| Eshki / eshki / eshku | اشتكي/ي/وا | Complain |
-| E2la2 / e2la2i / e2la2u | اقلق/ي/وا | Worry |
-| 2ool / 2ooli / 2oolu | قول/ي/وا | Say / tell |
-| Edfa3 / edfa3i / edfa3u | ادفع/ي/وا | Push / pay |
-| Erkud / erkudi / erkudu | اركض/ي/وا | Run |
-| 8anni / 8anni / 8annu | غني/ي/وا | Sing |
-| Ekzeb / ekzebi / ekzebu | اكذب/ي/وا | Lie |
-| Edwi / edwi / edwu | شغّل/ي/وا | Turn on |
-| Etfi / etfi / etfu | طفّي/ي/وا | Turn off |
-| 8osh / 8oshi / 8oshu | غش/ي/وا | Cheat |
-| Faddel / faddli / faddlu | فضّل/ي/وا | Prefer |
-| Eskot / eskoti / eskotu | اسكت/ي/وا | Be quiet |
-| 7arrek / 7arrki / 7arrku | حرّك/ي/وا | Move (something) |
-| 3allem / 3allmi / 3allmu | علّم/ي/وا | Teach |
-| et6alla3 / et6alla3i / et6alla3u | اتطلع/ي/وا | Look |
-| ew3a / ew3i / ew3u | أوعى/ي/وا | Watch out |
-| Deer baalak / Deeri / Deeru | دير بالك / ديري / ديروا | Take care / Be careful |
-| Deer baalak 3ala 7aalak | دير بالك على حالك | Take care of yourself |
-| Entebeh / entebhi / entebhu | انتبه/ي/وا | Pay attention / Be careful |
-| farji / farju | فرجي/وا | Show |
-| Haat / haati / haatu | هات/ي/وا | Give me |
-| Shwai shwai | شوي شوي | Slowly |
-| Jahhez / jahhzi / jahhzu 7aalak/ek/kom | جهز حالك | Get ready  |
 
 # Past Tense  {#past-tense}
 
@@ -2364,257 +2092,119 @@ This small group has a unique conjugation style:
 | heyye ajat | هي إجت | She came |
 | humme aju | هم إجوا | They came |
 
-# Travel and Weather 
+## Command Tense 
 
-## Travel 
-
-| Transliteration | Plural / Forms | Arabic | English |
-| :---- | :---- | ----- | :---- |
-| **Basaafer** | — | بسافر | I travel |
-| **Ba6eer** | — | بطير | I fly |
-| **6eer / i / u** | — | طير/ي/وا | Fly (command) / go away / vanish quickly |
-| **Ba7jez** | — | بحجز | I book / reserve |
-| **Bawsal** | — | بوصل | I arrive |
-| **Bazoor** | — | بزور | I visit |
-| **Basawwer** | — | بصور | I take a photo (photograph) |
-| **Ta9weer** |  | تصوير | Photography (noun) |
-| **Banbese6** | — | بنبسط | I get happy / enjoy myself |
-| **Enbese6** | m: Enbese6 f: Enbes6i p: Enbes6u | انبسط | Enjoy / be happy (command) |
-| **Byebse6** | — | بيبسط | It causes happiness / makes someone happy |
-| **Bashtaa2** | — | بشتاق | I miss |
-| **Shta2etlek / shta2tellek** | — | شتقتلك | I missed you (to a female) |
-| **Safar** | — | سفر | Traveling (noun) |
-| **Safra** | safraat (سفرات) | سفرة | (Travel) trip |
-| **Re7le** | re7al (رحلات / رِحل) | رحلة | (Local) trip / outing / flight |
-| **Ma6aar** | ma6aaraat (مطارات) | مطار | Airport |
-| **6ayyaara** | 6ayyaaraat (طيارات) | طيارة | Airplane / flight |
-| **Maw3ed** | mawa3eed (مواعيد) | موعد | Appointment (time) |
-| **Maw3ed el-6ayyaara** | — | موعد الطيارة | Flight time |
-| **Tazkara** | tazaaker (تذاكر) | تذكرة | Ticket |
-| **7ajez** | 7ujoozaat (حجوزات) | حجز | Booking / reservation |
-| **Shanta** | shanaati / shunat (شناتي) | شنتة | Bag |
-| **Shantet safar** | — | شنتة سفر | Suitcase |
-| **Shantet daher** | — | شنتة ضهر | Backpack |
-| **Soora** | suwar (صور) | صورة | Photo |
-| **Msaafer** | msaafrīn (مسافرين) | مسافر | Traveling (progressive) / Passenger |
-| **Raakeb** | rukkaab (ركاب) | راكب | Passenger |
-| **6ayyar** | 6ayyārīn (طيارين) | طيار | Pilot |
-| **Sawwaa2** | sawwaa2īn (سواقين) | سواق | Driver |
-| **7aqq / 7a22** | — | حق | Right / cost |
-| **2addaish 7a22** | — | قديش | How much cost |
-| **2addaish 7a22o / ha** | m: 7a22o f: 7a22ha | قديش حقو/ها | How much does it cost? |
-| **7a22 el-tazkara** | — | حق التذكرة | The ticket’s cost |
-| **Bibalaash / bbalaash** | — | ببلاش | For free |
-| **Tewsal / i bil-salaame** | m: Tewsal f: Tewsli | توصل بالسلامة | Safe travels (May you arrive in safety) |
-| **Tru7 u terja3 bil-salaame** | — | تروح وترجع بالسلامة | Safe travels (May you go and come back in safety) |
-| **Allah ysallmek / ak** | m: ysallmak f: ysallmik | الله يسلمك | Response to "Tewsal bil-salaame" or "Al-7amdellah 3al-salaame" |
-| **Al-7amdellah 3al-salaame** | — | الحمد لله عالسلامة | Welcome back (Thank God for your safety) |
-| **Enbes6u bi-re7letkom** | — | انبسطوا برحلتكم | Enjoy (plural) your trip\! |
-| **Saaye7** | **Suyyaa7** | سائح | Tourist – tourists |
-| **Ajnabi** | **Aajaaneb** | أجنبي | Foreigner – foreigners |
-
-## Weather
-
-| Transliteration | Plural | Arabic | English |
-| ----- | ----- | ----- | ----- |
-| Jaww | Ajwaa2 | جو | Weather / atmosphere / vibe |
-| Ta2es | — | طقس | Weather (more formal) |
-| El-denia | — | الدنيا | The world / the conditions |
-| El-denia lail | — | الدنيا ليل | It's night time |
-| 2aa5er el-denia | — | آخر الدنيا | The end of the world / very far away |
-| Mish 2aa5er el-denia | — | مش آخر الدنيا | It's not the end of the world |
-| Shoab | — | شوب | Hot (weather) |
-| Bard | — | برد | Cold (weather) |
-| El-jaw / el-denia shoab | — | الجو / الدنيا شوب | It's hot |
-| El-denia shames | — | الدنيا شمس | It's sunny |
-| M8ayyme | — | مغيمة | It's cloudy |
-| El-jaw m8ayyem | — | الجو مغيم | The weather is cloudy |
-| Ma6ar | — | مطر | Rain |
-| Talj | — | تلج | Snow |
-| Betma66er | — | بتمطر | It's raining |
-| Bettallej | — | بتتلج | It's snowing |
-| El-jaw la6eef | — | الجو لطيف | The weather is pleasant |
-| El-jaw 7elu | — | الجو حلو | The weather / vibe is nice |
-| Hawa | — | هوا | Wind / air |
-| El-denia hawa | — | الدنيا هوا | It's windy |
-| Shuroo2 el-shams / el-shuroo2 | — | شروق الشمس | Sunrise |
-| 8uroob el-shams / el-8uroob | — | غروب الشمس | Sunset |
-| 7araara | — | حرارة | Temperature / heat |
-| Daraja | Darajaat | درجة | Degree |
-| Darjet el-7araara | — | درجة الحرارة | Temperature |
-| 2addaish darjet el-7araara? | — | قديش درجة الحرارة؟ | What's the temperature? |
-| Keef el-jaww? | — | كيف الجو؟ | How's the weather? / How's the vibe? |
-| El-jaww mitwatter | — | الجو متوتر | The atmosphere is tense |
-| 9aif | — | صيف | Summer |
-| 5areef | — | خريف | Autumn / Fall |
-| Shita | — | شتا | Winter |
-| Rabee3 | — | ربيع | Spring |
-| Fasel | Fsool | فصل | Season |
-| Ajwaa2 | — | أجواء | Atmosphere / ambience / overall vibe |
-| Ajwaa2 el-3eed | — | أجواء العيد | Eid vibes / Eid atmosphere |
-| Jawwi | — | جوي | My thing / my kind of scene |
-| Mish jawwi | — | مش جوي | Not my thing / not my scene |
-| Ba8ayyer jaw | — | بغير جو | I change scenery / I get a change of atmosphere |
-| Bashemm hawa | — | بشم هوا | I get some fresh air |
-| Nafas | Anfaas | نفس | Breath |
-| 5ud nafas | — | خد نفس | Take a breath |
-| Hawa ndeef | — | هوا نظيف | Clean air |
-| El-denia naar | — | الدنيا نار | It's boiling hot |
-| 3etme / 3etma | — | عتمة | Darkness |
-| 3aasefe | 3awaasef | عاصفة | Storm |
-| El-denia 3awaasef | — | الدنيا عواصف | It's stormy |
-| Barq | — | برق | Lightning |
-| Ra3ed | — | رعد | Thunder |
-| Sama saafye | — | سما صافية | Clear sky |
-| **Shamsiyye/a** | Shamsiyyaat | شمسية | Umbrella |
-| **R6oobe/a** | — | رطوبة | Humidity / moisture |
-| **Re6eb** | — | رطب | Humid / moist |
-| **Daafi** | — | دافي | Warm |
-
-## Everyday Expressions 
-
-| Transliteration | Arabic | English |
-| ----- | ----- | ----- |
-| **Maashi** | ماشي | Sounds good / Okay / Alright |
-| **Ma3lesh** | معلش | It’s fine / Don’t worry about it / Never mind |
-| **Bahemm** | بهم | I matter |
-| **Beyhemm** | بيهم | It matters |
-| **Beyhemmni** | بيهمني | It matters to me |
-| **Wala yhemmak** | ولا يهمك | Don’t let it bother you / Don’t worry about it / You got it |
-| **Hay** | هي | Here is… |
-| **Hayyo** | هيو | Here it is |
-| **Hayni** | هيني | Here I am |
-| **Basee6** | بسيط | Simple |
-| **Basee6a** | بسيطة | Easy / Minor / Easily fixable / No worries |
-| **Sur3a** | سرعة | Speed |
-| **Bsur3a** | بسرعة | Quickly / Hurry up |
-| **Ra2ey** | رأي | Opinion |
-| **Bira2yi** | برأيي | In my opinion / I think |
-| **Bra2yi el-jaaj mish zaaki** | برأيي الجاج مش زاكي | In my opinion, the chicken isn’t good / I think the chicken isn’t tasty |
-| **Shu ra2yak/ek?** | شو رأيك؟ | What do you think? / What’s your opinion? |
-| **Shu ra2yak/ek \+ verb (no b-)** | شو رأيك \+ فعل | How about…? / What do you think about…? |
-| **Shu ra2yak ne7dar musalsal?** | شو رأيك نحضر مسلسل؟ | What do you think? / How about we watch a show? |
-| **Shu ra2yak/ek bi-/fi…?** | شو رأيك بـ…؟ / شو رأيك في…؟ | What do you think about…? / What’s your take on…? |
-| **Shu ra2yak bi-el-soora?** | شو رأيك بالصورة؟ | What do you think about the picture? |
-| **Bra2yak \+ verb (no b-)** | برأيك \+ فعل | Do you think…? / Do you think we should…? |
-| **Bra2yak laazem ne6la3?** | برأيك لازم نطلع؟ | Do you think we should go out? |
-| **Bra2yak ab3atlo resaale?** | برأيك أبعتله رسالة؟ | Do you think I should send him a message? |
-| **Shu maalak/ek?** | شو مالك؟ | What’s wrong with you? |
-| **Zabe6 / Byizbu6** | زبط / بيزبط | To work out / To work as planned / To be possible or permissible |
-| **Belzzab6 / Bezzab6** | بالضبط | Exactly |
-| **Qaṣd / Azd** | قصد | Intention / Meaning |
-| **Shu 2azdak/ek?** | شو قصدك؟ | What do you mean? |
-| **Azdi** | قصدي | I mean / What I mean is… |
-| **Bel2asd** | بالقصد | Intentionally / On purpose |
-| **Mish bel2asd** | مش بالقصد | Unintentionally / By accident |
-| **Mish azdi** | مش قصدي | I didn’t mean it / It wasn’t my intention |
-| **Wejhi 7ilu 3alaik/i** | وجهي حلو عليك | I bring good luck to you  |
-| **Akeed**  | أكيد | Deffinitely / surely |
-| **Mit2akked/e/a** | متأكد | Sure / certain |
-| **Shwai shwai** | شوي شوي | Slowly  |
-| **7asab** | حسب | It depends |
-| **Haiku ishi** | هيك اشي | Something like this / such a thing |
-| **Hada hu** | هاد هو | That’s it / that’s the one |
-| **6a3em** | طعم | لTaist / flavore  |
-| **ree7a**  | ريحة | Smell  |
-| **Bishakel 3aam** | بشكل عام | In general  |
-| **Yaa 7araam**  | يا حرام | Poor you / what a pity  |
-| **mumtaaz** | ممتاز | Excellent / perfect  |
-| **wa-a5eeran** | وأخيراً  | Finally |
-| **dorak**  | دورك | Your turn  |
-| **Keef sert/i** | كيف صرت  | How are you since (something happened) |
-| **Shu el-a5baar** | شو الأخبار | What’s the news / what’s up / how’s it going  |
-| **Shu el-farq bein** | شو الفرق بين | What’s the difference between  |
-| **la7za** | لحظة | One moment wait a moment |
-
-### Arabic sound expressions 
-
-| Sound | Arabic | English equivalence  |
+| Transliteration (M / F / Plural) | Arabic | English |
 | :---- | ----- | :---- |
-| A77 / A77u / a77i | أحح/و/ي | Said when feeling cold  |
-| Ya33 / ya33u / ya33i | يع/و/ي | Eeew / when something is disgusting  |
-| a55 | أخ | When something hurts  |
-| yamma | يما | Said when startled or scared  |
-
-## Animals
-
-| Transliteration | Plural | Arabic | English |
-| ----- | ----- | ----- | ----- |
-| **7aywaan** | 7aywaanaat | حيوان | Animal |
-| **Besse/a** | besas | بسة | Cat |
-| **Kalb** | klaab | كلب | Dog |
-| **Jaaje/a** | jaajaat | جاجة | Chicken |
-| **Deek** | dyook | ديك | Rooster |
-| **9oo9** | 9ee9aan | صوص | Chick |
-| **7maar** | 7ameer | حمار | Donkey |
-| **5aroof** | 5erfaan | خروف | Sheep |
-| **7ayye/a** | 7ayaaya | حية | Snake |
-| **5anzeer** | 5anazeer | خنزير | Pig  |
-| **Samak**  | samak | سمك | Fish (general) |
-| **Samake/a** | samakaat | سمكة | Fish |
-| **Tair** | tyoor | طير | Bird |
-| **3asfoor** | 3asaafeer | عصفور | Small bird / sparrow |
-| **7ashara** | 7asharaat | حشرة | Insect |
-| **Dubaan** | — | دبان | Flies (general) |
-| **Dubaane/a** | dubaanaat | دبانة | Fly |
-| **Namel** | — | نمل | Ants (general) |
-| **Namle/a** | namlaat | نملة | Ant |
-| **His-his** | his-his | بعوضة  | Mosquito (general) |
-| **His-hise/a** | his-hisaat | هسهسة | Mosquito |
-| **Sarsoor** | saraseer | صرصور | Cockroach |
-| **3ankaboot** | 3anaakeb | عنكبوت | Spider |
-| **Faar** | firaan | فار | Mouse |
-| **Ba2ar** | — | بقر | Cows / cattle (general) |
-| **Ba2ara** | ba2araat | بقرة | Cow |
-| **7saan** | 7usun | حصان | Horse |
-| **2erd** | 2rood | قرد | Monkey |
-| **Sinjaab** | sanaajeb | سنجاب | Squirrel |
-| **Na7el** | — | نحل | Bees (general) |
-| **Na7le/a** | na7laat | نحلة | Bee |
-| **7adee2et el-7aywaanaat** | 7adaaye2 el-7aywaanaat  | حديقة الحيوانات | The zoo |
-| **8azaal** | 8uzlaan | غزال | Deer |
-| **Albaan** |  | ألبان | Dairy |
-| **deil** | dyool | ذيل | Tale  |
-
-## Grammar Terminology 
-
-## Grammar Termonology 
-
-| Transliteration | Plural | Arabic | English |
-| ----- | ----- | ----- | ----- |
-| Ma3na | ma3aani | معنى | Meaning – meanings |
-| Raqam | arqaam | رقم | Number – numbers |
-| 7arf | 7roof | حرف | Letter – letters / preposition |
-| Kelme | kelmaat | كلمة | Word – words |
-| Jumle | jumal | جملة | Sentence – sentences |
-| Esem | asmaa2 | اسم | Noun – nouns |
-| Sifa | sifaat | صفة | Adjective – adjectives / trait – traits |
-| Jame3 | — | جمع | Plural |
-| Zarf | zroof | ظرف | Adverb – adverbs / circumstance – circumstances |
-| Fe3el | af3aal | فعل | Verb – verbs |
-| Maadi | — | ماضي | Past |
-| Mudaare3 | — | مضارع | Present tense |
-| Amer | awaamer | أمر | Command – commands |
-| Musta2bal | — | مستقبل | Future |
-| Sabab | asbaab | سبب | Reason – reasons |
-| 5ayaar | 5ayaaraat | خيار | Option – options |
-| 7atta | — | حتى | Even |
-| 7atta law | — | حتى لو | Even if |
-| 7aades | 7awaades | حادث | Accident – accidents |
-| Bil8ala6 | — | بالغلط | Accidentally |
-| Bazeed | — | بزيد | I add |
-| Ziaadeh | ziaadaat | زيادة | Extra / increase |
-| Ba2eem | — | بقيم | I remove / take away |
-| Muraaja3a | muraaja3aat | مراجعة | Review |
-| Ana baraaje3 | — | أنا براجع | I review |
-| Ana 7aafez | — | أنا حافظ | I have something memorized / know it by heart |
-| Daafe3 | dawaafe3 | دافع | Motivation |
-| Mu7aadase/a | Mu7aadasat | محادثة | Conversation |
-| Misaal / mithaal  | amsile/a | مثال | Example |
-| Idaafa |   | إضافة | Addition |
-| qaanoon  | qawaneen | قانون | Rule / law  |
-| Lu8a  | Lu8aat  | لغة | Language  |
-|  |  |  |  |
+| Kul / kuli / kulu | كل/ي/وا | Eat |
+| Eshrab / eshrabi / eshrabu | اشرب/ي/وا | Drink |
+| 7ebb / 7ebbi / 7ebbu | حب/ي/وا | Like |
+| E3mel / e3meli / e3melu | اعمل/ي/وا | Make / do |
+| E7ki / e7ki / e7ku | احكي/ي/وا | Speak / talk |
+| Fakker / fakkri / fakkru | فكر/ي/وا | Think |
+| E3ref / e3refi / e3refu | اعرف/ي/وا | Know |
+| Edrus / edrusi / edrusu | ادرس/ي/وا | Study |
+| Eshte8el / eshte8li / eshte8lu | اشتغل/ي/وا | Work |
+| Ektub / ektubi / ektubu | اكتب/ي/وا | Write |
+| Eqra2 / eqra2i / e2ra2u | اقرأ/ي/وا | Read |
+| Ersum / ersumi / ersumu | ارسم/ي/وا | Draw |
+| Emshi / emshi / emshu | امشي/ي/وا | Walk |
+| Etbu5 / etbu5i / etbu5u | اطبخ/ي/وا | Cook |
+| Ejli / ejli / ejlu | اجلي | Wash dishes |
+| 7ott / 7otti / 7ottu | حط/ي/وا | Put |
+| E2li / e2li / e2lu | اقلي/ي/وا | Fry |
+| Roo7 / roo7i / roo7u | روح/ي/وا | Go |
+| A3ti / a3ti / a3tu | اعطي/ي/وا | Give |
+| E7re2 / e7ra2i / e7ra2u | احرق/ي/وا | Burn |
+| 5ud / 5udi / 5udu | خد/ي/وا | Take |
+| Naam / naami / naamu | نام/ي/وا | Sleep |
+| E8sel / e8sli / e8selu | اغسل/ي/وا | Wash |
+| et7ammam / et7ammami / et7ammamu | تحمّم/ي/وا | Shower |
+| Es7a / es7i / es7u | اصحى/ي/وا | Wake up |
+| E3od / e3odi / e3odu | اقعد/ي/وا | Sit |
+| Isma3 / isma3i / isma3u | اسمع/ي/وا | Listen |
+| Shoof / shoofi / shoofu | شوف/ي/وا | See |
+| Ta3aal / ta3ali / ta3alu | تعال/ي/وا | Come |
+| 7ess / 7essi / 7essu | حس/ي/وا | Feel |
+| Esta3mel / ista5dem | استعمل / استخدم | Use |
+| Bee3 / bee3i / bee3u | بيع/ي/وا | Sell |
+| Eshteri / eshteri / eshteru | اشتري/ي/وا | Buy |
+| Sawwi / sawwi / sawwu | سوي/ي/وا | Do / make |
+| Soo2 / soo2i / soo2u | سوق/ي/وا | Drive |
+| et3allam / et3allami / et3allamu | تعلّم/ي/وا | Learn |
+| Es2al / es2ali / es2alu | اسأل/ي/وا | Ask |
+| estanna / estanni / estannu | استنى/ي/وا | Wait |
+| El3ab / el3abi / el3abu | العب/ي/وا | Play |
+| efham / efhami / efhamu | افهم/ي/وا | Understand |
+| Shemm / shemmi / shemmu | شم/ي/وا | Smell |
+| etzakkar / etzakari / etzakkaru | تذكر/ي/وا | Remember |
+| Jeeb / jeebi / jeebu | جيب/ي/وا | Bring |
+| Saa3ed / saa3di / saa3du | ساعد/ي/وا | Help |
+| Laa2i / laa2i / laa2u | لاقي/ي/وا | Find |
+| Ebda / Ballesh | ابدا / بلّش | Start |
+| Wa2ef / wa2fi / wa2fu | وقف/ي/وا | Stop / stand up |
+| 5alles / 5allsi / 5allsu | خلّص/ي/وا | Finish |
+| Wajje3 / wajj3i / wajj3u | وجّع/ي/وا | Hurt |
+| 2oss / 2ossi / 2ossu | قص/ي/وا | Cut |
+| Efta7 / efta7i / efta7u | افتح/ي/وا | Open |
+| Sakker / sakkri / sakkeru | سكّر/ي/وا | Close |
+| Ed7ak / ed7aki / ed7aku | اضحك/ي/وا | Smile / Laugh |
+| Liff / liffi / liffu | لف/ي/وا | Turn |
+| Emsek / emseki / emseku | امسك/ي/وا | Hold |
+| Ertaa7 / ertaa7i / ertaa7u | ارتاح/ي/وا | Relax |
+| 5alleek / 5alleeki / 5alleeku | خليك/ي/و | Stay |
+| Jahhez / Jahhzzi / Jahhzu | حضّر/ي/وا | Prepare |
+| Insa / insi / insu | انسَ/ي/وا | Forget |
+| etmarran / etmarrani / etmarranu | تمرّن/ي/وا | Exercise |
+| Kun / kuni / kunu | كن/ي/وا | Be |
+| Sir / siri / siru | صير/ي/وا | Become |
+| Elbis / elbesi / elbesu | البس/ي/وا | Wear |
+| Eshla7 / eshla7i / eshla7u | شلح/ي/وا | Undress |
+| 8ayyer / 8ayyri / 8ayyru | غيّر/ي/وا | Change |
+| Etla3 / etli3i / etlu3u | اطلع/ي/وا | Go out/up |
+| Da77k / da77ki / da7ku | ضحّك/ي/وا | Make someone laugh |
+| Zahhe2 / zahh2i / zahh2u | زهّق/ي/وا | Bore |
+| Salli / salli / sallu | سلّي/ي/وا | Entertain |
+| Jannin / jannini / janninu | جنّن/ي/وا | Drive someone crazy |
+| 5alli / 5alli / 5allu | خلّي/ي/وا | Let |
+| Eshra7 / eshra7i / eshra7u | اشرح/ي/وا | Explain |
+| E3zem / e3zemi / e3zemu | عزّم/ي/وا | Invite |
+| Naddef / naddfi / naddfu | نظّف/ي/وا | Clean |
+| Ratteb / rattbi / rattbu | رتّب/ي/وا | Organize |
+| Zonn / zonni / zannu | ظن/ي/وا | Assume |
+| etlob / etlobi / etlobu | اطلب/ي/وا | Request / order |
+| 7ukk / 7ukki / 7ukku | حك/ي/وا | Scratch |
+| ekrah / ekrahi / ekrahu | اكره/ي/وا | Hate |
+| Jaawweb / jaawwebi / jaawwebu | جاوب/ي/وا | Answer |
+| Rudd / ruddi / ruddu | رد/ي/وا | Respond |
+| Dall / dalli / dallu | ضل/ي/وا | Stay / keep on |
+| Renn / renni / rennu | اتصل/ي/وا | Call |
+| Eb3at / eb3ati / eb3atu | ابعت/ي/وا | Send |
+| 5a66et / 5a66eti / 5a66etu | خطّط/ي/وا | Plan |
+| E5tar / e5tari / e5taru | اختار/ي/وا | Choose |
+| Eshki / eshki / eshku | اشتكي/ي/وا | Complain |
+| E2la2 / e2la2i / e2la2u | اقلق/ي/وا | Worry |
+| 2ool / 2ooli / 2oolu | قول/ي/وا | Say / tell |
+| Edfa3 / edfa3i / edfa3u | ادفع/ي/وا | Push / pay |
+| Erkud / erkudi / erkudu | اركض/ي/وا | Run |
+| 8anni / 8anni / 8annu | غني/ي/وا | Sing |
+| Ekzeb / ekzebi / ekzebu | اكذب/ي/وا | Lie |
+| Edwi / edwi / edwu | شغّل/ي/وا | Turn on |
+| Etfi / etfi / etfu | طفّي/ي/وا | Turn off |
+| 8osh / 8oshi / 8oshu | غش/ي/وا | Cheat |
+| Faddel / faddli / faddlu | فضّل/ي/وا | Prefer |
+| Eskot / eskoti / eskotu | اسكت/ي/وا | Be quiet |
+| 7arrek / 7arrki / 7arrku | حرّك/ي/وا | Move (something) |
+| 3allem / 3allmi / 3allmu | علّم/ي/وا | Teach |
+| et6alla3 / et6alla3i / et6alla3u | اتطلع/ي/وا | Look |
+| ew3a / ew3i / ew3u | أوعى/ي/وا | Watch out |
+| Deer baalak / Deeri / Deeru | دير بالك / ديري / ديروا | Take care / Be careful |
+| Deer baalak 3ala 7aalak | دير بالك على حالك | Take care of yourself |
+| Entebeh / entebhi / entebhu | انتبه/ي/وا | Pay attention / Be careful |
+| farji / farju | فرجي/وا | Show |
+| Haat / haati / haatu | هات/ي/وا | Give me |
+| Shwai shwai | شوي شوي | Slowly |
+| Jahhez / jahhzi / jahhzu 7aalak/ek/kom | جهز حالك | Get ready  |
 
 ## Causative Verbs
 
@@ -2761,35 +2351,665 @@ This small group has a unique conjugation style:
 | Ana batDaaya2 3ala | أنا بتضايق على | I feel upset about / for someone, depending on context |
 | Ana bat2assaf la / min | أنا بتأسف لَ / من | I appologize to  |
 
-## Function (tool) words
+## Grammar Terminology 
 
-| Transliteration | Arabic | English |
-| ----- | ----- | ----- |
-| Awal | أول | First / beginning |
-| Awal \+ noun | أول \+ اسم | First / the first… |
-| Awal \+ el \+ noun | أول \+ الـ \+ اسم | The beginning of… |
-| El \+ noun \+ el \+ awal | الـ \+ اسم \+ الـ \+ أول | The first |
-| Oola | أولى | First (feminine) |
-| Awal \+ pronoun-ending noun | The beginning of my… |  |
-| Awal \+ noun \+ ili Pronoun-ending noun \+ el-awal/oola | My first… |  |
-| Aa5er | آخر | Last / end |
-| Aa5er \+ noun | آخر \+ اسم | Last / the last… |
-| Aa5er \+ el \+ noun | آخر \+ الـ \+ اسم | The end of… |
-| A5eer/e/a | أخير/ة | Last (adjective) |
-| El \+ noun \+ el \+ a5eer/e/a | الـ \+ اسم \+ الـ \+ أخير/ة | The last… |
-| Aa5er \+ pronoun \-ending noun | The end of my… |  |
-| Aa5er \+ noun \+ ili Pronoun-ending noun \+ el-a5eer/a | My last… |  |
-| Taani \+ noun | ثاني \+ اسم | Second / the second… |
-| El \+ noun \+ el \+ tani/e | الـ \+ اسم \+ الـ \+ ثاني/ة | The second / the other … |
-| Noun \+ tani/e | اسم \+ ثاني/ة | Another… / else |
-| 8eir \+ noun | غير \+ اسم | A different… |
-| El \+ noun \+ el \+ 8eir | الـ \+ اسم \+ الـ \+ غير | The different… |
-| Nafs \+ el \+ noun | نفس \+ الـ \+ اسم | The same… |
-| Nafs el-ishi | نفس الإشي | The same |
-| Kul \+ noun | كل \+ اسم | Every… |
-| Kul \+ el \+ noun | كل \+ الـ \+ اسم | All / the whole… |
-| El-kul | الكل | Everybody / all |
-| Farq i5tilaaf | فرق اختلاف  | Difference |
-| Shu el-farq | شو الفرق | What’s the difference  |
-| A8lab \+ el \+ noun | Most… / most of… |  |
+## Grammar Termonology 
+
+| Transliteration | Plural | Arabic | English |
+| ----- | ----- | ----- | ----- |
+| Ma3na | ma3aani | معنى | Meaning – meanings |
+| Raqam | arqaam | رقم | Number – numbers |
+| 7arf | 7roof | حرف | Letter – letters / preposition |
+| Kelme | kelmaat | كلمة | Word – words |
+| Jumle | jumal | جملة | Sentence – sentences |
+| Esem | asmaa2 | اسم | Noun – nouns |
+| Sifa | sifaat | صفة | Adjective – adjectives / trait – traits |
+| Jame3 | — | جمع | Plural |
+| Zarf | zroof | ظرف | Adverb – adverbs / circumstance – circumstances |
+| Fe3el | af3aal | فعل | Verb – verbs |
+| Maadi | — | ماضي | Past |
+| Mudaare3 | — | مضارع | Present tense |
+| Amer | awaamer | أمر | Command – commands |
+| Musta2bal | — | مستقبل | Future |
+| Sabab | asbaab | سبب | Reason – reasons |
+| 5ayaar | 5ayaaraat | خيار | Option – options |
+| 7atta | — | حتى | Even |
+| 7atta law | — | حتى لو | Even if |
+| 7aades | 7awaades | حادث | Accident – accidents |
+| Bil8ala6 | — | بالغلط | Accidentally |
+| Bazeed | — | بزيد | I add |
+| Ziaadeh | ziaadaat | زيادة | Extra / increase |
+| Ba2eem | — | بقيم | I remove / take away |
+| Muraaja3a | muraaja3aat | مراجعة | Review |
+| Ana baraaje3 | — | أنا براجع | I review |
+| Ana 7aafez | — | أنا حافظ | I have something memorized / know it by heart |
+| Daafe3 | dawaafe3 | دافع | Motivation |
+| Mu7aadase/a | Mu7aadasat | محادثة | Conversation |
+| Misaal / mithaal  | amsile/a | مثال | Example |
+| Idaafa |   | إضافة | Addition |
+| qaanoon  | qawaneen | قانون | Rule / law  |
+| Lu8a  | Lu8aat  | لغة | Language  |
+|  |  |  |  |
+
+## People 
+
+| Transliteration | Plural  | Arabic (S / Pl) | English |
+| :---- | :---- | ----- | :---- |
+| Sha5s | Ash5aas | **شخص / أشخاص** | Person |
+| 7ada | — | **حدا** | Someone |
+| Wa7deh | — | **وحدة** | Female someone |
+| Sadeeq | Asdiqaa2 | **صديق / أصدقاء** | Friend |
+| Sâa7eb | S7aab | **صاحب / صحاب** | Friend/boyfriend |
+| saa7be/a | saa7baat  | **صاحبة / صاحبات** | Female friend |
+| Sadeeqa | Sadeeqaat | **صديقة / صديقات** | Female friend |
+| Jâar | Jeeraan | **جار / جيران** | Neighbour |
+| Jâara | Jâaraat | **جارة / جارات** | Female neighbour |
+| Walad | wlaad | **ولد / أولاد** | Boy / Child |
+| Benet | Banaat | **بنت / بنات** | Girl / Daughter |
+| Sâbiyyeh | Sabaya | **صبية / صبايا** | Young woman |
+| Shab | Shabaab | **شب / شباب** | Young man |
+| Mara | Neswaan | **مرة / نسوان** | Woman |
+| Zalameh | Zlaam | **زلمة / زلام** | Man |
+| 5ityaar | 5ataayra | **ختيار / ختيارة** | Old man |
+| 5ityaara | 5ityaaraat | **ختيارة / ختيارات** | Old woman |
+| Naas | — | **ناس** | People (Plural) |
+| Jamaa3a | Jamaa3aat | **جماعة / جماعات** | A group of people |
+
+## Family
+
+| Transliteration | Plural | Arabic (S / Pl) | English |
+| :---- | :---- | :---- | :---- |
+| Qareeb / 2areeb | Qaraayeb / 2araayeb | **قريب / قرايب** | Relative |
+| 3aileh | 3iyal  | **عيلة / عيل**  | Family |
+| Em | Emmayyaat | **أم / أميات** | Mother |
+| Ab / Abu | Abbayyaat | **أبو / أبيات** | Father |
+| A5 / A5u | E5we/a | **أخ / إخوة** | Brother |
+| U5t | 5awaat | **أخت / خوات** | Sister |
+| Sit | Sittaat | **ست / ستات** | Grandmother |
+| Seed | Syaad | **سيد / سياد** | Grandfather |
+| 3am | 3maam | **عم / عمامة** | Uncle (Paternal) |
+| 3ammeh | 3ammaat | **عمة / عمات** | Aunt (Paternal) |
+| 5aal | 5waal | **خال / خوال** | Uncle (Maternal) |
+| 5aaleh | 5aalaat | **خالة / خالات** | Aunt (Maternal) |
+| Eben | Walaad | **ابن / أبناء** | Son |
+| Benet | Banaat | **بنت / بنات** | Daughter |
+| Mara | Neswaan | **مرة / نسوان** | Wife / Woman |
+| Joaz / Zoaj | Jizaan | **جوز / جيزان** | Husband |
+| Eben 3am | Walaad 3am | **ابن عم / ولاد عم** | Cousin (Male, paternal) |
+| Bent 3am | Banaat 3am | **بنت عم / بنات عم** | Cousin (Female, paternal) |
+| Eben 5aal | Walaad 5aal | **ابن خال / ولاد خال** | Cousin (Male, maternal) |
+| Bent 5aal | Banaat 5aal | **بنت خال / بنات خال** | Cousin (Female, maternal) |
+| 7afeed | A7faad | **حفيد / أحفاد** | Grandson |
+| 7afeedeh | 7afeedaat | **حفيدة / حفيدات** | Granddaughter |
+| A7faad | — | **أحفاد** | Grandchildren (Plural) |
+
+## Professions 
+
+| Transliteration | Plural | Arabic (S / Pl) | English |
+| :---- | :---- | ----- | :---- |
+| Sayyed | Saada | **سيد / سادة** | Mr. / Sir |
+| Sit | Sittaat | **ست / ستات** | Mrs. / Ms. |
+| Doktoar / Doktora | Dakaatrah | **دكتور/ة / دكاترة** | Doctor |
+| Doctoar snan | Dakaatret snan | **دكتور سنان / دكاترة سنان** | Dentist |
+| Mummared / a | Mummaredoon / een | **ممرض/ة / ممرضين** | Nurse |
+| M3allem / e | M3allemeen | **معلم/ة / معلمين** | Teacher |
+| Ustaaz / a | Asatzeh | **أستاز/ة / أساتزة** | Professor / Teacher |
+| Muwazzaf / a | Muwazzafeen | **موظف/ة / موظفين** | Employee |
+| Saa7eb | S7aab | **صاحب / صحاب** | Owner |
+| Mudeer / a | Mudeereen / Mudaraa | **مدير/ة / مدراء** | Manager / Director |
+| Mu7aaseb / a | Mu7aasbeen | **محاسب/ة / محاسبين** | Accountant |
+| Muhandes / a | Muhandeseen | **مهندس/ة / مهندسين** | Engineer |
+| Mu7aami / ye | Mu7aameen | **محامي/ة / محامين** | Lawyer |
+| Zboon / e | Zabaayen | **زبون/ة / زباين** | Customer |
+| 7alla2 | 7alla2een | **حلاق / حلاقين** | Barber |
+| Kwafair / a | Kwafaireen | **كوافير/ة / كوافيرين** | Hairdresser |
+| Mu8anni / ye | Mu8anneen | **مغني/ة / مغنين** | Singer |
+| 6aaleb / a | 6ullaab | **طالب/ة / طلاب** | Student |
+| shuffair  sawaaq/2 | Shufariyye sawaa2een | **شوفير سواق**  |   driver  |
+
+## Food & Drink 
+
+### Breakfast & Snacks
+
+| Arabic | Transliteration | English |
+| :---- | :---- | :---- |
+| خبز | 5ubez | Bread |
+| زبدة | Zibdeh | Butter |
+| كورن فليكس | Corn Flicks | Cereal |
+| جوز هند | Joz hind | Coconut |
+| كريمة | Kraima | Cream |
+| أكل | Akel | Food |
+| عسل | 3asal | Honey |
+| بوظة | Buzah | Ice cream |
+| طاطلي / تاتلي | Ta6li / tatli | Jam |
+| خردل | 5ardal | Mustard |
+| زبدة الفستق | Zibdet Alfustu2 | Peanut butter |
+| فستق | Fustu2 | Peanuts |
+| بوشار | Bushar | Popcorn |
+| زبيب | Zbeeb | Raisin |
+| قرفة | 2erfeh | Sinamonn Cinnamon |
+| شاي | Shai | Tea |
+| خبزة | 5ubza | a loaf of bread |
+| بيضة | baida | an egg |
+| جبنة | Jebneh | cheese |
+| قهوة | Ahweh | coffee |
+| بيض | baid | eggs |
+| عصير | 3a9ir | juice |
+| حليب | 7alib | milk |
+| لبن | Laban | ourgat |
+| لبنة | labaneh | sower cream |
+| فطور | Ftur | tomatoBreakfast |
+
+### Fruits
+
+| Arabic | Transliteration | English |
+| :---- | :---- | :---- |
+| لوز | Loz | Almond |
+| تفاح | Tuffa7 | Apple |
+| مشمش | Meshmesh | Apricot |
+| موز | Moz | Banana |
+| توت | Toot | Berry |
+| كرز | Karaz | Cherries |
+| تين | Teen | Figs |
+| فواكه / فواكي | Fawakeh / fawaki | Fruits |
+| عنب | 3enab | Grapes |
+| لوز أخضر | Loz a5dar | Green almond |
+| ليمون | Laimoon | Lemon |
+| برتقال / بردقان | Burtuqal / Burd2an | Orange |
+| خوخ / خوخ | 5oa5 / Khoakh | Peach |
+| برقوق | Bar2u2 | Plum |
+| رمان | Rumman | Pomigranet |
+| فراولة | Farawla | Strawberry |
+| كلمنتينا | Kalamantina | Tangerine (Clementine) |
+| جوز | Joz | Walnut |
+| بطيخ / بطيخ | Batti5 / Battikh | Watermelon |
+| شمام | Shummam | cantilope |
+
+### Vegetables
+
+| Arabic | Transliteration | English |
+| ----- | :---- | :---- |
+| فاصوليا | Fasulia | Beans |
+| بنجر | Banjar | Beet |
+| فلفل حلو | Felfel 7ilu | Bell pepper |
+| ملفوف | Malfuf | Cabbage |
+| جزر | Jazar | Carrots |
+| كرفس | Krafs | Celery |
+| ذرة | Durah | Corn |
+| خيار | 5iar | Cucumber |
+| باذنجان | Baitenjan | Eggplant |
+| تومة | Tomeh | Garlic |
+| كاسة | kaseh | Glass |
+| فلفل حراق / بهرا | Felfel Be7re2 / behre' | Hot pepper |
+| أكلت | Akalet | I ate |
+| شربت | Shrebet | I drank |
+| خس / خس | 5ass / khass | Latus |
+| ليمون | Laimun | Lemon |
+| فطر | Fiter | Mushroom |
+| زيت | Zait | Oil |
+| زيت زيتون | Zait zaitun | Olive oil |
+| زيتون | Zaitun | Olives |
+| بصل | basal | Onion |
+| فلفل | Felfel | Pepper |
+| صحن | Sa7en | Plate |
+| بطاطا / بطاطا | Ba6a6a / Batata | Potato |
+| فجل | Fejel | Radish |
+| ملح | Male7 | Salt |
+| سكر | Sukkar | Sugar |
+| خضرة / خضرة | 5udra / Khudra | Vegetables |
+| زهر | Zahar | cauliflower |
+| سلطة / سلتة | sala6a / salta | salad |
+| سبانخ | sabane5 | spinach |
+| بندورة | Bandora | tomato |
+| كوسا | Kusa | zucchini |
+| نعنع  | na3na3 | Mint |
+
+Meat & Other Food Items
+
+| Arabic | Transliteration | English |
+| ----- | :---- | :---- |
+| لحم عجل | La7em 3ejel | Beef |
+| جاج | Jaj | Chicken |
+| صدف محار صغير / صدف | Sadaf ma7ar s8eir / sadaf | Clams |
+| سلطعون | Salta3on | Crab |
+| عشا | 3asha | Dinner |
+| سمك | Samak | Fish |
+| لحمة مفرومة | La7meh mafrumeh | Ground beef |
+| لحم خروف | La7em 5aruf | Lamb |
+| عدس | 3adas | Lentil |
+| غدا | 8ada | Lunch |
+| لحمة | La7meh | Meat |
+| محار | Ma7ar | Oyster |
+| لحم خنزير | La7em 5anzir | Pork |
+| رز | Ruz | Rice |
+| نقانق / سجق | Na2ane2 / sujo2 | Sausage |
+| جمبري | Gambari | Shrimp |
+| شوربة | Shoraba | Soup |
+| حبش | 7abash | Turkey |
+| مكسرات | Mukassaraat | Nutts  |
+| فستق حلبي | Fustu2 7alabi | Pistachio  |
+
+### Household 
+
+| Transliteration | Plural  | Arabic (S / Pl) | English |
+| :---- | :---- | ----- | :---- |
+| Bait | Byoot | **بيت / بيوت** | House |
+| Shu8ul | Ash8aal | **شغل / أشغال** | Work |
+| Baab | Bwaab | **باب / أبواب** | Door |
+| Shubbaak | Shabaabeek | **شباك / شبابيك** | Window |
+| 8urfa | 8uraf | **غرفة / غرف** | Room |
+| Matba5 | Mataabe5 | **مطبخ / مطابخ** | Kitchen |
+| Tâwla | Taawlaat | **طاولة / طاولات** | Table |
+| Kursi | Karaasi | **كرسي / كراسي** | Chair |
+| Tallaja | Tallajaat | **تلاجة / تلاجات** | Fridge |
+| Freezer | Freezeraat | **فريزر / فريزرات** | Freezer |
+| 8aaz | 8aazaat | **غاز / غازات** | Stove |
+| Furun | Afraan | **فرن / أفران** | Oven |
+| Ma3la2a | Ma3aale2 | **معلقة / معالق** | Spoon |
+| Shoka | Shuwaak | **شوكة / شوك** | Fork |
+| Sekkeena | Sakaakeen | **سكينة / سكاكين** | Knife |
+| Sa7en | S7oon | **صحن / صحون** | Plate |
+| Kaasa | Kaasaat | **كاسة / كاسات** | Cup |
+| Sofa | Sofaat | **صوفا / صوفات** | Sofa |
+| Kanabaai | Kanabaayaat | **كنباي / كنبايات** | Sofa |
+| Tanjara | Tanaajer | **طنجرة / طناجر** | Pot |
+| Ma2la | Ma2aali | **مقلى / مقالي** | Pan |
+| Ma8rafa | Ma8aaref | **مغرفة / مغارف** | Spatula / Ladle |
+| Jaat | Jaataat | **جاط / جاطات** | Big bowl |
+| Siniyyeh | Sawaani | **صينية / صواني** | Flat sheet / Tray |
+| Zibdiyyeh | Zabaadi | **زبدية / زبادي** | Bowl |
+| Majla | Majaali | **مجلى / مجالي** | Sink |
+| Jali | — | **جلي** | Dishes (Mass noun) |
+| Jallaay | Jallaayaat | **جلاي / جلايات** | Dish washer |
+| 7anafiyyeh | 7anafiyyaat | **حنفية / حنفيات** | Faucet |
+| 5azaaneh | 5azaayen | **خزانة / خزائن** | Cupboard / Closet |
+| Jarrar | Jarraraat | **جرّار / جرارات** | Drawer |
+| Bashkeer | Bashaakeer | **بشكير / بشاكير** | Towel |
+| Ma7rameh | Ma7arem | **محرمة / محارم** | tissue / napkin |
+| Muftaa7 | Mafaatee7 | **مفتاح / مفاتيح** | Key |
+| Kanabaayeh | Kanabaayaat | **كنباي / كنبايات** | Sofa |
+| Ma5adda | Ma5addaat | **مخدّة / مخدات** | Pillow |
+| Tilfizyon | Tilfizyonaat | **تلفزيون / تلفزيونات** | TV |
+| Sijjade/a | Sajjaad / sijjadaat  | **سجادةة / سجاد** | Carpet |
+| 7ait | 7eetaan | **حيط / حيطان** | Wall |
+| Saala | Saalaat | **صالة / صالات** | Living room |
+| Salon | Salonaat | **صالون / صالونات** | Guest room |
+| Noam | — | **نوم** | Sleep (Noun) |
+| 8urfet noam | 8uraf noam | **غرفة نوم / غرف نوم** | A bedroom |
+| 8urfet El-noam | — | **غرفة النوم** | The bedroom |
+| Ta5t | T5oot | **تخت / تخوت** | Bed |
+| Dawwu | Dwaaw | **ضو / ضواو** | Light |
+| 7ammaam | 7ammaamaat | **حمام / حمامات** | Bathroom |
+| Mraayeh | Maraaya | **مراية / مرايا** | Mirror |
+| Kabbineh | Kabbinaat | **كبينة / كبينات** | Toilet seat |
+| Ma8saleh | Ma8aasel | **مغسلة / مغاسل** | Sink |
+| 8asil | — | **غسيل** | Laundry (Mass noun) |
+| 8assaaleh | 8assaalaat | **غسالة / غسالات** | Washing machine |
+| Furshayeh | Faraashi | **فرشاي / فراشي** | Brush |
+| Furshayet snan | Faraashi snan | **فرشاية سنان / فراشي سنان** | Tooth brush |
+| Ma3joon | — | **معجون** | Toothpaste |
+| Banio | Baniohaat | **بانيو / بانيوهات** | Bathtub |
+| Dush | Dushaat | **دوش / دوشات** | Showerhead |
+| Manshafeh | Manaashef | **منشفة / مناشف** | Big towel |
+| Bri2 | Abaaree2 | **بريق / أباريق** | Kettle |
+| Sallet zbaale | Silaal zbaale | **سلة زبالة / سلال** | Trash can |
+| Zbaale | — | **زبالة** | Trash |
+
+## Body Parts
+
+| Transliteration | Plural | Arabic (S / Pl) | English |
+| :---- | :---- | :---- | :---- |
+| Raas | Rooos | **راس / رؤوس** | Head |
+| Sha3ar | — | **شعر** | Hair (Mass noun) |
+| 3aqel / 3a2el | 3qool / 32ool | **عقل / عقول** | Mind / Brain |
+| Daan (F) | Dinain | **دان / دنين** | Ear |
+| Wijeh | Wujooh | **وجه / وجوه** | Face |
+| 3ain (F) | 3yoon | **عين / عيون** | Eye |
+| Mun5aar | Mana5eer | **منخار / مناخير** | Nose |
+| Tomm | Tmaam | **تم / تمام** | Mouth |
+| Sin | Snaan | **سن / سنان** | Tooth |
+| Li7ye | Le7a | **لحية / لحى** | Beard |
+| 7aajeb | 7awaajeb | **حاجب / حواجب** | Eyebrow |
+| Jissem | aJsaam | **جسم / جسام** | Body |
+| Raqabe / Ra2abe | Raqabaat / Ra2abaat | **رقبة / رقبات** | Neck |
+| 7aleq / 7ale2 | 7looq / 7loo2 | **حلق / حلوق** | Throat |
+| Kitef | Ktaaf | **كتف / كتاف** | Shoulder |
+| Sâder | Sdoor | **صدر / صدور** | Chest |
+| Qalb / 2alb | Quloob / 2uloob | **قلب / قلوب** | Heart |
+| Bâ6en | B6oon | **بطن / بطون** | Stomach / Belly |
+| Dâher | Dhoor | **ضهر / ضهور** | Back |
+| Eed (F) | Eedain | **إيد / إيدين** | Hand / Arm |
+| Osba3 | Asaabe3 | **أصبع / أصابع** | Finger |
+| Ejer (F) | Ejrain | **إجر / إجرين** | Leg / Foot |
+| Ejrain | — | **إجرين** | Legs / Feet (Dual/Plural) |
+| Rukbe | Rukab | **ركبة / ركب** | Knee |
+
+## Clothing
+
+| Transliteration | Plural | Arabic (S / Pl) | English |
+| :---- | :---- | :---- | :---- |
+| Lebes | — | **لبس** | Clothing / To wear |
+| Awaa3i | — | **أواعي** | Clothes (Plural) |
+| Rasmi | rasmiyeen /aat | **رسمي** | Formal |
+| Qamees / 2amees | Qumsan / 2umsan | **قميص / قمصان** | Button shirt |
+| Blooze | Balayez | **بلوزة / بلايز** | Shirt / Blouse |
+| Kum | Kmaam | **كم / كمام** | Sleeve |
+| Noss kum | — | **نص كم** | Short sleeve |
+| Jakait | Jakaitaat | **جاكيت / جاكيتات** | Jacket |
+| Ban6aloan | Bana6eel / ban6aloanaat | **بنطلون / بنطلونات** | Pants |
+| Short | Shortaat | **شورت / شورتات** | Shorts |
+| Taqiyye / ta2iyye | Tawaaqi / tawa2i | **طاقية / طواقي** | Hat |
+| Naddaara | Naddaaraat | **نضارة / نضارات** | Glasses |
+| Nadaara shamsiyye | Naddaaraat shamsiyye | **نضارة شمسية / نضارات شمسية** | Sunglasses |
+| Qshaa6 / 2shaa6 | 2ushut | **قشاط / قشاطات** | Belt |
+| Ban6aloan ryaada | Bana6eel / Ban6aloanaat ryaada | **بنطلون رياضة / بنطلونات رياضة** | Sweatpants |
+| Bloozet ryaada | Balayez ryaada | **بلوزة رياضة / بلايز رياضة** | Sweatshirt |
+| Kalsaat | — | **كلسات** | Socks (Plural) |
+| Badle | Badlaat | **بدلة / بدلات** | Suit |
+| Boat | Bwaat | **بوت / بوات** | Sneakers / Boots |
+| Kundara | Kanaader | **كندرة / كنادر** | Formal shoes |
+| Fus6aan / fustaan | Fasateen | **فستان / فساتين** | Dress |
+| Tannoora | Tananeer | **تنورة / تنانير** | Skirt |
+| Juzdaan | Jazadeen | **جزدان / جزايدن** | Purse / Wallet |
+| Saa3a | Saa3aat | **ساعة / ساعات** | Watch |
+| Balbes | — | **بلبس** | I wear / I'm putting on |
+| Ba8ayyer | — | **بغير** | I change |
+| Bashla7 | — | **بشلح** | I undress |
+
+## Nature 
+
+| Transliteration | Plural | Arabic (S / Pl) | English |
+| :---- | :---- | ----- | :---- |
+| 6abee3a | — | **طبيعة** | Nature |
+| Sama |  | **سما / سماوات** | Sky |
+| Shams |  | **شمس / شموس** | Sun |
+| Qamar / 2amar |  | **قمر / أقمار** | Moon |
+| 8aime | 8yoom | **غيمة / غيوم** | Cloud |
+| Nejme | Nujoom | **نجمة / نجوم** | Star |
+| Ma6ar |  | **مطر / أمطار** | Rain |
+| Talj |  | **تلج / تلوج** | Snow |
+| Hawa | — | **هوا** | Air / Wind |
+| Ard | Aradi | **أرض / أراضي** | Ground / Land / Floor |
+| Traab | — | **تراب** | Soil / Dirt |
+| 7asheesh | — | **حشيش** | Grass |
+| Shajara | Shajar | **شجرة / شجر** | Tree |
+| Zri3a | — | **زريعة** | Plants (Domestic) |
+| Nabaat | Nabaataat | **نبات / نباتات** | Plants (General) |
+| Warda | Ward / Wrood | **وردة / ورد / ورود** | Flower |
+| Jabal | Jbaal | **جبل / جبال** | Mountain |
+| Ba7ar |  | **بحر / بحور** | Ocean / Sea |
+| Sha66 |  | **شط / شطوط** | Beach |
+| Bu7ayra | Bu7ayraat | **بحيرة / بحيرات** | Lake |
+| Naar |  | **نار / نيران** | Fire |
+| Manzar | Manaazer  | **منظر / مناظر** | View / Scenery |
+| Waraqa / 2a | Waraq / 2 | **ورقة / ورق** | Leaf |
+| 8aabe | 8aabaat | **غابة / غابات** | Forest |
+| Ramel | Rmaal | **رمل / رمال** | Sand |
+| Sa5ra | S5oor | **صخرة / صخور** | Rock |
+| 7ajar | 7jaar | **حجر / حجار** | Stone |
+| Bustaan | Basateen | **بستان / بساتين** | Orchard / Garden |
+| sa7ra | sa7raat | **صحراء** | Desert  |
+
+## Places
+
+| Transliteration | Plural | Arabic (S / Pl) | English |
+| :---- | :---- | :---- | :---- |
+| Makaan | Amaken | **مكان / أماكن** | Place |
+| Juwwa | — | **جوا** | Inside |
+| Barra | — | **برا** | Outside |
+| Ba6la3 | — | **بطلع** | I go out |
+| Dawle | Duwal | **دولة / دول** | Country |
+| Madeena | Mudun | **مدينة / مدن** | City |
+| Qarya | Qariaat / qura  | **قرية / قرى** | Village |
+| Madrasa | Madaares | **مدرسة / مدارس** | School |
+| Jaam3a | Jaam3aat | **جامعة / جامعات** | University |
+| Mustashfa | Mustashfayaat | **مستشفى / مستشفيات** | Hospital |
+| 3eyaada | 3eyaadaat | **عيادة / عيادات** | Doctor's clinic |
+| Maktab | Makaateb | **مكتب / مكاتب** | Office |
+| Sharika | Sharikaat | **شركة / شركات** | Company |
+| Ma63am | Ma6aa3em | **مطعم / مطاعم** | Restaurant |
+| 9aidaliyya | 9aidaliyyaat | **صيدلية / صيدليات** | Pharmacy |
+| Otail | Otailaat | **أوتيل / أوتيلات** | Hotel |
+| Muntazah | Muntazahaat | **منتزه / منتزهات** | Park |
+| 7adeeqa / 7adee2a | 7adaa2eq | **حديقة / حدائق** | Garden |
+| 6ariq / 6aree2 | 6uruq / 6uru2 | **طريق / طرق** | Road / way / route |
+| 3ala el-6aree2 | — | **على الطريق** | On the road / way |
+| Ma7al | Ma7allaat | **محل / محلات** | Store / Shop |
+| Supermarket | Supermarketaat | **سوبرماركت / سوبرماركتات** | Supermarket |
+| Dukkaan | Dakaakeen | **دكان / دكاكين** | Groceries Store |
+| Mall | Mallaat | **مول / مولات** | Mall |
+| Salon | Salonaat | **صالون / صالونات** | Hair Salon |
+| 7afle | 7aflaat | **حفلة / حفلات** | Party |
+| 3azoome | 3azaayem  | **عزومة / عزومات** | House gathering / Invitation |
+| Shaare3 | Shawaare3 | **شارع / شوارع** | Street |
+| 3emaara | 3emaaraat | **عمارة / عمارات** | Building |
+| Mabna | Mabaani | **مبنى / مباني** | Building |
+| Gym | Gymaat | **جم / جمات** | Gym |
+| Sa7et el-bait | Saa7aat el-bait | **ساحة البيت / ساحات البيت** | House yard |
+| Berke | Birak | **بركة / برك** | Pool |
+| Bank | Bnook  | **بنك / بنوك** | Bank |
+| Balkoane | Balkoanaat | **بلكونة / بلكونات** | Balcony |
+| Manzar | Manaazer  | **منظر / مناظر** | View |
+
+## Animals
+
+| Transliteration | Plural | Arabic | English |
+| ----- | ----- | ----- | ----- |
+| **7aywaan** | 7aywaanaat | حيوان | Animal |
+| **Besse/a** | besas | بسة | Cat |
+| **Kalb** | klaab | كلب | Dog |
+| **Jaaje/a** | jaajaat | جاجة | Chicken |
+| **Deek** | dyook | ديك | Rooster |
+| **9oo9** | 9ee9aan | صوص | Chick |
+| **7maar** | 7ameer | حمار | Donkey |
+| **5aroof** | 5erfaan | خروف | Sheep |
+| **7ayye/a** | 7ayaaya | حية | Snake |
+| **5anzeer** | 5anazeer | خنزير | Pig  |
+| **Samak**  | samak | سمك | Fish (general) |
+| **Samake/a** | samakaat | سمكة | Fish |
+| **Tair** | tyoor | طير | Bird |
+| **3asfoor** | 3asaafeer | عصفور | Small bird / sparrow |
+| **7ashara** | 7asharaat | حشرة | Insect |
+| **Dubaan** | — | دبان | Flies (general) |
+| **Dubaane/a** | dubaanaat | دبانة | Fly |
+| **Namel** | — | نمل | Ants (general) |
+| **Namle/a** | namlaat | نملة | Ant |
+| **His-his** | his-his | بعوضة  | Mosquito (general) |
+| **His-hise/a** | his-hisaat | هسهسة | Mosquito |
+| **Sarsoor** | saraseer | صرصور | Cockroach |
+| **3ankaboot** | 3anaakeb | عنكبوت | Spider |
+| **Faar** | firaan | فار | Mouse |
+| **Ba2ar** | — | بقر | Cows / cattle (general) |
+| **Ba2ara** | ba2araat | بقرة | Cow |
+| **7saan** | 7usun | حصان | Horse |
+| **2erd** | 2rood | قرد | Monkey |
+| **Sinjaab** | sanaajeb | سنجاب | Squirrel |
+| **Na7el** | — | نحل | Bees (general) |
+| **Na7le/a** | na7laat | نحلة | Bee |
+| **7adee2et el-7aywaanaat** | 7adaaye2 el-7aywaanaat  | حديقة الحيوانات | The zoo |
+| **8azaal** | 8uzlaan | غزال | Deer |
+| **Albaan** |  | ألبان | Dairy |
+| **deil** | dyool | ذيل | Tale  |
+
+# Travel and Weather 
+
+## Travel 
+
+| Transliteration | Plural / Forms | Arabic | English |
+| :---- | :---- | ----- | :---- |
+| **Basaafer** | — | بسافر | I travel |
+| **Ba6eer** | — | بطير | I fly |
+| **6eer / i / u** | — | طير/ي/وا | Fly (command) / go away / vanish quickly |
+| **Ba7jez** | — | بحجز | I book / reserve |
+| **Bawsal** | — | بوصل | I arrive |
+| **Bazoor** | — | بزور | I visit |
+| **Basawwer** | — | بصور | I take a photo (photograph) |
+| **Ta9weer** |  | تصوير | Photography (noun) |
+| **Banbese6** | — | بنبسط | I get happy / enjoy myself |
+| **Enbese6** | m: Enbese6 f: Enbes6i p: Enbes6u | انبسط | Enjoy / be happy (command) |
+| **Byebse6** | — | بيبسط | It causes happiness / makes someone happy |
+| **Bashtaa2** | — | بشتاق | I miss |
+| **Shta2etlek / shta2tellek** | — | شتقتلك | I missed you (to a female) |
+| **Safar** | — | سفر | Traveling (noun) |
+| **Safra** | safraat (سفرات) | سفرة | (Travel) trip |
+| **Re7le** | re7al (رحلات / رِحل) | رحلة | (Local) trip / outing / flight |
+| **Ma6aar** | ma6aaraat (مطارات) | مطار | Airport |
+| **6ayyaara** | 6ayyaaraat (طيارات) | طيارة | Airplane / flight |
+| **Maw3ed** | mawa3eed (مواعيد) | موعد | Appointment (time) |
+| **Maw3ed el-6ayyaara** | — | موعد الطيارة | Flight time |
+| **Tazkara** | tazaaker (تذاكر) | تذكرة | Ticket |
+| **7ajez** | 7ujoozaat (حجوزات) | حجز | Booking / reservation |
+| **Shanta** | shanaati / shunat (شناتي) | شنتة | Bag |
+| **Shantet safar** | — | شنتة سفر | Suitcase |
+| **Shantet daher** | — | شنتة ضهر | Backpack |
+| **Soora** | suwar (صور) | صورة | Photo |
+| **Msaafer** | msaafrīn (مسافرين) | مسافر | Traveling (progressive) / Passenger |
+| **Raakeb** | rukkaab (ركاب) | راكب | Passenger |
+| **6ayyar** | 6ayyārīn (طيارين) | طيار | Pilot |
+| **Sawwaa2** | sawwaa2īn (سواقين) | سواق | Driver |
+| **7aqq / 7a22** | — | حق | Right / cost |
+| **2addaish 7a22** | — | قديش حق | How much does … cost? |
+| **2addaish 7a22o / ha** | m: 7a22o f: 7a22ha | قديش حقو/ها | How much does it cost? |
+| **7a22 el-tazkara** | — | حق التذكرة | The ticket’s cost |
+| **Bibalaash / bbalaash** | — | ببلاش | For free |
+| **Tewsal / i bil-salaame** | m: Tewsal f: Tewsli | توصل بالسلامة | Safe travels (May you arrive in safety) |
+| **Tru7 u terja3 bil-salaame** | — | تروح وترجع بالسلامة | Safe travels (May you go and come back in safety) |
+| **Allah ysallmek / ak** | m: ysallmak f: ysallmik | الله يسلمك | Response to "Tewsal bil-salaame" or "Al-7amdellah 3al-salaame" |
+| **Al-7amdellah 3al-salaame** | — | الحمد لله عالسلامة | Welcome back (Thank God for your safety) |
+| **Enbes6u bi-re7letkom** | — | انبسطوا برحلتكم | Enjoy (plural) your trip\! |
+| **Saaye7** | **Suyyaa7** | سائح | Tourist – tourists |
+| **Ajnabi** | **Aajaaneb** | أجنبي | Foreigner – foreigners |
+
+## Weather
+
+| Transliteration | Plural | Arabic | English |
+| ----- | ----- | ----- | ----- |
+| Jaww | Ajwaa2 | جو | Weather / atmosphere / vibe |
+| Ta2es | — | طقس | Weather (more formal) |
+| El-denia | — | الدنيا | The world / the conditions |
+| El-denia lail | — | الدنيا ليل | It's night time |
+| 2aa5er el-denia | — | آخر الدنيا | The end of the world / very far away |
+| Mish 2aa5er el-denia | — | مش آخر الدنيا | It's not the end of the world |
+| Shoab | — | شوب | Hot (weather) |
+| Bard | — | برد | Cold (weather) |
+| El-jaw / el-denia shoab | — | الجو / الدنيا شوب | It's hot |
+| El-denia shames | — | الدنيا شمس | It's sunny |
+| M8ayyme | — | مغيمة | It's cloudy |
+| El-jaw m8ayyem | — | الجو مغيم | The weather is cloudy |
+| Ma6ar | — | مطر | Rain |
+| Talj | — | تلج | Snow |
+| Betma66er | — | بتمطر | It's raining |
+| Bettallej | — | بتتلج | It's snowing |
+| El-jaw la6eef | — | الجو لطيف | The weather is pleasant |
+| El-jaw 7elu | — | الجو حلو | The weather / vibe is nice |
+| Hawa | — | هوا | Wind / air |
+| El-denia hawa | — | الدنيا هوا | It's windy |
+| Shuroo2 el-shams / el-shuroo2 | — | شروق الشمس | Sunrise |
+| 8uroob el-shams / el-8uroob | — | غروب الشمس | Sunset |
+| 7araara | — | حرارة | Temperature / heat |
+| Daraja | Darajaat | درجة | Degree |
+| Darjet el-7araara | — | درجة الحرارة | Temperature |
+| 2addaish darjet el-7araara? | — | قديش درجة الحرارة؟ | What's the temperature? |
+| Keef el-jaww? | — | كيف الجو؟ | How's the weather? / How's the vibe? |
+| El-jaww mitwatter | — | الجو متوتر | The atmosphere is tense |
+| 9aif | — | صيف | Summer |
+| 5areef | — | خريف | Autumn / Fall |
+| Shita | — | شتا | Winter |
+| Rabee3 | — | ربيع | Spring |
+| Fasel | Fsool | فصل | Season |
+| Ajwaa2 | — | أجواء | Atmosphere / ambience / overall vibe |
+| Ajwaa2 el-3eed | — | أجواء العيد | Eid vibes / Eid atmosphere |
+| Jawwi | — | جوي | My thing / my kind of scene |
+| Mish jawwi | — | مش جوي | Not my thing / not my scene |
+| Ba8ayyer jaw | — | بغير جو | I change scenery / I get a change of atmosphere |
+| Bashemm hawa | — | بشم هوا | I get some fresh air |
+| Nafas | Anfaas | نفس | Breath |
+| 5ud nafas | — | خد نفس | Take a breath |
+| Hawa ndeef | — | هوا نظيف | Clean air |
+| El-denia naar | — | الدنيا نار | It's boiling hot |
+| 3etme / 3etma | — | عتمة | Darkness |
+| 3aasefe | 3awaasef | عاصفة | Storm |
+| El-denia 3awaasef | — | الدنيا عواصف | It's stormy |
+| Barq | — | برق | Lightning |
+| Ra3ed | — | رعد | Thunder |
+| Sama saafye | — | سما صافية | Clear sky |
+| **Shamsiyye/a** | Shamsiyyaat | شمسية | Umbrella |
+| **R6oobe/a** | — | رطوبة | Humidity / moisture |
+| **Re6eb** | — | رطب | Humid / moist |
+| **Daafi** | — | دافي | Warm |
+
+## Wedding \+ Marriage 
+
+| Transliteration | Plural | Arabic | English |
+| ----- | ----- | ----- | ----- |
+| 5utbe | 5utbaat | خطبة | Engagement |
+| 5ateeb | 5utaba? | خطيب | Fiancé |
+| 5ateebe | — | خطيبة | Fiancée |
+| 3urus | A3raas  | عرس | Wedding |
+| 3aroos | — | عروس | Bride |
+| 3arees | — | عريس | Groom |
+| 3ersaan | — | عرسان | Bride and groom |
+| Badlet 3aroos | — | بدلة عروس | Bride's dress |
+| 5aatem | 5awaatem | خاتم | Ring |
+| Shahar 3asal | — | شهر عسل | Honeymoon |
+| Ana batjawwaz |  | أنا بتجوز | I get married  |
+
+## Random Nouns 
+
+| Transliteration | Plural | Arabic (S / Pl) | English |
+| :---- | ----- | ----- | :---- |
+| Su2aal | As2ila | **سؤال / أسئلة** | Question |
+| Jawaab | Ajwibe/a | **جواب** | Answer  |
+| Dars | Droos | **درس / دروس** | Lesson |
+| Lu3beh | Al3aab | **لعبة / ألعاب** | Game |
+| Reyaada | Reyaadaat | **رياضة / رياضات** | Sport |
+| Mqass / m2ass | m2assaat | **مقص** | Scissors  |
+| 3eed milaad | A3yaad milaad | **عيد ميلاد** | Birtday  |
+| Seyyara | Seyyaraat | **سيارة / سيارات** | Car |
+| Ktaab | Kutub | **كتاب / كتب** | Book |
+| Eshi | Ashya2 | **اشي / أشياء** | Thing / something |
+| Wala eshi | — | **ولا اشي** | Nothing |
+| Wala 7ada | — | **ولا حدا** | No one |
+| Soat | Aswaat | **صوت / أصوات** | Sound / Voice |
+| Waraqa / 2a | Waraq / 2 | **ورقة / ورق** | Paper / Sheet |
+| Noa3 | Anwaa3 | **نوع / أنواع** | Type / kind |
+| 7aal | — | **حال** | Self |
+| 7aal | A7waal | **حال / أحوال** | State / Condition |
+| La7aal | — | **لحال** | Alone / on one's own |
+| Ijaaza | Ijaazaat | **إجازة / إجازات** | Vacation |
+| 3utle | 3u6laat | **عطلة / عطلات** | Holiday / day off |
+| Musaa3ada | Musaa3adaat | **مساعدة / مساعدات** | Help |
+| Risaale | Rasaayel  | **رسالة / رسائل** | Message / Letter |
+| Mishwaar | MAshaweer  | **مشوار / مشاوير** | Outing |
+| Ijtemaa3 | Ijtemaa3aat | **اجتماع / اجتماعات** | Meeting |
+| 5u66a | 5u6a6 | **خطة / خطط** | Plan |
+| Ma9aari | — | **مصاري** | Money (Plural) |
+| 7saab | 7saabaat | **حساب / حسابات** | Check / Bill / Account |
+| U8niyye | A8aani | **أغنية / أغاني** | Song |
+| Kezbe | Kezbaat | **كذبة / كذبات** | A lie |
+| El-kezeb | — | **الكذب** | Lying |
+| Buq3a / 23a | Buqa3 / 2a3 | **بقعة / بقع** | Stain |
+| Kahraba | — | **كهربا** | Electricity |
+| Banzeen | — | **بنزين** | Car gas |
+| Azme | Azmaat | **أزمة / أزمات** | Crisis / Traffic jam |
+| Tamreen | Tamaareen | **تمرين / تمارين** | Exercise |
+| Tariqa / 2a | 6uruq / 6uru2 | **طريقة / طرق** | Way / Method |
+| Waajeb | Waajebaat | **واجب / واجبات** | Homework / Duty |
+| Wa7eed | Wa7eedeen | **وحيد / وحيدين** | Only / Lonely |
+| Hadiyye | Hadaya | **هدية / هدايا** | Gift |
+| 5aime/a | 8eyam | **خيمة** | Tent |
+| ta5yeem |  | **تخييم** | Camping |
+| daafe3  | Dawaafe3 | **دافع** | Motivation |
+| ser | asraar | **سر** | Secret  |
+| Sbaa7a |  | **سباحة** | Swimming (noun) |
+| 5abar  | a5baar  | **خبر** | Piece of news \- news |
+| Zakar  | zukoor | **ذكر** | Male  |
+| ensaan | naas | **إنسان** | Human |
+| 7arb | 7roob | **حرب** | War  |
+| 7ayaat / 7ayaah (f) |  | **حياة** | Life  |
+| Masee7i/yye | masee7iyeen/aat | **مسيحي** | Christian  |
+| Enfluanza |  | **إنفلونزا** | Flu (fever, body aches, etc.) |
+| Rashe7 |  | **رشح** | A cold |
+| 7araara |  | **حرارة** | Fever (temperature) |
+| Dawa (M) | Adwiye/a | **دوا / أدوية** | Medicine / Medicines |
 

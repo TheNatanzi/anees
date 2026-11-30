@@ -33348,6 +33348,706 @@
     "wrong": "Searching for the Arabic expression for “for a while”: «لا فات… لا فتي؟»",
     "right": "لفترة"
    }
+  },
+  {
+   "uid": "FA-4ab473d6",
+   "date": "2026-11-17",
+   "kind": "vocab-A",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "reason": "Both independent Medi transcriptions preserve «أناكيب», followed by Amal’s «أناكب» and his repetition of that form. This supports a correction of the plural pattern, beyond the excluded ع pronunciation issue.",
+   "evidence": {
+    "t_start": 2657.0,
+    "t_end": 2690.0,
+    "quote": "Medi: «أناكيب»; Amal: «أناكب»; Medi: «أناكب على الأناكب»",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-17/FA-4ab473d6_Medi_Medi_Natanzi-f4c5ba52c1b.mp3",
+      "sha256": "c31012f5109b9b3d25838d716bf9aa6ea43c07d6b1772bee44315a1de4de7315",
+      "source": "Medi_Natanzi-f4c5ba52c1b83e11.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-17/FA-4ab473d6_Amal_Amal_Abusrour-d2db874906.mp3",
+      "sha256": "54e4e46aa20cd713e5473fbf64d25aa8daad8788627f2500af422dce477c3813",
+      "source": "Amal_Abusrour-d2db874906f0cc30.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-17/FA-4ab473d6_mixed_lesson.mp3",
+      "sha256": "0011c8c4e42b96af3a4b7ee240a7e353946d7d7170a9af79c351f22b2961a901",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "أنا بفضل أنا بفضل أناكيب على أناكيب على الأناكب على السرسير عشان الاناكيب بيأكل",
+     "Amal": "أنا كم؟ اشتركوا في القناة",
+     "mixed": "انا بفضل انا بفضل اناكيب على اناكب اناكب على الاناكب على السرسير. عشان الاناكيب بياكل"
+    }
+   },
+   "claim": {
+    "wrong": "عناكيب",
+    "right": "عناكب",
+    "bucket": null,
+    "tier": 2
+   },
+   "at": "2026-11-29T17:14:33-08:00",
+   "run_id": "325b7bec3dfb408b99b2b28369100644"
+  },
+  {
+   "uid": "FA-da6a44b3",
+   "date": "2026-11-24",
+   "kind": "vocab-A",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "reason": "The mixed dialect transcription independently preserves her explicit rejection of «درجة» as degree, followed by the heat clue and «حرارة».",
+   "evidence": {
+    "t_start": 211.0,
+    "t_end": 243.0,
+    "quote": "«درجة؟» — «بس temperature. مش ديغري.» — «Heat.» — «الحرارة؟» — «ياه، حرارة.»",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-24/FA-da6a44b3_Medi_Medi_Natanzi-16a32bc87dc.mp3",
+      "sha256": "1dc6c764fdb025f74611e7f5a89426c6d6b624c198515782ae200a8501158368",
+      "source": "Medi_Natanzi-16a32bc87dcafa85.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-24/FA-da6a44b3_Amal_Amal_Abusrour-61b68da77d.mp3",
+      "sha256": "3732580b330de6acf8e7feb2f9ddb51a225ddd3b1652fdfa7f585418840a8c33",
+      "source": "Amal_Abusrour-61b68da77d8b77a1.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-24/FA-da6a44b3_mixed_lesson.mp3",
+      "sha256": "227060e74252650be1b895b8b8ee55072d9169ebd9a065399569da3c5f094507",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "درجات الحرارة حسنا شكرا",
+     "Amal": "أريد أن أسأل فعلاً، هل يوجد حرارة؟ ما هي الحرارة؟ حرارة نعم، حرارة عندما يقول الناس أنني حرارة، يعني لدي حرارة لذلك لدينا أفضل أم أنك لا تزال لديك",
+     "mixed": "اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه اه ا اشتركوا في القناة"
+    }
+   },
+   "claim": {
+    "wrong": "درجة",
+    "right": "حرارة",
+    "bucket": null,
+    "tier": 1
+   },
+   "at": "2026-11-29T17:14:33-08:00",
+   "run_id": "325b7bec3dfb408b99b2b28369100644"
+  },
+  {
+   "uid": "FA-c1b73402",
+   "date": "2026-11-24",
+   "kind": "vocab-A",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "reason": "Medi’s dialect transcription distinguishes «انفلوز» from his subsequent «مافلوز», while Amal’s tracks consistently give «مفلوز». The immediate correction and changed repetition support the claimed prefix/form repair; the Latin spelling represents Arabic here.",
+   "evidence": {
+    "t_start": 768.0,
+    "t_end": 800.0,
+    "quote": "Medi: «انفلوز» → Amal: «مـ فلوز» → Medi: «مافلوز»",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-24/FA-c1b73402_Medi_Medi_Natanzi-16a32bc87dc.mp3",
+      "sha256": "b24f38cc6ec8e19d6ba60169c08e45a111b9cf6da1e30564154bec063fb110b0",
+      "source": "Medi_Natanzi-16a32bc87dcafa85.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-24/FA-c1b73402_Amal_Amal_Abusrour-61b68da77d.mp3",
+      "sha256": "b91d5c6249f2473cbd504093881d9d422a6af9803836570f9bcd38781b2d13c2",
+      "source": "Amal_Abusrour-61b68da77d8b77a1.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-24/FA-c1b73402_mixed_lesson.mp3",
+      "sha256": "2a9e210417b9d42d92c6a071db2d3ebcb612859aae7ced78ae657b5365acd787",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "ماذا كانت ذلك ماذا كانت ذلك مرة أخرى ماذا كانت ذلك مرة أخرى ماذا كانت ذلك مرة أخرى ماذا كانت ذلك مرة أخرى ماذا كانت ذلك مرة أخرى ماذا كانت ذلك مرة أخرى ماذا كانت ذلك مرة أخرى ماذا كانت ذلك مرة أخرى ماذا كانت ذلك مرة أخرى ماذا كانت ذلك مرة أخرى شكرا",
+     "Amal": "مفلوز مفلوز صحيح مفلوز نعم بس بفارم فالرز بس بفارم فالرز بس بفارم فالرز",
+     "mixed": "ماذا كانت مفلوز مفلوز مفلوز مفلوز أنا صار لي مفلوز مفلوز مفلوز نعم قبل مفلوز قم بإضافة درجات"
+    }
+   },
+   "claim": {
+    "wrong": "Influezed",
+    "right": "مفلوز",
+    "bucket": null,
+    "tier": 2
+   },
+   "at": "2026-11-29T17:14:33-08:00",
+   "run_id": "325b7bec3dfb408b99b2b28369100644"
+  },
+  {
+   "uid": "FA-21b06a07",
+   "date": "2026-11-24",
+   "kind": "vocab-A",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "reason": "Independent transcriptions preserve the attempted «أمفلازنه / انفلزنا», followed by the supplied form and his observation about removing the n. This supports a word-form correction rather than merely an unfinished attempt.",
+   "evidence": {
+    "t_start": 1540.0,
+    "t_end": 1579.0,
+    "quote": "«انفلزنا؟» — «مفلوز» — «You guys take the N out.»",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-24/FA-21b06a07_Medi_Medi_Natanzi-16a32bc87dc.mp3",
+      "sha256": "1a3ef3ddd3c48c98d923e0cb4c9fe3e4bb7845aa2bb57a1673ff22a3db3372cb",
+      "source": "Medi_Natanzi-16a32bc87dcafa85.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-24/FA-21b06a07_Amal_Amal_Abusrour-61b68da77d.mp3",
+      "sha256": "25490016225397806d5c1da6f6b6ed18d10237229f9ca1af31f9f4db0bcd9458",
+      "source": "Amal_Abusrour-61b68da77d8b77a1.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-24/FA-21b06a07_mixed_lesson.mp3",
+      "sha256": "0fe4c6d3bc7b9258afd9e821099906432cc7cdf3883e06ffb27d0da0b5abd279",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "is it you guys take the n out I don't remember اشتركوا في القناة",
+     "Amal": "موسيقى موسيقى فأنا أمتنع من الثقيل",
+     "mixed": "اه ام ام فل ام فل ام فل ازنا ام فل ويز ام فل ويز اشتركوا في القناة"
+    }
+   },
+   "claim": {
+    "wrong": "امفالزنا",
+    "right": "مفلوز",
+    "bucket": null,
+    "tier": 2
+   },
+   "at": "2026-11-29T17:14:33-08:00",
+   "run_id": "325b7bec3dfb408b99b2b28369100644"
+  },
+  {
+   "uid": "FA-ee1c9dbb",
+   "date": "2026-11-24",
+   "kind": "grammar",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "reason": "Both Medi transcriptions preserve «بتتعلم», and Amal explicitly requires the feminine form. His subsequent «بتتعلمي» independently confirms the repair.",
+   "evidence": {
+    "t_start": 1998.0,
+    "t_end": 2043.0,
+    "quote": "«بتتعلم» — «it has to be feminine» — «بتتعلمي»",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-24/FA-ee1c9dbb_Medi_Medi_Natanzi-16a32bc87dc.mp3",
+      "sha256": "4d7b74d8d07faf0d3d74245ae1e5754c067ceb2b1ae01bb9bed2eb7e9c848d7c",
+      "source": "Medi_Natanzi-16a32bc87dcafa85.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-24/FA-ee1c9dbb_Amal_Amal_Abusrour-61b68da77d.mp3",
+      "sha256": "a685a68c6c28e9457c1b42b050c1888cad54da9738a9454e7c605845375ae00b",
+      "source": "Amal_Abusrour-61b68da77d8b77a1.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-24/FA-ee1c9dbb_mixed_lesson.mp3",
+      "sha256": "4d9025592a9b290087581480d7930ecd78779a3037d565f4ad3d883a7ba4f559",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "تعال لك قديش تعال لك بتتعلم عربية بتتعلم نو لقد وجدت طريقة للدراسة باللغة العربية و أكرهها",
+     "Amal": "بس صدلك so you said صدلك so it has to be feminine تعلم نعم صحيح",
+     "mixed": "بس صدلك قديش صدلك بتتعلم عربية بس صدلك بتتعلم تتعلم لقد وجدت طريقة للدراسة باللغة العربية و أنا أكرهها"
+    }
+   },
+   "claim": {
+    "wrong": "بتتعلم",
+    "right": "بتتعلمي",
+    "bucket": "B18",
+    "tier": null
+   },
+   "at": "2026-11-29T17:14:33-08:00",
+   "run_id": "325b7bec3dfb408b99b2b28369100644"
+  },
+  {
+   "uid": "FA-0a587b11",
+   "date": "2026-11-24",
+   "kind": "vocab-A",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "rejected",
+   "confidence": "medium",
+   "reason": "No clear correction at 36:28: Amal’s «بتجوز» answers his confirmation question, and the mixed dialect transcription gives his original word as «بتجوز» too. The explicit correction later concerns «حدا» with a plural verb, not this claimed missing ت.",
+   "evidence": {
+    "t_start": 2176.0,
+    "t_end": 2208.0,
+    "quote": "«It's بتجوز, right؟» — «بتجوز.» — «بتجوز، أوكي.»",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-24/FA-0a587b11_Medi_Medi_Natanzi-16a32bc87dc.mp3",
+      "sha256": "8262500bd67d55d33e0c62433a6af95a1ce0f2f137082bce15a9e9ed65df117d",
+      "source": "Medi_Natanzi-16a32bc87dcafa85.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-24/FA-0a587b11_Amal_Amal_Abusrour-61b68da77d.mp3",
+      "sha256": "9a1ed5379f3f9cdcc09ef842a29dc8f200d7617e4468154928faa5bbc605ccb0",
+      "source": "Amal_Abusrour-61b68da77d8b77a1.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-24/FA-0a587b11_mixed_lesson.mp3",
+      "sha256": "d6ca7d4749b86f8d7784348c62831d9bb0e50cf1a230cd43bfb3a77b727f2877",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "هل يوجد كلمة لتزويد المرأة، صحيح؟ كلمة إنها بجاوز، صحيح؟ بجاوز، حسناً ولا هادا هجاوزو هجاوز اشتركوا في القناة",
+     "Amal": "نعم أتجوز لا حدا نعم، لا أحد يتجاوز",
+     "mixed": "هل يوجد كلمة لتتزوج صحيح؟ نعم كلمة إنها بجوّز صحيح؟ بتجوّز بتجوّز حسناً ولا هذا تجوّز لا هذا هو واحد فلنذهب معه تجوّز حدا جولز"
+    }
+   },
+   "claim": {
+    "wrong": "بجوز",
+    "right": "بتجوز",
+    "bucket": null,
+    "tier": 2
+   },
+   "at": "2026-11-29T17:14:33-08:00",
+   "run_id": "325b7bec3dfb408b99b2b28369100644"
+  },
+  {
+   "uid": "FA-bf1ceaca",
+   "date": "2026-11-24",
+   "kind": "grammar",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "reason": "Medi's «أنا كنت في تلفوني» is independently supported. Amal immediately supplies «على» and explains the preposition, followed by his question about using ب.",
+   "evidence": {
+    "t_start": 2692.0,
+    "t_end": 2727.0,
+    "quote": "Medi: «أنا كنت في تلفوني»؛ Amal: «كنت؟ على»؛ chat: «ana kunet 3ala telefoani»",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-24/FA-bf1ceaca_Medi_Medi_Natanzi-16a32bc87dc.mp3",
+      "sha256": "c11240e1377ce3d450e1a8bdaf351313624f39edb10e6202d9e0c0766c082e9e",
+      "source": "Medi_Natanzi-16a32bc87dcafa85.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-24/FA-bf1ceaca_Amal_Amal_Abusrour-61b68da77d.mp3",
+      "sha256": "a7beac11fd0ad5773ea39a3d4626786c8958152a2657adc74b31abf34ddf5a2f",
+      "source": "Amal_Abusrour-61b68da77d8b77a1.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-24/FA-bf1ceaca_mixed_lesson.mp3",
+      "sha256": "52ca3838bf4d4b1def2c0559de67b8181ef3787163b4bd41cd737d729ccc54b1",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "أنا كنت في تلفوني اشتركوا في القناة",
+     "Amal": "ماذا؟ ماذا؟ ماذا؟ ماذا؟ ماذا؟ كنت كنت على كنت على كنت على كنت على كنت على كنت على كنت على بحكي بالتليفون it would mean like I'm talking like I'm using",
+     "mixed": "انا كنت في تلفوني كنت؟ على انا كنت في تلفوني بتلفون is like بحكي بالتلفون it would mean like I'm talking like I'm using"
+    }
+   },
+   "claim": {
+    "wrong": "fi telefoni",
+    "right": "3ala telefoani",
+    "bucket": "D1",
+    "tier": null
+   },
+   "at": "2026-11-29T17:14:51-08:00",
+   "run_id": "c142916706184290abcddf5c7d98f44c"
+  },
+  {
+   "uid": "FA-d17ae69d",
+   "date": "2026-11-24",
+   "kind": "grammar",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "reason": "Both independent Medi transcriptions support the extra «ما» before «بعض». Amal's «بس each other» prompts his explicit repair, «oh, just بعض», supporting removal of the extra material rather than a pronunciation correction.",
+   "evidence": {
+    "t_start": 3011.0,
+    "t_end": 3045.0,
+    "quote": "Medi: «لما يشوفوا ما بعد»؛ Amal: «بس each other»؛ Medi: «oh, just بعد» ثم «يشوفوا بعد»",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-24/FA-d17ae69d_Medi_Medi_Natanzi-16a32bc87dc.mp3",
+      "sha256": "731e00902e432a81ea8f240f4996c8b6feb8b6f7fb11b38cd3fad0977c1b2161",
+      "source": "Medi_Natanzi-16a32bc87dcafa85.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-24/FA-d17ae69d_Amal_Amal_Abusrour-61b68da77d.mp3",
+      "sha256": "e70f2ed0848468071c2fa4ebb90255795c65d82be4829673a8a7e72361520480",
+      "source": "Amal_Abusrour-61b68da77d8b77a1.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-24/FA-d17ae69d_mixed_lesson.mp3",
+      "sha256": "6bc35f12d2a2d8ece3294f65132912ab561fb080c35bca92373151b36ab3df3a",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "بيشوفو لما يشوفو لما يشوفو ما بعد او جس بعد يشوفو بعد لا وحدة مرة لأول مرة",
+     "Amal": "لما يشوفوا بس إيش أذر for the first time نعم",
+     "mixed": "بشفو لما يشوفو لما يشوفو لما يشوفو ما بعد بس ايش اذر او جس بعد يشوفو بعد لا وحدة مرة for the first time لأول مرة نعم"
+    }
+   },
+   "claim": {
+    "wrong": "يشوفوا ما بعد الـ",
+    "right": "يشوفوا بعض",
+    "bucket": "D2",
+    "tier": null
+   },
+   "at": "2026-11-29T17:14:51-08:00",
+   "run_id": "c142916706184290abcddf5c7d98f44c"
+  },
+  {
+   "uid": "FA-289b6cd4",
+   "date": "2026-11-24",
+   "kind": "vocab-A",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "reason": "The dialect transcriptions support Medi proposing «بسكرة» during a verb-formation exercise. Amal immediately supplies «بسكر» and explains its formation from «سكران», supporting a wrong-form correction, though the other model does not recover his answer.",
+   "evidence": {
+    "t_start": 3412.0,
+    "t_end": 3444.0,
+    "quote": "Medi: «Is it بسكرة؟»؛ Amal: «بسكر. You take an and then you add bi»؛ «تعبان، بتعب. زعلان، بزعل».",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-24/FA-289b6cd4_Medi_Medi_Natanzi-16a32bc87dc.mp3",
+      "sha256": "fcfa23023553a094a0c33d1ca194f31eedce5360e5396d4718589e382bda54a4",
+      "source": "Medi_Natanzi-16a32bc87dcafa85.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-24/FA-289b6cd4_Amal_Amal_Abusrour-61b68da77d.mp3",
+      "sha256": "a1e328a9c8c03b90a9f5df9d5fcf0e35f57d1a9a365e012d5378fbb485367d73",
+      "source": "Amal_Abusrour-61b68da77d8b77a1.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-24/FA-289b6cd4_mixed_lesson.mp3",
+      "sha256": "4719ae35b6142a935455ba9572491e3aac56699aa221f5cb20cd9315a980a906",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "اشتركوا في القناة اشتركوا في القناة",
+     "Amal": "from Sakran although I said that to you but let's see how you would take it out from Sakran بسكر you take an and then you add be like تعبان بتعب زعلان بزعل هايك بحس خلص صح عندك اشي بتحكي",
+     "mixed": "from sakran although i said that to you but let's see how you would take it out from sakran you take n and then you add b like اكتعبان بتعب زعلان بزعل. هيك. بحس خلص صح? عندك اشي بتحكي تحكي?"
+    }
+   },
+   "claim": {
+    "wrong": "baskara",
+    "right": "بسكر",
+    "bucket": null,
+    "tier": 2
+   },
+   "at": "2026-11-29T17:14:51-08:00",
+   "run_id": "c142916706184290abcddf5c7d98f44c"
+  },
+  {
+   "uid": "FA-d2454c5f",
+   "date": "2026-11-28",
+   "kind": "vocab-A",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "reason": "Medi explicitly asks for the Arabic for ground meat, and Amal supplies «لحمة مفرومة». The independent dialect and mixed transcriptions corroborate the exchange.",
+   "evidence": {
+    "t_start": 646.0,
+    "t_end": 679.0,
+    "quote": "Medi: “What was, what was ground meat again?” Amal: «لحمة مفرومة».",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-28/FA-d2454c5f_Medi_Medi_Natanzi-aac58292dd2.mp3",
+      "sha256": "69ad26b83fb6e9a2f1d00662b3ed537d4878495a2f4fd9b47d3b8a5888427843",
+      "source": "Medi_Natanzi-aac58292dd27b869.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-28/FA-d2454c5f_Amal_Amal_Abusrour-86d1a1b032.mp3",
+      "sha256": "b5cea59bd6d2e66d60b70000fa166c02f65efff02e08cb39c13cac0be61e302d",
+      "source": "Amal_Abusrour-86d1a1b0324d0966.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-28/FA-d2454c5f_mixed_lesson.mp3",
+      "sha256": "d152f08e3b91a6b8b8e544c5e3460f0df857d88fbd680d7ce83b7bb1fb9b9e19",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "كما لو أنه استخدمت يا إلهي، انتظر ما كان مقبولاً؟ نعم، كان قريباً، كان لديه الكلمة الصحيحة هل يمكنك أن تقول بطاطاً أم لا؟ نعم شكرا لكم",
+     "Amal": "لحمة مفرومة لحمة مفرومة نقول بطاطا مهروسة",
+     "mixed": "مثل ما استخدمه اه يا إلهي انتظر ماذا كان مزعجاً مرة أخرى لحمة مفرومة نعم كانت صحيحة لديها كلمة صحيحة هل يمكنك أن تقول بطاطا مفرومة أم لا؟ هل تعني بطاطا مفرومة؟ نعم ويساي بطاطا مهروسة"
+    }
+   },
+   "claim": {
+    "wrong": null,
+    "right": "لحمة مفرومة",
+    "bucket": null,
+    "tier": 0
+   },
+   "at": "2026-11-29T18:09:03-08:00",
+   "run_id": "cc27d534ac9947ff97973df3dd2e9c4c"
+  },
+  {
+   "uid": "FA-9683f84b",
+   "date": "2026-11-28",
+   "kind": "grammar",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "reason": "The mixed dialect transcription supports «الكلمات … كان جديد», followed by Amal’s «جداد» and Medi’s repetition. This supports the plural correction despite the badly garbled individual learner tracks.",
+   "evidence": {
+    "t_start": 917.0,
+    "t_end": 959.0,
+    "quote": "Medi: «الكلمات جيد جيد كان جديد». Amal: «جداد يس». Medi: «يس كان جداد».",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-28/FA-9683f84b_Medi_Medi_Natanzi-aac58292dd2.mp3",
+      "sha256": "563008fd86db6cc8b5047f481f3f74e55227771f8a2bd06e3fb3a15e8eb25b0d",
+      "source": "Medi_Natanzi-aac58292dd27b869.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-28/FA-9683f84b_Amal_Amal_Abusrour-86d1a1b032.mp3",
+      "sha256": "1aecfe0449939cc013fc6d32f9910cc28aba657f1733c3d00c11f990a51085d8",
+      "source": "Amal_Abusrour-86d1a1b0324d0966.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-28/FA-9683f84b_mixed_lesson.mp3",
+      "sha256": "6bdb07e3a553ac42e13f6c483272cf416581898dce6546c112177f4d6909400a",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "ترجمة نانسي قنقر نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، نعم، ن",
+     "Amal": "طيب شو بتتذكر شو الكلمات اللي بتتذكرهم جداد شكرا",
+     "mixed": "المترجم للقناة شكرا شكرا شكرا شكرا شكرا"
+    }
+   },
+   "claim": {
+    "wrong": "كان جديد",
+    "right": "جداد",
+    "bucket": "A9",
+    "tier": null
+   },
+   "at": "2026-11-29T18:09:03-08:00",
+   "run_id": "cc27d534ac9947ff97973df3dd2e9c4c"
+  },
+  {
+   "uid": "FA-89ca9cbe",
+   "date": "2026-11-28",
+   "kind": "vocab-A",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "reason": "Both learner-track transcriptions capture unsuccessful attempts «بكاس / بكوس», followed by Amal supplying «بسكر» and Medi repeating it. This supports failed retrieval of the verb’s form rather than merely the later pronunciation explanation.",
+   "evidence": {
+    "t_start": 2980.0,
+    "t_end": 3013.0,
+    "quote": "Medi: «بكاس، رايي؟ بكوس؟» Amal: «بسكر … without doubling the K». Medi: «بسكر».",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-28/FA-89ca9cbe_Medi_Medi_Natanzi-aac58292dd2.mp3",
+      "sha256": "aa3aea2de10bb1455cc22b7a159093b8053718369b528247a7df96485449bc9d",
+      "source": "Medi_Natanzi-aac58292dd27b869.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-28/FA-89ca9cbe_Amal_Amal_Abusrour-86d1a1b032.mp3",
+      "sha256": "54db2d056f23ca6611958794d7df3f0493a573eb1e61ffdde0698dbece7c61b7",
+      "source": "Amal_Abusrour-86d1a1b0324d0966.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-28/FA-89ca9cbe_mixed_lesson.mp3",
+      "sha256": "4178368ec725cd0cf273e9116f8de57e664b4fc48604f208d9e20a9446d63914",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "كس كسلان. كسل بكس بكوس بسكار. بسكار بسكار. I can't remember star. Baskar. And then is is it السكران.",
+     "Amal": "قسلان is lazy بسكر it's like بسكر without doubling the K بسكر yes سكران شكرا",
+     "mixed": "كسلان. كسلان is لازي. بكس. بسكر. بسكر. It's like بسكر without doubling the K. بسكر. بسكر. بسكر. I can remember star. And then is is it سكران."
+    }
+   },
+   "claim": {
+    "wrong": "بكاس",
+    "right": "بسكر",
+    "bucket": null,
+    "tier": 2
+   },
+   "at": "2026-11-29T18:09:03-08:00",
+   "run_id": "cc27d534ac9947ff97973df3dd2e9c4c"
+  },
+  {
+   "uid": "FA-02e1263c",
+   "date": "2026-11-28",
+   "kind": "grammar",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "unsure",
+   "confidence": "medium",
+   "reason": "The learner tracks are garbled, while both mixed transcriptions show a ت-bearing form before Amal’s «أحتك». Her repetition alone cannot establish that he omitted ت; the clearly explicit correction concerns «سيئ / سيئة».",
+   "evidence": {
+    "t_start": 3177.0,
+    "t_end": 3212.0,
+    "quote": "Mixed dialect: «آه، سو أحتك» … Amal: «أحتك». Mixed large-v3: «احتيك».",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-28/FA-02e1263c_Medi_Medi_Natanzi-aac58292dd2.mp3",
+      "sha256": "4cf42f3da2b62d538299b7274072bb06608afba0ef28dd209c17e88eec5c1b72",
+      "source": "Medi_Natanzi-aac58292dd27b869.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-28/FA-02e1263c_Amal_Amal_Abusrour-86d1a1b032.mp3",
+      "sha256": "df020b714f00702dbac3bf49ee9305434c2835d0631f77e00b7b3cf86669eabb",
+      "source": "Amal_Abusrour-86d1a1b0324d0966.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-28/FA-02e1263c_mixed_lesson.mp3",
+      "sha256": "0d4659e0a394f85df825eb8e28e7194db8ba001e02e14af18e9bf7479775c93d",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "اه اه اه اه اه سيئة اه سيئة اه انتي لازم",
+     "Amal": "يجب عليك زيارة المدرسة مدرسة لنرى أحدك هل قلت سيئ؟ سيئة اشتركوا في القناة",
+     "mixed": "يجب عليك زيارة الدكتور اه احتيك احتيك احتيك سيء كتير احة هل قلت سيء؟ سيء سيء كتير انتي لازم"
+    }
+   },
+   "claim": {
+    "wrong": "أحبك",
+    "right": "أحتك (2a77tek)",
+    "bucket": "A3",
+    "tier": null
+   },
+   "at": "2026-11-29T18:09:03-08:00",
+   "run_id": "cc27d534ac9947ff97973df3dd2e9c4c"
+  },
+  {
+   "uid": "FA-50743c5f",
+   "date": "2026-11-28",
+   "kind": "grammar",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "reason": "Amal explicitly checks whether he said masculine «سيئ», Medi answers yes, and she supplies feminine «سيئة». This establishes the claimed gender error despite the original engine’s spelling «سية».",
+   "evidence": {
+    "t_start": 3185.0,
+    "t_end": 3222.0,
+    "quote": "Medi: «سيء كتير». Amal: “Did you say «سيئ»?” Medi: “Yeah.” Amal: «سيئة».",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-28/FA-50743c5f_Medi_Medi_Natanzi-aac58292dd2.mp3",
+      "sha256": "a7d7f915f176df917007aa1fceac0fd3ca462b4b59de1a82739abe38bdefdec5",
+      "source": "Medi_Natanzi-aac58292dd27b869.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-28/FA-50743c5f_Amal_Amal_Abusrour-86d1a1b032.mp3",
+      "sha256": "06f15d6a30136a55234ab124f34cf94cc146143c996a0bc2beeba6d744940a00",
+      "source": "Amal_Abusrour-86d1a1b0324d0966.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-28/FA-50743c5f_mixed_lesson.mp3",
+      "sha256": "d2aaf2bcc61769d6f27c626febe8f457d6b2bb21eb6534ddeae6d267b7a68d79",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "احبتك احبتك سيء كتير سيء كتير انتي لازم شروحي على عيادة العيادة",
+     "Amal": "مدرسة دعونا نرى أحدك هل قلت سيئ؟ سيئة الهيات",
+     "mixed": "أحدك أحدك سيء كثير سيء سيء كثير أنت لازم تروحي العيادة العيادة"
+    }
+   },
+   "claim": {
+    "wrong": "سية",
+    "right": "سيئة",
+    "bucket": "A8",
+    "tier": null
+   },
+   "at": "2026-11-29T18:09:03-08:00",
+   "run_id": "cc27d534ac9947ff97973df3dd2e9c4c"
   }
  ]
 }
