@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29T21:17:47-08:00",
+ "updated": "2026-11-30T04:04:21-08:00",
  "result": "pass",
- "source": "hourly: retry 2026-11-24, 2026-11-28",
- "checked_commit": "d7089fddd447",
- "secs": 194.9,
+ "source": "amal trigger",
+ "checked_commit": "5d809ed8c433",
+ "secs": 175.8,
  "checks": [
   {
    "id": "step_failures",
@@ -41,7 +41,7 @@
    "id": "lesson_coverage",
    "required": true,
    "ok": true,
-   "secs": 1.0,
+   "secs": 0.9,
    "what": "every lesson reaches every page (Lessons, Word Bank, Grammar, Progress, audio)",
    "detail": "all 39 lessons reach every page"
   },
@@ -65,7 +65,7 @@
    "id": "taught_words_cross_check",
    "required": true,
    "ok": true,
-   "secs": 0.8,
+   "secs": 0.9,
    "what": "every Tutor new word of a lesson is in its taught words (or says why not); no off-lesson window hides Amal teaching",
    "detail": "29 lesson type read(s) cover their Tutor new words; no off-lesson window has Amal teaching"
   },
@@ -73,7 +73,7 @@
    "id": "lesson_ledger",
    "required": true,
    "ok": true,
-   "secs": 8.3,
+   "secs": 8.9,
    "what": "LS-11 one lesson ledger: every number on Lessons, Word Bank and Grammar is a count over the marked transcript; every producer item is one mark; every disagreement is settled by a rule or listed for Medi",
    "detail": "ledger: OK"
   },
@@ -81,7 +81,7 @@
    "id": "accuracy_gates",
    "required": true,
    "ok": true,
-   "secs": 2.1,
+   "secs": 2.0,
    "what": "Lessons, Word Bank, Grammar and the audit agree; verified only above the 95% agreement bar",
    "detail": "accuracy check: OK"
   },
@@ -89,7 +89,7 @@
    "id": "check_numbers",
    "required": true,
    "ok": true,
-   "secs": 4.6,
+   "secs": 3.9,
    "what": "every number shown on every page is recomputed from raw and matches",
    "detail": "numbers: OK 1381 checks"
   },
@@ -97,7 +97,7 @@
    "id": "check_rules",
    "required": true,
    "ok": true,
-   "secs": 9.6,
+   "secs": 8.3,
    "what": "the standing rules (RULES.md + Medi's rules) hold in the data (worker D, eng-audit-d)",
    "detail": "...5 checked) | PASS block  AMAL-onsite         0  Amal's pages and Tutor data link only to Anees itself (no claude.ai, Google Docs/Drive or other login-only site)"
   },
@@ -105,7 +105,7 @@
    "id": "check_pages",
    "required": true,
    "ok": true,
-   "secs": 10.8,
+   "secs": 10.2,
    "what": "page health: links, audio clips, no blank numbers (worker F)",
    "detail": "pages OK: 93 pages, every link, data file and clip resolves (0 references to unpublished clips play from the full lesson recording)"
   },
@@ -113,7 +113,7 @@
    "id": "arabizi_gaps",
    "required": true,
    "ok": true,
-   "secs": 2.5,
+   "secs": 2.0,
    "what": "no Arabic-only word on the error cards (RULES.md S1)",
    "detail": "arabizi gaps on error cards and transcript lines: 0 words, 0 uses"
   },
@@ -121,31 +121,31 @@
    "id": "recordings_complete",
    "required": true,
    "ok": true,
-   "secs": 1.2,
+   "secs": 1.1,
    "what": "freshness: every recording of every lesson in the raw archive (ANEES_RAW) is transcribed - none dropped (rule TR-17)",
    "detail": "recordings: every recording of every lesson is transcribed"
   },
   {
    "id": "tests_py",
    "required": true,
-   "ok": false,
-   "secs": 130.3,
+   "ok": true,
+   "secs": 116.3,
    "what": "fast offline tests on the committed data (no network, no paid API)",
-   "detail": "exit 1: FAILED tests/test_build_student_data.py::test_the_committed_shaky_words_file_matches_the_last_two_lessons_on_disk | 1 failed, 986 passed, 1 skipped, 3 xfailed in 127.56s (0:02:07)"
+   "detail": ".................. [ 94%] | .......................................................                  [100%] | 987 passed, 1 skipped, 3 xfailed in 111.12s (0:01:51)"
   },
   {
    "id": "tests_node",
    "required": true,
    "ok": true,
-   "secs": 8.6,
+   "secs": 6.5,
    "what": "page math tests (FSRS, word bank, flashcard stats, the guard's own status line)",
-   "detail": "ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 8508.4292"
+   "detail": "ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 6471.9939"
   },
   {
    "id": "rehear_rows",
    "required": true,
    "ok": true,
-   "secs": 8.7,
+   "secs": 8.1,
    "what": "every Gemini re-hear row (TR-22, by: gemini-rehear) changes exactly its own line to its planned text and no other line, on the page builder's own lines; a lesson marked 'Second listen: applied' holds exactly its plan's rows (PG-27)",
    "detail": "rehear rows: OK"
   },
@@ -168,24 +168,24 @@
   {
    "id": "medi_corrections",
    "required": false,
-   "ok": true,
+   "ok": false,
    "secs": 0.1,
    "what": "Medi's transcript corrections: none orphaned, held or quarantined, no rule paused by probation (PR-15; a warning only, never blocks)",
-   "detail": "corrections: none orphaned, none held, no paused rule"
+   "detail": "exit 1: mirror older than 2 h (run: python scripts/medi_corrections.py pull)"
   },
   {
    "id": "foreign_script",
    "required": false,
    "ok": false,
-   "secs": 0.4,
+   "secs": 0.3,
    "what": "no transcript line shows the engine's language switch (Chinese/Japanese/Russian/Hebrew/Hindi letters) unfixed (TR-25; a warning only)",
    "detail": "exit 1: 2026-09-04 253.0 'را ー'; 2026-09-30 462.51 'хотим سا-- لـ سا-ساعين.'; 2026-10-28 817.16 'إنت 言 っ て أنا flipping ده بخرب one.'; 2026-10-30 4037.7 'السودا сода is قهوة، right? على، sorry، '; 2026-11-28 2564.5 'الممرض أو الـ دكتور، да.'; 2026-11-28 3240.91 'So سوت علا، no سوت، اه ви-- no سوت علا، '"
   }
  ],
  "warnings": [
   "step_failures: build_lessons_page_data.py (second listen status) exit 1: ] (open since 2026-11-18T14:30, rehear-pages); review_lesson.py 2026-11-17 exit 1 (open since 2026-11-18T17:13, reread:2026-11-17)",
-  "tests_py: exit 1: FAILED tests/test_build_student_data.py::test_the_committed_shaky_words_file_matches_the_last_two_lessons_on_disk | 1 failed, 986 passed, 1 skipped, 3 xfailed in 127.56s (0:02:07)",
   "review_freshness: 2026-10-05: transcript changed after the readers read it; 2026-10-06: transcript changed after the readers read it; 2026-10-08: transcript changed after the readers read it; 2026-10-09: transcript changed after the readers read it; 2026-10-10: transcript changed after the readers read it; 2026-10-12: transcript changed after the readers read it; 2026-10-14: transcript changed after the readers read it; 2026-10-27: transcript changed after the readers read it; 2026-10-28: transcript changed after the readers read it",
+  "medi_corrections: exit 1: mirror older than 2 h (run: python scripts/medi_corrections.py pull)",
   "foreign_script: exit 1: 2026-09-04 253.0 'را ー'; 2026-09-30 462.51 'хотим سا-- لـ سا-ساعين.'; 2026-10-28 817.16 'إنت 言 っ て أنا flipping ده بخرب one.'; 2026-10-30 4037.7 'السودا сода is قهوة، right? على، sorry، '; 2026-11-28 2564.5 'الممرض أو الـ دكتور، да.'; 2026-11-28 3240.91 'So سوت علا، no سوت، اه ви-- no سوت علا، '"
  ],
  "last_block": {
