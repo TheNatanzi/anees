@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:33:46-08:00",
+ "updated": "2026-11-29T21:10:51-08:00",
  "method": "    python scripts/build_lessons_page_data.py            -> docs/data/lessons.json + docs/data/lessons/<date>.json\n    python scripts/build_lessons_page_data.py --dump D   -> print a condensed transcript of lesson D (for reading)\n\nEverything is on the LESSON CLOCK = the audio the lesson page plays (docs/lessons/<date>/audio/...).\nWord timings come from the raw engine files, put on that clock by calibrating against the page itself:\nevery page line carries data-t (its first word's time on the page audio) and data-row\n(<source>:row:<index into that source's Scribe words>), so offset = data-t - words[index].start, which is\nconstant per track (checked: spread < 0.02 s).\n\nSources per lesson (C:/dev/anees/data/lessons/<date>/):\n  per-speaker Scribe (scribe_Medi.json / scribe_Amal.json [+ scribe_Amal_seg33.json on 09-15])  09-11 .. 09-23 except 09-18\n  one diarized Scribe (scribe.json), speaker taken from the page line each word falls in         09-18\n  words_labeled.json (already on the lesson clock, speaker labelled)                              08-25, 09-04, 09-05\n  nothing with word timings (page has line start times only)                                       09-10 -> timing metrics null\n  + data/backfill/gapfill/<date>/gapfill_<side>.json: a side whose track was empty, recovered from the mixed Meet\n    recording or the person's own late-transcribed track (scripts/fill_meet_gaps.py); its lines join the turns tagged\n    gap_fill + source (+ from_meet for Meet lines), its words join the timings.\n\nWord scores run the Word Bank page's own JS (scripts/lessons_page_node.cjs) so they count exactly like it.\nGrammar mistakes = the 2026-09-24 hand sweep (data/grammar-sweep-2026-09-24.json), speaking rows in an\napproved bucket (docs/data/grammar-buckets.json) + unfiled rows in NEW-B18 (approved as B18).\nGrammar uses = docs/data/grammar-usage.json (owned by another worker; read at build time).\nLesson types are Claude's reading of each lesson (LESSON_TYPES by hand, else the same-day reader's\ndata/lesson-work/lesson-types/<date>.json - LS-01), marked type_source 'claude-read'.\nNo paid APIs, nothing re-transcribed. Missing data -> null + a note, never a guess.",
  "definitions": {
   "start_local": "When the recording started, local time with offset. From the Meet recording's tracks.json, its folder name, or source.json. Null if none of these exist.",
@@ -17167,32 +17167,32 @@
     ]
    },
    "words": {
-    "unique": 111,
-    "right": 221,
-    "wrong": 8,
-    "partial": 11,
-    "pct": 94.4,
-    "scored": 240,
-    "audit_wrong": 8,
-    "audit_partial": 4,
-    "not_on_sheet": 7,
+    "unique": 113,
+    "right": 222,
+    "wrong": 7,
+    "partial": 12,
+    "pct": 94.6,
+    "scored": 241,
+    "audit_wrong": 7,
+    "audit_partial": 5,
+    "not_on_sheet": 3,
     "rehear_word_conflicts": 0,
-    "unique_rows": 107,
-    "eligible": 240,
+    "unique_rows": 109,
+    "eligible": 241,
     "excluded": 0,
-    "pending": 0,
-    "eligible_pct": 94.4,
+    "pending": 2,
+    "eligible_pct": 94.6,
     "excluded_why": {},
     "verified_pct": null
    },
    "grammar": {
-    "uses": 151,
-    "mistakes": 18,
-    "pct": 88.1,
+    "uses": 149,
+    "mistakes": 15,
+    "pct": 89.9,
     "estimate": false,
-    "scored_mistakes": 18,
+    "scored_mistakes": 15,
     "unscored_mistakes": 0,
-    "eligible": 18,
+    "eligible": 15,
     "excluded": 0,
     "pending": 1,
     "denominator": {
@@ -17202,8 +17202,8 @@
       "4 rules have more slips than counted uses (A3, B18, B2, B8)"
      ],
      "uses": 134,
-     "slips": 18,
-     "slips_latin": 8,
+     "slips": 15,
+     "slips_latin": 7,
      "slips_in_zero_use_rules": 4,
      "rules_slips_over_uses": [
       "A3",
@@ -17462,9 +17462,9 @@
      "t": "59:31"
     }
    ],
-   "coverage": "Latin-transliterated stretches: 25:40-30:27 (marad drill) and 55:54-1:01:20. Many pronunciation-only (S4) slips skipped: ط->ت in بطيب/طبت, ع dropped in بعطس/عيادة, a77 forms. 14:09-14:20 time answer garbled (engine '10 و12', her chat 'el-saa3a tentain u tult'): not filed. 38:16 'طريق أو في طري؟' was a question, not filed. 'Turkey' at 09:26 is the bird (sheet row 'turkey | 7abash'), not the country name. Echo candidates checked: 'Wait what؟', 'I want', 'Huh?', 'Is if,' are real English; no Arabic sound-alikes. Self-fixes skipped: 07:33 كان->كنت, 22:03 لما مريض->لما يكون, 32:44 واحدة->مرة, 1:00:24 biheb->bihebu. 53:07 أحبك = engine for 2a77ek. / 25:40-30:30 and 55:43-1:01:54 are Latin-transliterated by the engine. Engine guesses: 08:30 هذا = حدا; 09:36 طبخ likely حبش; 32:00/39:49 'My followers / the followers' = mfalwez; 42:58/43:01 الخارطة probably الدكاترة (plural drill, not scored); 53:07/53:13 أحبك = 2a77tak; 10:05/11:42/38:37/40:40 كم مرة = kaman marra. Echo candidates reviewed: none are sound-alikes of Arabic. Skipped as S4: 41:57 أياده (3iyaade), 43:22 بتيب, 54:38 بطوطسي, 31:21 رشيح. Self-fix skipped: 22:03 لما مريض -> 22:08 لما يكون. Questions skipped: 38:16 طريق أو في طري (Amal: على الطريق), 33:52 basakir. Turkey at 09:12 is the bird, not the country name.",
+   "coverage": "Whole file read. Long Latin-transliterated stretches of Medi's Arabic (25:40-30:27, 47:24-49:14 partly, 55:54-1:01:51). Much of the lesson is vocab teaching of sickness words (2a77a, rashe7, mrashe7, bamrad, ba6eeb, ba3tus, sakraan, baskar) and conjugation drills; drill pronunciation slips (ط/ت, ع, vowels: batab, baatis, bitit7i) left out as S4. 05:02-06:25 cough word is Amal talking to herself. 10:05/11:42/38:37/40:40 'كم مرة' = kaman marra. 13:29 'المفضل لي الشيندي' unclear engine text. 14:15 '10 و12' and 14:19 English line are garbled. No echo-candidate sound-alikes found worth fixing (candidates were real English). Engine wrote مفرومة repeatedly for his mafroome (kept as his word since Amal kept correcting to مهروسة). / Latin-transliterated stretches 25:40-31:00 and 55:43-1:01:51 (vowels unreadable; past-tense marad/mered rows are low confidence). Echo: 'My followers' 32:00 = mfalwez; 'Marad' lines = mered/merdat; 'Batid' = ba6eeb; 'At se' = 3atse; 'Baatos' = ba3tus; 'Alaziki shukran' / 'Bishukran' at 1:01:48-51 = garbled closing replies (likely Allah y3afeeki / Allah ysallmek), not judged. 'Wait what' 14:57, 'Is if' 21:47, 'Huh?' 20:10 are real English. 14:15 '10 و12' vs her chat 'el-saa3a tentain u tult' - engine, not judged. 09:36 عملت طبخ = عملت حبش (engine). 12:01 'حطت مفرومة في اليافة' unreadable. 21:54 سلامة->صحة and 22:08 لما يكون are his own self-fixes (GR-22). 42:53-43:01 plural of doctor garbled by engine. Many tier-0 'asked' rows: this was a new-vocab (sickness) lesson. Names Turkey/Los Angeles/Rinad/San Francisco not judged; 09:12 'turkey' is the bird (food), asked as a word.",
    "notes": [
-    "one ledger (LS-11): 1 moment(s) where two judges disagreed were settled by the existing rules: 59:26 Word Bank said right, Amal said no to that word: her no counts."
+    "1 moment(s) wait for Medi (counted as before until he picks): 59:26."
    ],
    "page": "lessons/2026-11-28.html",
    "detail": "data/lessons/2026-11-28.json",
@@ -17477,42 +17477,73 @@
    "counts": {
     "turns": 1025,
     "chat_lines": 50,
-    "vocab_errors": 19,
-    "vocab_correct": 228,
-    "grammar_errors": 18,
+    "vocab_errors": 15,
+    "vocab_correct": 229,
+    "grammar_errors": 15,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
-     "wrong": 8,
-     "half": 4,
-     "off_list": 7
+     "wrong": 7,
+     "half": 5,
+     "off_list": 3
     }
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-11-28.json",
-    "marks": 431,
+    "marks": 426,
     "conflicts": 2,
-    "resolved": 1,
-    "needs_medi": 0,
+    "resolved": 0,
+    "needs_medi": 1,
     "mode": "on",
-    "items": []
+    "items": [
+     {
+      "id": "C1q-85142405df",
+      "kind": "C1q",
+      "t": 3565.76,
+      "mmss": "59:26",
+      "line": "Atis.",
+      "question": "Was «Atis» wrong here?",
+      "options": [
+       "wrong",
+       "other",
+       "none"
+      ],
+      "now": "once, as the slip (one utterance, one judgment, WS-39), until Amal answers",
+      "also": [],
+      "a": {
+       "by": "word-bank",
+       "verdict": "right",
+       "word": "Atis",
+       "word_key": "3ates"
+      },
+      "b": {
+       "by": "readers",
+       "verdict": "wrong",
+       "wrong": "Atis",
+       "fix": "عطسة",
+       "bucket": null,
+       "signal": "recast"
+      },
+      "ask": "amal"
+     }
+    ]
    },
    "release": {
     "status": "not verified",
     "reasons": [
-     "reader agreement: pass 1 60.3 %; 2 consecutive passes at >= 95 % are needed",
+     "reader agreement: pass 1 42.2 %; 2 consecutive passes at >= 95 % are needed",
      "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3726 s) compared with a second model",
-     "checks: 1 scored rows need an audio or human check (0 words, 1 grammar)"
+     "checks: 3 scored rows need an audio or human check (2 words, 1 grammar)"
     ],
     "agreement": {
      "status": "withheld",
      "passes": [
       {
        "pass": 1,
-       "r1": 53,
-       "r2": 45,
-       "agreed": 35,
-       "disputed": 23,
-       "agreement_pct": 60.3
+       "r1": 39,
+       "r2": 59,
+       "agreed": 27,
+       "disputed": 37,
+       "agreement_pct": 42.2
       }
      ],
      "between": [],
