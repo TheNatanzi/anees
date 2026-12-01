@@ -165,7 +165,7 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 ## Health and Illness
 
 | Transliteration | Plural | Arabic | English |
-| :---- | :---- | :---- | :---- |
+| :---- | :---- | ----- | :---- |
 | Marad | Amraad | مرض / أمراض | Sickness / Illness / Disease |
 | Bamrad |  | بمرض | I get sick |
 | Marid/a |  | مريض/ة | Sick |
@@ -182,6 +182,7 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | 3atsa |  | عطسة | A sneeze |
 | Ba3tos |  | بعطس | I sneeze |
 | Dawa (M) | Adwiye/a | دوا / أدوية | Medicine / Medicines |
+| Waja3 | awjaa3 | وجع \- أوجاع | Pain |
 | Ba6eeb |  | بطيب | I get better / recover / heal (from illness or injury) |
 | Baskar |  | بسكر | I get drunk |
 | Sakraan/e/a |  | سكران/ة | Drunk |
@@ -418,6 +419,7 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | **Shu el-a5baar** | شو الأخبار | What’s the news / what’s up / how’s it going  |
 | **Shu el-farq bein** | شو الفرق بين | What’s the difference between  |
 | **la7za** | لحظة | One moment wait a moment |
+| **bi-saraa7a** | بصراحة | Honestly |
 
 ### Arabic sound expressions 
 
@@ -705,6 +707,7 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Mista3jel/e/a | مستعجل/ة | In a hurry / rushed |
 | 3ayaan/e/a | عيان/ة | Sick |
 | kazzaab/e/a | كذاب/ة | Liar |
+| saree7/a | صريح/ة | Honest / Frank  |
 | Ma7zooz/a | محظوظ/ة | Lucky |
 | Mitshajje3/a | متشجع/ة | Motivated  |
 
@@ -1107,6 +1110,8 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Ana baqu77 / ba2u77 | أنا بقح | I cough |
 | Ana ba3tos | أنا بعطس | I sneeze |
 | Ana ba6eeb | أنا بطيب | I get better / recover / heal (from illness or injury) |
+| Ana ba7aawel | أنا بحاول | I attempt / make an effort / try  |
+| Betshatti | بتشتي | It rains  |
 
 	
 
@@ -2907,7 +2912,7 @@ Meat & Other Food Items
 | El-jaw m8ayyem | — | الجو مغيم | The weather is cloudy |
 | Ma6ar | — | مطر | Rain |
 | Talj | — | تلج | Snow |
-| Betma66er | — | بتمطر | It's raining |
+| Betshatti  Betma66er | — | بتشتي  بتمطر | It's raining |
 | Bettallej | — | بتتلج | It's snowing |
 | El-jaw la6eef | — | الجو لطيف | The weather is pleasant |
 | El-jaw 7elu | — | الجو حلو | The weather / vibe is nice |
@@ -3017,10 +3022,7 @@ Meat & Other Food Items
 | 7arb | 7roob | **حرب** | War  |
 | 7ayaat / 7ayaah (f) |  | **حياة** | Life  |
 | Masee7i/yye | masee7iyeen/aat | **مسيحي** | Christian  |
-| Enfluanza |  | **إنفلونزا** | Flu (fever, body aches, etc.) |
-| Rashe7 |  | **رشح** | A cold |
-| 7araara |  | **حرارة** | Fever (temperature) |
-| Dawa (M) | Adwiye/a | **دوا / أدوية** | Medicine / Medicines |
 | Mashroo3 | Masharee3 | **مشروع / مشاريع** | Project |
 | Dareebe/a | Daraayeb | **ضريبة / ضرائب** | Tax |
+| Saraa7a | صراحة | **Honesty / frankness** |  |
 
