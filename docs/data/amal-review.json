@@ -852,6 +852,43 @@
    ]
   },
   {
+   "id": "p-plural-people-verb-mismatch",
+   "kind": "grammar",
+   "kind_label": "Grammar",
+   "title": "Plural people with a singular verb (banaat btruu7 -> el-banaat byruu7u, el-wlaad bykoon wlaad -> bykoon walad)",
+   "wrong": "banaat btruu7 / el-wlaad bykoon wlaad",
+   "right": "el-banaat byruu7u / bykoon walad",
+   "wrong_arabic": "بنات بتروح / الولاد بيكون ولاد",
+   "right_arabic": "البنات بيروحوا / بيكون ولد",
+   "wrong_arabizi": null,
+   "right_arabizi": null,
+   "why": "He puts a plural people-word with a singular verb (the girls goes, the boys is boys); we think the verb and noun must match, plural with plural or one boy with a singular verb.",
+   "english": "the girls go to the hairdresser",
+   "bucket": "B18",
+   "bucket_name": "verb matches its subject",
+   "tier": null,
+   "count": 1,
+   "lessons": [
+    "2026-09-28"
+   ],
+   "lessons_label": "2026-09-28",
+   "examples": [
+    {
+     "uid": "FA-4a0d9d00",
+     "date": "2026-09-28",
+     "mmss": "1:02:44",
+     "medi_said": "بنات بتروح على، آآآ، كوفا-كوفار",
+     "amal_said": null,
+     "chat": null,
+     "english": "women/girls go to the hairdresser",
+     "wrong": "بتروح",
+     "right": "بيروحوا",
+     "confidence": "low",
+     "clip": "2026-09-28/clips/gc-e2db79ea0383e3d0.mp3"
+    }
+   ]
+  },
+  {
    "id": "p-present-for-past-negative",
    "kind": "grammar",
    "kind_label": "Grammar",
@@ -996,6 +1033,43 @@
      "right": "إحداعش (November = 11)",
      "confidence": "low",
      "clip": "2026-11-28/clips/gc-00cb9074fe39fad3.mp3"
+    }
+   ]
+  },
+  {
+   "id": "p-msa-form-for-her-word",
+   "kind": "vocab",
+   "kind_label": "Word",
+   "title": "MSA form where her sheet has the Levantine word (maa2 -> mayy, dajaaj -> jaaj, al-aan -> halla, malee2 -> malyaan, tilka -> hadeek)",
+   "wrong": "maa2 / dajaaj / al-aan / malee2 / tilka",
+   "right": "mayy / jaaj / halla / malyaan / hadeek",
+   "wrong_arabic": "ماء / دجاج / الآن / مليء / تلك",
+   "right_arabic": "مي / جاج / هلا / مليان / هديك",
+   "wrong_arabizi": null,
+   "right_arabizi": "Mayy / Jaj / Halla / Malyaan / Hadeek",
+   "why": "He says the book (MSA) form of a word he knows in her dialect form, and she lets it pass (the Arabic-script engine may also normalise what he said, so please confirm).",
+   "english": "lots of water / chicken / now / my day was a bit full / I forgot that word",
+   "bucket": null,
+   "bucket_name": null,
+   "tier": 2,
+   "count": 1,
+   "lessons": [
+    "2026-10-05"
+   ],
+   "lessons_label": "2026-10-05",
+   "examples": [
+    {
+     "uid": "FA-7eeb2a79",
+     "date": "2026-10-05",
+     "mmss": "01:02",
+     "medi_said": "شكرًا. يومي مليء، ... يومي شوي مليء.",
+     "amal_said": null,
+     "chat": "yoami shwai malaan, kaan 3indi zboon muhemm fi el-subu7",
+     "english": "my day was a bit full",
+     "wrong": "مليء",
+     "right": "مليان (malyaan)",
+     "confidence": "low",
+     "clip": "2026-10-05/clips/gc-50e22b1fd3af2b05.mp3"
     }
    ]
   }
@@ -1312,14 +1386,14 @@
    "id": "p-masc-you-to-amal",
    "kind": "grammar",
    "kind_label": "Grammar",
-   "title": "Masculine you-form to Amal (inta bta3ref -> inti bta3rfi, haket li -> 7akaiti li)",
+   "title": "Masculine you-form to the tutor (inta bta3ref -> inti bta3rfi, haket li -> 7akaiti li)",
    "wrong": "inta bta3ref / (inti) haket li / bt7eb",
    "right": "inti bta3rfi / inti 7akaiti li / bt7ebbi",
    "wrong_arabic": "انتَ بتعرف / حكيت لي / بتحب",
    "right_arabic": "إنتي بتعرفي / حكيتيلي / بتحبي",
    "wrong_arabizi": null,
    "right_arabizi": "inti 7akaiti",
-   "why": "Talking to Amal he uses the masculine you-form (no -i on the present, -t instead of -ti on the past), and she is feminine so the verb needs the -i / -ti ending.",
+   "why": "Talking to the tutor he uses the masculine you-form (no -i on the present, -t instead of -ti on the past), and she is feminine so the verb needs the -i / -ti ending.",
    "english": "you know (what a nerd is) / what did you say to me? / you love (it)",
    "bucket": "B18",
    "bucket_name": "verb matches its subject",
@@ -1480,14 +1554,14 @@
    "id": "p-english-word-amal-also-used",
    "kind": "vocab",
    "kind_label": "Word",
-   "title": "English word he used that Amal also used in the same stretch (issue, jacket)",
+   "title": "English word he used that the tutor also used in the same stretch (issue, jacket)",
    "wrong": "issue / jacket",
    "right": "mushkile / jakait",
    "wrong_arabic": "issue / jacket",
    "right_arabic": "مشكلة / جاكيت",
    "wrong_arabizi": null,
    "right_arabizi": "mushkelah / Jakait",
-   "why": "He says an English word that is on her sheet, but Amal herself said the same English word moments before or after, so we are not sure she counts it as a slip.",
+   "why": "He says an English word that is on her sheet, but the tutor herself said the same English word moments before or after, so we are not sure she counts it as a slip.",
    "english": "it has to be a really bad issue / we need a jacket",
    "bucket": null,
    "bucket_name": null,
@@ -2663,7 +2737,7 @@
    "right_arabic": null,
    "wrong_arabizi": null,
    "right_arabizi": null,
-   "why": "Describing a past evening with no كان (and no pointer ending on صوت); Amal let it pass.",
+   "why": "Describing a past evening with no كان (and no pointer ending on صوت); the tutor let it pass.",
    "english": "I went to a restaurant with my friends and the restaurant was very loud.",
    "bucket": "B6",
    "bucket_name": "kaan = was / were",
@@ -2705,7 +2779,7 @@
    "right_arabic": null,
    "wrong_arabizi": null,
    "right_arabizi": null,
-   "why": "el- and the possessive -i stacked on the same noun (الصحابي); Amal moved on to re-explain her question.",
+   "why": "el- and the possessive -i stacked on the same noun (الصحابي); the tutor moved on to re-explain her question.",
    "english": "these friends (of mine)",
    "bucket": "A4",
    "bucket_name": "possessive endings",
@@ -2789,7 +2863,7 @@
    "right_arabic": null,
    "wrong_arabizi": null,
    "right_arabizi": null,
-   "why": "راحل is MSA 'departing'; colloquial 'I am going' is رايح - could be the engine; Amal reacted only to the Thursday word.",
+   "why": "راحل is MSA 'departing'; colloquial 'I am going' is رايح - could be the engine; the tutor reacted only to the Thursday word.",
    "english": "I'm going.",
    "bucket": null,
    "bucket_name": null,
@@ -2831,7 +2905,7 @@
    "right_arabic": null,
    "wrong_arabizi": null,
    "right_arabizi": null,
-   "why": "Medi 2026-10-11 marked it a mistake (Amal did not voice a fix: on her review page, tier B)",
+   "why": "Medi 2026-10-11 marked it a mistake (the tutor did not voice a fix: on her review page, tier B)",
    "english": null,
    "bucket": null,
    "bucket_name": null,
@@ -2873,7 +2947,7 @@
    "right_arabic": null,
    "wrong_arabizi": null,
    "right_arabizi": null,
-   "why": "Feminine ending on the adjective for masculine akel; Amal let it pass.",
+   "why": "Feminine ending on the adjective for masculine akel; the tutor let it pass.",
    "english": "my favorite food",
    "bucket": "A8",
    "bucket_name": "gender on adjectives",
@@ -2915,7 +2989,7 @@
    "right_arabic": null,
    "wrong_arabizi": null,
    "right_arabizi": null,
-   "why": "Medi 2026-10-11 marked it a mistake (Amal did not voice a fix: on her review page, tier B)",
+   "why": "Medi 2026-10-11 marked it a mistake (the tutor did not voice a fix: on her review page, tier B)",
    "english": null,
    "bucket": null,
    "bucket_name": null,
@@ -2957,7 +3031,7 @@
    "right_arabic": null,
    "wrong_arabizi": null,
    "right_arabizi": null,
-   "why": "Medi 2026-10-11 marked it a mistake (Amal did not voice a fix: on her review page, tier B)",
+   "why": "Medi 2026-10-11 marked it a mistake (the tutor did not voice a fix: on her review page, tier B)",
    "english": null,
    "bucket": null,
    "bucket_name": null,
@@ -2999,7 +3073,7 @@
    "right_arabic": null,
    "wrong_arabizi": null,
    "right_arabizi": null,
-   "why": "Medi 2026-10-11 marked it a mistake (Amal did not voice a fix: on her review page, tier B)",
+   "why": "Medi 2026-10-11 marked it a mistake (the tutor did not voice a fix: on her review page, tier B)",
    "english": null,
    "bucket": null,
    "bucket_name": null,
@@ -3041,7 +3115,7 @@
    "right_arabic": null,
    "wrong_arabizi": null,
    "right_arabizi": null,
-   "why": "Medi 2026-10-11 marked it a mistake (Amal did not voice a fix: on her review page, tier B)",
+   "why": "Medi 2026-10-11 marked it a mistake (the tutor did not voice a fix: on her review page, tier B)",
    "english": null,
    "bucket": null,
    "bucket_name": null,
@@ -3083,7 +3157,7 @@
    "right_arabic": null,
    "wrong_arabizi": null,
    "right_arabizi": null,
-   "why": "Medi 2026-10-14 marked it a mistake (Amal did not voice a fix: on her review page, tier B)",
+   "why": "Medi 2026-10-14 marked it a mistake (the tutor did not voice a fix: on her review page, tier B)",
    "english": null,
    "bucket": null,
    "bucket_name": null,
@@ -3125,7 +3199,7 @@
    "right_arabic": null,
    "wrong_arabizi": null,
    "right_arabizi": null,
-   "why": "Medi 2026-10-14 marked it a mistake (Amal did not voice a fix: on her review page, tier B)",
+   "why": "Medi 2026-10-14 marked it a mistake (the tutor did not voice a fix: on her review page, tier B)",
    "english": null,
    "bucket": null,
    "bucket_name": null,
@@ -3167,7 +3241,7 @@
    "right_arabic": null,
    "wrong_arabizi": null,
    "right_arabizi": null,
-   "why": "Medi 2026-10-14 marked it a mistake (Amal did not voice a fix: on her review page, tier B)",
+   "why": "Medi 2026-10-14 marked it a mistake (the tutor did not voice a fix: on her review page, tier B)",
    "english": null,
    "bucket": null,
    "bucket_name": null,
@@ -3209,7 +3283,7 @@
    "right_arabic": null,
    "wrong_arabizi": null,
    "right_arabizi": null,
-   "why": "Medi 2026-10-14 marked it a mistake (Amal did not voice a fix: on her review page, tier B)",
+   "why": "Medi 2026-10-14 marked it a mistake (the tutor did not voice a fix: on her review page, tier B)",
    "english": null,
    "bucket": null,
    "bucket_name": null,
@@ -3251,7 +3325,7 @@
    "right_arabic": null,
    "wrong_arabizi": null,
    "right_arabizi": null,
-   "why": "Medi 2026-10-14 marked it a mistake (Amal did not voice a fix: on her review page, tier B)",
+   "why": "Medi 2026-10-14 marked it a mistake (the tutor did not voice a fix: on her review page, tier B)",
    "english": null,
    "bucket": null,
    "bucket_name": null,
@@ -3293,7 +3367,7 @@
    "right_arabic": null,
    "wrong_arabizi": null,
    "right_arabizi": null,
-   "why": "Medi 2026-10-14 marked it a mistake (Amal did not voice a fix: on her review page, tier B)",
+   "why": "Medi 2026-10-14 marked it a mistake (the tutor did not voice a fix: on her review page, tier B)",
    "english": null,
    "bucket": null,
    "bucket_name": null,
@@ -3335,7 +3409,7 @@
    "right_arabic": null,
    "wrong_arabizi": null,
    "right_arabizi": null,
-   "why": "Medi 2026-10-14 marked it a mistake (Amal did not voice a fix: on her review page, tier B)",
+   "why": "Medi 2026-10-14 marked it a mistake (the tutor did not voice a fix: on her review page, tier B)",
    "english": null,
    "bucket": null,
    "bucket_name": null,
@@ -3377,7 +3451,7 @@
    "right_arabic": null,
    "wrong_arabizi": null,
    "right_arabizi": null,
-   "why": "Medi 2026-10-14 marked it a mistake (Amal did not voice a fix: on her review page, tier B)",
+   "why": "Medi 2026-10-14 marked it a mistake (the tutor did not voice a fix: on her review page, tier B)",
    "english": null,
    "bucket": null,
    "bucket_name": null,
@@ -3419,7 +3493,7 @@
    "right_arabic": null,
    "wrong_arabizi": null,
    "right_arabizi": null,
-   "why": "Medi 2026-10-14 marked it a mistake (Amal did not voice a fix: on her review page, tier B)",
+   "why": "Medi 2026-10-14 marked it a mistake (the tutor did not voice a fix: on her review page, tier B)",
    "english": null,
    "bucket": null,
    "bucket_name": null,
@@ -4447,7 +4521,7 @@
    "id": "sheet-e40ffa7c43a7",
    "arabic": "esmo",
    "arabizi": null,
-   "english": "Medi 2026-10-14 marked it a mistake (Amal did not voice a fix: on her review page, tier B)",
+   "english": "Medi 2026-10-14 marked it a mistake (the tutor did not voice a fix: on her review page, tier B)",
    "moments": [
     {
      "date": "2026-10-10",
@@ -4462,7 +4536,7 @@
    "id": "sheet-ff359adff02a",
    "arabic": "emmi. awaa3i emmi",
    "arabizi": null,
-   "english": "Medi 2026-10-14 marked it a mistake (Amal did not voice a fix: on her review page, tier B)",
+   "english": "Medi 2026-10-14 marked it a mistake (the tutor did not voice a fix: on her review page, tier B)",
    "moments": [
     {
      "date": "2026-10-10",
@@ -4492,7 +4566,7 @@
    "id": "sheet-394f8d50c16d",
    "arabic": "brought up to amal as a possible missed correction.  You need to also correct outside of amals corrections.  It should be mufaddala (fem) because of bouza",
    "arabizi": null,
-   "english": "Medi 2026-10-11 marked it a mistake (Amal did not voice a fix: on her review page, tier B)",
+   "english": "Medi 2026-10-11 marked it a mistake (the tutor did not voice a fix: on her review page, tier B)",
    "moments": [
     {
      "date": "2026-10-09",
@@ -4507,7 +4581,7 @@
    "id": "sheet-3e840c35587b",
    "arabic": "counted as wrong",
    "arabizi": null,
-   "english": "Medi 2026-10-11 marked it a mistake (Amal did not voice a fix: on her review page, tier B)",
+   "english": "Medi 2026-10-11 marked it a mistake (the tutor did not voice a fix: on her review page, tier B)",
    "moments": [
     {
      "date": "2026-10-09",
@@ -4522,7 +4596,7 @@
    "id": "sheet-a4b48a81cdab",
    "arabic": "wrong",
    "arabizi": null,
-   "english": "Medi 2026-10-11 marked it a mistake (Amal did not voice a fix: on her review page, tier B)",
+   "english": "Medi 2026-10-11 marked it a mistake (the tutor did not voice a fix: on her review page, tier B)",
    "moments": [
     {
      "date": "2026-10-09",
@@ -4624,838 +4698,6 @@
    ]
   },
   {
-   "id": "sheet-8ed8147a7e5c",
-   "arabic": "حافزي",
-   "arabizi": null,
-   "english": "I'm still trying to find my motivation.",
-   "moments": [
-    {
-     "date": "2026-10-06",
-     "mmss": "05:19",
-     "medi_said": "لسه بجرب ألاقي، uh, مش شجعي.",
-     "amal_gave": "حافزي",
-     "clip": "2026-10-06/clips/gc-6e27cca524c17263.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-358d60d1806f",
-   "arabic": "كان فيها",
-   "arabizi": null,
-   "english": "this soup had chicken in it",
-   "moments": [
-    {
-     "date": "2026-10-06",
-     "mmss": "09:46",
-     "medi_said": "I need to use fee, right? ... Can fee-- kun-- can it fee.",
-     "amal_gave": "كان فيها",
-     "clip": "2026-10-06/clips/gc-00cd3372f58b0635.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-31df7975aa0f",
-   "arabic": "مكرونة",
-   "arabizi": null,
-   "english": "noodles / pasta",
-   "moments": [
-    {
-     "date": "2026-10-06",
-     "mmss": "12:02",
-     "medi_said": "oo nood-- uh, macaron.",
-     "amal_gave": "مكرونة",
-     "clip": "2026-10-06/clips/gc-87af081266df9a24.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-4b4f3b3d2948",
-   "arabic": "النتائج",
-   "arabizi": null,
-   "english": "the results",
-   "moments": [
-    {
-     "date": "2026-10-06",
-     "mmss": "22:41",
-     "medi_said": "the results to you. أنا الـ، الـ آخر، الـ...",
-     "amal_gave": "النتائج",
-     "clip": "2026-10-06/clips/gc-093855a624067689.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-f5643f39fb98",
-   "arabic": "أواعيي",
-   "arabizi": null,
-   "english": "my clothes",
-   "moments": [
-    {
-     "date": "2026-10-05",
-     "mmss": "20:58",
-     "medi_said": "How do you say my clothes? Is it أَوَا...",
-     "amal_gave": "أواعيي",
-     "clip": "2026-10-05/clips/gc-f5948c1b4eab1ab1.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-87776dc08b64",
-   "arabic": "ba3ed ma",
-   "arabizi": null,
-   "english": "After we saw",
-   "moments": [
-    {
-     "date": "2026-10-05",
-     "mmss": "55:32",
-     "medi_said": "Abel ma shufit.",
-     "amal_gave": "ba3ed ma",
-     "clip": "2026-10-05/clips/gc-bd22c81825c22de2.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-414c03d8c986",
-   "arabic": "ضيوف",
-   "arabizi": null,
-   "english": "guests",
-   "moments": [
-    {
-     "date": "2026-10-02",
-     "mmss": "48:58",
-     "medi_said": "you say it was dwarf? What was it again?",
-     "amal_gave": "ضيوف",
-     "clip": "2026-10-02/clips/gc-ae8d8c3e59ca4d12.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-c589cca46513",
-   "arabic": "بحسب",
-   "arabizi": null,
-   "english": "I consider",
-   "moments": [
-    {
-     "date": "2026-10-01",
-     "mmss": "07:04",
-     "medi_said": "Is it-- Is there a verb for حساب? you guys use it?",
-     "amal_gave": "بحسب",
-     "clip": "2026-10-01/clips/gc-2d85cc2e2eaab779.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-8d8875cf5751",
-   "arabic": "متحمس إلهم",
-   "arabizi": null,
-   "english": "I was excited for them",
-   "moments": [
-    {
-     "date": "2026-09-30",
-     "mmss": "08:54",
-     "medi_said": "How do I say customers I was excited for?",
-     "amal_gave": "متحمس إلهم",
-     "clip": "2026-09-30/clips/gc-825bd0b30b4d22e3.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-4dc1c920a74e",
-   "arabic": "الشاب",
-   "arabizi": null,
-   "english": "that young guy",
-   "moments": [
-    {
-     "date": "2026-09-30",
-     "mmss": "29:39",
-     "medi_said": "That guy. So, هداك الـ زلمة؟",
-     "amal_gave": "الشاب",
-     "clip": "2026-09-30/clips/gc-5572bfb3a449bf84.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-234c362eff1d",
-   "arabic": "زارونا",
-   "arabizi": null,
-   "english": "those people visited us",
-   "moments": [
-    {
-     "date": "2026-09-30",
-     "mmss": "33:05",
-     "medi_said": "سوالونا.",
-     "amal_gave": "زارونا",
-     "clip": "2026-09-30/clips/gc-3bdccef2216925db.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-fd69aeb42847",
-   "arabic": "وزن",
-   "arabizi": null,
-   "english": "weight (the most weight)",
-   "moments": [
-    {
-     "date": "2026-09-28",
-     "mmss": "17:03",
-     "medi_said": "أنا حملت؟ حملت؟ um الأكثر الأكثر إشي",
-     "amal_gave": "وزن",
-     "clip": "2026-09-28/clips/gc-826ca1c51eb4409b.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-d0685c466f31",
-   "arabic": "حركة",
-   "arabizi": null,
-   "english": "movement",
-   "moments": [
-    {
-     "date": "2026-09-28",
-     "mmss": "23:55",
-     "medi_said": "Is it محرك or it's حركة؟",
-     "amal_gave": "حركة",
-     "clip": "2026-09-28/clips/gc-9c8cd5282319a8af.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-13662dbb2295",
-   "arabic": "أعمام",
-   "arabizi": null,
-   "english": "uncles (paternal)",
-   "moments": [
-    {
-     "date": "2026-09-28",
-     "mmss": "30:19",
-     "medi_said": "what was the plural for عمو؟",
-     "amal_gave": "أعمام",
-     "clip": "2026-09-28/clips/gc-1ffdb80e23cbb9fa.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-204190249338",
-   "arabic": "كيف صارت / كيف صرتي",
-   "arabizi": null,
-   "english": "How have you been since (the injury)?",
-   "moments": [
-    {
-     "date": "2026-09-26",
-     "mmss": "00:57",
-     "medi_said": "Uh, كيف حالك؟",
-     "amal_gave": "كيف صارت / كيف صرتي",
-     "clip": "2026-09-26/clips/gc-2ce2a9f483f71880.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-904e362fc0b0",
-   "arabic": "it didn't hurt me (ما وجعتني)",
-   "arabizi": null,
-   "english": "at first it didn't hurt me much",
-   "moments": [
-    {
-     "date": "2026-09-26",
-     "mmss": "03:00",
-     "medi_said": "Uh, first it hurt me.",
-     "amal_gave": "it didn't hurt me (ما وجعتني)",
-     "clip": "2026-09-26/clips/gc-68980c0750a7e2c2.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-4a52f27d7d99",
-   "arabic": "أبعتلك",
-   "arabizi": null,
-   "english": "I will send you (the link)",
-   "moments": [
-    {
-     "date": "2026-09-26",
-     "mmss": "08:31",
-     "medi_said": "أنا راح أبدأك",
-     "amal_gave": "أبعتلك",
-     "clip": "2026-09-26/clips/gc-cff03ad21085d0bc.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-c158181645ea",
-   "arabic": "نتأكد",
-   "arabizi": null,
-   "english": "to make sure",
-   "moments": [
-    {
-     "date": "2026-09-26",
-     "mmss": "11:36",
-     "medi_said": "To uh, make sure.",
-     "amal_gave": "نتأكد",
-     "clip": "2026-09-26/clips/gc-a64532ae03b41f7a.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-b3b0e7872fa3",
-   "arabic": "بالمية",
-   "arabizi": null,
-   "english": "percent",
-   "moments": [
-    {
-     "date": "2026-09-26",
-     "mmss": "24:02",
-     "medi_said": "بـ بمية؟",
-     "amal_gave": "بالمية",
-     "clip": "2026-09-26/clips/gc-59623f7c729f78cf.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-4414835e9b30",
-   "arabic": "دماغ",
-   "arabizi": null,
-   "english": "brain doctor",
-   "moments": [
-    {
-     "date": "2026-09-26",
-     "mmss": "26:21",
-     "medi_said": "doctor العقل ... Say brain surgeon or brain doctor.",
-     "amal_gave": "دماغ",
-     "clip": "2026-09-26/clips/gc-b1cb80c797d3f83a.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-88394557d8be",
-   "arabic": "دكتور نفسي",
-   "arabizi": null,
-   "english": "psychologist",
-   "moments": [
-    {
-     "date": "2026-09-26",
-     "mmss": "27:53",
-     "medi_said": "Yeah, I think that's all of them, all the doctors.",
-     "amal_gave": "دكتور نفسي",
-     "clip": "2026-09-26/clips/gc-874273bddc6607ec.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-44b36d683fd7",
-   "arabic": "راسي بيوجعني",
-   "arabizi": null,
-   "english": "My head hurts.",
-   "moments": [
-    {
-     "date": "2026-09-26",
-     "mmss": "29:46",
-     "medi_said": "أنا وجع، uh, وجع uh, راسي",
-     "amal_gave": "راسي بيوجعني",
-     "clip": "2026-09-26/clips/gc-085e21bceaef94cf.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-762270aecfc8",
-   "arabic": "can you wait a minute? (بتقدر تستنى دقيقة؟)",
-   "arabizi": null,
-   "english": "can you wait a minute?",
-   "moments": [
-    {
-     "date": "2026-09-26",
-     "mmss": "36:01",
-     "medi_said": "The doctor that's coming to see you is going to wait?",
-     "amal_gave": "can you wait a minute? (بتقدر تستنى دقيقة؟)",
-     "clip": "2026-09-26/clips/gc-205c958ef2e0ac6b.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-bc9bfe25e8b7",
-   "arabic": "عرس",
-   "arabizi": null,
-   "english": "an outfit for the wedding",
-   "moments": [
-    {
-     "date": "2026-09-26",
-     "mmss": "51:09",
-     "medi_said": "uh, لبسة لـ العروس.",
-     "amal_gave": "عرس",
-     "clip": "2026-09-26/clips/gc-c04a7bc37089cb0d.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-933c8a2dacf0",
-   "arabic": "على الأغلب",
-   "arabizi": null,
-   "english": "most likely",
-   "moments": [
-    {
-     "date": "2026-09-26",
-     "mmss": "55:28",
-     "medi_said": "أكثر... على... I don't know.",
-     "amal_gave": "على الأغلب",
-     "clip": "2026-09-26/clips/gc-a0e023917efe8a9a.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-0ca2b9f71719",
-   "arabic": "نوخذ دور",
-   "arabizi": null,
-   "english": "take turns",
-   "moments": [
-    {
-     "date": "2026-09-23",
-     "mmss": "57:14",
-     "medi_said": "so [speaking foreign language] Do you take turns? Do you, uh, uh, [speaking foreign language]",
-     "amal_gave": "نوخذ دور",
-     "clip": "2026-09-23/clips/gc-d0a7f1c867d4e1ba.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-fe2689e25c99",
-   "arabic": "استناكِ",
-   "arabizi": null,
-   "english": "I will wait for you",
-   "moments": [
-    {
-     "date": "2026-09-21",
-     "mmss": "22:28",
-     "medi_said": "أنا راح أستانك. أستانك. Yeah, أستانك.",
-     "amal_gave": "استناكِ",
-     "clip": "2026-09-21/clips/gc-42becb9fdcfd3844.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-687e0bea5c91",
-   "arabic": "أستاذ",
-   "arabizi": null,
-   "english": "sir / teacher",
-   "moments": [
-    {
-     "date": "2026-09-21",
-     "mmss": "30:25",
-     "medi_said": "أستاذ. ما بعرف",
-     "amal_gave": "أستاذ = sir",
-     "clip": "2026-09-21/clips/gc-170e17cea8a2a466.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-d685bf218920",
-   "arabic": "شو مال",
-   "arabizi": null,
-   "english": "what's wrong with (the shawarma)?",
-   "moments": [
-    {
-     "date": "2026-09-21",
-     "mmss": "31:34",
-     "medi_said": "شو مال، مال is...",
-     "amal_gave": "شو مال = what's wrong with",
-     "clip": "2026-09-21/clips/gc-f249ffcc03ab8a46.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-976dadf5abe7",
-   "arabic": "mish zayy el-ruzz bi Iran",
-   "arabizi": null,
-   "english": "the rice here is not like the rice in Iran",
-   "moments": [
-    {
-     "date": "2026-09-21",
-     "mmss": "40:22",
-     "medi_said": "uh, is not, yeah, mish il-roz fi Iran.",
-     "amal_gave": "mish zayy el-ruzz bi Iran",
-     "clip": "2026-09-21/clips/gc-31072359885ca47c.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-1b636d194696",
-   "arabic": "عكس الملعقة",
-   "arabizi": null,
-   "english": "the other end (of the spoon)",
-   "moments": [
-    {
-     "date": "2026-09-21",
-     "mmss": "48:33",
-     "medi_said": "الـ تحت، الـ تحت تاني.",
-     "amal_gave": "عكس الملعقة",
-     "clip": "2026-09-21/clips/gc-c3a1fad2dabdc3d8.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-48ce5e2f10d2",
-   "arabic": "بلد (one) / بلاد (countries)",
-   "arabizi": null,
-   "english": "country / countries",
-   "moments": [
-    {
-     "date": "2026-09-19",
-     "mmss": "02:29",
-     "medi_said": "Does balad mean like bilad? Like, balad.",
-     "amal_gave": "بلد (one) / بلاد (countries) - her Arabic redacted in the transcript",
-     "clip": "2026-09-19/clips/gc-b426c737a87d552a.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-092cbe0f4ba4",
-   "arabic": "تسعطاش (tese3ta3sh)",
-   "arabizi": null,
-   "english": "the 19th (of the 9th)",
-   "moments": [
-    {
-     "date": "2026-09-19",
-     "mmss": "07:10",
-     "medi_said": "تسعش or تسعش. ... تسعش ستة.",
-     "amal_gave": "تسعطاش (tese3ta3sh)",
-     "clip": "2026-09-19/clips/gc-9ba9d9a493f04889.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-33e1034d0408",
-   "arabic": "tiring (متعب); tired",
-   "arabizi": null,
-   "english": "why is it tiring / why are you tiring?",
-   "moments": [
-    {
-     "date": "2026-09-19",
-     "mmss": "44:02",
-     "medi_said": "Why are you tired?",
-     "amal_gave": "tiring (متعب); tired = تعبان",
-     "clip": "2026-09-19/clips/gc-d824b9b4319815d9.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-4f754fca92dd",
-   "arabic": "meetings (el-ijtima3aat)",
-   "arabizi": null,
-   "english": "meetings",
-   "moments": [
-    {
-     "date": "2026-09-18",
-     "mmss": "28:36",
-     "medi_said": "Oh, uh, days off.",
-     "amal_gave": "meetings (el-ijtima3aat)",
-     "clip": "2026-09-18/clips/gc-e318d173e2177f8c.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-e07250d6d270",
-   "arabic": "نهاية (nehaaye)",
-   "arabizi": null,
-   "english": "end (it has no end = endless)",
-   "moments": [
-    {
-     "date": "2026-09-18",
-     "mmss": "42:31",
-     "medi_said": "What was shu? I don't know that.",
-     "amal_gave": "نهاية (nehaaye)",
-     "clip": "2026-09-18/clips/gc-63d26e40db7b9271.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-fc68ad335435",
-   "arabic": "غبرة",
-   "arabizi": null,
-   "english": "It puts (down) dust.",
-   "moments": [
-    {
-     "date": "2026-09-17",
-     "mmss": "12:27",
-     "medi_said": "Um بتحط الـ زبال.",
-     "amal_gave": "غبرة",
-     "clip": "2026-09-17/clips/gc-a48496750bb4c5c2.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-572e9fb0caaa",
-   "arabic": "نكمل",
-   "arabizi": null,
-   "english": "continue",
-   "moments": [
-    {
-     "date": "2026-09-16",
-     "mmss": "25:44",
-     "medi_said": "نكمل، Okay.",
-     "amal_gave": "نكمل",
-     "clip": "2026-09-16/clips/gc-3740cc053187b869.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-fb75f8577e85",
-   "arabic": "بيقاطعوني",
-   "arabizi": null,
-   "english": "they interrupt me",
-   "moments": [
-    {
-     "date": "2026-09-14",
-     "mmss": "04:05",
-     "medi_said": "uh، interrupts me. I don't know how to say interrupt.",
-     "amal_gave": "بيقاطعوني",
-     "clip": "2026-09-14/clips/gc-ae7b80f6532278a9.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-4c40eb909f16",
-   "arabic": "موسم",
-   "arabizi": null,
-   "english": "the (sports) season",
-   "moments": [
-    {
-     "date": "2026-09-14",
-     "mmss": "04:50",
-     "medi_said": "Uh، do you guys use fas-فصل for the same season like a, a sports season?",
-     "amal_gave": "موسم",
-     "clip": "2026-09-14/clips/gc-f4e3a6737eaa0dd7.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-70b0a2672727",
-   "arabic": "لاعبين",
-   "arabizi": null,
-   "english": "players",
-   "moments": [
-    {
-     "date": "2026-09-14",
-     "mmss": "06:55",
-     "medi_said": "um, players, like uh, athletes.",
-     "amal_gave": "لاعبين",
-     "clip": "2026-09-14/clips/gc-0b46b20cb633f084.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-b6cc2fcf02d9",
-   "arabic": "فرق / فرقنا",
-   "arabizi": null,
-   "english": "our teams",
-   "moments": [
-    {
-     "date": "2026-09-14",
-     "mmss": "07:16",
-     "medi_said": "uh, our own teams.",
-     "amal_gave": "فرق / فرقنا",
-     "clip": "2026-09-14/clips/gc-39f86b0116ba666d.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-d16053fade2b",
-   "arabic": "صلحته",
-   "arabizi": null,
-   "english": "I fixed it",
-   "moments": [
-    {
-     "date": "2026-09-10",
-     "mmss": "08:08",
-     "medi_said": "صلاحت-- صلاحتو.",
-     "amal_gave": "صلحته",
-     "clip": "2026-09-10/clips/gc-aeeb7ee044b37196.mp3"
-    },
-    {
-     "date": "2026-09-11",
-     "mmss": "18:04",
-     "medi_said": "فـ صححته.",
-     "amal_gave": "صلحته",
-     "clip": "2026-09-11/clips/gc-c50a97f07e3d8634.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-aa648e78863a",
-   "arabic": "تنتين إلا تلت",
-   "arabizi": null,
-   "english": "twenty to two",
-   "moments": [
-    {
-     "date": "2026-09-10",
-     "mmss": "07:08",
-     "medi_said": "سـ... تلات إلا نـ... إلا تلت.",
-     "amal_gave": "تنتين إلا تلت",
-     "clip": "2026-09-10/clips/gc-032fd1a172e5a215.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-15a4e533e604",
-   "arabic": "كهربجي",
-   "arabizi": null,
-   "english": "electrician",
-   "moments": [
-    {
-     "date": "2026-09-10",
-     "mmss": "09:39",
-     "medi_said": "كراجي. See, This is a new word.",
-     "amal_gave": "كهربجي",
-     "clip": "2026-09-10/clips/gc-61c8dfaa3433d3f9.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-91e7d3b3be38",
-   "arabic": "الأيام",
-   "arabizi": null,
-   "english": "these days",
-   "moments": [
-    {
-     "date": "2026-09-10",
-     "mmss": "20:41",
-     "medi_said": "هدول الأيوم.",
-     "amal_gave": "الأيام",
-     "clip": "2026-09-10/clips/gc-1b79b4580867c176.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-69e92d404f3b",
-   "arabic": "ليلة امبارح",
-   "arabizi": null,
-   "english": "last night",
-   "moments": [
-    {
-     "date": "2026-09-05",
-     "mmss": "16:00",
-     "medi_said": "إمبارح ليلة؟ أو ليلة إمبارح؟",
-     "amal_gave": "ليلة امبارح",
-     "clip": "2026-09-05/clips/gc-4e014b7a744971e0.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-1e861b892d8a",
-   "arabic": "ليلتك (بليلتك)",
-   "arabizi": null,
-   "english": "enjoy your night",
-   "moments": [
-    {
-     "date": "2026-09-05",
-     "mmss": "20:32",
-     "medi_said": "so انبسطي ب ليلك",
-     "amal_gave": "ليلتك (بليلتك)",
-     "clip": "2026-09-05/clips/gc-1f55990bd5253f63.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-9557b6f3bf12",
-   "arabic": "لُغَة",
-   "arabizi": null,
-   "english": "language / languages",
-   "moments": [
-    {
-     "date": "2026-09-04",
-     "mmss": "00:57",
-     "medi_said": "How do you say languages in it? Loka, lokat?",
-     "amal_gave": "لُغَة",
-     "clip": "2026-09-04/clips/gc-2b4f4a2d48624997.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-6e07d9f0ea0b",
-   "arabic": "قواعد",
-   "arabizi": null,
-   "english": "grammar",
-   "moments": [
-    {
-     "date": "2026-09-04",
-     "mmss": "07:18",
-     "medi_said": "عندي مشكلة فيها وووه، il grammar. Do I know grammar?",
-     "amal_gave": "قواعد",
-     "clip": "2026-09-04/clips/gc-28e9ab2285c24e3d.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-d56e70758ca1",
-   "arabic": "بعيد (I repeat); تكرار",
-   "arabizi": null,
-   "english": "to repeat",
-   "moments": [
-    {
-     "date": "2026-09-04",
-     "mmss": "08:10",
-     "medi_said": "Do I know the word for repeat? Is it تكرار？",
-     "amal_gave": "بعيد (I repeat); تكرار = repetition",
-     "clip": "2026-09-04/clips/gc-1ee3ab39dbe24c12.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-46ba655ad4ea",
-   "arabic": "3am baseer sayyi2",
-   "arabizi": null,
-   "english": "(my Arabic) is getting worse",
-   "moments": [
-    {
-     "date": "2026-09-04",
-     "mmss": "26:38",
-     "medi_said": "getting worse so she would it be akun, akunsayye'?",
-     "amal_gave": "3am baseer sayyi2",
-     "clip": "2026-09-04/clips/gc-388d4ddcdc6eb1c3.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-504cc669c45b",
-   "arabic": "lama haketili innek laiti",
-   "arabizi": null,
-   "english": "when you told me that you found (work)",
-   "moments": [
-    {
-     "date": "2026-09-04",
-     "mmss": "42:07",
-     "medi_said": "when I tell you about what I found.",
-     "amal_gave": "lama haketili innek laiti = when you told me that you found",
-     "clip": "2026-09-04/clips/gc-dbf686ad38bb9115.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-d0adda2d731c",
-   "arabic": "inbasat (انبسط)",
-   "arabizi": null,
-   "english": "he got happy / enjoyed (past)",
-   "moments": [
-    {
-     "date": "2026-09-04",
-     "mmss": "50:43",
-     "medi_said": "is it nabasit or is it, nabasat? Or nabast?",
-     "amal_gave": "inbasat (انبسط)",
-     "clip": "2026-09-04/clips/gc-b9f26d638c75c10c.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-50f6c879cc95",
-   "arabic": "the most",
-   "arabizi": null,
-   "english": "what is the thing that makes you happiest",
-   "moments": [
-    {
-     "date": "2026-09-04",
-     "mmss": "1:00:53",
-     "medi_said": "يبسط-- what is the, what is the thing that makes you happy؟ ... More, more happy?",
-     "amal_gave": "the most = aktar ishi (شو أكتر إشي بيبسطك = what makes you happiest)",
-     "clip": "2026-09-04/clips/gc-73391c83ac264c4b.mp3"
-    }
-   ]
-  },
-  {
    "id": "sheet-8baaec15d133",
    "arabic": "فترة",
    "arabizi": null,
@@ -5467,21 +4709,6 @@
      "medi_said": "That's been، I don't remember. أنا ما بـ-- ما، ما بتذكر، هذي الكلمة.",
      "amal_gave": "فترة = a period of time",
      "clip": "2026-08-25/clips/gc-e7f7231706d98078.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sheet-4838f58a6037",
-   "arabic": "بدل",
-   "arabizi": null,
-   "english": "I should use the verb instead.",
-   "moments": [
-    {
-     "date": "2026-08-25",
-     "mmss": "41:25",
-     "medi_said": "‹Ana lazim, astamel il fa'il›, instead, instead is... Oh my God.",
-     "amal_gave": "بدل",
-     "clip": "2026-08-25/clips/gc-c98c105f569640c7.mp3"
     }
    ]
   },
@@ -5499,33 +4726,18 @@
      "clip": "2026-08-25/clips/gc-f8b5d774b65cf968.mp3"
     }
    ]
-  },
-  {
-   "id": "sheet-e99d43881c2c",
-   "arabic": "رايقين",
-   "arabizi": null,
-   "english": "we are calm / chill",
-   "moments": [
-    {
-     "date": "2026-08-25",
-     "mmss": "52:12",
-     "medi_said": "إحنا مظلوم",
-     "amal_gave": "رايقين",
-     "clip": "2026-08-25/clips/gc-45cbb2abf4b30609.mp3"
-    }
-   ]
   }
  ],
  "note": "Slips the app thinks Amal let pass (B rows of the 2026-09-26 audit). Nothing is scored until she taps.",
  "counts": {
-  "patterns": 21,
+  "patterns": 23,
   "rows": 85,
-  "vocab": 2,
-  "grammar": 19,
-  "new_words": 117,
+  "vocab": 3,
+  "grammar": 20,
+  "new_words": 60,
   "loanwords_skipped": 8,
-  "paused_patterns": 47,
-  "paused_new_words": 0
+  "paused_patterns": 45,
+  "paused_new_words": 57
  },
  "tutor_from": "2026-10-08",
  "paused": {
@@ -5645,43 +4857,6 @@
      ]
     },
     {
-     "id": "p-plural-people-verb-mismatch",
-     "kind": "grammar",
-     "kind_label": "Grammar",
-     "title": "Plural people with a singular verb (banaat btruu7 -> el-banaat byruu7u, el-wlaad bykoon wlaad -> bykoon walad)",
-     "wrong": "banaat btruu7 / el-wlaad bykoon wlaad",
-     "right": "el-banaat byruu7u / bykoon walad",
-     "wrong_arabic": "بنات بتروح / الولاد بيكون ولاد",
-     "right_arabic": "البنات بيروحوا / بيكون ولد",
-     "wrong_arabizi": null,
-     "right_arabizi": null,
-     "why": "He puts a plural people-word with a singular verb (the girls goes, the boys is boys); we think the verb and noun must match, plural with plural or one boy with a singular verb.",
-     "english": "the girls go to the hairdresser",
-     "bucket": "B18",
-     "bucket_name": "verb matches its subject",
-     "tier": null,
-     "count": 1,
-     "lessons": [
-      "2026-09-28"
-     ],
-     "lessons_label": "2026-09-28",
-     "examples": [
-      {
-       "uid": "FA-4a0d9d00",
-       "date": "2026-09-28",
-       "mmss": "1:02:44",
-       "medi_said": "بنات بتروح على، آآآ، كوفا-كوفار",
-       "amal_said": null,
-       "chat": null,
-       "english": "women/girls go to the hairdresser",
-       "wrong": "بتروح",
-       "right": "بيروحوا",
-       "confidence": "low",
-       "clip": "2026-09-28/clips/gc-e2db79ea0383e3d0.mp3"
-      }
-     ]
-    },
-    {
      "id": "single-FA-0038f6a0",
      "kind": "grammar",
      "kind_label": "Grammar",
@@ -5692,7 +4867,7 @@
      "right_arabic": null,
      "wrong_arabizi": null,
      "right_arabizi": null,
-     "why": "'Don't upset her' needs the make-X verb (her chat ma tdaay2iha); he ended on the get-X تتضايقي + -ha and Amal said ممتاز (reading mine).",
+     "why": "'Don't upset her' needs the make-X verb (her chat ma tdaay2iha); he ended on the get-X تتضايقي + -ha and the tutor said ممتاز (reading mine).",
      "english": "Don't upset her",
      "bucket": "B12",
      "bucket_name": "make-X vs get-X",
@@ -5729,7 +4904,7 @@
      "right_arabic": null,
      "wrong_arabizi": null,
      "right_arabizi": null,
-     "why": "Clock time takes the feminine number (el-saa3a talaate u sitte u talateen, her sheet 'it's 3:03 | elsa3a talaate u talate'); he settled on talaat; Amal only said 'شو؟' and her chat kept talaat - my reading.",
+     "why": "Clock time takes the feminine number (el-saa3a talaate u sitte u talateen, her sheet 'it's 3:03 | elsa3a talaate u talate'); he settled on talaat; the tutor only said 'شو؟' and her chat kept talaat - my reading.",
      "english": "It's 3:36.",
      "bucket": "E2",
      "bucket_name": "clock time",
@@ -5803,7 +4978,7 @@
      "right_arabic": null,
      "wrong_arabizi": null,
      "right_arabizi": null,
-     "why": "تنورة + -ك needs the -t (تنورتك); Amal only fixed the word choice (skirt -> فستانك, agreed A18) and did not voice the ending, but she fixed the same pattern at 40:16 (جلايك -> جلايتك); low because the word was replaced anyway and the engine may have clipped it.",
+     "why": "تنورة + -ك needs the -t (تنورتك); the tutor only fixed the word choice (skirt -> فستانك, agreed A18) and did not voice the ending, but she fixed the same pattern at 40:16 (جلايك -> جلايتك); low because the word was replaced anyway and the engine may have clipped it.",
      "english": "your skirt",
      "bucket": "A4",
      "bucket_name": "possessive endings",
@@ -5877,7 +5052,7 @@
      "right_arabic": null,
      "wrong_arabizi": null,
      "right_arabizi": null,
-     "why": "b- kept on the verb after ra7 (should be a bare verb); Amal's 'No' at 13:16 was about the word (agreed A13), so the b- slip went unvoiced. Low: it was a tentative 'how do I say' guess and he said رح ننبسط bare right after.",
+     "why": "b- kept on the verb after ra7 (should be a bare verb); the tutor's 'No' at 13:16 was about the word (agreed A13), so the b- slip went unvoiced. Low: it was a tentative 'how do I say' guess and he said رح ننبسط bare right after.",
      "english": "we will have fun",
      "bucket": "B13",
      "bucket_name": "future with ra7",
@@ -5951,7 +5126,7 @@
      "right_arabic": null,
      "wrong_arabizi": null,
      "right_arabizi": null,
-     "why": "Plain present 'see you' takes b- (Amal said بشوفك just before); his reply lacks it, possibly the engine dropping the b-.",
+     "why": "Plain present 'see you' takes b- (the tutor said بشوفك just before); his reply lacks it, possibly the engine dropping the b-.",
      "english": "See you.",
      "bucket": "B1",
      "bucket_name": "present with b-",
@@ -5988,7 +5163,7 @@
      "right_arabic": null,
      "wrong_arabizi": null,
      "right_arabizi": null,
-     "why": "'Don't apologize' needs ma before the you-form; the transcript shows only تتأسف and Amal accepted it (Mm-hmm), later typing ma tet2assaf/i - the engine may have dropped his ما.",
+     "why": "'Don't apologize' needs ma before the you-form; the transcript shows only تتأسف and the tutor accepted it (Mm-hmm), later typing ma tet2assaf/i - the engine may have dropped his ما.",
      "english": "Don't apologize.",
      "bucket": "B11",
      "bucket_name": "negative commands",
@@ -6025,7 +5200,7 @@
      "right_arabic": null,
      "wrong_arabizi": null,
      "right_arabizi": null,
-     "why": "He put the adjective before the noun (his 04:35 'زفير ماي' with her خفيف swapped in); Amal did not voice a fix - the mic problem took over - and her chat has the noun first 'mayy bas 5afeef'.",
+     "why": "He put the adjective before the noun (his 04:35 'زفير ماي' with her خفيف swapped in); the tutor did not voice a fix - the mic problem took over - and her chat has the noun first 'mayy bas 5afeef'.",
      "english": "It has light (thin) water / a little water.",
      "bucket": "A7",
      "bucket_name": "noun + adjective",
@@ -6173,7 +5348,7 @@
      "right_arabic": null,
      "wrong_arabizi": null,
      "right_arabizi": null,
-     "why": "'Don't move IT' carries the object -h (ma t7arrkih); the transcript has no object and Amal said perfect - the engine may have dropped it.",
+     "why": "'Don't move IT' carries the object -h (ma t7arrkih); the transcript has no object and the tutor said perfect - the engine may have dropped it.",
      "english": "Don't move it.",
      "bucket": "D4",
      "bucket_name": "endings on verbs",
@@ -6210,7 +5385,7 @@
      "right_arabic": null,
      "wrong_arabizi": null,
      "right_arabizi": null,
-     "why": "The rice is a known thing (he said الروز at 25:36) but the sentence restarted without el-; Amal said ممتاز (26:25). Low: she had just said 'rose راح يخرب' in English herself and may have heard el-.",
+     "why": "The rice is a known thing (he said الروز at 25:36) but the sentence restarted without el-; the tutor said ممتاز (26:25). Low: she had just said 'rose راح يخرب' in English herself and may have heard el-.",
      "english": "the rice will go bad if",
      "bucket": "A1",
      "bucket_name": "el- (the)",
@@ -6247,7 +5422,7 @@
      "right_arabic": null,
      "wrong_arabizi": null,
      "right_arabizi": null,
-     "why": "The main clause after 'lamma ... ' is a plain present and needs b- (ana ba5arreb kul shi); he said a5arreb; Amal answered with bakharrib ad-dunya but did not flag it.",
+     "why": "The main clause after 'lamma ... ' is a plain present and needs b- (ana ba5arreb kul shi); he said a5arreb; the tutor answered with bakharrib ad-dunya but did not flag it.",
      "english": "When I talk too much I ruin everything.",
      "bucket": "B1",
      "bucket_name": "present with b-",
@@ -6284,7 +5459,7 @@
      "right_arabic": null,
      "wrong_arabizi": null,
      "right_arabizi": null,
-     "why": "Noun + el-adjective needs el- on the noun too; Amal let it pass, her chat wrote el-usboo3 el-jaay.",
+     "why": "Noun + el-adjective needs el- on the noun too; the tutor let it pass, her chat wrote el-usboo3 el-jaay.",
      "english": "next week",
      "bucket": "A7",
      "bucket_name": "noun + adjective",
@@ -6321,7 +5496,7 @@
      "right_arabic": null,
      "wrong_arabizi": null,
      "right_arabizi": null,
-     "why": "Answering شو اليوم؟ he said the right اليوم الأربعاء then changed it to يوم الأربعاء ('Wednesday' without 'today'); Amal said nothing, her chat keeps el-yoam el-arbi3a (my reading) - let-pass for her review.",
+     "why": "Answering شو اليوم؟ he said the right اليوم الأربعاء then changed it to يوم الأربعاء ('Wednesday' without 'today'); the tutor said nothing, her chat keeps el-yoam el-arbi3a (my reading) - let-pass for her review.",
      "english": "Today is Wednesday",
      "bucket": "E4",
      "bucket_name": "calendar",
@@ -6358,7 +5533,7 @@
      "right_arabic": null,
      "wrong_arabizi": null,
      "right_arabizi": null,
-     "why": "Addressing Amal (إنتِ) he used the masculine adjective متأكد; she only answered 'أنا متأكدة' naturally, no correction voiced.",
+     "why": "Addressing the tutor (إنتِ) he used the masculine adjective متأكد; she only answered 'أنا متأكدة' naturally, no correction voiced.",
      "english": "Are you sure that I learned it?",
      "bucket": "A8",
      "bucket_name": "gender on adjectives",
@@ -6395,7 +5570,7 @@
      "right_arabic": null,
      "wrong_arabizi": null,
      "right_arabizi": null,
-     "why": "'The last verb' is aa5er + noun with no el- (A15); he said الآخر ... فعل and Amal answered in English without fixing it (reading mine).",
+     "why": "'The last verb' is aa5er + noun with no el- (A15); he said الآخر ... فعل and the tutor answered in English without fixing it (reading mine).",
      "english": "Is this the last T verb?",
      "bucket": "A15",
      "bucket_name": "aa5er / a5eer: before or after the noun",
@@ -6432,7 +5607,7 @@
      "right_arabic": null,
      "wrong_arabizi": null,
      "right_arabizi": null,
-     "why": "Answering Amal's 'منيح هلأ صوتي؟' he told her 'you (m) are good'; to a woman it is إنتي منيحة (sheet 'good (female) | mneehah | منيحة'), or صوتك منيح; she said Ok and moved on; low because the engine may drop a final -i / -a.",
+     "why": "Answering the tutor's 'منيح هلأ صوتي؟' he told her 'you (m) are good'; to a woman it is إنتي منيحة (sheet 'good (female) | mneehah | منيحة'), or صوتك منيح; she said Ok and moved on; low because the engine may drop a final -i / -a.",
      "english": "you're good (your voice is fine now)",
      "bucket": "A12",
      "bucket_name": "pronoun matches who you mean",
@@ -6469,7 +5644,7 @@
      "right_arabic": null,
      "wrong_arabizi": null,
      "right_arabizi": null,
-     "why": "Adjective goes after the noun; he put الحرام first. Amal only echoed الحرام laughing; her chat has el-peporony el-7araam. Chat alone is not a correction.",
+     "why": "Adjective goes after the noun; he put الحرام first. The tutor only echoed الحرام laughing; her chat has el-peporony el-7araam. Chat alone is not a correction.",
      "english": "I like the haram pepperoni",
      "bucket": "A7",
      "bucket_name": "noun + adjective",
@@ -6617,7 +5792,7 @@
      "right_arabic": null,
      "wrong_arabizi": null,
      "right_arabizi": null,
-     "why": "Telling Amal (a woman) to move he used the feminine verb haraki but the masculine ending halak; her chat writes 7arrki 7aalek; her voiced حرك حالك. And or. repeats the phrase and offers the تحركي option, not a fix of the ending - may be a vowel slip, low.",
+     "why": "Telling the tutor (a woman) to move he used the feminine verb haraki but the masculine ending halak; her chat writes 7arrki 7aalek; her voiced حرك حالك. And or. repeats the phrase and offers the تحركي option, not a fix of the ending - may be a vowel slip, low.",
      "english": "move yourself (to a woman)",
      "bucket": "A4",
      "bucket_name": "possessive endings",
@@ -6839,7 +6014,7 @@
      "right_arabic": null,
      "wrong_arabizi": null,
      "right_arabizi": null,
-     "why": "ra7 takes a bare verb (أقدر) and he kept the b-; Amal let it pass with mm-hmm (her chat drops ra7: ba2dar adfa3).",
+     "why": "ra7 takes a bare verb (أقدر) and he kept the b-; the tutor let it pass with mm-hmm (her chat drops ra7: ba2dar adfa3).",
      "english": "I will be able to pay",
      "bucket": "B13",
      "bucket_name": "future with ra7",
@@ -6940,43 +6115,6 @@
      ]
     },
     {
-     "id": "p-msa-form-for-her-word",
-     "kind": "vocab",
-     "kind_label": "Word",
-     "title": "MSA form where her sheet has the Levantine word (maa2 -> mayy, dajaaj -> jaaj, al-aan -> halla, malee2 -> malyaan, tilka -> hadeek)",
-     "wrong": "maa2 / dajaaj / al-aan / malee2 / tilka",
-     "right": "mayy / jaaj / halla / malyaan / hadeek",
-     "wrong_arabic": "ماء / دجاج / الآن / مليء / تلك",
-     "right_arabic": "مي / جاج / هلا / مليان / هديك",
-     "wrong_arabizi": null,
-     "right_arabizi": "Mayy / Jaj / Halla / Malyaan / Hadeek",
-     "why": "He says the book (MSA) form of a word he knows in her dialect form, and she lets it pass (the Arabic-script engine may also normalise what he said, so please confirm).",
-     "english": "lots of water / chicken / now / my day was a bit full / I forgot that word",
-     "bucket": null,
-     "bucket_name": null,
-     "tier": 2,
-     "count": 1,
-     "lessons": [
-      "2026-10-05"
-     ],
-     "lessons_label": "2026-10-05",
-     "examples": [
-      {
-       "uid": "FA-7eeb2a79",
-       "date": "2026-10-05",
-       "mmss": "01:02",
-       "medi_said": "شكرًا. يومي مليء، ... يومي شوي مليء.",
-       "amal_said": null,
-       "chat": "yoami shwai malaan, kaan 3indi zboon muhemm fi el-subu7",
-       "english": "my day was a bit full",
-       "wrong": "مليء",
-       "right": "مليان (malyaan)",
-       "confidence": "low",
-       "clip": "2026-10-05/clips/gc-50e22b1fd3af2b05.mp3"
-      }
-     ]
-    },
-    {
      "id": "single-FA-0506858d",
      "kind": "vocab",
      "kind_label": "Word",
@@ -7024,7 +6162,7 @@
      "right_arabic": null,
      "wrong_arabizi": null,
      "right_arabizi": null,
-     "why": "My reading: كلياً means 'totally / entirely', not 'in total'; he meant 'in total I have five female cousins'; Amal let it pass.",
+     "why": "My reading: كلياً means 'totally / entirely', not 'in total'; he meant 'in total I have five female cousins'; the tutor let it pass.",
      "english": "in total I have five (female cousins)",
      "bucket": null,
      "bucket_name": null,
@@ -7098,7 +6236,7 @@
      "right_arabic": null,
      "wrong_arabizi": null,
      "right_arabizi": null,
-     "why": "For 'He apologized to me' the line has no t- of t2assaf (her chat t2assafli); Amal voiced no fix (her 18:49-18:56 lines are unreadable) so it is a let-pass, and the engine may have clipped the t (he said تأسف with the t at 17:44 and 19:03).",
+     "why": "For 'He apologized to me' the line has no t- of t2assaf (her chat t2assafli); the tutor voiced no fix (her 18:49-18:56 lines are unreadable) so it is a let-pass, and the engine may have clipped the t (he said تأسف with the t at 17:44 and 19:03).",
      "english": "He apologized to me.",
      "bucket": null,
      "bucket_name": null,
@@ -7135,7 +6273,7 @@
      "right_arabic": null,
      "wrong_arabizi": null,
      "right_arabizi": null,
-     "why": "'I forgot the remaining one' - he made the verb ضل (remained, which Amal had just used) into a noun with el-; my reading اللي ضل / الباقي; Amal just listed the verbs, no signal.",
+     "why": "'I forgot the remaining one' - he made the verb ضل (remained, which the tutor had just used) into a noun with el-; my reading اللي ضل / الباقي; the tutor just listed the verbs, no signal.",
      "english": "I forgot the remaining one",
      "bucket": null,
      "bucket_name": null,
@@ -7272,10 +6410,875 @@
       }
      ]
     }
+   ],
+   "new_words": [
+    {
+     "id": "sheet-8ed8147a7e5c",
+     "arabic": "حافزي",
+     "arabizi": null,
+     "english": "I'm still trying to find my motivation.",
+     "moments": [
+      {
+       "date": "2026-10-06",
+       "mmss": "05:19",
+       "medi_said": "لسه بجرب ألاقي، uh, مش شجعي.",
+       "amal_gave": "حافزي",
+       "clip": "2026-10-06/clips/gc-6e27cca524c17263.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-358d60d1806f",
+     "arabic": "كان فيها",
+     "arabizi": null,
+     "english": "this soup had chicken in it",
+     "moments": [
+      {
+       "date": "2026-10-06",
+       "mmss": "09:46",
+       "medi_said": "I need to use fee, right? ... Can fee-- kun-- can it fee.",
+       "amal_gave": "كان فيها",
+       "clip": "2026-10-06/clips/gc-00cd3372f58b0635.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-31df7975aa0f",
+     "arabic": "مكرونة",
+     "arabizi": null,
+     "english": "noodles / pasta",
+     "moments": [
+      {
+       "date": "2026-10-06",
+       "mmss": "12:02",
+       "medi_said": "oo nood-- uh, macaron.",
+       "amal_gave": "مكرونة",
+       "clip": "2026-10-06/clips/gc-87af081266df9a24.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-4b4f3b3d2948",
+     "arabic": "النتائج",
+     "arabizi": null,
+     "english": "the results",
+     "moments": [
+      {
+       "date": "2026-10-06",
+       "mmss": "22:41",
+       "medi_said": "the results to you. أنا الـ، الـ آخر، الـ...",
+       "amal_gave": "النتائج",
+       "clip": "2026-10-06/clips/gc-093855a624067689.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-f5643f39fb98",
+     "arabic": "أواعيي",
+     "arabizi": null,
+     "english": "my clothes",
+     "moments": [
+      {
+       "date": "2026-10-05",
+       "mmss": "20:58",
+       "medi_said": "How do you say my clothes? Is it أَوَا...",
+       "amal_gave": "أواعيي",
+       "clip": "2026-10-05/clips/gc-f5948c1b4eab1ab1.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-87776dc08b64",
+     "arabic": "ba3ed ma",
+     "arabizi": null,
+     "english": "After we saw",
+     "moments": [
+      {
+       "date": "2026-10-05",
+       "mmss": "55:32",
+       "medi_said": "Abel ma shufit.",
+       "amal_gave": "ba3ed ma",
+       "clip": "2026-10-05/clips/gc-bd22c81825c22de2.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-414c03d8c986",
+     "arabic": "ضيوف",
+     "arabizi": null,
+     "english": "guests",
+     "moments": [
+      {
+       "date": "2026-10-02",
+       "mmss": "48:58",
+       "medi_said": "you say it was dwarf? What was it again?",
+       "amal_gave": "ضيوف",
+       "clip": "2026-10-02/clips/gc-ae8d8c3e59ca4d12.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-c589cca46513",
+     "arabic": "بحسب",
+     "arabizi": null,
+     "english": "I consider",
+     "moments": [
+      {
+       "date": "2026-10-01",
+       "mmss": "07:04",
+       "medi_said": "Is it-- Is there a verb for حساب? you guys use it?",
+       "amal_gave": "بحسب",
+       "clip": "2026-10-01/clips/gc-2d85cc2e2eaab779.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-8d8875cf5751",
+     "arabic": "متحمس إلهم",
+     "arabizi": null,
+     "english": "I was excited for them",
+     "moments": [
+      {
+       "date": "2026-09-30",
+       "mmss": "08:54",
+       "medi_said": "How do I say customers I was excited for?",
+       "amal_gave": "متحمس إلهم",
+       "clip": "2026-09-30/clips/gc-825bd0b30b4d22e3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-4dc1c920a74e",
+     "arabic": "الشاب",
+     "arabizi": null,
+     "english": "that young guy",
+     "moments": [
+      {
+       "date": "2026-09-30",
+       "mmss": "29:39",
+       "medi_said": "That guy. So, هداك الـ زلمة؟",
+       "amal_gave": "الشاب",
+       "clip": "2026-09-30/clips/gc-5572bfb3a449bf84.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-234c362eff1d",
+     "arabic": "زارونا",
+     "arabizi": null,
+     "english": "those people visited us",
+     "moments": [
+      {
+       "date": "2026-09-30",
+       "mmss": "33:05",
+       "medi_said": "سوالونا.",
+       "amal_gave": "زارونا",
+       "clip": "2026-09-30/clips/gc-3bdccef2216925db.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-fd69aeb42847",
+     "arabic": "وزن",
+     "arabizi": null,
+     "english": "weight (the most weight)",
+     "moments": [
+      {
+       "date": "2026-09-28",
+       "mmss": "17:03",
+       "medi_said": "أنا حملت؟ حملت؟ um الأكثر الأكثر إشي",
+       "amal_gave": "وزن",
+       "clip": "2026-09-28/clips/gc-826ca1c51eb4409b.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-d0685c466f31",
+     "arabic": "حركة",
+     "arabizi": null,
+     "english": "movement",
+     "moments": [
+      {
+       "date": "2026-09-28",
+       "mmss": "23:55",
+       "medi_said": "Is it محرك or it's حركة؟",
+       "amal_gave": "حركة",
+       "clip": "2026-09-28/clips/gc-9c8cd5282319a8af.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-13662dbb2295",
+     "arabic": "أعمام",
+     "arabizi": null,
+     "english": "uncles (paternal)",
+     "moments": [
+      {
+       "date": "2026-09-28",
+       "mmss": "30:19",
+       "medi_said": "what was the plural for عمو؟",
+       "amal_gave": "أعمام",
+       "clip": "2026-09-28/clips/gc-1ffdb80e23cbb9fa.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-204190249338",
+     "arabic": "كيف صارت / كيف صرتي",
+     "arabizi": null,
+     "english": "How have you been since (the injury)?",
+     "moments": [
+      {
+       "date": "2026-09-26",
+       "mmss": "00:57",
+       "medi_said": "Uh, كيف حالك؟",
+       "amal_gave": "كيف صارت / كيف صرتي",
+       "clip": "2026-09-26/clips/gc-2ce2a9f483f71880.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-904e362fc0b0",
+     "arabic": "it didn't hurt me (ما وجعتني)",
+     "arabizi": null,
+     "english": "at first it didn't hurt me much",
+     "moments": [
+      {
+       "date": "2026-09-26",
+       "mmss": "03:00",
+       "medi_said": "Uh, first it hurt me.",
+       "amal_gave": "it didn't hurt me (ما وجعتني)",
+       "clip": "2026-09-26/clips/gc-68980c0750a7e2c2.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-4a52f27d7d99",
+     "arabic": "أبعتلك",
+     "arabizi": null,
+     "english": "I will send you (the link)",
+     "moments": [
+      {
+       "date": "2026-09-26",
+       "mmss": "08:31",
+       "medi_said": "أنا راح أبدأك",
+       "amal_gave": "أبعتلك",
+       "clip": "2026-09-26/clips/gc-cff03ad21085d0bc.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-c158181645ea",
+     "arabic": "نتأكد",
+     "arabizi": null,
+     "english": "to make sure",
+     "moments": [
+      {
+       "date": "2026-09-26",
+       "mmss": "11:36",
+       "medi_said": "To uh, make sure.",
+       "amal_gave": "نتأكد",
+       "clip": "2026-09-26/clips/gc-a64532ae03b41f7a.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-b3b0e7872fa3",
+     "arabic": "بالمية",
+     "arabizi": null,
+     "english": "percent",
+     "moments": [
+      {
+       "date": "2026-09-26",
+       "mmss": "24:02",
+       "medi_said": "بـ بمية؟",
+       "amal_gave": "بالمية",
+       "clip": "2026-09-26/clips/gc-59623f7c729f78cf.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-4414835e9b30",
+     "arabic": "دماغ",
+     "arabizi": null,
+     "english": "brain doctor",
+     "moments": [
+      {
+       "date": "2026-09-26",
+       "mmss": "26:21",
+       "medi_said": "doctor العقل ... Say brain surgeon or brain doctor.",
+       "amal_gave": "دماغ",
+       "clip": "2026-09-26/clips/gc-b1cb80c797d3f83a.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-88394557d8be",
+     "arabic": "دكتور نفسي",
+     "arabizi": null,
+     "english": "psychologist",
+     "moments": [
+      {
+       "date": "2026-09-26",
+       "mmss": "27:53",
+       "medi_said": "Yeah, I think that's all of them, all the doctors.",
+       "amal_gave": "دكتور نفسي",
+       "clip": "2026-09-26/clips/gc-874273bddc6607ec.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-44b36d683fd7",
+     "arabic": "راسي بيوجعني",
+     "arabizi": null,
+     "english": "My head hurts.",
+     "moments": [
+      {
+       "date": "2026-09-26",
+       "mmss": "29:46",
+       "medi_said": "أنا وجع، uh, وجع uh, راسي",
+       "amal_gave": "راسي بيوجعني",
+       "clip": "2026-09-26/clips/gc-085e21bceaef94cf.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-762270aecfc8",
+     "arabic": "can you wait a minute? (بتقدر تستنى دقيقة؟)",
+     "arabizi": null,
+     "english": "can you wait a minute?",
+     "moments": [
+      {
+       "date": "2026-09-26",
+       "mmss": "36:01",
+       "medi_said": "The doctor that's coming to see you is going to wait?",
+       "amal_gave": "can you wait a minute? (بتقدر تستنى دقيقة؟)",
+       "clip": "2026-09-26/clips/gc-205c958ef2e0ac6b.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-bc9bfe25e8b7",
+     "arabic": "عرس",
+     "arabizi": null,
+     "english": "an outfit for the wedding",
+     "moments": [
+      {
+       "date": "2026-09-26",
+       "mmss": "51:09",
+       "medi_said": "uh, لبسة لـ العروس.",
+       "amal_gave": "عرس",
+       "clip": "2026-09-26/clips/gc-c04a7bc37089cb0d.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-933c8a2dacf0",
+     "arabic": "على الأغلب",
+     "arabizi": null,
+     "english": "most likely",
+     "moments": [
+      {
+       "date": "2026-09-26",
+       "mmss": "55:28",
+       "medi_said": "أكثر... على... I don't know.",
+       "amal_gave": "على الأغلب",
+       "clip": "2026-09-26/clips/gc-a0e023917efe8a9a.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-0ca2b9f71719",
+     "arabic": "نوخذ دور",
+     "arabizi": null,
+     "english": "take turns",
+     "moments": [
+      {
+       "date": "2026-09-23",
+       "mmss": "57:14",
+       "medi_said": "so [speaking foreign language] Do you take turns? Do you, uh, uh, [speaking foreign language]",
+       "amal_gave": "نوخذ دور",
+       "clip": "2026-09-23/clips/gc-d0a7f1c867d4e1ba.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-fe2689e25c99",
+     "arabic": "استناكِ",
+     "arabizi": null,
+     "english": "I will wait for you",
+     "moments": [
+      {
+       "date": "2026-09-21",
+       "mmss": "22:28",
+       "medi_said": "أنا راح أستانك. أستانك. Yeah, أستانك.",
+       "amal_gave": "استناكِ",
+       "clip": "2026-09-21/clips/gc-42becb9fdcfd3844.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-687e0bea5c91",
+     "arabic": "أستاذ",
+     "arabizi": null,
+     "english": "sir / teacher",
+     "moments": [
+      {
+       "date": "2026-09-21",
+       "mmss": "30:25",
+       "medi_said": "أستاذ. ما بعرف",
+       "amal_gave": "أستاذ = sir",
+       "clip": "2026-09-21/clips/gc-170e17cea8a2a466.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-d685bf218920",
+     "arabic": "شو مال",
+     "arabizi": null,
+     "english": "what's wrong with (the shawarma)?",
+     "moments": [
+      {
+       "date": "2026-09-21",
+       "mmss": "31:34",
+       "medi_said": "شو مال، مال is...",
+       "amal_gave": "شو مال = what's wrong with",
+       "clip": "2026-09-21/clips/gc-f249ffcc03ab8a46.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-976dadf5abe7",
+     "arabic": "mish zayy el-ruzz bi Iran",
+     "arabizi": null,
+     "english": "the rice here is not like the rice in Iran",
+     "moments": [
+      {
+       "date": "2026-09-21",
+       "mmss": "40:22",
+       "medi_said": "uh, is not, yeah, mish il-roz fi Iran.",
+       "amal_gave": "mish zayy el-ruzz bi Iran",
+       "clip": "2026-09-21/clips/gc-31072359885ca47c.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-1b636d194696",
+     "arabic": "عكس الملعقة",
+     "arabizi": null,
+     "english": "the other end (of the spoon)",
+     "moments": [
+      {
+       "date": "2026-09-21",
+       "mmss": "48:33",
+       "medi_said": "الـ تحت، الـ تحت تاني.",
+       "amal_gave": "عكس الملعقة",
+       "clip": "2026-09-21/clips/gc-c3a1fad2dabdc3d8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-48ce5e2f10d2",
+     "arabic": "بلد (one) / بلاد (countries)",
+     "arabizi": null,
+     "english": "country / countries",
+     "moments": [
+      {
+       "date": "2026-09-19",
+       "mmss": "02:29",
+       "medi_said": "Does balad mean like bilad? Like, balad.",
+       "amal_gave": "بلد (one) / بلاد (countries) - her Arabic redacted in the transcript",
+       "clip": "2026-09-19/clips/gc-b426c737a87d552a.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-092cbe0f4ba4",
+     "arabic": "تسعطاش (tese3ta3sh)",
+     "arabizi": null,
+     "english": "the 19th (of the 9th)",
+     "moments": [
+      {
+       "date": "2026-09-19",
+       "mmss": "07:10",
+       "medi_said": "تسعش or تسعش. ... تسعش ستة.",
+       "amal_gave": "تسعطاش (tese3ta3sh)",
+       "clip": "2026-09-19/clips/gc-9ba9d9a493f04889.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-33e1034d0408",
+     "arabic": "tiring (متعب); tired",
+     "arabizi": null,
+     "english": "why is it tiring / why are you tiring?",
+     "moments": [
+      {
+       "date": "2026-09-19",
+       "mmss": "44:02",
+       "medi_said": "Why are you tired?",
+       "amal_gave": "tiring (متعب); tired = تعبان",
+       "clip": "2026-09-19/clips/gc-d824b9b4319815d9.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-4f754fca92dd",
+     "arabic": "meetings (el-ijtima3aat)",
+     "arabizi": null,
+     "english": "meetings",
+     "moments": [
+      {
+       "date": "2026-09-18",
+       "mmss": "28:36",
+       "medi_said": "Oh, uh, days off.",
+       "amal_gave": "meetings (el-ijtima3aat)",
+       "clip": "2026-09-18/clips/gc-e318d173e2177f8c.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-e07250d6d270",
+     "arabic": "نهاية (nehaaye)",
+     "arabizi": null,
+     "english": "end (it has no end = endless)",
+     "moments": [
+      {
+       "date": "2026-09-18",
+       "mmss": "42:31",
+       "medi_said": "What was shu? I don't know that.",
+       "amal_gave": "نهاية (nehaaye)",
+       "clip": "2026-09-18/clips/gc-63d26e40db7b9271.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-fc68ad335435",
+     "arabic": "غبرة",
+     "arabizi": null,
+     "english": "It puts (down) dust.",
+     "moments": [
+      {
+       "date": "2026-09-17",
+       "mmss": "12:27",
+       "medi_said": "Um بتحط الـ زبال.",
+       "amal_gave": "غبرة",
+       "clip": "2026-09-17/clips/gc-a48496750bb4c5c2.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-572e9fb0caaa",
+     "arabic": "نكمل",
+     "arabizi": null,
+     "english": "continue",
+     "moments": [
+      {
+       "date": "2026-09-16",
+       "mmss": "25:44",
+       "medi_said": "نكمل، Okay.",
+       "amal_gave": "نكمل",
+       "clip": "2026-09-16/clips/gc-3740cc053187b869.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-fb75f8577e85",
+     "arabic": "بيقاطعوني",
+     "arabizi": null,
+     "english": "they interrupt me",
+     "moments": [
+      {
+       "date": "2026-09-14",
+       "mmss": "04:05",
+       "medi_said": "uh، interrupts me. I don't know how to say interrupt.",
+       "amal_gave": "بيقاطعوني",
+       "clip": "2026-09-14/clips/gc-ae7b80f6532278a9.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-4c40eb909f16",
+     "arabic": "موسم",
+     "arabizi": null,
+     "english": "the (sports) season",
+     "moments": [
+      {
+       "date": "2026-09-14",
+       "mmss": "04:50",
+       "medi_said": "Uh، do you guys use fas-فصل for the same season like a, a sports season?",
+       "amal_gave": "موسم",
+       "clip": "2026-09-14/clips/gc-f4e3a6737eaa0dd7.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-70b0a2672727",
+     "arabic": "لاعبين",
+     "arabizi": null,
+     "english": "players",
+     "moments": [
+      {
+       "date": "2026-09-14",
+       "mmss": "06:55",
+       "medi_said": "um, players, like uh, athletes.",
+       "amal_gave": "لاعبين",
+       "clip": "2026-09-14/clips/gc-0b46b20cb633f084.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-b6cc2fcf02d9",
+     "arabic": "فرق / فرقنا",
+     "arabizi": null,
+     "english": "our teams",
+     "moments": [
+      {
+       "date": "2026-09-14",
+       "mmss": "07:16",
+       "medi_said": "uh, our own teams.",
+       "amal_gave": "فرق / فرقنا",
+       "clip": "2026-09-14/clips/gc-39f86b0116ba666d.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-d16053fade2b",
+     "arabic": "صلحته",
+     "arabizi": null,
+     "english": "I fixed it",
+     "moments": [
+      {
+       "date": "2026-09-10",
+       "mmss": "08:08",
+       "medi_said": "صلاحت-- صلاحتو.",
+       "amal_gave": "صلحته",
+       "clip": "2026-09-10/clips/gc-aeeb7ee044b37196.mp3"
+      },
+      {
+       "date": "2026-09-11",
+       "mmss": "18:04",
+       "medi_said": "فـ صححته.",
+       "amal_gave": "صلحته",
+       "clip": "2026-09-11/clips/gc-c50a97f07e3d8634.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-aa648e78863a",
+     "arabic": "تنتين إلا تلت",
+     "arabizi": null,
+     "english": "twenty to two",
+     "moments": [
+      {
+       "date": "2026-09-10",
+       "mmss": "07:08",
+       "medi_said": "سـ... تلات إلا نـ... إلا تلت.",
+       "amal_gave": "تنتين إلا تلت",
+       "clip": "2026-09-10/clips/gc-032fd1a172e5a215.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-15a4e533e604",
+     "arabic": "كهربجي",
+     "arabizi": null,
+     "english": "electrician",
+     "moments": [
+      {
+       "date": "2026-09-10",
+       "mmss": "09:39",
+       "medi_said": "كراجي. See, This is a new word.",
+       "amal_gave": "كهربجي",
+       "clip": "2026-09-10/clips/gc-61c8dfaa3433d3f9.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-91e7d3b3be38",
+     "arabic": "الأيام",
+     "arabizi": null,
+     "english": "these days",
+     "moments": [
+      {
+       "date": "2026-09-10",
+       "mmss": "20:41",
+       "medi_said": "هدول الأيوم.",
+       "amal_gave": "الأيام",
+       "clip": "2026-09-10/clips/gc-1b79b4580867c176.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-69e92d404f3b",
+     "arabic": "ليلة امبارح",
+     "arabizi": null,
+     "english": "last night",
+     "moments": [
+      {
+       "date": "2026-09-05",
+       "mmss": "16:00",
+       "medi_said": "إمبارح ليلة؟ أو ليلة إمبارح؟",
+       "amal_gave": "ليلة امبارح",
+       "clip": "2026-09-05/clips/gc-4e014b7a744971e0.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-1e861b892d8a",
+     "arabic": "ليلتك (بليلتك)",
+     "arabizi": null,
+     "english": "enjoy your night",
+     "moments": [
+      {
+       "date": "2026-09-05",
+       "mmss": "20:32",
+       "medi_said": "so انبسطي ب ليلك",
+       "amal_gave": "ليلتك (بليلتك)",
+       "clip": "2026-09-05/clips/gc-1f55990bd5253f63.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-9557b6f3bf12",
+     "arabic": "لُغَة",
+     "arabizi": null,
+     "english": "language / languages",
+     "moments": [
+      {
+       "date": "2026-09-04",
+       "mmss": "00:57",
+       "medi_said": "How do you say languages in it? Loka, lokat?",
+       "amal_gave": "لُغَة",
+       "clip": "2026-09-04/clips/gc-2b4f4a2d48624997.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-6e07d9f0ea0b",
+     "arabic": "قواعد",
+     "arabizi": null,
+     "english": "grammar",
+     "moments": [
+      {
+       "date": "2026-09-04",
+       "mmss": "07:18",
+       "medi_said": "عندي مشكلة فيها وووه، il grammar. Do I know grammar?",
+       "amal_gave": "قواعد",
+       "clip": "2026-09-04/clips/gc-28e9ab2285c24e3d.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-d56e70758ca1",
+     "arabic": "بعيد (I repeat); تكرار",
+     "arabizi": null,
+     "english": "to repeat",
+     "moments": [
+      {
+       "date": "2026-09-04",
+       "mmss": "08:10",
+       "medi_said": "Do I know the word for repeat? Is it تكرار？",
+       "amal_gave": "بعيد (I repeat); تكرار = repetition",
+       "clip": "2026-09-04/clips/gc-1ee3ab39dbe24c12.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-46ba655ad4ea",
+     "arabic": "3am baseer sayyi2",
+     "arabizi": null,
+     "english": "(my Arabic) is getting worse",
+     "moments": [
+      {
+       "date": "2026-09-04",
+       "mmss": "26:38",
+       "medi_said": "getting worse so she would it be akun, akunsayye'?",
+       "amal_gave": "3am baseer sayyi2",
+       "clip": "2026-09-04/clips/gc-388d4ddcdc6eb1c3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-504cc669c45b",
+     "arabic": "lama haketili innek laiti",
+     "arabizi": null,
+     "english": "when you told me that you found (work)",
+     "moments": [
+      {
+       "date": "2026-09-04",
+       "mmss": "42:07",
+       "medi_said": "when I tell you about what I found.",
+       "amal_gave": "lama haketili innek laiti = when you told me that you found",
+       "clip": "2026-09-04/clips/gc-dbf686ad38bb9115.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-d0adda2d731c",
+     "arabic": "inbasat (انبسط)",
+     "arabizi": null,
+     "english": "he got happy / enjoyed (past)",
+     "moments": [
+      {
+       "date": "2026-09-04",
+       "mmss": "50:43",
+       "medi_said": "is it nabasit or is it, nabasat? Or nabast?",
+       "amal_gave": "inbasat (انبسط)",
+       "clip": "2026-09-04/clips/gc-b9f26d638c75c10c.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-50f6c879cc95",
+     "arabic": "the most",
+     "arabizi": null,
+     "english": "what is the thing that makes you happiest",
+     "moments": [
+      {
+       "date": "2026-09-04",
+       "mmss": "1:00:53",
+       "medi_said": "يبسط-- what is the, what is the thing that makes you happy؟ ... More, more happy?",
+       "amal_gave": "the most = aktar ishi (شو أكتر إشي بيبسطك = what makes you happiest)",
+       "clip": "2026-09-04/clips/gc-73391c83ac264c4b.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-4838f58a6037",
+     "arabic": "بدل",
+     "arabizi": null,
+     "english": "I should use the verb instead.",
+     "moments": [
+      {
+       "date": "2026-08-25",
+       "mmss": "41:25",
+       "medi_said": "‹Ana lazim, astamel il fa'il›, instead, instead is... Oh my God.",
+       "amal_gave": "بدل",
+       "clip": "2026-08-25/clips/gc-c98c105f569640c7.mp3"
+      }
+     ]
+    },
+    {
+     "id": "sheet-e99d43881c2c",
+     "arabic": "رايقين",
+     "arabizi": null,
+     "english": "we are calm / chill",
+     "moments": [
+      {
+       "date": "2026-08-25",
+       "mmss": "52:12",
+       "medi_said": "إحنا مظلوم",
+       "amal_gave": "رايقين",
+       "clip": "2026-08-25/clips/gc-45cbb2abf4b30609.mp3"
+      }
+     ]
+    }
    ]
   },
   "counts": {
-   "patterns": 47
+   "patterns": 45,
+   "new_words": 57
   }
  }
 }
