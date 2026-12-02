@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:17:55-08:00",
+ "updated": "2026-12-02T11:20:42-08:00",
  "method": "    python scripts/build_lessons_page_data.py            -> docs/data/lessons.json + docs/data/lessons/<date>.json\n    python scripts/build_lessons_page_data.py --dump D   -> print a condensed transcript of lesson D (for reading)\n\nEverything is on the LESSON CLOCK = the audio the lesson page plays (docs/lessons/<date>/audio/...).\nWord timings come from the raw engine files, put on that clock by calibrating against the page itself:\nevery page line carries data-t (its first word's time on the page audio) and data-row\n(<source>:row:<index into that source's Scribe words>), so offset = data-t - words[index].start, which is\nconstant per track (checked: spread < 0.02 s).\n\nSources per lesson (C:/dev/anees/data/lessons/<date>/):\n  per-speaker Scribe (scribe_Medi.json / scribe_Amal.json [+ scribe_Amal_seg33.json on 09-15])  09-11 .. 09-23 except 09-18\n  one diarized Scribe (scribe.json), speaker taken from the page line each word falls in         09-18\n  words_labeled.json (already on the lesson clock, speaker labelled)                              08-25, 09-04, 09-05\n  nothing with word timings (page has line start times only)                                       09-10 -> timing metrics null\n  + data/backfill/gapfill/<date>/gapfill_<side>.json: a side whose track was empty, recovered from the mixed Meet\n    recording or the person's own late-transcribed track (scripts/fill_meet_gaps.py); its lines join the turns tagged\n    gap_fill + source (+ from_meet for Meet lines), its words join the timings.\n\nWord scores run the Word Bank page's own JS (scripts/lessons_page_node.cjs) so they count exactly like it.\nGrammar mistakes = the 2026-09-24 hand sweep (data/grammar-sweep-2026-09-24.json), speaking rows in an\napproved bucket (docs/data/grammar-buckets.json) + unfiled rows in NEW-B18 (approved as B18).\nGrammar uses = docs/data/grammar-usage.json (owned by another worker; read at build time).\nLesson types are Claude's reading of each lesson (LESSON_TYPES by hand, else the same-day reader's\ndata/lesson-work/lesson-types/<date>.json - LS-01), marked type_source 'claude-read'.\nNo paid APIs, nothing re-transcribed. Missing data -> null + a note, never a guess.",
  "definitions": {
   "start_local": "When the recording started, local time with offset. From the Meet recording's tracks.json, its folder name, or source.json. Null if none of these exist.",
@@ -211,7 +211,7 @@
    ],
    "ledger": {
     "file": "data/lesson-work/ledger/2026-08-25.json",
-    "marks": 542,
+    "marks": 541,
     "conflicts": 5,
     "resolved": 3,
     "needs_medi": 1,
@@ -318,7 +318,7 @@
    "type_source": "claude-read",
    "type_read_by": "hand (LESSON_TYPES)",
    "words": {
-    "unique": 55,
+    "unique": 56,
     "right": 70,
     "wrong": 2,
     "partial": 8,
@@ -329,7 +329,7 @@
     "not_on_sheet": 7,
     "first_read_cards": 0,
     "rehear_word_conflicts": 0,
-    "unique_rows": 53,
+    "unique_rows": 54,
     "eligible": 80,
     "excluded": 0,
     "pending": 0,
@@ -593,7 +593,7 @@
    "type_source": "claude-read",
    "type_read_by": "hand (LESSON_TYPES)",
    "words": {
-    "unique": 62,
+    "unique": 63,
     "right": 115,
     "wrong": 7,
     "partial": 5,
@@ -604,7 +604,7 @@
     "not_on_sheet": 2,
     "first_read_cards": 0,
     "rehear_word_conflicts": 0,
-    "unique_rows": 54,
+    "unique_rows": 55,
     "eligible": 127,
     "excluded": 0,
     "pending": 0,
@@ -1153,9 +1153,9 @@
     "verified_pct": null
    },
    "grammar": {
-    "uses": 211,
+    "uses": 210,
     "mistakes": 42,
-    "pct": 80.1,
+    "pct": 80.0,
     "estimate": false,
     "scored_mistakes": 42,
     "unscored_mistakes": 0,
@@ -1171,7 +1171,7 @@
       "10 slips are in rules the counter found 0 uses of in this lesson",
       "8 rules have more slips than counted uses (A11, A2, A3, A9, B12, B18, B3, C2)"
      ],
-     "uses": 172,
+     "uses": 171,
      "slips": 42,
      "slips_latin": 12,
      "slips_in_zero_use_rules": 10,
@@ -1291,7 +1291,7 @@
    ],
    "ledger": {
     "file": "data/lesson-work/ledger/2026-09-11.json",
-    "marks": 456,
+    "marks": 455,
     "conflicts": 6,
     "resolved": 5,
     "needs_medi": 0,
@@ -1510,7 +1510,7 @@
    "type_source": "claude-read",
    "type_read_by": "hand (LESSON_TYPES)",
    "words": {
-    "unique": 128,
+    "unique": 129,
     "right": 222,
     "wrong": 5,
     "partial": 3,
@@ -1521,7 +1521,7 @@
     "not_on_sheet": 5,
     "first_read_cards": 2,
     "rehear_word_conflicts": 0,
-    "unique_rows": 117,
+    "unique_rows": 118,
     "eligible": 230,
     "excluded": 0,
     "pending": 0,
@@ -1771,7 +1771,7 @@
    "type_source": "claude-read",
    "type_read_by": "hand (LESSON_TYPES)",
    "words": {
-    "unique": 128,
+    "unique": 127,
     "right": 205,
     "wrong": 5,
     "partial": 7,
@@ -1781,7 +1781,7 @@
     "audit_partial": 2,
     "first_read_cards": 0,
     "rehear_word_conflicts": 0,
-    "unique_rows": 118,
+    "unique_rows": 117,
     "eligible": 217,
     "excluded": 0,
     "pending": 0,
@@ -1941,7 +1941,7 @@
    ],
    "ledger": {
     "file": "data/lesson-work/ledger/2026-09-15.json",
-    "marks": 479,
+    "marks": 478,
     "conflicts": 1,
     "resolved": 1,
     "needs_medi": 0,
@@ -3583,7 +3583,7 @@
    "type_source": "claude-read",
    "type_read_by": "hand (LESSON_TYPES)",
    "words": {
-    "unique": 196,
+    "unique": 199,
     "right": 426,
     "wrong": 21,
     "partial": 11,
@@ -3595,7 +3595,7 @@
     "not_on_sheet": 9,
     "first_read_cards": 4,
     "rehear_word_conflicts": 0,
-    "unique_rows": 188,
+    "unique_rows": 191,
     "eligible": 458,
     "excluded": 0,
     "pending": 0,
@@ -3760,7 +3760,7 @@
    ],
    "ledger": {
     "file": "data/lesson-work/ledger/2026-09-21.json",
-    "marks": 986,
+    "marks": 984,
     "conflicts": 10,
     "resolved": 3,
     "needs_medi": 0,
@@ -4900,7 +4900,7 @@
     ]
    },
    "words": {
-    "unique": 118,
+    "unique": 119,
     "right": 248,
     "wrong": 14,
     "partial": 8,
@@ -4912,7 +4912,7 @@
     "not_on_sheet": 3,
     "first_read_cards": 1,
     "rehear_word_conflicts": 0,
-    "unique_rows": 115,
+    "unique_rows": 116,
     "eligible": 270,
     "excluded": 0,
     "pending": 0,
@@ -5420,7 +5420,7 @@
     ]
    },
    "words": {
-    "unique": 117,
+    "unique": 120,
     "right": 207,
     "wrong": 10,
     "partial": 6,
@@ -5431,7 +5431,7 @@
     "not_on_sheet": 3,
     "first_read_cards": 3,
     "rehear_word_conflicts": 0,
-    "unique_rows": 114,
+    "unique_rows": 117,
     "eligible": 222,
     "excluded": 1,
     "pending": 0,
@@ -5884,7 +5884,7 @@
     ]
    },
    "words": {
-    "unique": 95,
+    "unique": 96,
     "right": 195,
     "wrong": 1,
     "partial": 13,
@@ -5894,7 +5894,7 @@
     "audit_partial": 0,
     "not_on_sheet": 1,
     "rehear_word_conflicts": 0,
-    "unique_rows": 95,
+    "unique_rows": 96,
     "eligible": 206,
     "excluded": 3,
     "pending": 0,
@@ -6781,7 +6781,7 @@
     ]
    },
    "words": {
-    "unique": 123,
+    "unique": 122,
     "right": 266,
     "wrong": 9,
     "partial": 10,
@@ -6791,7 +6791,7 @@
     "audit_partial": 1,
     "not_on_sheet": 2,
     "rehear_word_conflicts": 0,
-    "unique_rows": 118,
+    "unique_rows": 117,
     "eligible": 285,
     "excluded": 0,
     "pending": 0,
@@ -7676,7 +7676,7 @@
     ]
    },
    "words": {
-    "unique": 109,
+    "unique": 110,
     "right": 241,
     "wrong": 6,
     "partial": 7,
@@ -7686,7 +7686,7 @@
     "audit_partial": 6,
     "not_on_sheet": 5,
     "rehear_word_conflicts": 2,
-    "unique_rows": 107,
+    "unique_rows": 108,
     "eligible": 254,
     "excluded": 0,
     "pending": 0,
@@ -8178,7 +8178,7 @@
     ]
    },
    "words": {
-    "unique": 119,
+    "unique": 120,
     "right": 306,
     "wrong": 5,
     "partial": 4,
@@ -8188,7 +8188,7 @@
     "audit_partial": 2,
     "not_on_sheet": 6,
     "rehear_word_conflicts": 1,
-    "unique_rows": 116,
+    "unique_rows": 117,
     "eligible": 315,
     "excluded": 0,
     "pending": 0,
@@ -8696,7 +8696,7 @@
     ]
    },
    "words": {
-    "unique": 111,
+    "unique": 115,
     "right": 272,
     "wrong": 5,
     "partial": 10,
@@ -8706,7 +8706,7 @@
     "audit_partial": 2,
     "not_on_sheet": 3,
     "rehear_word_conflicts": 1,
-    "unique_rows": 106,
+    "unique_rows": 110,
     "eligible": 287,
     "excluded": 0,
     "pending": 0,
@@ -9231,7 +9231,7 @@
     ]
    },
    "words": {
-    "unique": 103,
+    "unique": 106,
     "right": 183,
     "wrong": 4,
     "partial": 5,
@@ -9241,7 +9241,7 @@
     "audit_partial": 2,
     "not_on_sheet": 5,
     "rehear_word_conflicts": 0,
-    "unique_rows": 98,
+    "unique_rows": 101,
     "eligible": 189,
     "excluded": 3,
     "pending": 0,
@@ -9668,7 +9668,7 @@
     ]
    },
    "words": {
-    "unique": 117,
+    "unique": 118,
     "right": 239,
     "wrong": 15,
     "partial": 8,
@@ -9678,7 +9678,7 @@
     "audit_partial": 0,
     "not_on_sheet": 2,
     "rehear_word_conflicts": 1,
-    "unique_rows": 109,
+    "unique_rows": 110,
     "eligible": 260,
     "excluded": 2,
     "pending": 0,
@@ -12168,7 +12168,7 @@
     ]
    },
    "words": {
-    "unique": 142,
+    "unique": 144,
     "right": 251,
     "wrong": 8,
     "partial": 12,
@@ -12178,7 +12178,7 @@
     "audit_partial": 0,
     "not_on_sheet": 4,
     "rehear_word_conflicts": 0,
-    "unique_rows": 131,
+    "unique_rows": 133,
     "eligible": 271,
     "excluded": 0,
     "pending": 0,
@@ -12187,7 +12187,7 @@
     "verified_pct": null
    },
    "grammar": {
-    "uses": 291,
+    "uses": 289,
     "mistakes": 28,
     "pct": 90.7,
     "estimate": false,
@@ -12202,7 +12202,7 @@
       "4 slips are in rules the counter found 0 uses of in this lesson",
       "3 rules have more slips than counted uses (B18, C11, E1)"
      ],
-     "uses": 266,
+     "uses": 264,
      "slips": 28,
      "slips_latin": 1,
      "slips_in_zero_use_rules": 4,
@@ -12496,7 +12496,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-10-30.json",
-    "marks": 653,
+    "marks": 652,
     "conflicts": 6,
     "resolved": 2,
     "needs_medi": 0,
@@ -12701,7 +12701,7 @@
     ]
    },
    "words": {
-    "unique": 125,
+    "unique": 126,
     "right": 261,
     "wrong": 4,
     "partial": 4,
@@ -12711,7 +12711,7 @@
     "audit_partial": 0,
     "not_on_sheet": 2,
     "rehear_word_conflicts": 3,
-    "unique_rows": 119,
+    "unique_rows": 120,
     "eligible": 269,
     "excluded": 0,
     "pending": 0,
@@ -13140,9 +13140,9 @@
     "verified_pct": null
    },
    "grammar": {
-    "uses": 203,
+    "uses": 206,
     "mistakes": 27,
-    "pct": 91.6,
+    "pct": 91.7,
     "estimate": false,
     "scored_mistakes": 17,
     "unscored_mistakes": 10,
@@ -13155,7 +13155,7 @@
       "11 slips are in rules the counter found 0 uses of in this lesson",
       "5 rules have more slips than counted uses (A14, A20, A21, A22, D2)"
      ],
-     "uses": 187,
+     "uses": 190,
      "slips": 27,
      "slips_latin": 1,
      "slips_in_zero_use_rules": 11,
@@ -13328,7 +13328,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-11-04.json",
-    "marks": 564,
+    "marks": 567,
     "conflicts": 3,
     "resolved": 1,
     "needs_medi": 0,
@@ -14435,7 +14435,7 @@
     ]
    },
    "words": {
-    "unique": 129,
+    "unique": 131,
     "right": 246,
     "wrong": 2,
     "partial": 6,
@@ -14445,7 +14445,7 @@
     "audit_partial": 1,
     "not_on_sheet": 5,
     "rehear_word_conflicts": 0,
-    "unique_rows": 123,
+    "unique_rows": 125,
     "eligible": 252,
     "excluded": 2,
     "pending": 0,
@@ -14987,7 +14987,7 @@
     ]
    },
    "words": {
-    "unique": 87,
+    "unique": 88,
     "right": 144,
     "wrong": 2,
     "partial": 3,
@@ -14997,7 +14997,7 @@
     "audit_partial": 0,
     "not_on_sheet": 4,
     "rehear_word_conflicts": 0,
-    "unique_rows": 83,
+    "unique_rows": 84,
     "eligible": 149,
     "excluded": 0,
     "pending": 0,
@@ -15573,9 +15573,9 @@
     "verified_pct": null
    },
    "grammar": {
-    "uses": 296,
+    "uses": 295,
     "mistakes": 36,
-    "pct": 88.9,
+    "pct": 88.8,
     "estimate": false,
     "scored_mistakes": 33,
     "unscored_mistakes": 3,
@@ -15588,7 +15588,7 @@
       "12 slips are in rules the counter found 0 uses of in this lesson",
       "9 rules have more slips than counted uses (A17, A18, A21, A23, B18, B9, C3, C7)"
      ],
-     "uses": 268,
+     "uses": 267,
      "slips": 36,
      "slips_latin": 0,
      "slips_in_zero_use_rules": 12,
@@ -15812,7 +15812,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-11-16.json",
-    "marks": 756,
+    "marks": 755,
     "conflicts": 7,
     "resolved": 2,
     "needs_medi": 1,
@@ -16176,7 +16176,7 @@
     ]
    },
    "words": {
-    "unique": 142,
+    "unique": 144,
     "right": 290,
     "wrong": 5,
     "partial": 9,
@@ -16186,7 +16186,7 @@
     "audit_partial": 4,
     "not_on_sheet": 2,
     "rehear_word_conflicts": 1,
-    "unique_rows": 138,
+    "unique_rows": 140,
     "eligible": 304,
     "excluded": 0,
     "pending": 1,
@@ -16195,9 +16195,9 @@
     "verified_pct": null
    },
    "grammar": {
-    "uses": 258,
+    "uses": 255,
     "mistakes": 30,
-    "pct": 89.5,
+    "pct": 89.4,
     "estimate": false,
     "scored_mistakes": 27,
     "unscored_mistakes": 3,
@@ -16207,17 +16207,18 @@
     "denominator": {
      "valid": false,
      "reasons": [
-      "6 slips are in rules the counter found 0 uses of in this lesson",
-      "5 rules have more slips than counted uses (A12, A21, A23, B18, E1)"
+      "8 slips are in rules the counter found 0 uses of in this lesson",
+      "6 rules have more slips than counted uses (A12, A21, A23, A8, B18, E1)"
      ],
-     "uses": 232,
+     "uses": 229,
      "slips": 30,
      "slips_latin": 0,
-     "slips_in_zero_use_rules": 6,
+     "slips_in_zero_use_rules": 8,
      "rules_slips_over_uses": [
       "A12",
       "A21",
       "A23",
+      "A8",
       "B18",
       "E1"
      ]
@@ -16376,7 +16377,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-11-17.json",
-    "marks": 653,
+    "marks": 650,
     "conflicts": 1,
     "resolved": 0,
     "needs_medi": 1,
@@ -16631,9 +16632,9 @@
     "verified_pct": null
    },
    "grammar": {
-    "uses": 197,
+    "uses": 196,
     "mistakes": 29,
-    "pct": 85.8,
+    "pct": 85.7,
     "estimate": false,
     "scored_mistakes": 28,
     "unscored_mistakes": 1,
@@ -16646,7 +16647,7 @@
       "15 slips are in rules the counter found 0 uses of in this lesson",
       "11 rules have more slips than counted uses (A3, B13, B17, B18, B3, B7, B8, D2)"
      ],
-     "uses": 170,
+     "uses": 169,
      "slips": 29,
      "slips_latin": 6,
      "slips_in_zero_use_rules": 15,
@@ -16888,7 +16889,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-11-24.json",
-    "marks": 499,
+    "marks": 498,
     "conflicts": 4,
     "resolved": 0,
     "needs_medi": 1,
@@ -17167,7 +17168,7 @@
     ]
    },
    "words": {
-    "unique": 113,
+    "unique": 114,
     "right": 221,
     "wrong": 7,
     "partial": 12,
@@ -17177,7 +17178,7 @@
     "audit_partial": 5,
     "not_on_sheet": 3,
     "rehear_word_conflicts": 0,
-    "unique_rows": 109,
+    "unique_rows": 110,
     "eligible": 240,
     "excluded": 0,
     "pending": 2,
@@ -17613,7 +17614,7 @@
     "verified_pct": null
    },
    "grammar": {
-    "uses": 181,
+    "uses": 180,
     "mistakes": 0,
     "pct": 100.0,
     "estimate": false,
@@ -17625,7 +17626,7 @@
     "denominator": {
      "valid": true,
      "reasons": [],
-     "uses": 181,
+     "uses": 180,
      "slips": 0,
      "slips_latin": 0,
      "slips_in_zero_use_rules": 0,
@@ -17716,7 +17717,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-11-30.json",
-    "marks": 214,
+    "marks": 213,
     "conflicts": 0,
     "resolved": 0,
     "needs_medi": 0,
@@ -17800,7 +17801,7 @@
     "verified_pct": null
    },
    "grammar": {
-    "uses": 179,
+    "uses": 177,
     "mistakes": 0,
     "pct": 100.0,
     "estimate": false,
@@ -17812,7 +17813,7 @@
     "denominator": {
      "valid": true,
      "reasons": [],
-     "uses": 182,
+     "uses": 180,
      "slips": 0,
      "slips_latin": 0,
      "slips_in_zero_use_rules": 0,
@@ -17903,7 +17904,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-12-01.json",
-    "marks": 209,
+    "marks": 207,
     "conflicts": 0,
     "resolved": 0,
     "needs_medi": 0,

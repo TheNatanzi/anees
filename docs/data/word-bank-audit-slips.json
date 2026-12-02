@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:17:32-08:00",
+ "updated": "2026-12-02T11:20:10-08:00",
  "version": 1,
  "about": "Word slips from the full audit (data/full-audit-2026-09-26.json) that are on Medi’s list, as Word Bank events. Built by scripts/build_lessons_page_data.py (pass 2 of scripts/lessons_page_node.cjs); every page that scores words appends these to the lesson evidence. unplaced = on-list slips the Word Bank has no form for; they count on the Lessons page only.",
  "events": [
@@ -1068,25 +1068,6 @@
    "audit_uid": "FA-2b51b336"
   },
   {
-   "id": "audit:FA-26285dfe",
-   "word_key": "bafadel",
-   "entry_id": "bafadel:word",
-   "lesson_date": "2026-09-15",
-   "t_start": 552,
-   "t_end": 552,
-   "speaker": "Medi",
-   "spoken": true,
-   "review_locked": true,
-   "classification": "lexical",
-   "assessment": "helped",
-   "vocab_points": 0.5,
-   "text": "بتفضل (not understood; taken as 'fatad / choose')",
-   "said": "Uh, but fatad means, like, you choose? ... So I know bafadal. Is it one of my words?",
-   "reason": "Amal asked 'امتى بتفضل؟' (08:46); he did not recognise it (thought it meant 'you choose') and asked; she explained 'when do you prefer' and 'بفضل I prefer' - a sheet word ('i prefer | Ana bafaddel | أنا بفضل') he did not catch on listening.",
-   "source": "audit-2026-09-26",
-   "audit_uid": "FA-26285dfe"
-  },
-  {
    "id": "audit:FA-7f52721c",
    "word_key": "inta 7abait",
    "entry_id": "ana ba7eb:past",
@@ -1317,7 +1298,7 @@
   {
    "id": "audit:FA-e6badeef",
    "word_key": "5afIf",
-   "entry_id": "5afIf:word",
+   "entry_id": "5afIf:singular",
    "lesson_date": "2026-09-17",
    "t_start": 275,
    "t_end": 275,
@@ -1982,7 +1963,7 @@
   {
    "id": "audit:FA-d5435708",
    "word_key": "wAti",
-   "entry_id": "wAti:singular",
+   "entry_id": "wAti:word",
    "lesson_date": "2026-09-21",
    "t_start": 3029,
    "t_end": 3029,
@@ -4261,8 +4242,8 @@
   },
   {
    "id": "audit:FA-8630fe0c",
-   "word_key": "wAti",
-   "entry_id": "wAti:singular",
+   "word_key": "wA6i",
+   "entry_id": "wA6i:singular",
    "lesson_date": "2026-10-30",
    "t_start": 1166,
    "t_end": 1166,
@@ -5588,6 +5569,17 @@
    "wrong": "انكسر",
    "why": "which list word it is waits for a reader (the automatic match was part)",
    "keyed_by": "auto-part"
+  },
+  {
+   "uid": "FA-26285dfe",
+   "date": "2026-09-15",
+   "t": 552,
+   "key": "bafadel",
+   "kind": "asked",
+   "said": "Uh, but fatad means, like, you choose? ... So I know bafadal. Is it one of my words?",
+   "wrong": "بتفضل (not understood; taken as 'fatad / choose')",
+   "why": "no Word Bank row for this list word",
+   "keyed_by": "reader"
   },
   {
    "uid": "FA-0417c34a",
@@ -7583,8 +7575,8 @@
     "ledger_reason": "Said here, another word intended: Amal prompts you, then gives it (قصيرات)"
    },
    "expected": {
-    "word_key": "wAti",
-    "t_start": 2975.27
+    "word_key": null,
+    "t_start": null
    }
   },
   {
@@ -8063,8 +8055,8 @@
     "ledger_reason": "the recording engine wrote أكتر هذا; you said أكتر حدا (TR-21)"
    },
    "expected": {
-    "word_key": "hada",
-    "t_start": 2804.84
+    "word_key": null,
+    "t_start": null
    }
   },
   {
@@ -8888,8 +8880,8 @@
     "ledger_reason": "the recording engine wrote هذي; you said هادا (PR-15)"
    },
    "expected": {
-    "word_key": "hadi",
-    "t_start": 2251.04
+    "word_key": null,
+    "t_start": null
    }
   },
   {
