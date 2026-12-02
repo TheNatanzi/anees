@@ -4,7 +4,7 @@ Dry-run by default. Existing event IDs must be identical; reviewed evidence is
 never overwritten or deleted. Does not send review links or activate the legacy
 publisher. New Word Bank scores are derived in the browser from this ledger.
 """
-import argparse, hashlib, json, sys
+import argparse, hashlib, json, re, sys
 from pathlib import Path
 
 def read(path):
@@ -59,7 +59,15 @@ def sync_events(events,revision,apply=False):
     end $guard$;
     insert into public.speaking_events(id,lesson_date,word_key,data) select id,lesson_date,word_key,data from bank_incoming on conflict(id) do nothing;
     commit;"""
-        db.sql(sql,retries=1)
+        try:
+            db.sql(sql,retries=1)
+        except db.DbError as ex:
+            # 2026-12-02: the management-API token (SUPABASE_ACCESS_TOKEN) expired ('SQL 401: Invalid access token'), so the
+            # 11-30 and 12-01 lessons failed this step every hour and never went live. Same insert-only rows through the
+            # service-key REST route: on a conflict the existing row is kept (ignore-duplicates), the check above already
+            # refused changed evidence, and the readback below still proves every event landed exactly.
+            if not re.search(r'SQL 401|SQL 403|ACCESS_TOKEN missing',str(ex)):raise
+            db.rest('POST','speaking_events',params={'on_conflict':'id'},body=batch,prefer='resolution=ignore-duplicates,return=minimal',retries=2)
     actual={r['id']:r['data'] for r in db.select('speaking_events',retries=1)}
     if any(actual.get(e['id'])!=e for e in events):raise RuntimeError('Evidence readback failed')
     report['applied']=True

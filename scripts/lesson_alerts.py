@@ -45,6 +45,8 @@ def plain_cause(err) -> str:
         return 'the recording tracks are missing'
     if 'ffprobe' in low or 'ffmpeg' in low:
         return 'the recording could not be read'
+    if 'invalid access token' in low or 'access_token missing' in low or 'sql 401' in low:
+        return 'the database key on the PC expired (SUPABASE_ACCESS_TOKEN)'     # 2026-12-02: hid behind the line below
     if 'load_lesson' in low or 'supabase' in low or 'database' in low:
         return 'saving it to the database failed'
     return 'loading failed'

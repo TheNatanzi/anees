@@ -497,3 +497,31 @@ def test_ls_17_a_bot_that_never_recorded_is_skipped_and_the_one_that_did_loads(t
     real = bot('real', '2026-10-14', status=[{'code': 'in_call_recording'}, {'code': 'call_ended'}, {'code': 'done'}])
     _, todo = H.plan([], [empty, real], [], loaded_dates=set(), raw=tmp_path)
     assert [(t['kind'], t.get('bot_id')) for t in todo] == [('tracks', 'real')]
+
+
+def test_lesson_evidence_install_survives_an_expired_management_token(monkeypatch):
+    """2026-12-02: SUPABASE_ACCESS_TOKEN expired ('SQL 401'), load_lesson.py --apply failed every hour and 11-30 / 12-01
+    never went live. The insert-only install falls back to the service-key REST route and still proves every event landed;
+    any other SQL error still stops it."""
+    import db, sync_word_bank_evidence as SW
+    store, posts = {}, []
+    monkeypatch.setattr(db, 'select', lambda t, params=None, **k: [{'id': i, 'data': d} for i, d in store.items()] if t == 'speaking_events' else [{'key': 'k1'}])
+    monkeypatch.setattr(db, 'sql', lambda q, retries=3: (_ for _ in ()).throw(db.DbError('SQL 401: {"message":"Invalid access token"}')))
+    def rest(m, t, params=None, body=None, prefer=None, retries=3):
+        posts.append((m, t, prefer)); [store.setdefault(r['id'], r['data']) for r in body]
+    monkeypatch.setattr(db, 'rest', rest)
+    ev = [{'id': 'a', 'lesson_date': '2026-11-30', 'word_key': 'k1'}, {'id': 'b', 'lesson_date': '2026-11-30', 'word_key': None}]
+    assert SW.sync_events(ev, 'r', True)['applied'] is True
+    assert posts == [('POST', 'speaking_events', 'resolution=ignore-duplicates,return=minimal')] and set(store) == {'a', 'b'}
+    store.clear(); posts.clear()
+    monkeypatch.setattr(db, 'sql', lambda q, retries=3: (_ for _ in ()).throw(db.DbError('SQL 400: Evidence changed since verification')))
+    import pytest
+    with pytest.raises(db.DbError):
+        SW.sync_events(ev, 'r', True)
+    assert not posts
+
+
+def test_an_expired_database_key_is_named_not_hidden_as_a_save_failure():
+    import lesson_alerts as A
+    assert 'expired' in A.plain_cause('File "scripts/load_lesson.py" ... db.DbError: SQL 401: {"message":"Invalid access token"}')
+    assert A.plain_cause('File "scripts/load_lesson.py" ... ValueError: boom') == 'saving it to the database failed'
