@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:18:02-08:00",
+ "updated": "2026-12-01T19:18:15-08:00",
  "method": "    python scripts/build_lessons_page_data.py            -> docs/data/lessons.json + docs/data/lessons/<date>.json\n    python scripts/build_lessons_page_data.py --dump D   -> print a condensed transcript of lesson D (for reading)\n\nEverything is on the LESSON CLOCK = the audio the lesson page plays (docs/lessons/<date>/audio/...).\nWord timings come from the raw engine files, put on that clock by calibrating against the page itself:\nevery page line carries data-t (its first word's time on the page audio) and data-row\n(<source>:row:<index into that source's Scribe words>), so offset = data-t - words[index].start, which is\nconstant per track (checked: spread < 0.02 s).\n\nSources per lesson (C:/dev/anees/data/lessons/<date>/):\n  per-speaker Scribe (scribe_Medi.json / scribe_Amal.json [+ scribe_Amal_seg33.json on 09-15])  09-11 .. 09-23 except 09-18\n  one diarized Scribe (scribe.json), speaker taken from the page line each word falls in         09-18\n  words_labeled.json (already on the lesson clock, speaker labelled)                              08-25, 09-04, 09-05\n  nothing with word timings (page has line start times only)                                       09-10 -> timing metrics null\n  + data/backfill/gapfill/<date>/gapfill_<side>.json: a side whose track was empty, recovered from the mixed Meet\n    recording or the person's own late-transcribed track (scripts/fill_meet_gaps.py); its lines join the turns tagged\n    gap_fill + source (+ from_meet for Meet lines), its words join the timings.\n\nWord scores run the Word Bank page's own JS (scripts/lessons_page_node.cjs) so they count exactly like it.\nGrammar mistakes = the 2026-09-24 hand sweep (data/grammar-sweep-2026-09-24.json), speaking rows in an\napproved bucket (docs/data/grammar-buckets.json) + unfiled rows in NEW-B18 (approved as B18).\nGrammar uses = docs/data/grammar-usage.json (owned by another worker; read at build time).\nLesson types are Claude's reading of each lesson (LESSON_TYPES by hand, else the same-day reader's\ndata/lesson-work/lesson-types/<date>.json - LS-01), marked type_source 'claude-read'.\nNo paid APIs, nothing re-transcribed. Missing data -> null + a note, never a guess.",
  "definitions": {
   "start_local": "When the recording started, local time with offset. From the Meet recording's tracks.json, its folder name, or source.json. Null if none of these exist.",
@@ -17759,6 +17759,215 @@
      "_lesson_s": 3822.0,
      "first_t": 24.68,
      "last_t": 3819.3,
+     "missing": [],
+     "holes": [],
+     "missing_s": 0,
+     "hole_s": 0,
+     "covered_pct": 100.0
+    }
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "start_local": "2026-12-01T15:32:56-07:00",
+   "start_source": "tracks.json (recording start = page-audio 0:00)",
+   "source": {
+    "attribution": "per-speaker-tracks",
+    "timing": "engine"
+   },
+   "duration_min": 68.3,
+   "type": "free-speak",
+   "review_mode": null,
+   "type_why": "Not read yet: default until the same-day reader (review_lesson.py, scripts/lesson_type_read.py) reads this lesson. The publish guard blocks while this shows.",
+   "type_source": "claude-read",
+   "type_read_by": null,
+   "words": {
+    "unique": 0,
+    "right": 0,
+    "wrong": 0,
+    "partial": 0,
+    "pct": null,
+    "scored": 0,
+    "audit_wrong": 0,
+    "audit_partial": 0,
+    "rehear_word_conflicts": 0,
+    "unique_rows": 0,
+    "eligible": 0,
+    "excluded": 0,
+    "pending": 0,
+    "eligible_pct": null,
+    "excluded_why": {},
+    "verified_pct": null
+   },
+   "grammar": {
+    "uses": 179,
+    "mistakes": 0,
+    "pct": 100.0,
+    "estimate": false,
+    "scored_mistakes": 0,
+    "unscored_mistakes": 0,
+    "eligible": 0,
+    "excluded": 0,
+    "pending": 0,
+    "denominator": {
+     "valid": true,
+     "reasons": [],
+     "uses": 182,
+     "slips": 0,
+     "slips_latin": 0,
+     "slips_in_zero_use_rules": 0,
+     "rules_slips_over_uses": []
+    },
+    "verified_pct": null
+   },
+   "talk": {
+    "medi_s": 1110.9,
+    "amal_s": 794.7,
+    "speak_pct": 58.3,
+    "listen_pct": 41.7,
+    "window": [
+     0.0,
+     4085.5
+    ]
+   },
+   "fillers": {
+    "count": 216,
+    "per_min": 11.67,
+    "top": [
+     [
+      "uh",
+      96
+     ],
+     [
+      "آآ",
+      56
+     ],
+     [
+      "um",
+      51
+     ],
+     [
+      "mm",
+      7
+     ],
+     [
+      "ah",
+      2
+     ],
+     [
+      "ممم",
+      2
+     ]
+    ],
+    "in_turns": 216,
+    "comparable": true
+   },
+   "latency": {
+    "median_s": 1.31,
+    "p75_s": 2.28,
+    "n": 318
+   },
+   "flow": {
+    "wpm": 70.6,
+    "n_turns": 116,
+    "arabic_words": 351
+   },
+   "new_words": [],
+   "taught": [],
+   "taught_words": [],
+   "coverage": null,
+   "notes": [
+    "4 stretches of Medi's Arabic are '[speaking Arabic]' (engine heard speech, wrote no words): counted as talk time, but their fillers and words are missing from fillers and flow.",
+    "no scored word uses for this lesson in the Word Bank evidence (its events are all pending review), so words.pct is null."
+   ],
+   "page": "lessons/2026-12-01.html",
+   "detail": "data/lessons/2026-12-01.json",
+   "rehear": {
+    "status": "pending",
+    "since": "2026-12-02",
+    "label": "Second listen: pending",
+    "tip": "The second AI listen of your microphone (Gemini) has not been run for the transcript of this lesson yet. The transcript is ElevenLabs only."
+   },
+   "counts": {
+    "turns": 1154,
+    "chat_lines": 31,
+    "vocab_errors": 0,
+    "vocab_correct": 0,
+    "grammar_errors": 0,
+    "grammar_not_counted": 0,
+    "vocab_errors_split": {
+     "wrong": 0,
+     "half": 0,
+     "off_list": 0
+    }
+   },
+   "ledger": {
+    "file": "data/lesson-work/ledger/2026-12-01.json",
+    "marks": 209,
+    "conflicts": 0,
+    "resolved": 0,
+    "needs_medi": 0,
+    "mode": "on",
+    "items": []
+   },
+   "release": {
+    "status": "not verified",
+    "reasons": [
+     "reader agreement: no reader pass; 2 consecutive passes at >= 95 % are needed",
+     "coverage: 4 stretches of Medi's speech written as '[speaking ...]' markers (01:22 in all)",
+     "coverage: no source audit of the raw audio for this lesson (run scripts/source_audit.py)",
+     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 4098 s) compared with a second model"
+    ],
+    "agreement": {
+     "status": "withheld",
+     "passes": [],
+     "between": [],
+     "threshold_pct": 95.0
+    },
+    "asr": {
+     "model_compared_excerpts": 0,
+     "model_compared_s": 0,
+     "lesson_s": 4098.0,
+     "human_listened_s": 0,
+     "reviewed": false
+    }
+   },
+   "coverage_by_person": {
+    "Medi": {
+     "_lesson_s": 4098.0,
+     "first_t": 87.25,
+     "last_t": 4016.21,
+     "missing": [],
+     "holes": [
+      [
+       3741.15,
+       3753.11,
+       "engine heard speech but wrote a marker, not words"
+      ],
+      [
+       3794.91,
+       3797.93,
+       "engine heard speech but wrote a marker, not words"
+      ],
+      [
+       3801.33,
+       3860.07,
+       "engine heard speech but wrote a marker, not words"
+      ],
+      [
+       4016.21,
+       4024.11,
+       "engine heard speech but wrote a marker, not words"
+      ]
+     ],
+     "missing_s": 0,
+     "hole_s": 81.6,
+     "covered_pct": 100.0
+    },
+    "Amal": {
+     "_lesson_s": 4098.0,
+     "first_t": 88.69,
+     "last_t": 4084.13,
      "missing": [],
      "holes": [],
      "missing_s": 0,

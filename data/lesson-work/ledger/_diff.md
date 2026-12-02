@@ -44,6 +44,7 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 | 2026-11-24 | 91.7 | 242 | 85.8 | 29 | 197 | 0 / 1 |
 | 2026-11-28 | 94.6 | 240 | 90.3 | 15 | 155 | 0 / 1 |
 | 2026-11-30 | None | None -> **0** | None -> **100.0** | None -> **0** | None -> **181** | 0 / 0 |
+| 2026-12-01 | None | None -> **0** | None -> **100.0** | None -> **0** | None -> **179** | 0 / 0 |
 
 
 ## Conflicts

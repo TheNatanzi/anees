@@ -6,7 +6,7 @@
   "max_reader_passes": 2
  },
  "totals": {
-  "lessons": 40,
+  "lessons": 41,
   "verified_lessons": 0,
   "threshold_pct": 95.0,
   "words": {
@@ -19,9 +19,9 @@
   },
   "grammar": {
    "verified_avg_pct": null,
-   "unverified_avg_pct": 86.6,
+   "unverified_avg_pct": 86.9,
    "avg_formula": "pooled: 1 - sum(scored_mistakes) / sum(uses) over the lessons (scripts/grammar_math.py)",
-   "denominator_valid_lessons": 3,
+   "denominator_valid_lessons": 4,
    "eligible": 1114,
    "excluded": 53,
    "pending": 4
@@ -36,7 +36,8 @@
    "pct": 98.5,
    "lessons_in_audit": 39,
    "lessons_missing": [
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
    ],
    "note": "pct = (Correct + half Partial) / (Correct + Partial + Wrong); 'Needs review' is pending and counts nowhere; 'Not scored' is excluded by rule (English, names, glue words...)."
   }
@@ -2232,6 +2233,56 @@
      "covered_pct": 100.0,
      "missing_s": 0,
      "hole_s": 0
+    },
+    "Amal": {
+     "covered_pct": 100.0,
+     "missing_s": 0,
+     "hole_s": 0
+    }
+   },
+   "source": {
+    "attribution": "per-speaker-tracks",
+    "timing": "engine"
+   },
+   "agreement": [],
+   "between_passes": []
+  },
+  {
+   "date": "2026-12-01",
+   "release": "not verified",
+   "reasons": [
+    "reader agreement: no reader pass; 2 consecutive passes at >= 95 % are needed",
+    "coverage: 4 stretches of Medi's speech written as '[speaking ...]' markers (01:22 in all)",
+    "coverage: no source audit of the raw audio for this lesson (run scripts/source_audit.py)",
+    "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 4098 s) compared with a second model"
+   ],
+   "words": {
+    "pct": null,
+    "eligible_pct": null,
+    "verified_pct": null,
+    "scored": 0,
+    "eligible": 0,
+    "excluded": 0,
+    "pending": 0,
+    "excluded_why": {}
+   },
+   "grammar": {
+    "pct": 100.0,
+    "verified_pct": null,
+    "mistakes": 0,
+    "uses": 179,
+    "eligible": 0,
+    "excluded": 0,
+    "pending": 0,
+    "estimate": false,
+    "denominator_valid": true,
+    "denominator_reasons": []
+   },
+   "coverage": {
+    "Medi": {
+     "covered_pct": 100.0,
+     "missing_s": 0,
+     "hole_s": 81.6
     },
     "Amal": {
      "covered_pct": 100.0,
