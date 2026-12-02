@@ -66,7 +66,9 @@ def test_wanted_keeps_shared_phrase_and_person_identities():
     assert set(matcher.match('raa7'))=={'ra7','rA7'}
     assert by['mara']['english']=='Woman / Wife / Woman'
     assert by['mara~time']['english']=='One time'
-    assert by['2arIb']['english']=='Close'
+    # Amal's Doc 2026-12-02 widened this row from 'Close' to 'Near / Close'; the point (the adjective and the
+    # 'Relative' noun stay two separate keys) is unchanged.
+    assert by['2arIb']['english']=='Near / Close'
     assert by['2arIb~relative']['english']=='Relative'
     assert by['sA7eb']['english']=='Friend/boyfriend'
     assert by['sA7eb~owner']['english']=='Owner'

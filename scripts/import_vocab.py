@@ -273,6 +273,9 @@ def source_key(row):
     if re.fullmatch(r'mishtaaq/2/a\s+la',raw,re.I):return 'mishtA2'
     if re.fullmatch(r'kaan\s*/\s*kunet biddi',raw,re.I):return 'kAn'
     if re.fullmatch(r'El-jaw\s*/\s*el-denia shoab',raw,re.I):return 'aljaw'
+    # Amal's Doc 2026-12-02 respelled 'Hadi' (This (F)) as 'Haadi', the same spelling as 'Haadi' (Calm): keep the old
+    # 'hadi' identity so This (F) keeps its history and is not merged into Calm (WS-37 tells the two apart).
+    if re.fullmatch(r'Haadi',raw,re.I) and re.fullmatch(r'This\s*\(F\)',row.get('english','').strip(),re.I):return 'hadi'
     base = loose(arabizi_forms(raw)[0])
     # Distinct documented lexical senses must not inherit each other's scores.
     # Preserve the first source identity and give the other sense a stable key.

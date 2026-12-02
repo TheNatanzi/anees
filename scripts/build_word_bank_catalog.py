@@ -269,6 +269,11 @@ def main():
     adjectives=[r for r in source if r['topic']=='Adjectives']
     def meaning(r):
         return re.sub(r'\s*\((?:m|f|p|m\s*&\s*f)\)\s*','',r['english'],flags=re.I).strip().casefold()
+    def same_meaning(x,r):
+        # Amal 2026-12-02 widened "Happy" to "Happy / Pleased" on the singular row while its plural row still reads
+        # "Happy (P)": a form row matches when its meaning equals the head's or one of the head's " / " senses.
+        a,b=meaning(x),meaning(r)
+        return a==b or a in [m.strip() for m in b.split('/') if m.strip()]
     def marker(r):
         m=re.search(r'\((m\s*&\s*f|m|f|p)\)',r['english'],re.I)
         return re.sub(r'\s','',m.group(1).lower()) if m else ''
@@ -283,7 +288,7 @@ def main():
         ar_parts=[x.strip() for x in r['arabic'].split('/')]
         male_ar=ar_parts[0]
         gender_forms=[];singular_keys=[k];keys=[k]
-        female_rows=[x for x in adjectives if marker(x)=='f' and meaning(x)==meaning(r) and x['subtopic']==r['subtopic']]
+        female_rows=[x for x in adjectives if marker(x)=='f' and same_meaning(x,r) and x['subtopic']==r['subtopic']]
         if marker(r)=='m' and len(female_rows)==1:
             female=female_rows[0];fk=key(female)
             gender_forms=[{'person':'Masculine','word':base,'arabic':male_ar,'provenance':'document'},
@@ -299,8 +304,19 @@ def main():
                     female_ar=male_ar+'ة' if ar_parts[-1]=='ة' else ar_parts[-1]
                 gender_forms=[{'person':'Masculine','word':base,'arabic':male_ar,'provenance':'document'},
                               {'person':'Feminine','word':' / '.join(fem),'arabic':female_ar,'provenance':'document'}]
+                # Amal 2026-12-02 merged "Baared (M)" + "Baarda (F)" into one Doc row "Baared / Baarda": the old
+                # feminine key (bArda) is now archived but a past lesson still scores it. Keep such a key in this
+                # group so that evidence is not orphaned (one archived word, same Arabic + ة, same Arabizi).
+                for v in fem:
+                    lv=loose(v)
+                    for w in words:
+                        wk=w['key']
+                        if wk in claimed or wk in keys or not w.get('archived'):continue
+                        if loose(w.get('arabizi',''))!=lv:continue
+                        if female_ar and not same_word(w.get('arabic_norm') or arabic_norm(w.get('arabic','')),arabic_norm(female_ar)):continue
+                        singular_keys.append(wk);keys.append(wk)
         if not gender_forms:continue
-        plural_rows=[x for x in adjectives if marker(x)=='p' and meaning(x)==meaning(r) and x['subtopic']==r['subtopic']]
+        plural_rows=[x for x in adjectives if marker(x)=='p' and same_meaning(x,r) and x['subtopic']==r['subtopic']]
         entries=[{'id':k+':singular','label':'Singular','word':' / '.join(v['word'] for v in gender_forms),
                   'arabic':' / '.join(dict.fromkeys(v['arabic'] for v in gender_forms if v['arabic'])),
                   'keys':singular_keys,'persons':gender_forms,'provenance':'document','uses':[]}]

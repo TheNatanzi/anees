@@ -167,7 +167,8 @@ def test_ws_37_merhaba_counts_and_hadi_is_this():
     same word of hers (10-09 01:34 too); هادي is her 'This (F)' unless the line is about calm."""
     for date, t in (("2026-10-08", 10.37), ("2026-10-09", 94.5)):
         assert any(c.get("k") == "vocab" and c.get("s") == "correct" for c in chips_at(lesson(date), t)[1]), date
-    assert any(c.get("w") == "Hadi" for c in chips_at(lesson("2026-10-09"), 4084.3)[1] + chips_at(lesson("2026-10-09"), 4090.3)[1])
+    # Amal's Doc 2026-12-02 respells 'Hadi' (This (F)) as 'Haadi'; the point is the key: her 'This (F)' (hadi), not 'Calm'.
+    assert any(c.get("key") == "hadi" and c.get("w") == "Haadi" for c in chips_at(lesson("2026-10-09"), 4084.3)[1] + chips_at(lesson("2026-10-09"), 4090.3)[1])
 
 
 def test_gr_36_her_mm_hmm_with_no_fix_after_says_he_said_it_right():
