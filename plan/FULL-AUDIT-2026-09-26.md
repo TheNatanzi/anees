@@ -7,13 +7,13 @@ Two independent readers per lesson, a third settles disagreements, reconciled wi
 | | count |
 |---|---|
 | Grammar fixes Amal voiced (A) | **1158** (sweep had 312) |
-| Grammar she let pass (B, to Amal) | 152 |
-| Grammar fixes that fit no rule (proposed new rules, unscored until Medi's yes - GR-18) | 39 |
-| Vocab fixes Amal voiced (A) | **539** (sweep had 147; lesson pages showed 23) |
-| - by tier (0 asked / 1 wrong word / 2 wrong form / 3 English-in-Arabic) | {'1': 264, '0': 181, '2': 129, '3': 9} |
+| Grammar she let pass (B, to Amal) | 154 |
+| Grammar fixes that fit no rule (proposed new rules, unscored until Medi's yes - GR-18) | 38 |
+| Vocab fixes Amal voiced (A) | **540** (sweep had 147; lesson pages showed 23) |
+| - by tier (0 asked / 1 wrong word / 2 wrong form / 3 English-in-Arabic) | {'1': 263, '0': 181, '2': 130, '3': 10} |
 | Vocab she let pass (B, to Amal) | **46** by tier {'1': 33, '2': 8, '3': 5} |
 | Listening-drill misreads (kept apart) | 78 |
-| Rows the readers found that the sweep did not have | 1592 |
+| Rows the readers found that the sweep did not have | 1593 |
 | Sweep rows the readers did not list (kept) | 129 |
 | Machine audit already had | 105 |
 
@@ -62,7 +62,7 @@ Two independent readers per lesson, a third settles disagreements, reconciled wi
 | 2026-11-17 | 30 | 4 | 11 | 1 | 0 | 0 | 0 | 68.8 % |
 | 2026-11-24 | 29 | 5 | 21 | 0 | 3 | 0 | 0 | 68.4 % |
 | 2026-11-28 | 15 | 3 | 15 | 1 | 0 | 0 | 0 | 42.2 % |
-| 2026-11-30 | 25 | 2 | 14 | 0 | 1 | 0 | 0 | 59.1 % |
+| 2026-11-30 | 25 | 4 | 15 | 0 | 1 | 0 | 0 | 57.6 % |
 | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - % |
 
 ## Reader passes (the loop)
@@ -106,7 +106,7 @@ Two independent readers per lesson, a third settles disagreements, reconciled wi
 - **2026-11-17**: pass 1: r1 57 r2 55 agreed 44 disputed 20 (68.8 %), r3 kept 13 dropped 7 -> 48 rows
 - **2026-11-24**: pass 1: r1 69 r2 73 agreed 54 disputed 25 (68.4 %), r3 kept 16 dropped 9 -> 63 rows
 - **2026-11-28**: pass 1: r1 39 r2 59 agreed 27 disputed 37 (42.2 %), r3 kept 30 dropped 7 -> 34 rows
-- **2026-11-30**: pass 1: r1 54 r2 56 agreed 39 disputed 27 (59.1 %), r3 kept 19 dropped 8 -> 46 rows
+- **2026-11-30**: pass 1: r1 59 r2 57 agreed 38 disputed 28 (57.6 %), r3 kept 14 dropped 14 -> 47 rows
 
 ## Grammar by bucket (A, speaking)
 
@@ -114,17 +114,17 @@ Two independent readers per lesson, a third settles disagreements, reconciled wi
 |---|---|---|
 | D2 | verb + its fixed preposition | 102 |
 | B18 | verb matches its subject | 95 |
+| B5 | past tense | 79 |
 | A8 | gender on adjectives | 78 |
-| B5 | past tense | 77 |
 | B12 | make-X vs get-X | 63 |
 | A7 | noun + adjective | 57 |
 | A9 | plurals | 55 |
 | D4 | endings on verbs | 51 |
 | D1 | prepositions | 49 |
 | B1 | present with b- | 46 |
-| A2 | idafa (possession) | 41 |
+| A2 | idafa (possession) | 40 |
 | A1 | el- (the) | 40 |
-| PROPOSE | ? | 39 |
+| PROPOSE | ? | 38 |
 | A4 | possessive endings | 37 |
 | D3 | endings on prepositions | 27 |
 | B2 | b-drop after modals | 27 |
@@ -147,9 +147,9 @@ Two independent readers per lesson, a third settles disagreements, reconciled wi
 | A13 | awal / oola: before or after the noun | 13 |
 | A14 | taani: before or after the noun | 13 |
 | D5 | preposition keeps el- | 12 |
+| A11 | kul: all vs every | 11 |
 | B13 | future with ra7 | 11 |
 | A20 | awal / aa5er with el- | 11 |
-| A11 | kul: all vs every | 10 |
 | E4 | calendar | 9 |
 | C9 | word order | 8 |
 | B9 | person on ykoon | 7 |
@@ -2614,53 +2614,54 @@ _Whole file read. Long Latin-transliterated stretches of Medi's Arabic (25:40-30
 
 ### 2026-11-30
 
-_No echo-candidates file for 2026-11-30. Engine: 'feel big' (01:25) = fi el-beit; 'أفلس' (42:06) = afalwez; 'عشرة' (1:01:26) = 3asha; 'بكرة' (37:22, 39:27) = bakrah (I hate); 'ستب دي' (44:46) = 5atibti; 'أختار' (51:51) = a7dar. 04:15 he misheard her خايفة as حيفا (Haifa, a name) - listening, not filed. Left out: 01:41 آدمي = قدامي (S4); 11:45 bafattal (S4); 16:40 second أكثر صعب self-fixed in the same line; 18:18 مش فهمت self-fixed to ما فهمت before her ما; 30:48 'أن أله' unclear (chat arren 3alaih), not filed; 32:00 بشيت - Amal said No then accepted it; 48:56 الليلة - Amal confirmed his no-bi was right; 25:52 hawalit vowel length (F2). Latin-letter Arabic stretches 08:49-13:47 and 21:18-26:41. / echo: feel big = في البيت (01:25). echo: feel = فيه (46:53). Engine near-sounds read from context: القتلة = العطلة (02:36); أخا = likely كحة (01:05); قدرت = حضرت (13:13); اهتريت = حضرت (18:45); أختار = أحضر (51:51); بس أرد بي = بساعد في (52:32); صحيح = صريح (49:48); عشرة / الأشعة = العشا (1:01:26-36); مستحي = مستوي (1:02:00). No echo-candidates file for this date. Long English stretches: Marrakech/accents chat, Claude tokens, rain/winter talk. 49:05 'بي الليلة' followed her own prompt, left out. Names not counted. medi_turns = Medi lines containing Arabic script (Latin-letter Arabic lines not counted)._
+_Whole file read. Long English stretches: 06:31-08:39 (rain-word talk, phone drop 07:50-08:19), 19:30-24:09 (saraa7a / Z words), 47:02-48:56 (flashcards / Claude tokens), 1:02:40-end. Arabizi (Latin) stretches 08:49-13:47, 21:18-26:41, 49:18-51:00 read as Arabic. Engine reads: 01:25 'feel big' = probably fi el-beit (Amal 'أه'); 04:15/04:21 حيفا = he misheard her خايفة (listening; a name per the task, not flagged); 37:38 'أ followers' = afalwez; 42:06 أفلس = probably afalwez; 46:53 'بحس feel' = probably بحس فيه (not filed); 51:51 أختار = engine for أحضر (chat a7dar, TR-21); 52:32 'بس، بس أرد بي' = probably basaa3ed bi (Amal mm-hmm, earlier 39:50 right); 1:01:26 عشرة = engine for عشا (confusables el-3ashrah / el-3asha), 1:01:30 الأشعة = el-3asha; 1:01:52 السحرة = el-saraa7a; 1:02:00 مستحي = probably مستوي (Amal accepted mistiwi). Not filed: 16:40 أكثر صعب again but he self-fixed in the same turn (ما بعرف ليش صعب أكثر) before her 16:43 recast, and it is the 15:48 slip repeated; 18:18 مش فهمت self-fixed to ما فهمت before her 'ما.'; 32:00 بشيت she said No then 'I guess it is right'; 49:05 بي الليلة was her own prompt, she confirmed his الليلة was right; 11:45 bafattal = S4 (d/t); 26:00 hawalit vowel length = F2 pronunciation; 04:05 'escaped' English but not on her sheet (skip). echo: none of the echo-candidate lines are Arabic sound-alikes (Huh? / Yeah? / Two. / Three. are real English). / Read all 1185 turns. Gap 07:50-08:19 (call dropped). Latin-transliterated stretches (09:37-13:00, 21:18-26:45). Some speaker labels look swapped (03:17, 06:09 'How do I say' lines). Names not flagged. echo: fil loka? = باللغة; echo: um, hawali, = حوالي; echo: Three. = صريح; echo: Kizbra. = كذبة. Engine near-sounds not counted: القتلة=العطلة, أدا=الله, أختار=أحضر (51:51), الأشعة=العشا, عشرة=عشا (1:01:26), السحرة=صراحة, أملك=أعمل. ع sound slips (مشاريي, مشروحي) left out as pronunciation._
 
 | id | time | kind | tier/bucket | Medi said | Amal said | wrong -> right | why | conf | source |
 |---|---|---|---|---|---|---|---|---|---|
-| FA-8d2b3f30 | 00:54 | grammar | D1 | أنا ضليت على بيتي عشان آآآ عندي | إنت ضليت في البيت أو على البيت؟ | ضليت على بيتي -> ضليت في البيت | Amal asked 'في البيت أو على البيت?' and he answered 'feel big' (engine for fi el-beit): staying IN the house takes fi, not 3ala. | high | r1+r2 |
-| FA-0bc30816 | 01:08 | grammar | A8 | آآآ سيء. | سيئة. | سيء -> سيئة | The noun he is describing (likely a cough, ka77a) is feminine, so the adjective needs -a. | medium | r1+r2 |
-| FA-6700f1c1 | 02:48 | vocab-A | tier 0 | fluent-- flu-fluenzity؟ Fluenzit؟ | فلوزتي. ... كنت مفلوز. | fluenzity -> فلوزت / كنت مفلوز | He did not know 'got the flu' and tried an English-made word; Amal supplied فلوزت / مفلوز (didn't-know). | high | r1+r2 |
-| FA-53a5eea8 | 05:09 | grammar | E2 | تنين أو عشرة. عشر. | الساعة. ... الساعة. | تنين أو عشر -> الساعة تنتين و عشرة | Asked the time, he gave bare numbers; Amal prompted 'الساعة' twice (clock time takes el-saa3a). | high | r1+r2 |
-| FA-8d4b4fdb | 05:09 | grammar | E2 | تنين أو عشر. | اثنين. ... No. | تنين -> تنتين | Clock time takes the feminine number; Amal said 'اثنين... No' until he said تن تن (tentain). | high | r1+r2 |
-| FA-77a020bd | 05:09 | grammar | E2 | تنين أو عشرة. عشر. ... تن تن أو عشر. | عشرة. Why عشرة not عشر؟ ... بس إذا لحالها عشرة. | عشر -> عشرة | Amal fixed عشر to عشرة and explained: عشر only before a noun (عشر دقايق), alone it is عشرة. | high | r1+r2 |
-| FA-8de2fabd | 06:05 | vocab-A | tier 2 | امبارح، امبارح ليل. ليل امبارح. | How do you say last night؟ ليلة. | ليل امبارح -> ليلة امبارح | He built ليل امبارح; Amal gave ليلة and he repeated ليلة امبارح (one night = laile, not lail). | high | r1+r2 |
-| FA-3d905101 | 08:51 | grammar | A2 | uh, kul il-- | كل. ... It's إضافة. ... Because it's ليلة بال. | kul il -> كل ليلة امبارح | Amal cut him at 'kul il' with 'كل' and named the rule (idafa: kul lailet mbaare7, no el-); he then said kul lilit imbari. | high | r1+r2 |
-| FA-60b4802d | 09:50 | vocab-A | tier 1 | does it rain, uh, bit mata? | No, that's old. [laughs] Mhm. بتشتي. | bit mata -> بتشتي | He used بتمطر; Amal said 'No, that's old' and gave the new word بتشتي that the drill was about. | low | r1+r2 |
-| FA-5413daad | 12:00 | grammar | B3 | bit shetti ala lama... | لما تـ-- ... لما نبي تشتي. | bit shetti ala lama -> لما تشتي | He put bitshatti before lamma with the b-; Amal prompted 'لما تـ' / 'لما تشتي' and he said 'Lama it shetti' (lamma drops b-). | high | r1+r2 |
-| FA-202b96c4 | 14:35 | vocab-A | tier 1 | أنا نسيت اسمه اللبناني مش شعر. ... Without hair. مش شهر. أنا بدون، بدون شهر. | بدون. | مش شعر -> بدون شعر | He used مش ('not') for 'without'; Amal said بدون at the same second he did (14:53) - may be his own fix. | low | r1+r2 |
-| FA-48d28790 | 15:42 | grammar-B | A2 | هو الـ Marrakech، العربي Marrakech الـ... | والله، we don't understand Marrakech Arabic. | العربي Marrakech -> عربي مراكش | Idafa: the first word never takes el- (عربي مراكش); he said العربي Marrakech at 15:42 and again at 15:48, Amal reacted only to the content. | medium | r3 |
-| FA-0bba7a72 | 15:48 | grammar | C3 | العربي Marrakech كان، آآآ، كان أكثر ... صعب. | صعب أكتر. | أكثر صعب -> صعب أكتر | He put aktar before the adjective; Amal recast صعب أكتر and he repeated it (16:01, 16:05). | high | r1+r2 |
-| FA-b8a280ac | 18:51 | grammar | D1 | مم، شوي المسلسل عشان رناد... | شوي ... من. ... أها. المسلسل. | شوي المسلسل -> شوي من المسلسل | Amal prompted 'شوي ... من' and he said 'شوي من مسلسل' (a little OF takes min); she then restored المسلسل. | high | r1+r2 |
-| FA-a241ba73 | 18:59 | grammar | D5 | شوي من مسلسل؟ Little-- Oh yeah, a little of the، | أها. المسلسل. | مسلسل -> المسلسل | Repeating her من fix (A13) he dropped the el- he had before; Amal fixed it again with المسلسل - a new wrong form after her fix is its own slip (GR-32). | medium | r3 |
-| FA-81df2a2a | 21:38 | vocab-A | tier 0 | Is it im saraha? ... Is it saraha? | لا. ... صريح. صريح is an adjective. | saraha -> صريح | Asked 'how do you say honest', he guessed saraha (honesty); Amal said لا and gave صريح. | high | r1+r2 |
-| FA-250a48e0 | 22:30 | vocab-A | tier 0 | Uh, is it kazib? | كذبة. | kazib -> كذبة | He did not know the noun 'a lie'. | high | r1+r2 |
-| FA-63b7ff28 | 27:48 | grammar | B2 | أنا حاولت الواجب. ... حاولت الـ، حاولت الواجب. | حاولت. ... حاولت I attempted to شو؟ | حاولت الواجب -> حاولت أعمل الواجب | 7aawal takes a verb (like laazem, GR-27); Amal asked 'I attempted to شو?' and he said حاولت أعمل الواجب. | high | r1+r2 |
-| FA-b33120c2 | 28:52 | grammar | D4 | أنا ما، ما شفت. | ما شفته؟ | ما شفت -> ما شفته | Asked about the homework (it), he said ما شفت with no object; Amal recast ما شفته. | medium | r1+r2 |
-| FA-dbb4338d | 29:09 | grammar | C4 | ليلة امبارح بس مش شفت الصباح. | ما. | مش شفت -> ما شفت | Verb negation takes ma; Amal said 'ما' and he said ما شفت الصباح. | high | r1+r2 |
-| FA-b3b990f0 | 29:50 | grammar | B16 | اه، لازم أعمل عملت شغلي. | I should I had to. How do I say I had to؟ | لازم أعمل -> كان لازم أعمل | Past obligation needs kaan laazem; Amal asked 'How do I say I had to?' and he said كان لازم أعمل شغلي. | high | r1+r2 |
-| FA-c700b2cd | 32:47 | rejected | tier 0 | God, is it صريحين or صراحين؟ صراحيت؟ ... صراحة؟ | صريحين is a group. One is ... صريح. | صراحين -> صريح | Review of honest: he asked between plural/wrong forms; Amal gave the singular صريح. | medium | r1+r2 |
-| FA-408ec41a | 33:01 | vocab-A (listening) | tier 2 | Honest. | Honesty. | Honest -> Honesty | Asked what صراحة means, he glossed it with the adjective; Amal corrected to the noun (sheet 'Saraa7a / Honesty'). | low | r3 |
-| FA-54d87c7d | 34:49 | vocab-A | tier 1 | So بديك، آآ، أسيه. ... Is it بسيد؟ | As-- what's to help؟ ... بساعد. | أسيه -> أساعد | He had said ساعد at 33:50 but in the sentence produced non-words أسيه / بسيد; Amal asked 'what's to help?' and supplied بساعد. | medium | r3 |
-| FA-214670b1 | 35:02 | grammar | B2 | بديك بساعد-- بديك أساعد بساعدك. | Help you. أساعدك. | بساعدك -> أساعدك | After biddek the verb drops b-; he slid back to بساعدك and Amal recast أساعدك. | high | r1+r2 |
-| FA-4179f6ec | 35:57 | vocab-A | tier 2 | بس مساعد. | مساعدة. | مساعد -> مساعدة | The noun 'help' is musaa3ade. | high | r1+r2 |
-| FA-9c3069c4 | 36:22 | grammar | A3 | آآ، مس-مساعدهم ... It's not مساعدةهم؟ Their help. | مساعدة. ... It's feminine. مساعدة. | مساعدهم -> مساعدتهم | Feminine noun grows -t before the ending; Amal said 'It's feminine' and he said مساعدةهم (musaa3adethom). | high | r1+r2 |
-| FA-c4d8238a | 36:40 | vocab-A | tier 3 | آآ، بي الـ project. | شو يعني project؟ ... مشروع. | project -> مشروع | English 'project' in an Arabic sentence; Amal asked 'شو يعني project?' and gave مشروع; sheet: 'project / Mashroo3 / مشروع'. | high | r1+r2 |
-| FA-bc44d932 | 37:34 | vocab-A | tier 2 | ألفنـ-ألفنزا | فلوز. | ألفنزا -> أفلوز | He used the noun 'influenza' where the verb 'I get the flu' is needed. | high | r1+r2 |
-| FA-65996a55 | 42:00 | grammar-propose | PROPOSE | أنا بحس بي سيئ عشان أفلس. | No. ... Because bad is a feeling. ... we don't really have I feel bad. | بحس بي سيئ -> بحس إنه أنا ... | Amal said No: ba7ess bi- takes a noun; an adjective needs ba7ess enno ana + adjective. Engine wrote أفلس = afalwez. | high | r1+r2 |
-| FA-dcf76aa0 | 42:49 | grammar-propose | PROPOSE | أنا-- okay، أنا بحس بتعبان. | بتعب. ... If it's a feeling، أنا بحس إنه أنا تعبان. | بحس بتعبان -> بحس بتعب | Same rule again after her fix: adjective تعبان after bi-; Amal recast بتعب (noun) and he said أنا بحس بتعب. | high | r1+r2 |
-| FA-762cd1e3 | 45:31 | grammar | D3 | حسي بي؟ ... So is it حس بي mai؟ | Yeah. Be we can't say. We can't add pronouns to it. ... لا في أو في. | حسي بي -> حسي فيي | bi takes no person ending; Amal named it and gave في, he said حس فيي. | high | r1+r2 |
-| FA-aa512301 | 46:29 | grammar | D3 | أنا... Oh, I feel you. أنا بهسك. بهسبيك. يك. يك. | فيك. | بهسك / بهسبيك -> بحس فيك | Right after her 45:33-45:52 rule (bi cannot take endings, في can), he put the ending on the verb / on bi; Amal recast فيك. | medium | r3 |
-| FA-dfdfe589 | 50:34 | grammar | D5 | بي صراحة بي غلط. | بالغلط. | بي غلط -> بالغلط | Amal recast بالغلط (bil- keeps el-) and he said بي الغلط. | high | r1+r2 |
-| FA-ad249668 | 50:50 | rejected | D5 | Uh, بي قصد. | Yes. | بي قصد -> بالقصد | 'On purpose' keeps el- (bil-azd); only her chat shows it. | medium | r1+r2 |
-| FA-aa8d24e2 | 51:10 | grammar | B1 | أحول. | بحاول. If you stress on the W it turns into بحول | أحول -> بحاول | Asked 'I attempt / I try' he said a7awel/a7wel with no b-; Amal recast بحاول and also explained the long aa (F2, sound shape). | medium | r3 |
-| FA-d66af77b | 52:07 | grammar | B5 | مم، ما بحب-- ما أحب-- آآآ، ما بحبه. | ما I didn't like it. | ما بحبه -> ما حبيته | Present for a past event; Amal said 'I didn't like it' and he said ما حبيته. | high | r1+r2 |
-| FA-5b66fd1c | 53:24 | vocab-A | tier 0 | بوجه، and then is it بنواجه؟ | بتوجع. | بنواجه -> بتوجع | He did not know 'I get hurt' and asked. | medium | r1+r2 |
-| FA-d119c579 | 54:44 | grammar | B18 | آآآ، لازم اشتغل، اشتغل ... أشتغل على-- أشتغل | يشتغل. | أشتغل -> يشتغل | Subject is his dad; he used the I-form, Amal recast يشتغل. | high | r1+r2 |
-| FA-8df852bc | 55:35 | vocab-A | tier 0 | I don't remember umbrella. ... شمس؟ | Do you remember suns? ... شمسية. | شمس -> شمسية | He did not remember umbrella; Amal hinted and supplied شمسية (sheet: 'umbrella / Shamsiyye'). | high | r1+r2 |
-| FA-0ba8a3f2 | 56:02 | grammar | B5 | بشطي. | بس it rained. | بشطي -> شتت | She asked for the past 'it rained'; he then said shattat. | high | r1+r2 |
-| FA-796cc95f | 58:02 | vocab-A | tier 2 | Oh my God, arrive was بسول. No, بسول was-- Yeah. | بوصل. | بسول -> بوصل | He produced a letter-swapped form (bsool for bawsal, like the daba/bada precedent); Amal gave بوصل and he said أوصل (sheet 'i arrive / Bawsal / بوصل'). | medium | r3 |
-| FA-dd32b8d8 | 58:58 | vocab-A | tier 0 | baha- baham- bahamed? Baha... What was it again? | We tried. ... بحاول. | bahamed -> بحاول | He forgot 'try' (taught this lesson) and asked; Amal supplied بحاول. | medium | r1+r2 |
-| FA-60b16b4a | 59:29 | grammar | D4 | now نوصل. | Them. | نوصل -> نوصلهم | The object 'them' rides on the verb; she prompted 'Them'. | high | r1+r2 |
-| FA-97cf058c | 1:01:55 | grammar-B | A1 | بـ الصراحة. | صراحة. | بـ الصراحة -> بصراحة | 'Honestly' is bi-saraa7a with no el-; only her chat shows it. | medium | r1+r2 |
-| FA-df314d5d | 1:02:00 | grammar | B6 | بـ الصراحة كل إشي مستحي? | was | كل إشي مستحي -> كان كل إشي | Past 'was' needs kaan; Amal prompted 'was' and he said كان كل إشي كان. | high | r1+r2 |
+| FA-4f2b69bc | 00:54 | grammar | D1 | أنا ضليت على بيتي عشان آآآ عندي | إنت ضليت في البيت أو على البيت؟ | على بيتي -> في البيت | Stayed at home takes fi, not 3ala; she voiced the choice fi el-beit or 3ala el-beit right after his line. | medium | r1+r2 |
+| FA-0bc30816 | 01:08 | grammar | A8 | آآآ سيء. | سيئة. | سيء -> سيئة | She recast the adjective to the feminine سيئة to match the (feminine) illness noun he was describing. | medium | r1+r2 |
+| FA-c43142b5 | 02:48 | vocab-A | tier 0 | fluent-- flu-fluenzity؟ Fluenzit؟ ... How do you say I was | فلوزت ... كنت مفلوز. | Fluenzit -> فلوزت / كنت مفلوز | He did not know the verb for getting the flu, invented 'fluenzit' and asked; she supplied falwazet / kunet mfalwez. | high | r1+r2 |
+| FA-fef1d8e7 | 03:51 | vocab-A | tier 3 | بالوزو أو كانوا influenced دين. | مفلوز، yes. | influenced -> مفلوزين | English 'influenced' inside an Arabic sentence 30 s after she taught كنت مفلوز (03:21); sheet row 'having the flu (adjective + current state) / Mfalwez / مفلوز'; she voiced مفلوز. | medium | r3 |
+| FA-ae528ba1 | 05:09 | grammar | E2 | آآآ، تنين أو عشرة. عشر. | الساعة. | تنين أو عشرة -> الساعة تنتين وعشرة | Clock time needs el-saa3a in front; she prompted 'الساعة' twice and he did not add it. | high | r1+r2 |
+| FA-80a035e0 | 05:18 | grammar | E2 | تنين أو عشر. | اثنين. / No. | تنين -> تنتين | Clock time takes the feminine number tentain; she echoed his number, said No to his 'Yeah?', he found تن تن (tentain) and she said Mm-hmm. | high | r1+r2 |
+| FA-edb414d7 | 05:27 | grammar | E2 | Oh، تن تن أو عشر. | عشرة. Why عشرة not عشر؟ ... بس إذا لحالها عشرة. | عشر -> عشرة | A number standing alone (clock) is 3ashara; 3ashr is only before a counted noun (عشر دقايق); she named the rule. | high | r1+r2 |
+| FA-8de2fabd | 06:05 | vocab-A | tier 2 | امبارح، امبارح ليل. ليل امبارح. | How do you say last night؟ ليلة. | ليل امبارح -> ليلة امبارح | Last night is lailet mbaare7 (laila), not lail; she supplied ليلة and he repeated ليلة امبارح. | medium | r1+r2 |
+| FA-001eef63 | 07:44 | grammar | B5 | آآآ، بتشيت هي would be ... is it Huweb Bashata or Shata? | هو. بس we're never gonna use شتا. What's the female؟ | بتشيت -> شتت | Asked to make بتشتي past (07:38) he kept the b- present form; after the dropped call she prompted 'What's the female?' and he produced شتت (08:36), she confirmed شتت. | medium | r3 |
+| FA-3d905101 | 08:51 | grammar | A11 | uh, kul il-- wasn't it kul il? | كل. ... It's إضافة. Because it's ليلة بال. | kul il-- -> kul lailet mbaare7 | All of last night is kul + idafa (kul lailet mbaare7), no el-; she said كل and named it إضافة; he then said kul lilit imbari. | high | r1+r2 |
+| FA-60b4802d | 09:50 | vocab-A | tier 1 | uh, bit mata? | No, that's old. بتشتي. | bit mata -> بتشتي | She said No and gave the new verb betshatti for 'it rains'; btmattir is a real word, so this is her preferred replacement more than an error. | low | r1+r2 |
+| FA-b03aac8d | 10:40 | vocab-A | tier 0 | if you wanna say once every, would you say wahda kul il? | مرة في ال-- أو مرة واحدة. | wahda kul il -> مرة واحدة في الأسبوع | He asked how to say 'once every'; she supplied marra (wa7de) fi el-. | high | r1+r2 |
+| FA-b1aae1c7 | 12:00 | grammar | B3 | Okay. Lama, uh, bit shetti ala lama... | لما تـ-- ... لما نبي تشتي. | Lama, uh, bit shetti -> لما تشتي | lamma drops the b-; she prompted 'لما تـ--' and he said 'Lama it shetti'. | high | r1+r2 |
+| FA-48d28790 | 15:42 | grammar-B | A2 | هو الـ Marrakech، العربي Marrakech الـ... | والله، we don't understand Marrakech Arabic. | العربي Marrakech -> عربي مراكش | 'Marrakech Arabic' as thing + owner: the first word takes no el- (A2); she did not fix it (her 'Marrakech Arabic' is a joke, not a recast). Repeated at 15:48 (D6, same row). | low | r3 |
+| FA-0bba7a72 | 15:48 | grammar | C3 | العربي Marrakech كان، آآآ، كان أكثر صعب. | صعب أكتر. | أكثر صعب -> صعب أكتر | aktar goes after the adjective (sa3b aktar); she recast and he repeated صعب أكثر three times. | high | r1+r2 |
+| FA-081b6b09 | 17:07 | grammar-B | B1 | يستعملوا الكلمة أكيد كتير، كتير، كتير. | شو يعني أكيد؟ | يستعملوا -> بيستعملوا | Plain present with no modal needs b-; she only typed byeste3malu. | high | r1+r2 |
+| FA-b8a280ac | 18:51 | grammar | D1 | مم، شوي المسلسل عشان رناد... | شوي ... من. | شوي المسلسل -> شوي من المسلسل | 'A little of' needs min (shwai min el-musalsal); she prompted شوي ... من and he said شوي من. | high | r1+r2 |
+| FA-a6a92145 | 18:59 | grammar | D5 | شوي من مسلسل؟ | أها. المسلسل. | من مسلسل -> من المسلسل | A known series keeps el- after min. | high | r1+r2 |
+| FA-81df2a2a | 21:38 | vocab-A | tier 0 | Is it im saraha? ... Is it saraha? | لا. ... صريح. صريح is an adjective. | saraha -> صريح | She asked how to say honest; he guessed by question and she supplied saree7. | high | r1+r2 |
+| FA-250a48e0 | 22:30 | vocab-A | tier 0 | Uh, is it kazib? | كذبة. | kazib -> كذبة | She asked for 'a lie' (22:27); he guessed as a question and she supplied كذبة (sheet 'a lie / Kezbe / كذبة'). | medium | r3 |
+| FA-63b7ff28 | 27:48 | grammar | B2 | أنا حاولت الواجب. ... حاولت الـ، حاولت الواجب. | حاولت I attempted to شو؟ | حاولت الواجب -> حاولت أعمل الواجب | 7aawal (attempt) needs a bare verb after it like laazem (GR-27); she asked 'attempted to what?' and he said حاولت أعمل الواجب. | high | r1+r2 |
+| FA-b33120c2 | 28:52 | grammar | D4 | أنا ما، ما شفت. | ما شفته؟ | ما شفت -> ما شفته | The homework is the object, so the verb carries -o (shufto); she recast it as a question. | medium | r1+r2 |
+| FA-dbb4338d | 29:09 | grammar | C4 | ليلة امبارح بس مش شفت الصباح. | ما. | مش شفت -> ما شفت | A verb is negated with ma, not mish; she said ما and he said ما شفت الصباح. | high | r1+r2 |
+| FA-b3b990f0 | 29:50 | grammar | B16 | اه، لازم أعمل عملت شغلي. | I should I had to. How do I say I had to؟ | لازم أعمل -> كان لازم أعمل | Past obligation is kaan laazem; she asked 'how do I say I had to' and he said كان لازم أعمل شغلي. | high | r1+r2 |
+| FA-dad81749 | 32:55 | vocab-A | tier 2 | God, is it صريحين or صراحين؟ صراحيت؟ ... صراحة؟ | صريحين is a group. One is ... صريح. | صراحة -> صريح | Asked to describe someone as honest, he gave the noun صراحة (honesty) though she taught the adjective صريح at 21:48; she gave صريح. | medium | r3 |
+| FA-408ec41a | 33:01 | vocab-A (listening) | tier 2 | Honest. | Honesty. | Honest -> Honesty | Asked what صراحة means he glossed the noun as the adjective; she fixed it to honesty. | medium | r1+r2 |
+| FA-54d87c7d | 34:49 | vocab-A | tier 1 | So بديك، آآ، أسيه. ... Is it بسيد؟ | As-- what's to help؟ ... بساعد. | أسيه -> أساعد | He could not produce saa3ed (sheet 'help / Saa3ed / ساعد', and he said ساعد himself at 33:50); he said non-words أسيه / بسيد, she asked 'what's to help?' and then supplied بساعد. | medium | r3 |
+| FA-214670b1 | 35:02 | grammar | B2 | بديك بساعد-- بديك أساعد بساعدك. | Help you. أساعدك. | بساعدك -> أساعدك | After biddek the verb drops b-; he said أساعد then went back to بساعدك, she recast أساعدك. | high | r1+r2 |
+| FA-4179f6ec | 35:57 | vocab-A | tier 2 | بس مساعد. | مساعدة. | مساعد -> مساعدة | The noun 'help' is musaa3ada (sheet 'help / Musaa3ada / مساعدة'); musaa3ed is 'assistant'; she recast and he repeated. | high | r1+r2 |
+| FA-5badc0f1 | 36:18 | grammar-B | B5 | احتاجت، | Mm-hmm. | احتاجت -> احتجت | 'I needed' is 7tajet; the transcript reads like the she-form 7taajat (same at 17:34 for Rinad, correct there); could be the engine. | low | r1+r2 |
+| FA-9c3069c4 | 36:22 | grammar | A3 | آآ، مس-مساعدهم | مساعدة. ... It's feminine. مساعدة. | مساعدهم -> مساعدتهم | A feminine noun grows -t before an ending (musaa3adet-hom); she said 'It's feminine' and he said مساعدةهم. | high | r1+r2 |
+| FA-c4d8238a | 36:40 | vocab-A | tier 3 | آآ، بي الـ project. | شو يعني project؟ ... مشروع. | project -> مشروع | English 'project' in an Arabic sentence; sheet row 'project / Mashroo3 / مشروع'; she asked what project is in Arabic, he forgot, she gave مشروع. | high | r1+r2 |
+| FA-bc44d932 | 37:34 | vocab-A | tier 2 | ألفنـ-ألفنزا | فلوز. | ألفنزا -> أفلوز | After lamma he needed the verb afalwez (sheet 'i get the flu / Bafalwez'), taught at the start of this lesson, but used the noun influenza (sheet 'flu / Enfluanza'); she supplied فلوز. | medium | r3 |
+| FA-65996a55 | 42:00 | grammar-propose | PROPOSE | أنا بحس بي سيئ عشان أفلس. | No. ... Because bad is a feeling. ... أنا بحس إنه أنا تعبان. | بحس بي سيئ -> بحس إنه أنا + adjective / بحس بـ + noun | She said No and explained (42:20-43:07) that bi- after ba7ess takes a noun and a feeling adjective goes with enno ana; no bucket covers bi + adjective (C11 is verb after a preposition, D2 is which preposition). | high | r3 |
+| FA-762cd1e3 | 45:31 | grammar | D3 | حسي بي؟ | Be we can't say. We can't add pronouns to it. | حسي بي -> حسي فيي | bi takes no person endings, so 'with me' is fiyy; she named the rule and he later said حس فيي. | high | r1+r2 |
+| FA-9a5a7f98 | 46:29 | grammar | D3 | أنا بهسك. بهسبيك. يك. يك. | فيك. | بهسبيك -> بحس فيك | 'I feel you' is ba7ess fiik, not bi- + ending or a direct object. | high | r1+r2 |
+| FA-dfdfe589 | 50:34 | grammar | D5 | بي صراحة بي غلط. | بالغلط. | بي غلط -> بالغلط | 'By mistake' keeps el- (bil-8alat); she recast and he said بي الغلط. | high | r1+r2 |
+| FA-ad249668 | 50:50 | rejected | D5 | Uh, بي قصد. | Yes. | بي قصد -> بالقصد | On purpose is bel2asd with el- (sheet 'intentionally / on purpose / Bel2asd / بالقصد'); she said Yes and typed bil-azd. | medium | r1+r2 |
+| FA-d66af77b | 52:07 | grammar | B5 | مم، ما بحب-- ما أحب-- آآآ، ما بحبه. | ما I didn't like it. | ما بحبه -> ما حبيته | The story is past, so 'I didn't like it' is ma 7abbeito; she said it in English and he said ما حبيته. | high | r1+r2 |
+| FA-5b66fd1c | 53:24 | vocab-A | tier 2 | بوجه، and then is it بنواجه؟ | No. ... Yes. بتوجع. | بنواجه -> بتوجع | Asked 'I get hurt' he guessed بوجه / بنواجه for the بتوجع she taught at 43:31 this lesson; she said No and then confirmed بتوجع (53:33). | low | r3 |
+| FA-e773e171 | 54:38 | grammar | B18 | أبوي عشان، لازم، اشتغل، اشتغل، على حله. ... لازم أشتغل على-- أشتغل | عشان لازم ... يشتغل. | اشتغل -> يشتغل | His dad has to work, so the verb is the he-form yeshte8el, not the I-form; she prompted and gave يشتغل. | high | r1+r2 |
+| FA-370dee77 | 55:38 | vocab-A | tier 0 | شمس؟ | شمسية. | شمس -> شمسية | He said he did not remember umbrella; from her hint he asked شمس? and she supplied شمسية. | high | r1+r2 |
+| FA-0ba8a3f2 | 56:02 | grammar | B5 | عشان طرا، آآآ، بشطي. | Mm-hmm. بس it rained. | بشطي -> شتت | The sentence was 'because it rained'; he used the present, she said 'but it rained' and he gave شتات (shattat). | medium | r1+r2 |
+| FA-dd32b8d8 | 58:58 | vocab-A | tier 0 | baha- baham- bahamed? Baha... What was it again? | بحاول. | bahamed -> بحاول | He could not recall today's verb and asked 'What was it again?'; she supplied بحاول. | medium | r1+r2 |
+| FA-60b16b4a | 59:29 | grammar | D4 | uh, now نوصل. | Mm-hmm. Them. | نوصل -> نوصلهم | 'Reach them' needs the object ending; she prompted 'Them'. | high | r1+r2 |
+| FA-97cf058c | 1:01:55 | grammar-B | A1 | بـ الصراحة |  | بـ الصراحة -> بصراحة | 'Honestly' is bi-saraa7a without el- (sheet: honestly / bi-saraa7a). | medium | r1+r2 |
+| FA-df314d5d | 1:02:00 | grammar | B6 | كل إشي مستحي? | was | كل إشي مستحي -> كان كل إشي مستوي | Past state needs kaan; she prompted 'was' and he said كان كل إشي كان. | high | r1+r2 |

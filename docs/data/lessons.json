@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:58:02-08:00",
+ "updated": "2026-12-02T15:11:27-08:00",
  "method": "    python scripts/build_lessons_page_data.py            -> docs/data/lessons.json + docs/data/lessons/<date>.json\n    python scripts/build_lessons_page_data.py --dump D   -> print a condensed transcript of lesson D (for reading)\n\nEverything is on the LESSON CLOCK = the audio the lesson page plays (docs/lessons/<date>/audio/...).\nWord timings come from the raw engine files, put on that clock by calibrating against the page itself:\nevery page line carries data-t (its first word's time on the page audio) and data-row\n(<source>:row:<index into that source's Scribe words>), so offset = data-t - words[index].start, which is\nconstant per track (checked: spread < 0.02 s).\n\nSources per lesson (C:/dev/anees/data/lessons/<date>/):\n  per-speaker Scribe (scribe_Medi.json / scribe_Amal.json [+ scribe_Amal_seg33.json on 09-15])  09-11 .. 09-23 except 09-18\n  one diarized Scribe (scribe.json), speaker taken from the page line each word falls in         09-18\n  words_labeled.json (already on the lesson clock, speaker labelled)                              08-25, 09-04, 09-05\n  nothing with word timings (page has line start times only)                                       09-10 -> timing metrics null\n  + data/backfill/gapfill/<date>/gapfill_<side>.json: a side whose track was empty, recovered from the mixed Meet\n    recording or the person's own late-transcribed track (scripts/fill_meet_gaps.py); its lines join the turns tagged\n    gap_fill + source (+ from_meet for Meet lines), its words join the timings.\n\nWord scores run the Word Bank page's own JS (scripts/lessons_page_node.cjs) so they count exactly like it.\nGrammar mistakes = the 2026-09-24 hand sweep (data/grammar-sweep-2026-09-24.json), speaking rows in an\napproved bucket (docs/data/grammar-buckets.json) + unfiled rows in NEW-B18 (approved as B18).\nGrammar uses = docs/data/grammar-usage.json (owned by another worker; read at build time).\nLesson types are Claude's reading of each lesson (LESSON_TYPES by hand, else the same-day reader's\ndata/lesson-work/lesson-types/<date>.json - LS-01), marked type_source 'claude-read'.\nNo paid APIs, nothing re-transcribed. Missing data -> null + a note, never a guess.",
  "definitions": {
   "start_local": "When the recording started, local time with offset. From the Meet recording's tracks.json, its folder name, or source.json. Null if none of these exist.",
@@ -17770,47 +17770,49 @@
     ]
    },
    "words": {
-    "unique": 10,
-    "right": 0,
-    "wrong": 8,
-    "partial": 6,
-    "pct": 21.4,
-    "scored": 14,
-    "audit_wrong": 8,
-    "audit_partial": 6,
-    "not_on_sheet": 1,
+    "unique": 120,
+    "right": 208,
+    "wrong": 9,
+    "partial": 8,
+    "pct": 94.2,
+    "scored": 225,
+    "audit_wrong": 9,
+    "audit_partial": 5,
+    "not_on_sheet": 2,
     "rehear_word_conflicts": 0,
-    "unique_rows": 10,
-    "eligible": 14,
+    "unique_rows": 108,
+    "eligible": 225,
     "excluded": 0,
-    "pending": 2,
-    "eligible_pct": 21.4,
+    "pending": 1,
+    "eligible_pct": 94.2,
     "excluded_why": {},
     "verified_pct": null
    },
    "grammar": {
-    "uses": 223,
+    "uses": 211,
     "mistakes": 25,
-    "pct": 88.8,
+    "pct": 88.2,
     "estimate": false,
     "scored_mistakes": 25,
     "unscored_mistakes": 0,
     "eligible": 25,
     "excluded": 0,
-    "pending": 3,
+    "pending": 0,
     "denominator": {
      "valid": false,
      "reasons": [
-      "7 slips are in rules the counter found 0 uses of in this lesson",
-      "4 rules have more slips than counted uses (A3, B18, D4, E2)"
+      "8 slips are in rules the counter found 0 uses of in this lesson",
+      "6 rules have more slips than counted uses (A3, B16, B18, B2, D4, E2)"
      ],
-     "uses": 201,
+     "uses": 186,
      "slips": 25,
      "slips_latin": 2,
-     "slips_in_zero_use_rules": 7,
+     "slips_in_zero_use_rules": 8,
      "rules_slips_over_uses": [
       "A3",
+      "B16",
       "B18",
+      "B2",
       "D4",
       "E2"
      ]
@@ -18037,10 +18039,9 @@
      "t": "1:01:32"
     }
    ],
-   "coverage": "No echo-candidates file for 2026-11-30. Engine: 'feel big' (01:25) = fi el-beit; 'أفلس' (42:06) = afalwez; 'عشرة' (1:01:26) = 3asha; 'بكرة' (37:22, 39:27) = bakrah (I hate); 'ستب دي' (44:46) = 5atibti; 'أختار' (51:51) = a7dar. 04:15 he misheard her خايفة as حيفا (Haifa, a name) - listening, not filed. Left out: 01:41 آدمي = قدامي (S4); 11:45 bafattal (S4); 16:40 second أكثر صعب self-fixed in the same line; 18:18 مش فهمت self-fixed to ما فهمت before her ما; 30:48 'أن أله' unclear (chat arren 3alaih), not filed; 32:00 بشيت - Amal said No then accepted it; 48:56 الليلة - Amal confirmed his no-bi was right; 25:52 hawalit vowel length (F2). Latin-letter Arabic stretches 08:49-13:47 and 21:18-26:41. / echo: feel big = في البيت (01:25). echo: feel = فيه (46:53). Engine near-sounds read from context: القتلة = العطلة (02:36); أخا = likely كحة (01:05); قدرت = حضرت (13:13); اهتريت = حضرت (18:45); أختار = أحضر (51:51); بس أرد بي = بساعد في (52:32); صحيح = صريح (49:48); عشرة / الأشعة = العشا (1:01:26-36); مستحي = مستوي (1:02:00). No echo-candidates file for this date. Long English stretches: Marrakech/accents chat, Claude tokens, rain/winter talk. 49:05 'بي الليلة' followed her own prompt, left out. Names not counted. medi_turns = Medi lines containing Arabic script (Latin-letter Arabic lines not counted).",
+   "coverage": "Whole file read. Long English stretches: 06:31-08:39 (rain-word talk, phone drop 07:50-08:19), 19:30-24:09 (saraa7a / Z words), 47:02-48:56 (flashcards / Claude tokens), 1:02:40-end. Arabizi (Latin) stretches 08:49-13:47, 21:18-26:41, 49:18-51:00 read as Arabic. Engine reads: 01:25 'feel big' = probably fi el-beit (Amal 'أه'); 04:15/04:21 حيفا = he misheard her خايفة (listening; a name per the task, not flagged); 37:38 'أ followers' = afalwez; 42:06 أفلس = probably afalwez; 46:53 'بحس feel' = probably بحس فيه (not filed); 51:51 أختار = engine for أحضر (chat a7dar, TR-21); 52:32 'بس، بس أرد بي' = probably basaa3ed bi (Amal mm-hmm, earlier 39:50 right); 1:01:26 عشرة = engine for عشا (confusables el-3ashrah / el-3asha), 1:01:30 الأشعة = el-3asha; 1:01:52 السحرة = el-saraa7a; 1:02:00 مستحي = probably مستوي (Amal accepted mistiwi). Not filed: 16:40 أكثر صعب again but he self-fixed in the same turn (ما بعرف ليش صعب أكثر) before her 16:43 recast, and it is the 15:48 slip repeated; 18:18 مش فهمت self-fixed to ما فهمت before her 'ما.'; 32:00 بشيت she said No then 'I guess it is right'; 49:05 بي الليلة was her own prompt, she confirmed his الليلة was right; 11:45 bafattal = S4 (d/t); 26:00 hawalit vowel length = F2 pronunciation; 04:05 'escaped' English but not on her sheet (skip). echo: none of the echo-candidate lines are Arabic sound-alikes (Huh? / Yeah? / Two. / Three. are real English). / Read all 1185 turns. Gap 07:50-08:19 (call dropped). Latin-transliterated stretches (09:37-13:00, 21:18-26:45). Some speaker labels look swapped (03:17, 06:09 'How do I say' lines). Names not flagged. echo: fil loka? = باللغة; echo: um, hawali, = حوالي; echo: Three. = صريح; echo: Kizbra. = كذبة. Engine near-sounds not counted: القتلة=العطلة, أدا=الله, أختار=أحضر (51:51), الأشعة=العشا, عشرة=عشا (1:01:26), السحرة=صراحة, أملك=أعمل. ع sound slips (مشاريي, مشروحي) left out as pronunciation.",
    "notes": [
-    "timings: anees-20261130-recall-medi-seg0: page/engine offset spread 58.82s",
-    "no scored word uses for this lesson in the Word Bank evidence (its events are all pending review), so words.pct is null."
+    "timings: anees-20261130-recall-medi-seg0: page/engine offset spread 58.82s"
    ],
    "page": "lessons/2026-11-30.html",
    "detail": "data/lessons/2026-11-30.json",
@@ -18053,20 +18054,20 @@
    "counts": {
     "turns": 1131,
     "chat_lines": 54,
-    "vocab_errors": 15,
-    "vocab_correct": 0,
+    "vocab_errors": 16,
+    "vocab_correct": 211,
     "grammar_errors": 25,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
-     "wrong": 8,
-     "half": 6,
-     "off_list": 1
+     "wrong": 9,
+     "half": 5,
+     "off_list": 2
     }
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-11-30.json",
-    "marks": 276,
-    "conflicts": 0,
+    "marks": 504,
+    "conflicts": 1,
     "resolved": 0,
     "needs_medi": 0,
     "mode": "on",
@@ -18075,21 +18076,21 @@
    "release": {
     "status": "not verified",
     "reasons": [
-     "reader agreement: pass 1 59.1 %; 2 consecutive passes at >= 95 % are needed",
+     "reader agreement: pass 1 57.6 %; 2 consecutive passes at >= 95 % are needed",
      "coverage: speaker labels agree with an independent check on only 89.7 % of 921 lines (own-track loudness (each labelled line: is the labelled person's own track >= 6 dB louder?))",
      "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3822 s) compared with a second model",
-     "checks: 5 scored rows need an audio or human check (2 words, 3 grammar)"
+     "checks: 1 scored rows need an audio or human check (1 words, 0 grammar)"
     ],
     "agreement": {
      "status": "withheld",
      "passes": [
       {
        "pass": 1,
-       "r1": 54,
-       "r2": 56,
-       "agreed": 39,
-       "disputed": 27,
-       "agreement_pct": 59.1
+       "r1": 59,
+       "r2": 57,
+       "agreed": 38,
+       "disputed": 28,
+       "agreement_pct": 57.6
       }
      ],
      "between": [],
@@ -18141,20 +18142,20 @@
    "type_source": "claude-read",
    "type_read_by": null,
    "words": {
-    "unique": 0,
-    "right": 0,
+    "unique": 97,
+    "right": 159,
     "wrong": 0,
-    "partial": 0,
-    "pct": null,
-    "scored": 0,
+    "partial": 2,
+    "pct": 99.4,
+    "scored": 161,
     "audit_wrong": 0,
     "audit_partial": 0,
     "rehear_word_conflicts": 0,
-    "unique_rows": 0,
-    "eligible": 0,
+    "unique_rows": 93,
+    "eligible": 161,
     "excluded": 0,
     "pending": 0,
-    "eligible_pct": null,
+    "eligible_pct": 99.4,
     "excluded_why": {},
     "verified_pct": null
    },
@@ -18236,8 +18237,7 @@
    "taught_words": [],
    "coverage": null,
    "notes": [
-    "4 stretches of Medi's Arabic are '[speaking Arabic]' (engine heard speech, wrote no words): counted as talk time, but their fillers and words are missing from fillers and flow.",
-    "no scored word uses for this lesson in the Word Bank evidence (its events are all pending review), so words.pct is null."
+    "4 stretches of Medi's Arabic are '[speaking Arabic]' (engine heard speech, wrote no words): counted as talk time, but their fillers and words are missing from fillers and flow."
    ],
    "page": "lessons/2026-12-01.html",
    "detail": "data/lessons/2026-12-01.json",
@@ -18251,7 +18251,7 @@
     "turns": 1154,
     "chat_lines": 31,
     "vocab_errors": 0,
-    "vocab_correct": 0,
+    "vocab_correct": 161,
     "grammar_errors": 0,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
@@ -18262,7 +18262,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-12-01.json",
-    "marks": 207,
+    "marks": 368,
     "conflicts": 0,
     "resolved": 0,
     "needs_medi": 0,

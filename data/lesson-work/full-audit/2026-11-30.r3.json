@@ -1,7 +1,7 @@
 {
  "date": "2026-11-30",
  "reader": "r3",
- "note": "Engine pairs: عشرة = عشا (1:01:26), مستحي = مستوي (1:02:00), بـ السحرة = bil-saraa7a (1:01:52). 46:29-46:45 is one moment (D9 only). Agreed A4-A6 are three rows for one 05:09 time answer.",
+ "note": "Engine slips: أحول = بحول (51:10, her echo), مستحي = مستوي (1:02:00), عشرة = عشا (1:01:26), 'تنين أو عشر' أو likely = u. D16/D17 share one PROPOSE rule (ba7ess bi + noun, enno ana + adjective). Duplicates resolved: D6->D22, D26->D12, D27->D19.",
  "rulings": [
   {
    "id": "D1",
@@ -10,35 +10,98 @@
     "id": "1130-r3-1",
     "t": "03:51",
     "t_amal": "03:55",
-    "medi_said": "بالوزو أو ca-كانوا influenced دين.",
+    "medi_said": "بالوزو أو كانوا influenced دين.",
     "amal_said": "مفلوز، yes.",
     "chat": "falwazu / kaanu mfalwezeen",
-    "wrong": "كانوا influenced دين",
-    "right": "كانوا مفلوزين",
+    "wrong": "influenced",
+    "right": "مفلوزين",
     "kind": "vocab-A",
-    "tier": 2,
+    "tier": 3,
     "bucket": null,
     "bucket2": null,
     "mode": "speaking",
     "signal": "recast",
-    "confidence": "low",
-    "why": "30 s after her كنت مفلوز (03:21) he built an English-Arabic blend influenc- + -een for mfalwezeen and she said مفلوز again; a wrong form said again after her fix is its own slip (sheet 'having the flu | Mfalwez | مفلوز'). Low: the engine may have turned his mfalwezeen try into 'influenced'.",
-    "english": "they had the flu"
+    "confidence": "medium",
+    "why": "English 'influenced' inside an Arabic sentence 30 s after she taught كنت مفلوز (03:21); sheet row 'having the flu (adjective + current state) | Mfalwez | مفلوز'; she voiced مفلوز.",
+    "english": "they were sick with the flu"
    },
-   "why": "Real: wrong form again after her 03:21 fix, she re-voiced مفلوز. Tier 2 not 3: he was trying the Arabic participle (-een ending), not dropping an English word."
+   "why": "Real tier-3: Arabic on the sheet and just taught; she voiced مفلوز right after. Not a duplicate of A3 (02:48 didn't-know)."
   },
   {
    "id": "D2",
+   "verdict": "drop",
+   "why": "Not an error she voiced: 'تنين أو عشر' is most likely the engine writing his 'u' (and) as أو; her chat has u and her voiced fixes (A4-A6) were about الساعة / تنتين / عشرة only. Chat alone is not a correction (GR-19)."
+  },
+  {
+   "id": "D3",
    "verdict": "keep",
    "row": {
-    "id": "1130-r3-2",
-    "t": "10:40",
-    "t_amal": "10:45",
-    "medi_said": "if you wanna say once every, would you say wahda kul il?",
-    "amal_said": "مرة في ال-- ... أو مرة واحدة.",
-    "chat": "fi el-shita bitshatti marra wa7de fi el-usboo3",
-    "wrong": "wahda kul il",
-    "right": "مرة واحدة في",
+    "id": "1130-r3-3",
+    "t": "07:44",
+    "t_amal": "08:31",
+    "medi_said": "آآآ، بتشيت هي would be ... is it Huweb Bashata or Shata?",
+    "amal_said": "هو. بس we're never gonna use شتا. What's the female؟",
+    "chat": "shattat",
+    "wrong": "بتشيت",
+    "right": "شتت",
+    "kind": "grammar",
+    "tier": null,
+    "bucket": "B5",
+    "bucket2": null,
+    "mode": "speaking",
+    "signal": "prompt-then-fix",
+    "confidence": "medium",
+    "why": "Asked to make بتشتي past (07:38) he kept the b- present form; after the dropped call she prompted 'What's the female?' and he produced شتت (08:36), she confirmed شتت.",
+    "english": "it rained (she-form past)"
+   },
+   "why": "Voiced: her 07:38 question set the task, 08:31 'What's the female?' is the prompt, 08:37 شتت the fix. So grammar (voiced), not grammar-B."
+  },
+  {
+   "id": "D4",
+   "verdict": "keep",
+   "row": {
+    "id": "1130-r3-4",
+    "t": "14:17",
+    "t_amal": null,
+    "medi_said": "Fil miya?",
+    "amal_said": "Wow. And he-- uh, which accent was the easiest to understand؟",
+    "chat": "ana 2deret afham 7awaali sitteen bilmiyye",
+    "wrong": "Fil miya",
+    "right": "بالمية",
+    "kind": "vocab-B",
+    "tier": 2,
+    "bucket": null,
+    "bucket2": null,
+    "mode": "speaking",
+    "signal": "none",
+    "confidence": "low",
+    "why": "Percent is bilmiyye (sheet 'percentage | bilmiyye | بالمية'); he guessed fil miya as a question, she said 'Wow' and moved on, only her chat has bilmiyye - unvoiced, so B.",
+    "english": "percent"
+   },
+   "why": "The fix is the fixed sheet word بالمية, not a general preposition rule, so vocab; no voiced signal, so vocab-B tier 2."
+  },
+  {
+   "id": "D5",
+   "verdict": "drop",
+   "why": "Self-fix: his بدون (14:53 line, written before hers) follows his own English 'Without hair' at 14:49; her بدون at 14:53 echoes him. No help came before his right word."
+  },
+  {
+   "id": "D6",
+   "verdict": "drop",
+   "why": "Duplicate of D22: same العربي Marrakech phrase said 6 s earlier at 15:42; a repeated wrong phrase is one row, the first."
+  },
+  {
+   "id": "D7",
+   "verdict": "keep",
+   "row": {
+    "id": "1130-r3-7",
+    "t": "22:30",
+    "t_amal": "22:33",
+    "medi_said": "Uh, is it kazib?",
+    "amal_said": "كذبة.",
+    "chat": null,
+    "wrong": "kazib",
+    "right": "كذبة",
     "kind": "vocab-A",
     "tier": 0,
     "bucket": null,
@@ -46,16 +109,240 @@
     "mode": "speaking",
     "signal": "asked",
     "confidence": "medium",
-    "why": "He asked how to say 'once every'; Amal voiced مرة في / مرة واحدة - a didn't-know.",
-    "english": "once a week"
+    "why": "She asked for 'a lie' (22:27); he guessed as a question and she supplied كذبة (sheet 'a lie | Kezbe | كذبة').",
+    "english": "a lie"
    },
-   "why": "He asked; she supplied the phrase out loud. Tier 0."
+   "why": "A guess phrased 'is it X?' after she asks 'how do you say' is a didn't-know, tier 0 asked - same as agreed A16 (Is it saraha?)."
   },
   {
-   "id": "D3",
+   "id": "D8",
+   "verdict": "drop",
+   "why": "Her voiced point (26:05 'No it's still long') is vowel length (F2, pronunciation, S4) - not scored; the 'inti or ana' doubt he fixed himself at 26:35 (inti hawalti) before she said anything about it."
+  },
+  {
+   "id": "D9",
+   "verdict": "drop",
+   "why": "Cannot be verified: أن أله is most likely the engine for his arren 3aleh (her chat 'arren 3alaih' matches the sound); she voiced nothing about it."
+  },
+  {
+   "id": "D10",
    "verdict": "keep",
    "row": {
-    "id": "1130-r3-3",
+    "id": "1130-r3-10",
+    "t": "31:11",
+    "t_amal": "31:15",
+    "medi_said": "بس هو ما، ... respond. ... مر-مرده، مرده؟",
+    "amal_said": "رد. ... ليش رد؟",
+    "chat": "ana 7aawalet arren 3alaih bas huwwe ma radd",
+    "wrong": "مرده",
+    "right": "ما رد",
+    "kind": "grammar",
+    "tier": null,
+    "bucket": "B5",
+    "bucket2": null,
+    "mode": "speaking",
+    "signal": "recast",
+    "confidence": "medium",
+    "why": "'He didn't respond' is ma radd; he put an extra ending on the he-past (he says he was applying a rule for verbs ending in a vowel); she recast رد, asked why, and he took 'Just رد'.",
+    "english": "he didn't respond"
+   },
+   "why": "He knows radd; the slip is a wrong ending on the past verb - a B5 ending rule, so grammar not vocab tier 2."
+  },
+  {
+   "id": "D11",
+   "verdict": "keep",
+   "row": {
+    "id": "1130-r3-11",
+    "t": "32:55",
+    "t_amal": "32:55",
+    "medi_said": "God, is it صريحين or صراحين؟ صراحيت؟ ... صراحة؟",
+    "amal_said": "صريحين is a group. One is ... صريح.",
+    "chat": null,
+    "wrong": "صراحة",
+    "right": "صريح",
+    "kind": "vocab-A",
+    "tier": 2,
+    "bucket": null,
+    "bucket2": null,
+    "mode": "speaking",
+    "signal": "recast",
+    "confidence": "medium",
+    "why": "Asked to describe someone as honest, he gave the noun صراحة (honesty) though she taught the adjective صريح at 21:48; she gave صريح.",
+    "english": "honest (person)"
+   },
+   "why": "Taught 11 min earlier (A16), so this is a wrong form of a word he knows (noun for adjective), tier 2, not a fresh didn't-know."
+  },
+  {
+   "id": "D12",
+   "verdict": "keep",
+   "row": {
+    "id": "1130-r3-12",
+    "t": "34:49",
+    "t_amal": "35:00",
+    "medi_said": "So بديك، آآ، أسيه. ... Is it بسيد؟",
+    "amal_said": "As-- what's to help؟ ... بساعد.",
+    "chat": "biddek asaa3dek bi-ishi taani?",
+    "wrong": "أسيه",
+    "right": "أساعد",
+    "kind": "vocab-A",
+    "tier": 1,
+    "bucket": null,
+    "bucket2": null,
+    "mode": "speaking",
+    "signal": "prompt-then-fix",
+    "confidence": "medium",
+    "why": "He could not produce saa3ed (sheet 'help | Saa3ed | ساعد', and he said ساعد himself at 33:50); he said non-words أسيه / بسيد, she asked 'what's to help?' and then supplied بساعد.",
+    "english": "(do you want me to) help"
+   },
+   "why": "Real: non-word for a sheet word he had used 1 min earlier; she prompted then supplied. D26 is the same moment and is dropped as its duplicate."
+  },
+  {
+   "id": "D13",
+   "verdict": "keep",
+   "row": {
+    "id": "1130-r3-13",
+    "t": "37:34",
+    "t_amal": "37:37",
+    "medi_said": "ألفنـ-ألفنزا",
+    "amal_said": "فلوز.",
+    "chat": "Ana bakrah lamma afalwez 3ashaan masharee3i beywa2fu",
+    "wrong": "ألفنزا",
+    "right": "أفلوز",
+    "kind": "vocab-A",
+    "tier": 2,
+    "bucket": null,
+    "bucket2": null,
+    "mode": "speaking",
+    "signal": "recast",
+    "confidence": "medium",
+    "why": "After lamma he needed the verb afalwez (sheet 'i get the flu | Bafalwez'), taught at the start of this lesson, but used the noun influenza (sheet 'flu | Enfluanza'); she supplied فلوز.",
+    "english": "(when) I get the flu"
+   },
+   "why": "He was taught the verb 34 min earlier; noun for verb of the same word family = tier 2, not a didn't-know."
+  },
+  {
+   "id": "D14",
+   "verdict": "drop",
+   "why": "S4: the plural shape was right (مشاري-, and مشاريع at 37:04); the only fault is ع said as ح/ه - he asks 'There's no H?' and she answers 'There's a three' - a root-letter slip, not vocab."
+  },
+  {
+   "id": "D15",
+   "verdict": "drop",
+   "why": "Repeat of the sentence she had just recast (GR-32) and she said ممتاز; مشروعي is likely the engine for his مشاريي (said that way at 38:01/38:15)."
+  },
+  {
+   "id": "D16",
+   "verdict": "keep",
+   "row": {
+    "id": "1130-r3-16",
+    "t": "42:00",
+    "t_amal": "42:10",
+    "medi_said": "أنا بحس بي سيئ عشان أفلس.",
+    "amal_said": "No. ... Because bad is a feeling. ... أنا بحس إنه أنا تعبان.",
+    "chat": "ba7ess bi-waja3 fi raasi",
+    "wrong": "بحس بي سيئ",
+    "right": "بحس إنه أنا + adjective / بحس بـ + noun",
+    "kind": "grammar",
+    "tier": null,
+    "bucket": "PROPOSE",
+    "bucket2": "D2",
+    "mode": "speaking",
+    "signal": "explicit-no",
+    "confidence": "high",
+    "why": "She said No and explained (42:20-43:07) that bi- after ba7ess takes a noun and a feeling adjective goes with enno ana; no bucket covers bi + adjective (C11 is verb after a preposition, D2 is which preposition).",
+    "english": "I feel bad",
+    "proposed_rule": "After ba7ess bi- comes a noun (ba7ess bi-ta3ab, bi-waja3); with an adjective say ba7ess enno ana + adjective (ba7ess enno ana ta3baan), never ba7ess bi + adjective."
+   },
+   "why": "Real voiced correction. ba7ess bi is the right preposition (so not D2's 'wrong preposition'); the rule is what may follow bi - no bucket fits, so PROPOSE (GR-18)."
+  },
+  {
+   "id": "D17",
+   "verdict": "keep",
+   "row": {
+    "id": "1130-r3-17",
+    "t": "42:49",
+    "t_amal": "42:55",
+    "medi_said": "أنا-- okay، أنا بحس بتعبان.",
+    "amal_said": "بتعب. ... تعب is the noun for tired. If it's a feeling، أنا بحس إنه أنا تعبان.",
+    "chat": null,
+    "wrong": "بتعبان",
+    "right": "بتعب",
+    "kind": "grammar",
+    "tier": null,
+    "bucket": "PROPOSE",
+    "bucket2": "D2",
+    "mode": "speaking",
+    "signal": "recast",
+    "confidence": "high",
+    "why": "Second try at the same rule: adjective ta3baan after bi-; she recast بتعب and named the rule (noun after bi, enno ana + adjective).",
+    "english": "I feel tiredness",
+    "proposed_rule": "After ba7ess bi- comes a noun (ba7ess bi-ta3ab, bi-waja3); with an adjective say ba7ess enno ana + adjective (ba7ess enno ana ta3baan), never ba7ess bi + adjective."
+   },
+   "why": "Rule-based (noun vs adjective after bi), same rule she explained - grammar, same PROPOSE as D16. Separate attempt with a new wrong piece, so its own row."
+  },
+  {
+   "id": "D18",
+   "verdict": "drop",
+   "why": "Not a slip: her prompt was generic ('When you tell someone I feel you'), so masculine فيك is right - her own chat first typed 'fik'; his يك is a repeat of her فيك 2 s earlier (GR-32). 'Girl.' asks for the form for her, not a fix of a wrong form."
+  },
+  {
+   "id": "D19",
+   "verdict": "drop",
+   "why": "Not scored: her echo 'If you stress on the W it turns into بحول' shows he said بحول (with the b-; engine wrote أحول) - the only fault is vowel length, F2 pronunciation (S4)."
+  },
+  {
+   "id": "D20",
+   "verdict": "keep",
+   "row": {
+    "id": "1130-r3-20",
+    "t": "53:24",
+    "t_amal": "53:30",
+    "medi_said": "بوجه، and then is it بنواجه؟",
+    "amal_said": "No. ... Yes. بتوجع.",
+    "chat": null,
+    "wrong": "بنواجه",
+    "right": "بتوجع",
+    "kind": "vocab-A",
+    "tier": 2,
+    "bucket": null,
+    "bucket2": null,
+    "mode": "speaking",
+    "signal": "explicit-no",
+    "confidence": "low",
+    "why": "Asked 'I get hurt' he guessed بوجه / بنواجه for the بتوجع she taught at 43:31 this lesson; she said No and then confirmed بتوجع (53:33).",
+    "english": "it hurts / I get hurt"
+   },
+   "why": "Not a pure didn't-know: the word was taught 22 min earlier and she said an explicit No, so tier 2. Low: the ه for ع part is pronunciation."
+  },
+  {
+   "id": "D21",
+   "verdict": "keep",
+   "row": {
+    "id": "1130-r3-21",
+    "t": "1:01:26",
+    "t_amal": "1:01:28",
+    "medi_said": "حاولت أساعد بـ عشرة.",
+    "amal_said": "بي the dinner.",
+    "chat": "7aawalet assa3ed bi-el-3asha",
+    "wrong": "بـ عشرة",
+    "right": "بالعشا",
+    "kind": "grammar",
+    "tier": null,
+    "bucket": "D5",
+    "bucket2": null,
+    "mode": "speaking",
+    "signal": "prompt-then-fix",
+    "confidence": "medium",
+    "why": "Engine wrote عشرة for عشا (confusable pair); 'help with the dinner' keeps el- after bi; she prompted 'بي the dinner' and he said بـ الأشعة (= bil-3asha).",
+    "english": "I tried to help with dinner"
+   },
+   "why": "Her English 'the' is a voiced prompt for the missing el- and he then added it."
+  },
+  {
+   "id": "D22",
+   "verdict": "keep",
+   "row": {
+    "id": "1130-r3-22",
     "t": "15:42",
     "t_amal": null,
     "medi_said": "هو الـ Marrakech، العربي Marrakech الـ...",
@@ -69,306 +356,17 @@
     "bucket2": null,
     "mode": "speaking",
     "signal": "none",
-    "confidence": "medium",
-    "why": "Idafa: the first word never takes el- (عربي مراكش); he said العربي Marrakech at 15:42 and again at 15:48, Amal reacted only to the content.",
-    "english": "the Marrakech Arabic"
-   },
-   "why": "Real idafa slip she let pass; first of two tries (15:42, 15:48) - D18 is the same slip."
-  },
-  {
-   "id": "D4",
-   "verdict": "keep",
-   "row": {
-    "id": "1130-r3-4",
-    "t": "31:11",
-    "t_amal": "31:15",
-    "medi_said": "بس هو ما ... respond. ... مر-مرده، مرده؟",
-    "amal_said": "رد. ... ليش رد؟",
-    "chat": "ana 7aawalet arren 3alaih bas huwwe ma radd",
-    "wrong": "مرده",
-    "right": "ما رد",
-    "kind": "grammar",
-    "tier": null,
-    "bucket": "B5",
-    "bucket2": null,
-    "mode": "speaking",
-    "signal": "recast",
-    "confidence": "medium",
-    "why": "He put an extra ending on the past verb (ma radd-o); Amal gave bare رد and he said he was 'mixing' an ending rule onto verbs - an ending rule, so grammar not vocab (sheet 'he answered/responded | huwwe radd').",
-    "english": "but he didn't respond"
-   },
-   "why": "Both readers saw the same slip; the fix is only the verb ending (he even explains he was adding an ending), so grammar B5, not vocab tier 2."
-  },
-  {
-   "id": "D5",
-   "verdict": "keep",
-   "row": {
-    "id": "1130-r3-5",
-    "t": "33:01",
-    "t_amal": "33:02",
-    "medi_said": "Honest.",
-    "amal_said": "Honesty.",
-    "chat": null,
-    "wrong": "Honest",
-    "right": "Honesty",
-    "kind": "vocab-A",
-    "tier": 2,
-    "bucket": null,
-    "bucket2": null,
-    "mode": "listening",
-    "signal": "recast",
     "confidence": "low",
-    "why": "Asked what صراحة means, he glossed it with the adjective; Amal corrected to the noun (sheet 'Saraa7a | Honesty').",
-    "english": "honesty"
+    "why": "'Marrakech Arabic' as thing + owner: the first word takes no el- (A2); she did not fix it (her 'Marrakech Arabic' is a joke, not a recast). Repeated at 15:48 (D6, same row).",
+    "english": "Marrakech Arabic"
    },
-   "why": "Real listening slip she voiced; kept apart as mode listening. Tier 2: right word family, wrong part of speech."
+   "why": "Real A2 slip she let pass; first of the two identical uses."
   },
   {
-   "id": "D6",
+   "id": "D23",
    "verdict": "keep",
    "row": {
-    "id": "1130-r3-6",
-    "t": "34:49",
-    "t_amal": "35:00",
-    "medi_said": "So بديك، آآ، أسيه. ... Is it بسيد؟",
-    "amal_said": "As-- what's to help؟ ... بساعد.",
-    "chat": "biddek asaa3dek bi-ishi taani?",
-    "wrong": "أسيه",
-    "right": "أساعد",
-    "kind": "vocab-A",
-    "tier": 1,
-    "bucket": null,
-    "bucket2": null,
-    "mode": "speaking",
-    "signal": "recast",
-    "confidence": "medium",
-    "why": "He had said ساعد at 33:50 but in the sentence produced non-words أسيه / بسيد; Amal asked 'what's to help?' and supplied بساعد.",
-    "english": "(do you want me to) help"
-   },
-   "why": "Real: non-word for a verb he had used 1 minute earlier; one row with his 34:57 بسيد (D25 is the same moment)."
-  },
-  {
-   "id": "D7",
-   "verdict": "keep",
-   "row": {
-    "id": "1130-r3-7",
-    "t": "37:52",
-    "t_amal": "37:59",
-    "medi_said": "مشرو-مشروحي. My projects. No. مش-مشاري-مشاهيري.",
-    "amal_said": "مشاريعي.",
-    "chat": "Ana bakrah lamma afalwez 3ashaan masharee3i beywa2fu",
-    "wrong": "مشروحي / مشاهيري",
-    "right": "مشاريعي",
-    "kind": "vocab-A",
-    "tier": 2,
-    "bucket": null,
-    "bucket2": null,
-    "mode": "speaking",
-    "signal": "recast",
-    "confidence": "medium",
-    "why": "He had said مشاريع right at 37:04 but in the sentence gave singular مشروحي then مشاهيري (= my celebrities); Amal recast مشاريعي. The ح/ع part alone would be S4, the singular-for-plural and the other word are not.",
-    "english": "my projects"
-   },
-   "why": "Real wrong form she recast; not only a pronunciation slip."
-  },
-  {
-   "id": "D8",
-   "verdict": "drop",
-   "why": "Not provable: 39:37 is his repeat of the sentence Amal just fixed (she asked كمان مرة) and she said ممتاز; he had just drilled مشاريي (38:15), so مشروعي is most likely the engine. Chat alone is not a correction (GR-19, GR-28)."
-  },
-  {
-   "id": "D9",
-   "verdict": "keep",
-   "row": {
-    "id": "1130-r3-8",
-    "t": "46:29",
-    "t_amal": "46:35",
-    "medi_said": "أنا... Oh, I feel you. أنا بهسك. بهسبيك. يك. يك.",
-    "amal_said": "فيك.",
-    "chat": "ana ba7ess fik",
-    "wrong": "بهسك / بهسبيك",
-    "right": "بحس فيك",
-    "kind": "grammar",
-    "tier": null,
-    "bucket": "D3",
-    "bucket2": "D2",
-    "mode": "speaking",
-    "signal": "recast",
-    "confidence": "medium",
-    "why": "Right after her 45:33-45:52 rule (bi cannot take endings, في can), he put the ending on the verb / on bi; Amal recast فيك.",
-    "english": "I feel you"
-   },
-   "why": "Same slip both saw; the rule she had just taught is D3 (endings on prepositions, all except bi); D2 kept as second bucket."
-  },
-  {
-   "id": "D10",
-   "verdict": "drop",
-   "why": "Repeat, not a slip (GR-32): فيك was Amal's own word 2 s earlier (46:35) and he said it back; her 'Girl.' tailors her own generic answer to herself, it does not fix something he chose."
-  },
-  {
-   "id": "D11",
-   "verdict": "keep",
-   "row": {
-    "id": "1130-r3-9",
-    "t": "47:28",
-    "t_amal": "47:29",
-    "medi_said": "زعلة؟",
-    "amal_said": "من.",
-    "chat": "bat2assaf la / min",
-    "wrong": "زعلة",
-    "right": "من",
-    "kind": "grammar",
-    "tier": null,
-    "bucket": "D2",
-    "bucket2": null,
-    "mode": "speaking",
-    "signal": "recast",
-    "confidence": "low",
-    "why": "Asked for the other preposition after bat2assaf, he guessed زعلة (possibly the engine for على); Amal gave من - the verb's fixed preposition.",
-    "english": "I apologize (to / for)"
-   },
-   "why": "Real wrong guess at a verb's fixed preposition that she voiced; low because the engine word is unclear."
-  },
-  {
-   "id": "D12",
-   "verdict": "keep",
-   "row": {
-    "id": "1130-r3-10",
-    "t": "51:10",
-    "t_amal": "51:12",
-    "medi_said": "أحول.",
-    "amal_said": "بحاول. If you stress on the W it turns into بحول",
-    "chat": null,
-    "wrong": "أحول",
-    "right": "بحاول",
-    "kind": "grammar",
-    "tier": null,
-    "bucket": "B1",
-    "bucket2": "F2",
-    "mode": "speaking",
-    "signal": "recast",
-    "confidence": "medium",
-    "why": "Asked 'I attempt / I try' he said a7awel/a7wel with no b-; Amal recast بحاول and also explained the long aa (F2, sound shape).",
-    "english": "I try"
-   },
-   "why": "Both issues are in her reply; the b- is the grammar fix (B1), the vowel length talk is F2 as second bucket."
-  },
-  {
-   "id": "D13",
-   "verdict": "keep",
-   "row": {
-    "id": "1130-r3-11",
-    "t": "58:02",
-    "t_amal": "58:08",
-    "medi_said": "Oh my God, arrive was بسول. No, بسول was-- Yeah.",
-    "amal_said": "بوصل.",
-    "chat": null,
-    "wrong": "بسول",
-    "right": "بوصل",
-    "kind": "vocab-A",
-    "tier": 2,
-    "bucket": null,
-    "bucket2": null,
-    "mode": "speaking",
-    "signal": "recast",
-    "confidence": "medium",
-    "why": "He produced a letter-swapped form (bsool for bawsal, like the daba/bada precedent); Amal gave بوصل and he said أوصل (sheet 'i arrive | Bawsal | بوصل').",
-    "english": "I arrive"
-   },
-   "why": "He produced a wrong form rather than asking, so tier 2, not tier 0."
-  },
-  {
-   "id": "D14",
-   "verdict": "keep",
-   "row": {
-    "id": "1130-r3-12",
-    "t": "1:01:24",
-    "t_amal": "1:01:28",
-    "medi_said": "حاولت أساعد بـ عشرة.",
-    "amal_said": "بي the dinner. ... عشا.",
-    "chat": "7aawalet assa3ed bi-el-3asha",
-    "wrong": "بـ عشرة",
-    "right": "بالعشا",
-    "kind": "grammar",
-    "tier": null,
-    "bucket": "D5",
-    "bucket2": null,
-    "mode": "speaking",
-    "signal": "prompt-then-fix",
-    "confidence": "high",
-    "why": "Engine wrote عشرة for عشا (TR-26 pair); he said bi 3asha with no el-, Amal prompted 'بي the dinner' and he said بـ الأشعة (bil-3asha).",
-    "english": "I tried to help with dinner"
-   },
-   "why": "Real: her English prompt 'the dinner' targets the missing el- after bi."
-  },
-  {
-   "id": "D15",
-   "verdict": "drop",
-   "why": "Not a slip: engine wrote مستحي, he says مستوي at 1:02:16 and Amal accepts it ('It works 'cause it's dinner') - both forms fine."
-  },
-  {
-   "id": "D16",
-   "verdict": "keep",
-   "row": {
-    "id": "1130-r3-13",
-    "t": "06:40",
-    "t_amal": "07:18",
-    "medi_said": "It was، it was a بش-بشيت؟ بشيت؟ ... I don't remember.",
-    "amal_said": "So بتشتي.",
-    "chat": "betshatti",
-    "wrong": "بشيت",
-    "right": "بتشتي",
-    "kind": "vocab-A",
-    "tier": 0,
-    "bucket": null,
-    "bucket2": null,
-    "mode": "speaking",
-    "signal": "asked",
-    "confidence": "medium",
-    "why": "Asked for the word Rinad uses for rain, he tried بشيت and said 'I don't remember'; Amal supplied بتشتي - a didn't-know.",
-    "english": "it rains"
-   },
-   "why": "He said he did not remember; she supplied the word. Tier 0."
-  },
-  {
-   "id": "D17",
-   "verdict": "drop",
-   "why": "A question, not a slip: 'How do I say... Is it-- Hold on. Fil miya?' is him asking the form; Amal voiced nothing and the chat alone is not a correction (GR-19)."
-  },
-  {
-   "id": "D18",
-   "verdict": "drop",
-   "why": "Duplicate of D3 (same العربي Marrakech slip, 6 s later)."
-  },
-  {
-   "id": "D19",
-   "verdict": "keep",
-   "row": {
-    "id": "1130-r3-14",
-    "t": "17:07",
-    "t_amal": null,
-    "medi_said": "هما يستعملوا الكلمة أكيد كتير، كتير، كتير.",
-    "amal_said": "شو يعني أكيد؟",
-    "chat": "humme byeste3malu el-kelme akeed",
-    "wrong": "يستعملوا",
-    "right": "بيستعملوا",
-    "kind": "grammar-B",
-    "tier": null,
-    "bucket": "B1",
-    "bucket2": null,
-    "mode": "speaking",
-    "signal": "none",
-    "confidence": "low",
-    "why": "Plain habitual present needs b- (byeste3melu, her chat); she only asked about أكيد. Low: the engine can drop a light b-.",
-    "english": "they use the word 'akeed' a lot"
-   },
-   "why": "Real missing b- she let pass."
-  },
-  {
-   "id": "D20",
-   "verdict": "keep",
-   "row": {
-    "id": "1130-r3-15",
+    "id": "1130-r3-23",
     "t": "18:18",
     "t_amal": "18:22",
     "medi_said": "مش فهمت، مش فهمت كل الكلمات. ما فهمت كل الكلمات.",
@@ -382,129 +380,47 @@
     "bucket2": null,
     "mode": "speaking",
     "signal": "recast",
-    "confidence": "low",
-    "why": "Verbs are negated with ma; he said مش فهمت twice and Amal said ما. Low: his own ما فهمت ends the same line, so it may be a self-fix that came before her ما (GR-22) - needs the audio.",
+    "confidence": "medium",
+    "why": "Verbs are negated with ma (C4); he said مش فهمت twice, and his line starts 4 s before her ما at 18:22, so his ما فهمت can be after her ما (word timing per r2); same pattern as agreed A19.",
     "english": "she didn't understand all the words"
    },
-   "why": "Kept low: her voiced ما lands at the end of his line; the transcript cannot show whose ما came first."
-  },
-  {
-   "id": "D21",
-   "verdict": "keep",
-   "row": {
-    "id": "1130-r3-16",
-    "t": "18:59",
-    "t_amal": "19:01",
-    "medi_said": "شوي من مسلسل؟ Little-- Oh yeah, a little of the،",
-    "amal_said": "أها. المسلسل.",
-    "chat": null,
-    "wrong": "مسلسل",
-    "right": "المسلسل",
-    "kind": "grammar",
-    "tier": null,
-    "bucket": "D5",
-    "bucket2": null,
-    "mode": "speaking",
-    "signal": "recast",
-    "confidence": "medium",
-    "why": "Repeating her من fix (A13) he dropped the el- he had before; Amal fixed it again with المسلسل - a new wrong form after her fix is its own slip (GR-32).",
-    "english": "a little of the show"
-   },
-   "why": "Separate from A13: a different error (el- dropped after min), fixed again by her."
-  },
-  {
-   "id": "D22",
-   "verdict": "keep",
-   "row": {
-    "id": "1130-r3-17",
-    "t": "25:52",
-    "t_amal": "25:58",
-    "medi_said": "inti or ana ha- hawalit.",
-    "amal_said": "حاولت. ... No it's still long. It is three consonants. حاولت.",
-    "chat": null,
-    "wrong": "hawalit",
-    "right": "حاولت",
-    "kind": "grammar",
-    "tier": null,
-    "bucket": "F2",
-    "bucket2": null,
-    "mode": "speaking",
-    "signal": "named-rule",
-    "confidence": "low",
-    "why": "She recast حاولت then named the rule that the aa stays long in the past; Latin text cannot show the vowel he said, so low.",
-    "english": "I tried"
-   },
-   "why": "Her recast came before his question, so it was a fix; F2 is sound shape (unscored by design)."
-  },
-  {
-   "id": "D23",
-   "verdict": "drop",
-   "why": "Cannot be verified: the engine text أن أله is garbled and Amal voiced no fix; only her chat shows arren 3alaih (GR-19)."
+   "why": "Two مش before any ما, and her voiced ما lands inside his line; medium because I cannot see word timings myself."
   },
   {
    "id": "D24",
-   "verdict": "keep",
-   "row": {
-    "id": "1130-r3-18",
-    "t": "32:00",
-    "t_amal": "32:03",
-    "medi_said": "بشيت، بشيت، بشيت.",
-    "amal_said": "No. بت شتي.",
-    "chat": null,
-    "wrong": "بشيت",
-    "right": "بتشتي",
-    "kind": "vocab-A",
-    "tier": 2,
-    "bucket": null,
-    "bucket2": null,
-    "mode": "speaking",
-    "signal": "explicit-no",
-    "confidence": "medium",
-    "why": "Asked for the rain verb 25 minutes after she taught it, he gave the wrong form بشيت; she said No and gave بتشتي (sheet 'it rains | Betshatti | بتشتي'). She later half-accepts a past reading ('I guess it is right'), hence medium.",
-    "english": "it rains"
-   },
-   "why": "Explicit No with the right form; a later moment than D16, so its own row."
+   "verdict": "drop",
+   "why": "Not a correction: he offered 'earthquake' as another Z-word ('el zaleh' is the engine cutting الزلزال); her 'زلزال is a z word' agrees with him."
   },
   {
    "id": "D25",
    "verdict": "drop",
-   "why": "Duplicate of D6 (same 'help' moment, 34:49-35:00)."
+   "why": "She withdrew it: after 'No. بت شتي' she said 'آه صح ... I guess it is right' (32:13); the target was unclear (she gave the present بتشتي, not شتت)."
   },
   {
    "id": "D26",
-   "verdict": "keep",
-   "row": {
-    "id": "1130-r3-19",
-    "t": "47:10",
-    "t_amal": "47:16",
-    "medi_said": "Apologize to؟ بسف",
-    "amal_said": "بتأسف.",
-    "chat": "bat2assaf la / min",
-    "wrong": "بسف",
-    "right": "بتأسف",
-    "kind": "vocab-A",
-    "tier": 2,
-    "bucket": null,
-    "bucket2": null,
-    "mode": "speaking",
-    "signal": "recast",
-    "confidence": "medium",
-    "why": "He dropped the t- of the verb (بسف for بتأسف); Amal recast بتأسف (sheet 'i apologize | Bat2assaf | بتأسف').",
-    "english": "I apologize"
-   },
-   "why": "Missing t- is more than a dropped hamza; she voiced the full form."
+   "verdict": "drop",
+   "why": "Duplicate of D12 (same 34:49-35:00 moment: أسيه / بسيد -> بساعد)."
   },
   {
    "id": "D27",
    "verdict": "drop",
-   "why": "S4: he said mawju3a with the ع dropped (مو جو / مو جوه) and Amal answered mm-hmm to his مو جوه - pronunciation, not a vocab slip."
+   "why": "Same moment as D19 and dropped for the same reason: she heard بحول (b- present), only vowel length (F2) was wrong."
+  },
+  {
+   "id": "D28",
+   "verdict": "drop",
+   "why": "Not a slip: he asked 'جاهز or مستوي?', and she allowed both ('It works cause it is dinner'; chat 'mistiwi/jaahez'). His مستحي is the engine for مستوي. The missing كان is already agreed A38."
   }
  ],
  "added": [],
  "challenges": [
   {
-   "id": "A11",
-   "why": "Possible self-fix: his 'أنا بدون، بدون شهر' and Amal's 'بدون' are both stamped 14:53, after his own 'Without hair' at 14:49 - whose بدون came first needs the audio (GR-22)."
+   "id": "A9",
+   "why": "bit mata (بتمطر) is correct Arabic for 'it rains'; her 'No, that's old' means she wanted the new word بتشتي just taught, not that his word was wrong."
+  },
+  {
+   "id": "A21",
+   "why": "'Honest' is his English gloss of صراحة (a meaning check, not Arabic production) and is the same confusion as D11 (صراحة for صريح) 6 s earlier - likely a double count."
   }
  ]
 }
