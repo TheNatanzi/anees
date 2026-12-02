@@ -2,8 +2,8 @@
  "about": "Is the hourly robot publishing? Written by scripts/pipeline_health.py (publish guard + hourly job); read by js/stale.js. stalled = no hourly publish for more than 2 h while work waits.",
  "last_publish_utc": "2026-12-01T00:20:13Z",
  "last_publish_sha": "00feb5af9be6f438de32e4aec5930330b6e00dee",
- "last_block_reason": "lesson_coverage: 1 gap(s): 2026-11-30 missing from: docs/data/sentence-ladder/2026-11-30.json, lesson audio (nothing committed under docs/lessons/<date>/audio/), sentence-ladder.json (Progress fluency ladder), word-bank-evidence.json (Word Bank), word-bank-audit.json (Word Bank audit); review_done: not run: the guard used its 300 s budget; lesson_type_read: not run: the guard used its 300 s bud...",
- "last_block_utc": "2026-12-01T22:06:00Z",
+ "last_block_reason": "clean_tree: 1 uncommitted change(s) in what would be published, e.g. docs/lessons/2026-11-30.html; rule_registry: timed out after 60 s; lesson_coverage: 1 gap(s): 2026-11-30 missing from: docs/data/sentence-ladder/2026-11-30.json, lesson audio (nothing committed under docs/lessons/<date>/audio/), sentence-ladder.json (Progress fluency ladder), word-bank-evidence.json (Word Bank), word-bank-audi...",
+ "last_block_utc": "2026-12-02T01:06:37Z",
  "first_block_reason": "lesson_coverage: 2 gap(s): 2026-11-30: lesson page but not in lessons.json (Lessons, Progress); 2026-11-30 missing from: lesson detail docs/data/lessons/2026-11-30.json, docs/data/sentence-ladder/2026-11-30.json, lesson audio (nothing committed under docs/lessons/<date>/audio/), sentence-ladder.json (Progress fluency ladder), grammar-console.json (Grammar), grammar-usage.json (Grammar %), accur...",
  "blocked_since_utc": "2026-12-01T00:27:02Z",
  "open_failures": [
@@ -14,11 +14,11 @@
  ],
  "pending": [
   "4 open failure(s): rehear-pages, reread:2026-11-17, review:2026-11-30, tutor",
-  "12 blocked push(es) since the last publish",
+  "13 blocked push(es) since the last publish",
   "second listen not applied: 2026-10-26, 2026-11-16, 2026-11-24, 2026-11-28, 2026-11-30"
  ],
- "hours_since_publish": 21.9,
+ "hours_since_publish": 24.8,
  "stalled": true,
- "generated_at": "2026-12-01T22:14:06Z",
- "plain_reason": "lesson_coverage: 1 gap(s): 2026-11-30 missing from: docs/data/sentence-ladder/2026-11-3..."
+ "generated_at": "2026-12-02T01:06:47Z",
+ "plain_reason": "it had unsaved files"
 }
