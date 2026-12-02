@@ -1,9 +1,89 @@
 {
  "rule": "AM-31",
- "updated": "2026-12-02T11:21:46-08:00",
+ "updated": "2026-12-02T12:36:02-08:00",
  "about": "Grammar the tutor added on her Tutor page: her words, Claude's rewrite as a rule with a letter-number, and her answer. Only her 'Yes, add it' adds the rule (scripts/tutor_grammar.py).",
- "waiting_for_tutor": 3,
+ "waiting_for_tutor": 4,
  "items": [
+  {
+   "sid": "heard-20261130-0537",
+   "text": "إذا بدك تحكي دقايق تحكي عشر.",
+   "example": "",
+   "at": "2026-12-02T20:35:43+00:00",
+   "state": "proposed",
+   "versions": [
+    {
+     "grammar": true,
+     "id": "E9",
+     "family": "E",
+     "name": "3ashara alone, 3ashar before noun",
+     "one_line": "Say 3ashara when the number ten stands alone, but 3ashar when you say the noun after it, as in ten minutes.",
+     "formula": "3ashara (alone) | 3ashar + da2aayeq",
+     "examples": [
+      {
+       "arabizi": "",
+       "arabic": "عشر دقايق.",
+       "english": "Ten minutes.",
+       "hers": true,
+       "date": "2026-10-06",
+       "t": "15:45"
+      },
+      {
+       "arabizi": "",
+       "arabic": "قبل عشر سنين",
+       "english": "ten years ago",
+       "hers": true,
+       "date": "2026-10-26",
+       "t": "39:29"
+      },
+      {
+       "arabizi": "",
+       "arabic": "طيب ليش ما كانت راح تتزوجك قبل عشر سنين؟",
+       "english": "Okay, why wouldn't she have married you ten years ago?",
+       "hers": true,
+       "date": "2026-10-26",
+       "t": "39:32"
+      },
+      {
+       "arabizi": "",
+       "arabic": "بس إذا لحالها عشرة.",
+       "english": "But if it's on its own, it's 3ashara.",
+       "hers": true,
+       "date": "2026-11-30",
+       "t": "05:41"
+      }
+     ],
+     "why": "She explained that the number changes form depending on whether 'minutes' is said after it or it stands alone, as in telling the time.",
+     "overlaps": {
+      "id": "E1",
+      "name": "number + noun",
+      "why": "E1 covers whether the noun after a number is singular or plural, not the number dropping its final -a."
+     },
+     "checked": {
+      "new": true,
+      "covered_by": null,
+      "why": "E1 covers 3-10 taking a plural, but none says that ten is 3ashara when alone and 3ashar before a counted noun.",
+      "her_examples": 4,
+      "cost_usd": 0.020874
+     },
+     "v": 1,
+     "made_at": "2026-12-02T20:35:43+00:00",
+     "model": "claude-sonnet-5-5",
+     "cost_usd": null,
+     "asked": null,
+     "heard_run": "2026-11-30",
+     "readers": [
+      "a"
+     ]
+    }
+   ],
+   "heard": {
+    "date": "2026-11-30",
+    "t": "05:37",
+    "quote": "إذا بدك تحكي دقايق تحكي عشر.",
+    "line": "Yes، if you want to. إذا بدك تحكي دقايق تحكي عشر.",
+    "before": "Isn't it عشر دقايق؟ عشر دي؟ Yeah."
+   }
+  },
   {
    "sid": "heard-20261128-3206",
    "text": "So now if you replace the m in فلوس and رشح you get the verb version. So برشح and بفلس.",

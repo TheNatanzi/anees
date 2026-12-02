@@ -1,15 +1,15 @@
 {
  "about": "Fast review mode (PG-50): the student's lines that hold Arabic in three tiers (1 unsure, 2 changed by the second listen, 3 confident; why listed), shown tier by tier; blind = the first 50 shown, without chips. Built by scripts/review_picker.py; display only.",
  "date": "2026-11-30",
- "all": 200,
- "unsure": 5,
- "unsure_n": 5,
+ "all": 211,
+ "unsure": 54,
+ "unsure_n": 54,
  "changed_n": 0,
- "confident_n": 195,
+ "confident_n": 157,
  "tier_n": {
-  "1": 5,
+  "1": 54,
   "2": 0,
-  "3": 195
+  "3": 157
  },
  "tiers": {
   "1": "unsure: a ✗ chip, the two readers disagree, the second listen held a change or no 2 of its 3 runs agree, or one of 5 random confident lines",
@@ -18,8 +18,8 @@
  },
  "blind_n": 50,
  "random_n": 5,
- "secs": 1960.3,
- "unsure_secs": 95.5,
+ "secs": 2028.2,
+ "unsure_secs": 707.7,
  "lines": [
   {
    "i": 0,
@@ -39,8 +39,8 @@
     "right": null,
     "from": "line"
    },
-   "order": 6,
-   "blind": true
+   "order": 55,
+   "blind": false
   },
   {
    "i": 2,
@@ -60,8 +60,8 @@
     "right": null,
     "from": "line"
    },
-   "order": 7,
-   "blind": true
+   "order": 56,
+   "blind": false
   },
   {
    "i": 4,
@@ -81,8 +81,8 @@
     "right": null,
     "from": "line"
    },
-   "order": 8,
-   "blind": true
+   "order": 57,
+   "blind": false
   },
   {
    "i": 6,
@@ -96,16 +96,19 @@
    "end": 73.02,
    "mmss": "00:51",
    "words": 7,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "✗ chip on it (ضليت على بيتي)",
+    "✗ chip on it (سيء)"
+   ],
    "propose": {
     "k": "grammar",
-    "said": "بيتي",
-    "right": null,
-    "from": "chip"
+    "said": "ضليت على بيتي",
+    "right": "ضليت في البيت",
+    "from": "readers"
    },
-   "order": 9,
+   "order": 1,
    "blind": true
   },
   {
@@ -126,8 +129,8 @@
     "right": null,
     "from": "line"
    },
-   "order": 10,
-   "blind": true
+   "order": 58,
+   "blind": false
   },
   {
    "i": 18,
@@ -149,8 +152,8 @@
     "right": null,
     "from": "chip"
    },
-   "order": 11,
-   "blind": true
+   "order": 59,
+   "blind": false
   },
   {
    "i": 22,
@@ -170,8 +173,8 @@
     "right": null,
     "from": "line"
    },
-   "order": 12,
-   "blind": true
+   "order": 60,
+   "blind": false
   },
   {
    "i": 24,
@@ -191,8 +194,8 @@
     "right": null,
     "from": "chip"
    },
-   "order": 13,
-   "blind": true
+   "order": 61,
+   "blind": false
   },
   {
    "i": 31,
@@ -212,8 +215,8 @@
     "right": null,
     "from": "line"
    },
-   "order": 14,
-   "blind": true
+   "order": 62,
+   "blind": false
   },
   {
    "i": 33,
@@ -234,8 +237,8 @@
     "right": null,
     "from": "line"
    },
-   "order": 15,
-   "blind": true
+   "order": 63,
+   "blind": false
   },
   {
    "i": 37,
@@ -256,13 +259,13 @@
    "unsure": false,
    "why": [],
    "propose": {
-    "k": "grammar",
-    "said": "حسيت",
-    "right": null,
-    "from": "chip"
+    "k": "vocab",
+    "said": "fluenzity",
+    "right": "فلوزت / كنت مفلوز",
+    "from": "readers"
    },
-   "order": 16,
-   "blind": true
+   "order": 64,
+   "blind": false
   },
   {
    "i": 51,
@@ -282,8 +285,8 @@
     "right": null,
     "from": "chip"
    },
-   "order": 17,
-   "blind": true
+   "order": 65,
+   "blind": false
   },
   {
    "i": 54,
@@ -304,8 +307,8 @@
     "right": null,
     "from": "chip"
    },
-   "order": 18,
-   "blind": true
+   "order": 66,
+   "blind": false
   },
   {
    "i": 57,
@@ -325,8 +328,8 @@
     "right": null,
     "from": "chip"
    },
-   "order": 19,
-   "blind": true
+   "order": 67,
+   "blind": false
   },
   {
    "i": 59,
@@ -350,8 +353,8 @@
     "right": null,
     "from": "chip"
    },
-   "order": 20,
-   "blind": true
+   "order": 68,
+   "blind": false
   },
   {
    "i": 66,
@@ -362,16 +365,18 @@
    "end": 237.06,
    "mmss": "03:50",
    "words": 4,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "the two readers disagreed (D1: only r1 found it)"
+   ],
    "propose": {
-    "k": "grammar",
-    "said": "كانوا",
-    "right": null,
-    "from": "chip"
+    "k": "vocab",
+    "said": "كانوا influenced دين",
+    "right": "كانوا مفلوزين",
+    "from": "readers"
    },
-   "order": 21,
+   "order": 2,
    "blind": true
   },
   {
@@ -395,8 +400,8 @@
     "right": null,
     "from": "chip"
    },
-   "order": 22,
-   "blind": true
+   "order": 69,
+   "blind": false
   },
   {
    "i": 74,
@@ -416,8 +421,8 @@
     "right": null,
     "from": "line"
    },
-   "order": 23,
-   "blind": true
+   "order": 70,
+   "blind": false
   },
   {
    "i": 76,
@@ -437,8 +442,8 @@
     "right": null,
     "from": "line"
    },
-   "order": 24,
-   "blind": true
+   "order": 71,
+   "blind": false
   },
   {
    "i": 81,
@@ -462,8 +467,8 @@
     "right": null,
     "from": "chip"
    },
-   "order": 25,
-   "blind": true
+   "order": 72,
+   "blind": false
   },
   {
    "i": 89,
@@ -475,16 +480,20 @@
    "end": 315.14,
    "mmss": "05:05",
    "words": 5,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "✗ chip on it (تنين أو عشر)",
+    "✗ chip on it (تنين)",
+    "✗ chip on it (عشر)"
+   ],
    "propose": {
     "k": "grammar",
-    "said": "أو",
-    "right": null,
-    "from": "chip"
+    "said": "تنين أو عشر",
+    "right": "الساعة تنتين و عشرة",
+    "from": "readers"
    },
-   "order": 26,
+   "order": 3,
    "blind": true
   },
   {
@@ -505,8 +514,8 @@
     "right": null,
     "from": "chip"
    },
-   "order": 27,
-   "blind": true
+   "order": 73,
+   "blind": false
   },
   {
    "i": 94,
@@ -526,8 +535,8 @@
     "right": null,
     "from": "chip"
    },
-   "order": 28,
-   "blind": true
+   "order": 74,
+   "blind": false
   },
   {
    "i": 98,
@@ -547,8 +556,8 @@
     "right": null,
     "from": "line"
    },
-   "order": 29,
-   "blind": true
+   "order": 75,
+   "blind": false
   },
   {
    "i": 100,
@@ -568,8 +577,8 @@
     "right": null,
     "from": "chip"
    },
-   "order": 30,
-   "blind": true
+   "order": 76,
+   "blind": false
   },
   {
    "i": 104,
@@ -585,13 +594,13 @@
    "unsure": false,
    "why": [],
    "propose": {
-    "k": "vocab",
-    "said": "عشر",
+    "k": "grammar",
+    "said": "عشر دقايق",
     "right": null,
-    "from": "line"
+    "from": "chip"
    },
-   "order": 31,
-   "blind": true
+   "order": 77,
+   "blind": false
   },
   {
    "i": 111,
@@ -606,16 +615,18 @@
    "end": 373.38,
    "mmss": "05:50",
    "words": 19,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "✗ chip on it (ليلة امبارح)"
+   ],
    "propose": {
-    "k": "grammar",
-    "said": "الجو",
-    "right": null,
-    "from": "chip"
+    "k": "vocab",
+    "said": "ليل امبارح",
+    "right": "ليلة امبارح",
+    "from": "readers"
    },
-   "order": 32,
+   "order": 4,
    "blind": true
   },
   {
@@ -636,8 +647,8 @@
     "right": null,
     "from": "chip"
    },
-   "order": 33,
-   "blind": true
+   "order": 78,
+   "blind": false
   },
   {
    "i": 121,
@@ -648,16 +659,18 @@
    "end": 399.1,
    "mmss": "06:23",
    "words": 3,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "the two readers disagreed (D16: only r2 found it)"
+   ],
    "propose": {
-    "k": "grammar",
-    "said": "الليل",
-    "right": null,
-    "from": "chip"
+    "k": "vocab",
+    "said": "بشيت",
+    "right": "بتشتي",
+    "from": "readers"
    },
-   "order": 34,
+   "order": 5,
    "blind": true
   },
   {
@@ -670,16 +683,18 @@
    "end": 403.52,
    "mmss": "06:39",
    "words": 3,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "the two readers disagreed (D16: only r2 found it)"
+   ],
    "propose": {
     "k": "vocab",
     "said": "بشيت",
-    "right": null,
-    "from": "line"
+    "right": "بتشتي",
+    "from": "readers"
    },
-   "order": 35,
+   "order": 6,
    "blind": true
   },
   {
@@ -700,8 +715,8 @@
     "right": null,
     "from": "line"
    },
-   "order": 36,
-   "blind": true
+   "order": 79,
+   "blind": false
   },
   {
    "i": 131,
@@ -722,8 +737,8 @@
     "right": null,
     "from": "line"
    },
-   "order": 37,
-   "blind": true
+   "order": 80,
+   "blind": false
   },
   {
    "i": 144,
@@ -743,8 +758,29 @@
     "right": null,
     "from": "line"
    },
-   "order": 38,
-   "blind": true
+   "order": 81,
+   "blind": false
+  },
+  {
+   "i": 151,
+   "parts": [
+    151
+   ],
+   "t": 515.56,
+   "end": 525.61,
+   "mmss": "08:35",
+   "words": 1,
+   "tier": 3,
+   "unsure": false,
+   "why": [],
+   "propose": {
+    "k": "vocab",
+    "said": "شتت",
+    "right": null,
+    "from": "chip"
+   },
+   "order": 82,
+   "blind": false
   },
   {
    "i": 155,
@@ -756,17 +792,19 @@
    "t": 527.2,
    "end": 535.67,
    "mmss": "08:47",
-   "words": 1,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "words": 2,
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "✗ chip on it (kul il)"
+   ],
    "propose": {
-    "k": "vocab",
-    "said": "kul",
-    "right": null,
-    "from": "line"
+    "k": "grammar",
+    "said": "kul il",
+    "right": "كل ليلة امبارح",
+    "from": "readers"
    },
-   "order": 39,
+   "order": 7,
    "blind": true
   },
   {
@@ -787,8 +825,8 @@
     "right": null,
     "from": "line"
    },
-   "order": 40,
-   "blind": true
+   "order": 83,
+   "blind": false
   },
   {
    "i": 162,
@@ -810,8 +848,8 @@
     "right": null,
     "from": "line"
    },
-   "order": 41,
-   "blind": true
+   "order": 84,
+   "blind": false
   },
   {
    "i": 170,
@@ -832,8 +870,32 @@
     "right": null,
     "from": "line"
    },
-   "order": 42,
-   "blind": true
+   "order": 85,
+   "blind": false
+  },
+  {
+   "i": 177,
+   "parts": [
+    177,
+    178,
+    179,
+    181
+   ],
+   "t": 596.46,
+   "end": 608.07,
+   "mmss": "09:56",
+   "words": 1,
+   "tier": 3,
+   "unsure": false,
+   "why": [],
+   "propose": {
+    "k": "grammar",
+    "said": "بتشتي",
+    "right": null,
+    "from": "chip"
+   },
+   "order": 86,
+   "blind": false
   },
   {
    "i": 183,
@@ -851,16 +913,18 @@
    "end": 648.05,
    "mmss": "10:10",
    "words": 4,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "the two readers disagreed (D2: only r1 found it)"
+   ],
    "propose": {
-    "k": "grammar",
-    "said": "الشتا",
-    "right": null,
-    "from": "chip"
+    "k": "vocab",
+    "said": "wahda kul il",
+    "right": "مرة واحدة في الأسبوع",
+    "from": "readers"
    },
-   "order": 43,
+   "order": 8,
    "blind": true
   },
   {
@@ -885,8 +949,8 @@
     "right": null,
     "from": "line"
    },
-   "order": 44,
-   "blind": true
+   "order": 87,
+   "blind": false
   },
   {
    "i": 215,
@@ -899,16 +963,18 @@
    "end": 724.91,
    "mmss": "11:55",
    "words": 3,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "✗ chip on it (bit shetti ala lama)"
+   ],
    "propose": {
     "k": "grammar",
-    "said": "لما",
-    "right": null,
-    "from": "chip"
+    "said": "bit shetti ala lama",
+    "right": "لما تشتي",
+    "from": "readers"
    },
-   "order": 45,
+   "order": 9,
    "blind": true
   },
   {
@@ -931,8 +997,8 @@
     "right": null,
     "from": "chip"
    },
-   "order": 46,
-   "blind": true
+   "order": 88,
+   "blind": false
   },
   {
    "i": 232,
@@ -952,8 +1018,8 @@
     "right": null,
     "from": "line"
    },
-   "order": 47,
-   "blind": true
+   "order": 89,
+   "blind": false
   },
   {
    "i": 235,
@@ -974,8 +1040,29 @@
     "right": null,
     "from": "chip"
    },
-   "order": 48,
-   "blind": true
+   "order": 90,
+   "blind": false
+  },
+  {
+   "i": 238,
+   "parts": [
+    238
+   ],
+   "t": 793.24,
+   "end": 794.88,
+   "mmss": "13:13",
+   "words": 1,
+   "tier": 3,
+   "unsure": false,
+   "why": [],
+   "propose": {
+    "k": "grammar",
+    "said": "قدرت",
+    "right": null,
+    "from": "chip"
+   },
+   "order": 91,
+   "blind": false
   },
   {
    "i": 240,
@@ -996,8 +1083,30 @@
     "right": null,
     "from": "chip"
    },
-   "order": 49,
-   "blind": true
+   "order": 92,
+   "blind": false
+  },
+  {
+   "i": 252,
+   "parts": [
+    252,
+    253
+   ],
+   "t": 827.18,
+   "end": 835.54,
+   "mmss": "13:47",
+   "words": 1,
+   "tier": 3,
+   "unsure": false,
+   "why": [],
+   "propose": {
+    "k": "vocab",
+    "said": "أفهم",
+    "right": null,
+    "from": "line"
+   },
+   "order": 93,
+   "blind": false
   },
   {
    "i": 255,
@@ -1019,8 +1128,8 @@
     "right": null,
     "from": "line"
    },
-   "order": 50,
-   "blind": true
+   "order": 94,
+   "blind": false
   },
   {
    "i": 261,
@@ -1031,17 +1140,19 @@
    "end": 867.86,
    "mmss": "14:17",
    "words": 2,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "the two readers disagreed (D17: only r2 found it)"
+   ],
    "propose": {
-    "k": "vocab",
-    "said": "Fil",
-    "right": null,
-    "from": "line"
+    "k": "grammar",
+    "said": "Fil miya",
+    "right": "bil-miyye",
+    "from": "readers"
    },
-   "order": 51,
-   "blind": false
+   "order": 10,
+   "blind": true
   },
   {
    "i": 263,
@@ -1056,12 +1167,12 @@
    "unsure": false,
    "why": [],
    "propose": {
-    "k": "grammar",
-    "said": "اللبنان",
-    "right": null,
-    "from": "chip"
+    "k": "vocab",
+    "said": "مش شعر",
+    "right": "بدون شعر",
+    "from": "readers"
    },
-   "order": 52,
+   "order": 95,
    "blind": false
   },
   {
@@ -1074,17 +1185,19 @@
    "end": 886.25,
    "mmss": "14:34",
    "words": 10,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "✗ chip on it (بدون شعر)"
+   ],
    "propose": {
-    "k": "grammar",
-    "said": "اسمه",
-    "right": null,
-    "from": "chip"
+    "k": "vocab",
+    "said": "مش شعر",
+    "right": "بدون شعر",
+    "from": "readers"
    },
-   "order": 53,
-   "blind": false
+   "order": 11,
+   "blind": true
   },
   {
    "i": 270,
@@ -1105,7 +1218,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 54,
+   "order": 96,
    "blind": false
   },
   {
@@ -1126,7 +1239,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 55,
+   "order": 97,
    "blind": false
   },
   {
@@ -1147,7 +1260,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 56,
+   "order": 98,
    "blind": false
   },
   {
@@ -1170,7 +1283,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 57,
+   "order": 99,
    "blind": false
   },
   {
@@ -1182,17 +1295,19 @@
    "end": 946.49,
    "mmss": "15:42",
    "words": 1,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "the two readers disagreed (D3: only r1 found it)"
+   ],
    "propose": {
     "k": "grammar",
-    "said": "العربي",
-    "right": null,
-    "from": "chip"
+    "said": "العربي Marrakech",
+    "right": "عربي Marrakech",
+    "from": "readers"
    },
-   "order": 58,
-   "blind": false
+   "order": 12,
+   "blind": true
   },
   {
    "i": 290,
@@ -1204,17 +1319,20 @@
    "end": 960.52,
    "mmss": "15:47",
    "words": 5,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "the two readers disagreed (D18: only r2 found it)",
+    "✗ chip on it (أكثر صعب)"
+   ],
    "propose": {
     "k": "grammar",
-    "said": "الالعربي",
-    "right": null,
-    "from": "chip"
+    "said": "أكثر صعب",
+    "right": "صعب أكتر",
+    "from": "readers"
    },
-   "order": 59,
-   "blind": false
+   "order": 13,
+   "blind": true
   },
   {
    "i": 293,
@@ -1236,7 +1354,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 60,
+   "order": 100,
    "blind": false
   },
   {
@@ -1260,7 +1378,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 61,
+   "order": 101,
    "blind": false
   },
   {
@@ -1282,7 +1400,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 62,
+   "order": 102,
    "blind": false
   },
   {
@@ -1304,7 +1422,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 63,
+   "order": 103,
    "blind": false
   },
   {
@@ -1317,17 +1435,19 @@
    "end": 1034.76,
    "mmss": "17:03",
    "words": 6,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "the two readers disagreed (D19: only r2 found it)"
+   ],
    "propose": {
     "k": "grammar",
-    "said": "الكلمة",
-    "right": null,
-    "from": "chip"
+    "said": "يستعملوا",
+    "right": "بيستعملوا",
+    "from": "readers"
    },
-   "order": 64,
-   "blind": false
+   "order": 14,
+   "blind": true
   },
   {
    "i": 319,
@@ -1348,7 +1468,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 65,
+   "order": 104,
    "blind": false
   },
   {
@@ -1366,12 +1486,12 @@
    "unsure": false,
    "why": [],
    "propose": {
-    "k": "vocab",
-    "said": "رناد",
+    "k": "grammar",
+    "said": "احتاجت",
     "right": null,
     "from": "chip"
    },
-   "order": 66,
+   "order": 105,
    "blind": false
   },
   {
@@ -1383,17 +1503,19 @@
    "end": 1110.12,
    "mmss": "18:18",
    "words": 9,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "the two readers disagreed (D20: only r2 found it)"
+   ],
    "propose": {
     "k": "grammar",
-    "said": "الكلمات",
-    "right": null,
-    "from": "chip"
+    "said": "مش فهمت",
+    "right": "ما فهمت",
+    "from": "readers"
    },
-   "order": 67,
-   "blind": false
+   "order": 15,
+   "blind": true
   },
   {
    "i": 344,
@@ -1413,7 +1535,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 68,
+   "order": 106,
    "blind": false
   },
   {
@@ -1428,17 +1550,19 @@
    "end": 1137.48,
    "mmss": "18:42",
    "words": 4,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "✗ chip on it (شوي المسلسل)"
+   ],
    "propose": {
     "k": "grammar",
-    "said": "المسلسل",
-    "right": null,
-    "from": "chip"
+    "said": "شوي المسلسل",
+    "right": "شوي من المسلسل",
+    "from": "readers"
    },
-   "order": 69,
-   "blind": false
+   "order": 16,
+   "blind": true
   },
   {
    "i": 353,
@@ -1449,17 +1573,20 @@
    "end": 1144.38,
    "mmss": "18:59",
    "words": 3,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "the two readers disagreed (D21: only r2 found it)",
+    "✗ chip on it (مسلسل)"
+   ],
    "propose": {
     "k": "grammar",
-    "said": "شوي من مسلسل",
-    "right": null,
-    "from": "chip"
+    "said": "مسلسل",
+    "right": "المسلسل",
+    "from": "readers"
    },
-   "order": 70,
-   "blind": false
+   "order": 17,
+   "blind": true
   },
   {
    "i": 355,
@@ -1483,7 +1610,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 71,
+   "order": 107,
    "blind": false
   },
   {
@@ -1504,7 +1631,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 72,
+   "order": 108,
    "blind": false
   },
   {
@@ -1526,7 +1653,28 @@
     "right": null,
     "from": "chip"
    },
-   "order": 73,
+   "order": 109,
+   "blind": false
+  },
+  {
+   "i": 391,
+   "parts": [
+    391
+   ],
+   "t": 1270.8,
+   "end": 1278.48,
+   "mmss": "21:10",
+   "words": 1,
+   "tier": 3,
+   "unsure": false,
+   "why": [],
+   "propose": {
+    "k": "vocab",
+    "said": "بصراحة",
+    "right": null,
+    "from": "line"
+   },
+   "order": 110,
    "blind": false
   },
   {
@@ -1547,7 +1695,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 74,
+   "order": 111,
    "blind": false
   },
   {
@@ -1568,7 +1716,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 75,
+   "order": 112,
    "blind": false
   },
   {
@@ -1589,7 +1737,140 @@
     "right": null,
     "from": "line"
    },
-   "order": 76,
+   "order": 113,
+   "blind": false
+  },
+  {
+   "i": 447,
+   "parts": [
+    447
+   ],
+   "t": 1426.1,
+   "end": 1428.72,
+   "mmss": "23:46",
+   "words": 1,
+   "tier": 3,
+   "unsure": false,
+   "why": [],
+   "propose": {
+    "k": "grammar",
+    "said": "بحاول",
+    "right": null,
+    "from": "chip"
+   },
+   "order": 114,
+   "blind": false
+  },
+  {
+   "i": 449,
+   "parts": [
+    449
+   ],
+   "t": 1428.92,
+   "end": 1433.92,
+   "mmss": "23:48",
+   "words": 1,
+   "tier": 3,
+   "unsure": false,
+   "why": [],
+   "propose": {
+    "k": "grammar",
+    "said": "بحاول",
+    "right": null,
+    "from": "chip"
+   },
+   "order": 115,
+   "blind": false
+  },
+  {
+   "i": 456,
+   "parts": [
+    456,
+    457
+   ],
+   "t": 1453.92,
+   "end": 1456.32,
+   "mmss": "24:13",
+   "words": 1,
+   "tier": 3,
+   "unsure": false,
+   "why": [],
+   "propose": {
+    "k": "grammar",
+    "said": "بحاول",
+    "right": null,
+    "from": "chip"
+   },
+   "order": 116,
+   "blind": false
+  },
+  {
+   "i": 459,
+   "parts": [
+    459
+   ],
+   "t": 1457.9,
+   "end": 1462.44,
+   "mmss": "24:17",
+   "words": 1,
+   "tier": 3,
+   "unsure": false,
+   "why": [],
+   "propose": {
+    "k": "grammar",
+    "said": "بحاول",
+    "right": null,
+    "from": "chip"
+   },
+   "order": 117,
+   "blind": false
+  },
+  {
+   "i": 487,
+   "parts": [
+    487,
+    488,
+    489
+   ],
+   "t": 1529.42,
+   "end": 1537.35,
+   "mmss": "25:29",
+   "words": 1,
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "random check: one of 5 confident lines picked by the date"
+   ],
+   "propose": {
+    "k": "vocab",
+    "said": "حاول",
+    "right": null,
+    "from": "line"
+   },
+   "random": true,
+   "order": 18,
+   "blind": true
+  },
+  {
+   "i": 491,
+   "parts": [
+    491,
+    492
+   ],
+   "t": 1537.72,
+   "end": 1543.76,
+   "mmss": "25:37",
+   "words": 2,
+   "tier": 3,
+   "unsure": false,
+   "why": [],
+   "propose": {
+    "k": "vocab",
+    "said": "حاول",
+    "right": null,
+    "from": "line"
+   },
+   "order": 118,
    "blind": false
   },
   {
@@ -1610,7 +1891,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 77,
+   "order": 119,
    "blind": false
   },
   {
@@ -1633,7 +1914,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 78,
+   "order": 120,
    "blind": false
   },
   {
@@ -1655,7 +1936,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 79,
+   "order": 121,
    "blind": false
   },
   {
@@ -1676,7 +1957,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 80,
+   "order": 122,
    "blind": false
   },
   {
@@ -1699,7 +1980,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 81,
+   "order": 123,
    "blind": false
   },
   {
@@ -1713,17 +1994,19 @@
    "end": 1677.11,
    "mmss": "27:40",
    "words": 2,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "✗ chip on it (حاولت الواجب)"
+   ],
    "propose": {
     "k": "grammar",
-    "said": "الواجب",
-    "right": null,
-    "from": "chip"
+    "said": "حاولت الواجب",
+    "right": "حاولت أعمل الواجب",
+    "from": "readers"
    },
-   "order": 82,
-   "blind": false
+   "order": 19,
+   "blind": true
   },
   {
    "i": 532,
@@ -1743,7 +2026,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 83,
+   "order": 124,
    "blind": false
   },
   {
@@ -1764,7 +2047,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 84,
+   "order": 125,
    "blind": false
   },
   {
@@ -1786,7 +2069,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 85,
+   "order": 126,
    "blind": false
   },
   {
@@ -1800,17 +2083,19 @@
    "end": 1737.57,
    "mmss": "28:46",
    "words": 1,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "✗ chip on it (ما شفت)"
+   ],
    "propose": {
     "k": "grammar",
-    "said": "شفت",
-    "right": null,
-    "from": "chip"
+    "said": "ما شفت",
+    "right": "ما شفته",
+    "from": "readers"
    },
-   "order": 86,
-   "blind": false
+   "order": 20,
+   "blind": true
   },
   {
    "i": 555,
@@ -1824,17 +2109,19 @@
    "end": 1756.37,
    "mmss": "28:57",
    "words": 10,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "✗ chip on it (مش شفت)"
+   ],
    "propose": {
     "k": "grammar",
-    "said": "الليلة",
-    "right": null,
-    "from": "chip"
+    "said": "مش شفت",
+    "right": "ما شفت",
+    "from": "readers"
    },
-   "order": 87,
-   "blind": false
+   "order": 21,
+   "blind": true
   },
   {
    "i": 560,
@@ -1854,7 +2141,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 88,
+   "order": 127,
    "blind": false
   },
   {
@@ -1875,7 +2162,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 89,
+   "order": 128,
    "blind": false
   },
   {
@@ -1898,7 +2185,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 90,
+   "order": 129,
    "blind": false
   },
   {
@@ -1913,17 +2200,19 @@
    "end": 1800.87,
    "mmss": "29:46",
    "words": 6,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "✗ chip on it (لازم أعمل)"
+   ],
    "propose": {
     "k": "grammar",
-    "said": "أنا صحيت متأخر و",
-    "right": null,
-    "from": "chip"
+    "said": "لازم أعمل",
+    "right": "كان لازم أعمل",
+    "from": "readers"
    },
-   "order": 91,
-   "blind": false
+   "order": 22,
+   "blind": true
   },
   {
    "i": 574,
@@ -1943,7 +2232,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 92,
+   "order": 130,
    "blind": false
   },
   {
@@ -1964,7 +2253,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 93,
+   "order": 131,
    "blind": false
   },
   {
@@ -1980,17 +2269,19 @@
    "end": 1857.74,
    "mmss": "30:35",
    "words": 5,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "the two readers disagreed (D23: only r2 found it)"
+   ],
    "propose": {
-    "k": "vocab",
-    "said": "حاولت",
-    "right": null,
-    "from": "line"
+    "k": "grammar",
+    "said": "أله",
+    "right": "أرن عليه",
+    "from": "readers"
    },
-   "order": 94,
-   "blind": false
+   "order": 23,
+   "blind": true
   },
   {
    "i": 587,
@@ -2005,17 +2296,19 @@
    "end": 1873.88,
    "mmss": "30:59",
    "words": 3,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "the two readers disagreed (D4: matched but differ on kind, tier)"
+   ],
    "propose": {
     "k": "vocab",
-    "said": "بس",
-    "right": null,
-    "from": "line"
+    "said": "مرده",
+    "right": "ما رد",
+    "from": "readers"
    },
-   "order": 95,
-   "blind": false
+   "order": 24,
+   "blind": true
   },
   {
    "i": 593,
@@ -2035,7 +2328,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 96,
+   "order": 132,
    "blind": false
   },
   {
@@ -2056,7 +2349,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 97,
+   "order": 133,
    "blind": false
   },
   {
@@ -2077,7 +2370,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 98,
+   "order": 134,
    "blind": false
   },
   {
@@ -2101,7 +2394,7 @@
     "from": "line"
    },
    "random": true,
-   "order": 1,
+   "order": 25,
    "blind": true
   },
   {
@@ -2122,7 +2415,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 99,
+   "order": 135,
    "blind": false
   },
   {
@@ -2143,7 +2436,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 100,
+   "order": 136,
    "blind": false
   },
   {
@@ -2156,17 +2449,19 @@
    "end": 1926.16,
    "mmss": "31:56",
    "words": 3,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "the two readers disagreed (D24: only r2 found it)"
+   ],
    "propose": {
     "k": "vocab",
     "said": "بشيت",
-    "right": null,
-    "from": "line"
+    "right": "بتشتي",
+    "from": "readers"
    },
-   "order": 101,
-   "blind": false
+   "order": 26,
+   "blind": true
   },
   {
    "i": 612,
@@ -2186,7 +2481,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 102,
+   "order": 137,
    "blind": false
   },
   {
@@ -2208,7 +2503,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 103,
+   "order": 138,
    "blind": false
   },
   {
@@ -2230,7 +2525,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 104,
+   "order": 139,
    "blind": false
   },
   {
@@ -2249,10 +2544,10 @@
    "propose": {
     "k": "vocab",
     "said": "صراحين",
-    "right": null,
-    "from": "line"
+    "right": "صريح",
+    "from": "readers"
    },
-   "order": 105,
+   "order": 140,
    "blind": false
   },
   {
@@ -2273,7 +2568,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 106,
+   "order": 141,
    "blind": false
   },
   {
@@ -2294,7 +2589,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 107,
+   "order": 142,
    "blind": false
   },
   {
@@ -2316,7 +2611,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 108,
+   "order": 143,
    "blind": false
   },
   {
@@ -2337,7 +2632,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 109,
+   "order": 144,
    "blind": false
   },
   {
@@ -2361,7 +2656,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 110,
+   "order": 145,
    "blind": false
   },
   {
@@ -2384,7 +2679,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 111,
+   "order": 146,
    "blind": false
   },
   {
@@ -2401,17 +2696,21 @@
    "end": 2097.46,
    "mmss": "34:34",
    "words": 2,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "the two readers disagreed (D6: only r1 found it)",
+    "the two readers disagreed (D25: only r2 found it)",
+    "✗ chip on it (أساعد)"
+   ],
    "propose": {
-    "k": "grammar",
-    "said": "بديك",
-    "right": null,
-    "from": "chip"
+    "k": "vocab",
+    "said": "أسيه",
+    "right": "أساعد",
+    "from": "readers"
    },
-   "order": 112,
-   "blind": false
+   "order": 27,
+   "blind": true
   },
   {
    "i": 662,
@@ -2422,17 +2721,19 @@
    "end": 2099.23,
    "mmss": "34:57",
    "words": 1,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "the two readers disagreed (D25: only r2 found it)"
+   ],
    "propose": {
     "k": "vocab",
     "said": "بسيد",
-    "right": null,
-    "from": "line"
+    "right": "بساعد",
+    "from": "readers"
    },
-   "order": 113,
-   "blind": false
+   "order": 28,
+   "blind": true
   },
   {
    "i": 664,
@@ -2443,17 +2744,19 @@
    "end": 2114.62,
    "mmss": "35:02",
    "words": 5,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "✗ chip on it (بساعدك)"
+   ],
    "propose": {
     "k": "grammar",
-    "said": "بساعد",
-    "right": null,
-    "from": "chip"
+    "said": "بساعدك",
+    "right": "أساعدك",
+    "from": "readers"
    },
-   "order": 114,
-   "blind": false
+   "order": 29,
+   "blind": true
   },
   {
    "i": 668,
@@ -2475,7 +2778,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 115,
+   "order": 147,
    "blind": false
   },
   {
@@ -2496,7 +2799,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 116,
+   "order": 148,
    "blind": false
   },
   {
@@ -2508,17 +2811,19 @@
    "end": 2157.47,
    "mmss": "35:56",
    "words": 2,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "✗ chip on it (مساعدة)"
+   ],
    "propose": {
     "k": "vocab",
-    "said": "بس",
-    "right": null,
-    "from": "line"
+    "said": "مساعد",
+    "right": "مساعدة",
+    "from": "readers"
    },
-   "order": 117,
-   "blind": false
+   "order": 30,
+   "blind": true
   },
   {
    "i": 681,
@@ -2539,7 +2844,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 118,
+   "order": 149,
    "blind": false
   },
   {
@@ -2562,7 +2867,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 119,
+   "order": 150,
    "blind": false
   },
   {
@@ -2574,17 +2879,19 @@
    "end": 2187.14,
    "mmss": "36:22",
    "words": 1,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "✗ chip on it (مساعدهم)"
+   ],
    "propose": {
-    "k": "vocab",
+    "k": "grammar",
     "said": "مساعدهم",
-    "right": null,
-    "from": "line"
+    "right": "مساعدتهم",
+    "from": "readers"
    },
-   "order": 120,
-   "blind": false
+   "order": 31,
+   "blind": true
   },
   {
    "i": 691,
@@ -2605,7 +2912,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 121,
+   "order": 151,
    "blind": false
   },
   {
@@ -2626,7 +2933,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 122,
+   "order": 152,
    "blind": false
   },
   {
@@ -2638,17 +2945,19 @@
    "end": 2203.23,
    "mmss": "36:40",
    "words": 1,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "✗ chip on it (مشروع)"
+   ],
    "propose": {
     "k": "vocab",
-    "said": "بي",
-    "right": null,
-    "from": "chip"
+    "said": "project",
+    "right": "مشروع",
+    "from": "readers"
    },
-   "order": 123,
-   "blind": false
+   "order": 32,
+   "blind": true
   },
   {
    "i": 698,
@@ -2669,7 +2978,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 124,
+   "order": 153,
    "blind": false
   },
   {
@@ -2690,7 +2999,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 125,
+   "order": 154,
    "blind": false
   },
   {
@@ -2706,12 +3015,12 @@
    "unsure": false,
    "why": [],
    "propose": {
-    "k": "vocab",
-    "said": "مشاري",
+    "k": "grammar",
+    "said": "مشاريع",
     "right": null,
-    "from": "line"
+    "from": "chip"
    },
-   "order": 126,
+   "order": 155,
    "blind": false
   },
   {
@@ -2728,17 +3037,19 @@
    "end": 2255.43,
    "mmss": "37:16",
    "words": 3,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "✗ chip on it (أفلوز)"
+   ],
    "propose": {
-    "k": "grammar",
-    "said": "بكرة",
-    "right": null,
-    "from": "chip"
+    "k": "vocab",
+    "said": "ألفنزا",
+    "right": "أفلوز",
+    "from": "readers"
    },
-   "order": 127,
-   "blind": false
+   "order": 33,
+   "blind": true
   },
   {
    "i": 716,
@@ -2752,17 +3063,19 @@
    "end": 2278.25,
    "mmss": "37:37",
    "words": 4,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "the two readers disagreed (D7: only r1 found it)"
+   ],
    "propose": {
-    "k": "grammar",
-    "said": "الآآ",
-    "right": null,
-    "from": "chip"
+    "k": "vocab",
+    "said": "مشروحي / مشاهيري",
+    "right": "مشاريعي",
+    "from": "readers"
    },
-   "order": 128,
-   "blind": false
+   "order": 34,
+   "blind": true
   },
   {
    "i": 721,
@@ -2783,7 +3096,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 129,
+   "order": 156,
    "blind": false
   },
   {
@@ -2805,7 +3118,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 130,
+   "order": 157,
    "blind": false
   },
   {
@@ -2828,7 +3141,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 131,
+   "order": 158,
    "blind": false
   },
   {
@@ -2851,7 +3164,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 132,
+   "order": 159,
    "blind": false
   },
   {
@@ -2866,17 +3179,19 @@
    "end": 2389.83,
    "mmss": "39:26",
    "words": 7,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "the two readers disagreed (D8: only r1 found it)"
+   ],
    "propose": {
     "k": "grammar",
-    "said": "بكره",
-    "right": null,
-    "from": "chip"
+    "said": "مشروعي",
+    "right": "مشاريعي",
+    "from": "readers"
    },
-   "order": 133,
-   "blind": false
+   "order": 35,
+   "blind": true
   },
   {
    "i": 746,
@@ -2892,12 +3207,12 @@
    "unsure": false,
    "why": [],
    "propose": {
-    "k": "vocab",
-    "said": "بي",
+    "k": "grammar",
+    "said": "بساعد",
     "right": null,
     "from": "chip"
    },
-   "order": 134,
+   "order": 160,
    "blind": false
   },
   {
@@ -2928,7 +3243,7 @@
     "from": "chip"
    },
    "random": true,
-   "order": 2,
+   "order": 36,
    "blind": true
   },
   {
@@ -2948,11 +3263,11 @@
    "why": [],
    "propose": {
     "k": "grammar",
-    "said": "بحس",
-    "right": null,
-    "from": "chip"
+    "said": "بحس بي سيئ",
+    "right": "بحس إنه أنا ...",
+    "from": "readers"
    },
-   "order": 135,
+   "order": 161,
    "blind": false
   },
   {
@@ -2972,12 +3287,12 @@
    ],
    "propose": {
     "k": "grammar",
-    "said": "بحس",
-    "right": null,
-    "from": "chip"
+    "said": "بحس بتعبان",
+    "right": "بحس بتعب",
+    "from": "readers"
    },
    "random": true,
-   "order": 3,
+   "order": 37,
    "blind": true
   },
   {
@@ -2998,7 +3313,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 136,
+   "order": 162,
    "blind": false
   },
   {
@@ -3019,7 +3334,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 137,
+   "order": 163,
    "blind": false
   },
   {
@@ -3041,7 +3356,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 138,
+   "order": 164,
    "blind": false
   },
   {
@@ -3062,7 +3377,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 139,
+   "order": 165,
    "blind": false
   },
   {
@@ -3089,7 +3404,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 140,
+   "order": 166,
    "blind": false
   },
   {
@@ -3106,11 +3421,11 @@
    "why": [],
    "propose": {
     "k": "vocab",
-    "said": "هسي",
+    "said": "حسي",
     "right": null,
-    "from": "line"
+    "from": "chip"
    },
-   "order": 141,
+   "order": 167,
    "blind": false
   },
   {
@@ -3122,17 +3437,19 @@
    "end": 2731.67,
    "mmss": "45:31",
    "words": 2,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "✗ chip on it (حسي بي)"
+   ],
    "propose": {
-    "k": "vocab",
-    "said": "بي",
-    "right": null,
-    "from": "chip"
+    "k": "grammar",
+    "said": "حسي بي",
+    "right": "حسي فيي",
+    "from": "readers"
    },
-   "order": 142,
-   "blind": false
+   "order": 38,
+   "blind": true
   },
   {
    "i": 840,
@@ -3152,7 +3469,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 143,
+   "order": 168,
    "blind": false
   },
   {
@@ -3169,12 +3486,12 @@
    "unsure": false,
    "why": [],
    "propose": {
-    "k": "vocab",
-    "said": "بهس",
+    "k": "grammar",
+    "said": "بحس",
     "right": null,
-    "from": "line"
+    "from": "chip"
    },
-   "order": 144,
+   "order": 169,
    "blind": false
   },
   {
@@ -3196,7 +3513,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 145,
+   "order": 170,
    "blind": false
   },
   {
@@ -3208,17 +3525,21 @@
    "end": 2797.57,
    "mmss": "46:29",
    "words": 4,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "the two readers disagreed (D9: matched but differ on bucket)",
+    "the two readers disagreed (D10: matched but differ on bucket)",
+    "✗ chip on it (بهسك / بهسبيك)"
+   ],
    "propose": {
-    "k": "vocab",
-    "said": "بهسك",
-    "right": null,
-    "from": "line"
+    "k": "grammar",
+    "said": "بهسك / بهسبيك",
+    "right": "بحس فيك",
+    "from": "readers"
    },
-   "order": 146,
-   "blind": false
+   "order": 39,
+   "blind": true
   },
   {
    "i": 858,
@@ -3229,17 +3550,19 @@
    "end": 2802.69,
    "mmss": "46:37",
    "words": 2,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "the two readers disagreed (D10: matched but differ on bucket)"
+   ],
    "propose": {
-    "k": "vocab",
-    "said": "بهس",
-    "right": null,
-    "from": "line"
+    "k": "grammar",
+    "said": "فيك",
+    "right": "فيكي",
+    "from": "readers"
    },
-   "order": 147,
-   "blind": false
+   "order": 40,
+   "blind": true
   },
   {
    "i": 861,
@@ -3254,12 +3577,12 @@
    "unsure": false,
    "why": [],
    "propose": {
-    "k": "vocab",
-    "said": "بهس",
+    "k": "grammar",
+    "said": "بحس",
     "right": null,
-    "from": "line"
+    "from": "chip"
    },
-   "order": 148,
+   "order": 171,
    "blind": false
   },
   {
@@ -3271,17 +3594,19 @@
    "end": 2829.97,
    "mmss": "46:52",
    "words": 1,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "the two readers disagreed (D26: only r2 found it)"
+   ],
    "propose": {
     "k": "vocab",
-    "said": "بهس",
-    "right": null,
-    "from": "line"
+    "said": "بسف",
+    "right": "بتأسف",
+    "from": "readers"
    },
-   "order": 149,
-   "blind": false
+   "order": 41,
+   "blind": true
   },
   {
    "i": 869,
@@ -3292,17 +3617,19 @@
    "end": 2834.61,
    "mmss": "47:10",
    "words": 1,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "the two readers disagreed (D26: only r2 found it)"
+   ],
    "propose": {
     "k": "vocab",
     "said": "بسف",
-    "right": null,
-    "from": "line"
+    "right": "بتأسف",
+    "from": "readers"
    },
-   "order": 150,
-   "blind": false
+   "order": 42,
+   "blind": true
   },
   {
    "i": 871,
@@ -3322,7 +3649,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 151,
+   "order": 172,
    "blind": false
   },
   {
@@ -3344,7 +3671,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 152,
+   "order": 173,
    "blind": false
   },
   {
@@ -3356,17 +3683,19 @@
    "end": 2848.15,
    "mmss": "47:27",
    "words": 1,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "the two readers disagreed (D11: only r1 found it)"
+   ],
    "propose": {
-    "k": "vocab",
+    "k": "grammar",
     "said": "زعلة",
-    "right": null,
-    "from": "line"
+    "right": "من",
+    "from": "readers"
    },
-   "order": 153,
-   "blind": false
+   "order": 43,
+   "blind": true
   },
   {
    "i": 905,
@@ -3389,7 +3718,7 @@
     "from": "chip"
    },
    "random": true,
-   "order": 4,
+   "order": 44,
    "blind": true
   },
   {
@@ -3410,7 +3739,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 154,
+   "order": 174,
    "blind": false
   },
   {
@@ -3433,7 +3762,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 155,
+   "order": 175,
    "blind": false
   },
   {
@@ -3455,7 +3784,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 156,
+   "order": 176,
    "blind": false
   },
   {
@@ -3476,7 +3805,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 157,
+   "order": 177,
    "blind": false
   },
   {
@@ -3497,7 +3826,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 158,
+   "order": 178,
    "blind": false
   },
   {
@@ -3519,7 +3848,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 159,
+   "order": 179,
    "blind": false
   },
   {
@@ -3540,7 +3869,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 160,
+   "order": 180,
    "blind": false
   },
   {
@@ -3555,16 +3884,15 @@
    "tier": 1,
    "unsure": true,
    "why": [
-    "random check: one of 5 confident lines picked by the date"
+    "✗ chip on it (بي غلط)"
    ],
    "propose": {
     "k": "grammar",
-    "said": "صراحة",
-    "right": null,
-    "from": "chip"
+    "said": "بي غلط",
+    "right": "بالغلط",
+    "from": "readers"
    },
-   "random": true,
-   "order": 5,
+   "order": 45,
    "blind": true
   },
   {
@@ -3587,7 +3915,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 161,
+   "order": 181,
    "blind": false
   },
   {
@@ -3603,12 +3931,12 @@
    "unsure": false,
    "why": [],
    "propose": {
-    "k": "vocab",
-    "said": "بي",
-    "right": null,
-    "from": "chip"
+    "k": "grammar",
+    "said": "بي قصد",
+    "right": "بالقصد",
+    "from": "readers"
    },
-   "order": 162,
+   "order": 182,
    "blind": false
   },
   {
@@ -3620,17 +3948,20 @@
    "end": 3072.82,
    "mmss": "51:09",
    "words": 1,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "the two readers disagreed (D12: matched but differ on bucket)",
+    "✗ chip on it (أحول)"
+   ],
    "propose": {
-    "k": "vocab",
+    "k": "grammar",
     "said": "أحول",
-    "right": null,
-    "from": "line"
+    "right": "بحاول",
+    "from": "readers"
    },
-   "order": 163,
-   "blind": false
+   "order": 46,
+   "blind": true
   },
   {
    "i": 956,
@@ -3648,9 +3979,9 @@
     "k": "vocab",
     "said": "أحول",
     "right": null,
-    "from": "line"
+    "from": "chip"
    },
-   "order": 164,
+   "order": 183,
    "blind": false
   },
   {
@@ -3671,7 +4002,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 165,
+   "order": 184,
    "blind": false
   },
   {
@@ -3689,17 +4020,19 @@
    "end": 3132.6,
    "mmss": "51:34",
    "words": 8,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "✗ chip on it (ما بحبه)"
+   ],
    "propose": {
     "k": "grammar",
-    "said": "بحاول",
-    "right": null,
-    "from": "chip"
+    "said": "ما بحبه",
+    "right": "ما حبيته",
+    "from": "readers"
    },
-   "order": 166,
-   "blind": false
+   "order": 47,
+   "blind": true
   },
   {
    "i": 970,
@@ -3720,7 +4053,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 167,
+   "order": 185,
    "blind": false
   },
   {
@@ -3741,7 +4074,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 168,
+   "order": 186,
    "blind": false
   },
   {
@@ -3757,12 +4090,12 @@
    "unsure": false,
    "why": [],
    "propose": {
-    "k": "vocab",
-    "said": "بحث",
+    "k": "grammar",
+    "said": "بحس",
     "right": null,
-    "from": "line"
+    "from": "chip"
    },
-   "order": 169,
+   "order": 187,
    "blind": false
   },
   {
@@ -3780,12 +4113,12 @@
    "unsure": false,
    "why": [],
    "propose": {
-    "k": "grammar",
-    "said": "آآآ بحث بي",
+    "k": "vocab",
+    "said": "بي",
     "right": null,
     "from": "chip"
    },
-   "order": 170,
+   "order": 188,
    "blind": false
   },
   {
@@ -3806,7 +4139,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 171,
+   "order": 189,
    "blind": false
   },
   {
@@ -3824,11 +4157,11 @@
    "why": [],
    "propose": {
     "k": "vocab",
-    "said": "بوجه",
-    "right": null,
-    "from": "line"
+    "said": "بنواجه",
+    "right": "بتوجع",
+    "from": "readers"
    },
-   "order": 172,
+   "order": 190,
    "blind": false
   },
   {
@@ -3844,12 +4177,12 @@
    "unsure": false,
    "why": [],
    "propose": {
-    "k": "vocab",
-    "said": "بتواجه",
+    "k": "grammar",
+    "said": "بتوجع",
     "right": null,
-    "from": "line"
+    "from": "chip"
    },
-   "order": 173,
+   "order": 191,
    "blind": false
   },
   {
@@ -3861,17 +4194,19 @@
    "end": 3223.75,
    "mmss": "53:40",
    "words": 2,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "the two readers disagreed (D27: only r2 found it)"
+   ],
    "propose": {
     "k": "vocab",
-    "said": "مو",
-    "right": null,
-    "from": "line"
+    "said": "مو جو",
+    "right": "موجوعة",
+    "from": "readers"
    },
-   "order": 174,
-   "blind": false
+   "order": 48,
+   "blind": true
   },
   {
    "i": 1002,
@@ -3891,7 +4226,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 175,
+   "order": 192,
    "blind": false
   },
   {
@@ -3912,7 +4247,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 176,
+   "order": 193,
    "blind": false
   },
   {
@@ -3935,17 +4270,19 @@
    "end": 3290.64,
    "mmss": "53:57",
    "words": 12,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "✗ chip on it (أشتغل)"
+   ],
    "propose": {
     "k": "grammar",
-    "said": "أبوي",
-    "right": null,
-    "from": "chip"
+    "said": "أشتغل",
+    "right": "يشتغل",
+    "from": "readers"
    },
-   "order": 177,
-   "blind": false
+   "order": 49,
+   "blind": true
   },
   {
    "i": 1020,
@@ -3966,7 +4303,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 178,
+   "order": 194,
    "blind": false
   },
   {
@@ -3987,7 +4324,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 179,
+   "order": 195,
    "blind": false
   },
   {
@@ -4008,7 +4345,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 180,
+   "order": 196,
    "blind": false
   },
   {
@@ -4031,7 +4368,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 181,
+   "order": 197,
    "blind": false
   },
   {
@@ -4045,17 +4382,19 @@
    "end": 3366.18,
    "mmss": "55:56",
    "words": 3,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "✗ chip on it (بشطي)"
+   ],
    "propose": {
-    "k": "vocab",
-    "said": "عشان",
-    "right": null,
-    "from": "line"
+    "k": "grammar",
+    "said": "بشطي",
+    "right": "شتت",
+    "from": "readers"
    },
-   "order": 182,
-   "blind": false
+   "order": 50,
+   "blind": true
   },
   {
    "i": 1045,
@@ -4077,7 +4416,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 183,
+   "order": 198,
    "blind": false
   },
   {
@@ -4091,16 +4430,19 @@
    "end": 3486.92,
    "mmss": "57:58",
    "words": 3,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "the two readers disagreed (D13: matched but differ on tier)",
+    "✗ chip on it (بوصل)"
+   ],
    "propose": {
     "k": "vocab",
     "said": "بسول",
-    "right": null,
-    "from": "line"
+    "right": "بوصل",
+    "from": "readers"
    },
-   "order": 184,
+   "order": 51,
    "blind": false
   },
   {
@@ -4121,7 +4463,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 185,
+   "order": 199,
    "blind": false
   },
   {
@@ -4147,7 +4489,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 186,
+   "order": 200,
    "blind": false
   },
   {
@@ -4168,7 +4510,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 187,
+   "order": 201,
    "blind": false
   },
   {
@@ -4181,16 +4523,18 @@
    "end": 3571.9,
    "mmss": "59:24",
    "words": 3,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "✗ chip on it (نوصل)"
+   ],
    "propose": {
-    "k": "vocab",
-    "said": "حاولنا",
-    "right": null,
-    "from": "line"
+    "k": "grammar",
+    "said": "نوصل",
+    "right": "نوصلهم",
+    "from": "readers"
    },
-   "order": 188,
+   "order": 52,
    "blind": false
   },
   {
@@ -4213,7 +4557,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 189,
+   "order": 202,
    "blind": false
   },
   {
@@ -4236,7 +4580,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 190,
+   "order": 203,
    "blind": false
   },
   {
@@ -4250,16 +4594,18 @@
    "end": 3686.84,
    "mmss": "1:01:20",
    "words": 3,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "the two readers disagreed (D14: only r1 found it)"
+   ],
    "propose": {
-    "k": "vocab",
-    "said": "حاولت",
-    "right": null,
-    "from": "line"
+    "k": "grammar",
+    "said": "بـ عشرة",
+    "right": "بالعشا",
+    "from": "readers"
    },
-   "order": 191,
+   "order": 53,
    "blind": false
   },
   {
@@ -4280,7 +4626,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 192,
+   "order": 204,
    "blind": false
   },
   {
@@ -4302,7 +4648,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 193,
+   "order": 205,
    "blind": false
   },
   {
@@ -4325,7 +4671,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 194,
+   "order": 206,
    "blind": false
   },
   {
@@ -4339,16 +4685,19 @@
    "end": 3722.64,
    "mmss": "1:01:55",
    "words": 5,
-   "tier": 3,
-   "unsure": false,
-   "why": [],
+   "tier": 1,
+   "unsure": true,
+   "why": [
+    "the two readers disagreed (D15: only r1 found it)",
+    "✗ chip on it (كل إشي مستحي)"
+   ],
    "propose": {
     "k": "grammar",
-    "said": "الصراحة",
-    "right": null,
-    "from": "chip"
+    "said": "بـ الصراحة",
+    "right": "بصراحة",
+    "from": "readers"
    },
-   "order": 195,
+   "order": 54,
    "blind": false
   },
   {
@@ -4369,7 +4718,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 196,
+   "order": 207,
    "blind": false
   },
   {
@@ -4390,7 +4739,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 197,
+   "order": 208,
    "blind": false
   },
   {
@@ -4411,7 +4760,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 198,
+   "order": 209,
    "blind": false
   },
   {
@@ -4432,7 +4781,7 @@
     "right": null,
     "from": "line"
    },
-   "order": 199,
+   "order": 210,
    "blind": false
   },
   {
@@ -4453,7 +4802,7 @@
     "right": null,
     "from": "chip"
    },
-   "order": 200,
+   "order": 211,
    "blind": false
   }
  ]
