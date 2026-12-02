@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T02:47:05-08:00",
+ "built": "2026-12-02T03:02:17-08:00",
  "tasks": [
   {
    "id": "d9bbdc34-52c8-4199-be07-f4c50fc2f24e",
@@ -1001,8 +1001,16 @@
    "task_id": "e1b43e08-80d4-470f-87b7-7d85df0d9863",
    "answer": "Aimta sarlhom ayaneen",
    "script": "english",
-   "ai": null,
-   "ai_at": null,
+   "ai": {
+    "via": "claude-plan",
+    "fixed": "Addeish sarlhom 3ayyaneen",
+    "model": "claude-sonnet-5-5",
+    "reason": "Aimta means 'when'. For 'how long' say addeish. Also the 3 is missing: 3ayyaneen.",
+    "verdict": "wrong",
+    "cost_usd": 0,
+    "examples": 9
+   },
+   "ai_at": "2026-12-02T11:02:10.010741+00:00",
    "created_at": "2026-12-01T22:28:49.939+00:00"
   },
   {
@@ -1010,8 +1018,16 @@
    "task_id": "7c6ff5d9-3808-4a21-95a5-436a3d95bc0a",
    "answer": "Ejrainik bysiru a7san?",
    "script": "arabizi",
-   "ai": null,
-   "ai_at": null,
+   "ai": {
+    "via": "claude-plan",
+    "fixed": "Ijreik saro a7san?",
+    "model": "claude-sonnet-5-5",
+    "reason": "Past tense, not present: bysiru -> saro (did get). Ejrainik is fine. Say: Ijreik saro a7san?",
+    "verdict": "close",
+    "cost_usd": 0,
+    "examples": 9
+   },
+   "ai_at": "2026-12-02T11:01:52.037638+00:00",
    "created_at": "2026-12-01T22:29:37.64+00:00"
   },
   {
@@ -1019,8 +1035,16 @@
    "task_id": "5e39cef7-5621-45b5-b5fa-38c3488ee0df",
    "answer": "Kul addeish betflouezi?",
    "script": "english",
-   "ai": null,
-   "ai_at": null,
+   "ai": {
+    "via": "claude-plan",
+    "fixed": "",
+    "model": "claude-sonnet-5-5",
+    "reason": "The checker answered in a shape I could not read.",
+    "verdict": "ungraded",
+    "cost_usd": 0,
+    "examples": 9
+   },
+   "ai_at": "2026-12-02T11:01:36.442631+00:00",
    "created_at": "2026-12-01T22:30:21.134+00:00"
   }
  ],
@@ -1322,8 +1346,8 @@
   "wrong": 14,
   "points": 8.5,
   "pct": 35.4,
-  "waiting": 0,
-  "checking": 3,
+  "waiting": 3,
+  "checking": 0,
   "todo": 0,
   "agreed": 15,
   "overruled": 9
