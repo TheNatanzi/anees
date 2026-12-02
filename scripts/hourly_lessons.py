@@ -779,6 +779,10 @@ def _main():
     # clips are *.mp3, which .gitignore excludes: without -f the Grammar console's clips never went live (515 of the 1,240
     # it links on master 2026-09-29 are not committed; the page falls back to seeking the lesson audio)
     clips = sorted(p.relative_to(ROOT).as_posix() for p in (ROOT / 'docs' / 'lessons').glob('20??-??-??/clips') if p.is_dir())
+    # 2026-12-02: the 11-30 and 12-01 pages went in through this commit, not commit_lessons(), so their lesson.mp3 (also
+    # *.mp3, gitignored) was never force-added: the page's <audio> pointed at nothing and lesson_coverage / check_pages
+    # blocked every push. The lesson audio rides along with the clips.
+    clips += sorted(p.relative_to(ROOT).as_posix() for p in (ROOT / 'docs' / 'lessons').glob('20??-??-??/audio/lesson.mp3') if p.is_file())
     if clips:
         subprocess.run(['git', 'add', '-f', '--', *clips], cwd=ROOT, capture_output=True, text=True)
     if rest and subprocess.run(['git', 'status', '--porcelain', '--', *rest], cwd=ROOT, capture_output=True, text=True).stdout.strip():
