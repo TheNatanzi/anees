@@ -34498,6 +34498,360 @@
    },
    "at": "2026-11-29T21:07:24-08:00",
    "run_id": "7691b5ae01fd4b3bb02b8efe7eead5ed"
+  },
+  {
+   "uid": "FA-60b4802d",
+   "date": "2026-11-30",
+   "kind": "vocab-A",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "reason": "Amal explicitly rejects his rain verb with “No, that's old” and supplies «بتشتي», which he repeats. This establishes a correction to the vocabulary targeted by the drill.",
+   "evidence": {
+    "t_start": 580.0,
+    "t_end": 613.0,
+    "quote": "Medi: «بتمطى»; Amal: “No, that's old” / «بتشتي»; Medi: «بتشتي».",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-30/FA-60b4802d_Medi_Medi_Natanzi-c63caec08ce.mp3",
+      "sha256": "df9516a4ecc76809bd9217e5b7b1a85056cfe053455d4cf6d7dac3594bd9a091",
+      "source": "Medi_Natanzi-c63caec08ce05fe9.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-30/FA-60b4802d_Amal_Amal_Abusrour-29f282304e.mp3",
+      "sha256": "17ac37aee79c72b62b7235aa981a1fdfe22dd50cd756e716f8798b6ddf8da093",
+      "source": "Amal_Abusrour-29f282304e6dd04f.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-30/FA-60b4802d_mixed_lesson.mp3",
+      "sha256": "c2bbed6befd78bb98ee17e3a95d0766e54026ae04574d15a38da41144920b153",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "كل أدش تزعين بتمطى أو بتشتي بتشتي آه",
+     "Amal": "بتشتي طيب يلا جاوب ترجمة نانسي قنقر",
+     "mixed": "كل ادش does it rain بتمطى no that's old بتشتي بتشتي بتشتي طيب يلا جاوب آه"
+    }
+   },
+   "claim": {
+    "wrong": "bit mata",
+    "right": "بتشتي",
+    "bucket": null,
+    "tier": 1
+   },
+   "at": "2026-12-02T12:14:10-08:00",
+   "run_id": "104cda341a9a49f6852c898761513dff"
+  },
+  {
+   "uid": "FA-202b96c4",
+   "date": "2026-11-30",
+   "kind": "vocab-A",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "unsure",
+   "confidence": "medium",
+   "reason": "Medi says «مش شعر», but both speakers produce «بدون» at essentially the same time. The evidence cannot establish whether Amal supplied the correction before his self-fix or echoed it.",
+   "evidence": {
+    "t_start": 865.0,
+    "t_end": 913.0,
+    "quote": "Medi: «أنا بدون، بدون شهر»; Amal: «بدون» at 14:52–14:53.",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-30/FA-202b96c4_Medi_Medi_Natanzi-c63caec08ce.mp3",
+      "sha256": "5249066919dcd260590568c69d644cd267947fddbbcc8682aee3a6b97a7996b6",
+      "source": "Medi_Natanzi-c63caec08ce05fe9.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-30/FA-202b96c4_Amal_Amal_Abusrour-29f282304e.mp3",
+      "sha256": "8bbee6bbaade54bd69c4e077e82c506fed37ee58c3a445e8627151132f6e460c",
+      "source": "Amal_Abusrour-29f282304e6dd04f.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-30/FA-202b96c4_mixed_lesson.mp3",
+      "sha256": "fe601f97b4fa650281314849e26b1855060c58ca6e609e4a65f375fdc0062e87",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "اللبناني أنا نسيت اسمه اللبناني مش شعر شعر مش شعر without hair مش شعر أنا بدون شهر شو اسمه؟ زياد، لما زياد؟",
+     "Amal": "كان الأسهل أن أفهم اوه فكرت ليس بدون اللي رومانسي كتير اللي كان رومانسي كتير زياد",
+     "mixed": "كان الأسهل أن أفهم لبنان لبناني لقد فهمت لكن نسيت اسمه اللبناني ليس شعر شعر ليس شعر ليس شعر ليس شعر بدون بدون بدون شهر هل رومانسي كتير؟ آه هل كان رومانسي كتير؟ شو اسمه؟ زياد زياد، آه، لما زياد حق أن"
+    }
+   },
+   "claim": {
+    "wrong": "مش شعر",
+    "right": "بدون شعر",
+    "bucket": null,
+    "tier": 1
+   },
+   "at": "2026-12-02T12:14:10-08:00",
+   "run_id": "104cda341a9a49f6852c898761513dff"
+  },
+  {
+   "uid": "FA-a241ba73",
+   "date": "2026-11-30",
+   "kind": "grammar",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "unsure",
+   "confidence": "medium",
+   "reason": "The dialect transcriptions support «شوي من مسلسل», but other transcriptions retain the article. Amal's «أها، المسلسل» could correct its omission or complete the ongoing «من» repair while he already says “a little of the.”",
+   "evidence": {
+    "t_start": 1129.0,
+    "t_end": 1161.0,
+    "quote": "Medi: «شوي من مسلسل؟ Little—Oh yeah, a little of the»; Amal: «أها. المسلسل».",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-30/FA-a241ba73_Medi_Medi_Natanzi-c63caec08ce.mp3",
+      "sha256": "361dd79aa37711878933b2583f9707adf03b993adc7adf01c933c78fa7c0d7f3",
+      "source": "Medi_Natanzi-c63caec08ce05fe9.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-30/FA-a241ba73_Amal_Amal_Abusrour-29f282304e.mp3",
+      "sha256": "96e09894d81c361245b2c169f17b66fd2e02a5cfafc137a980ba2ba0a4a28f48",
+      "source": "Amal_Abusrour-29f282304e6dd04f.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-30/FA-a241ba73_mixed_lesson.mp3",
+      "sha256": "73e1ab46b361a291158f715cb24c82a1a604e52aca382b0ef60812355b63293c",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "شوي المسلسل عشان ريناد شوي من المسلسل رؤيت المسلسل عشان ريناد كان عندها قتلة لما أنا أنا روحت على تغلي",
+     "Amal": "شوي من المسلسل ترجمة نانسي قنقر",
+     "mixed": "شوي المسلسل عشان ريناد شوي؟ من؟ شوي من المسلسل؟ المسلسل المسلسل عشان ريناد كان عندها قتلة لما أنا أنا روحت على كبلي"
+    }
+   },
+   "claim": {
+    "wrong": "مسلسل",
+    "right": "المسلسل",
+    "bucket": "D5",
+    "tier": null
+   },
+   "at": "2026-12-02T12:14:10-08:00",
+   "run_id": "104cda341a9a49f6852c898761513dff"
+  },
+  {
+   "uid": "FA-54d87c7d",
+   "date": "2026-11-30",
+   "kind": "vocab-A",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "changed",
+   "confidence": "medium",
+   "reason": "The clearest supported event is a vocabulary retrieval failure: after “what's to help?” he asks «بسيد؟», and Amal supplies «بساعد». This supports a supplied-word row rather than confidently treating the earlier garbled «أسيه» as a separate wrong word corrected to «أساعد».",
+   "evidence": {
+    "t_start": 2079.0,
+    "t_end": 2120.0,
+    "quote": "Amal: “What's to help?”; Medi: “Oh my gosh. Is it بسيد؟”; Amal: «بساعد».",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-30/FA-54d87c7d_Medi_Medi_Natanzi-c63caec08ce.mp3",
+      "sha256": "38bd9b1b9aea275928429d539f8b22ab03f46f8d0ff3ed692d50f671996eaa15",
+      "source": "Medi_Natanzi-c63caec08ce05fe9.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-30/FA-54d87c7d_Amal_Amal_Abusrour-29f282304e.mp3",
+      "sha256": "e4861a38225a076bb58ccd6eb3de096fed6b5d8ec380ece9ae3f6b23c9640599",
+      "source": "Amal_Abusrour-29f282304e6dd04f.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-30/FA-54d87c7d_mixed_lesson.mp3",
+      "sha256": "3e625cac24e2df9126908e57216ec854a4b2fca9e3605f7b0980f8b0a7d2864c",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "سوري بي بي تيك أسيه. Oh my gosh بسيد بساعد بتك أسعد بسعادك بسعادك بي",
+     "Amal": "بساعد أساعدك",
+     "mixed": "so would it be so بدك أسي what's to help oh my gosh بسيد بساعد بساعد بتك بتك أساعد بسعادك أساعدك بسعادك بسعادك"
+    }
+   },
+   "claim": {
+    "wrong": "أسيه",
+    "right": "أساعد",
+    "bucket": null,
+    "tier": 1
+   },
+   "at": "2026-12-02T12:14:10-08:00",
+   "run_id": "104cda341a9a49f6852c898761513dff",
+   "changed_to": {
+    "wrong": "Could not retrieve “help”: «بسيد؟»",
+    "right": "بساعد"
+   }
+  },
+  {
+   "uid": "FA-aa512301",
+   "date": "2026-11-30",
+   "kind": "grammar",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "rejected",
+   "confidence": "medium",
+   "reason": "Self-fix: the dialect transcription of Medi's own track includes «بحس بيك، فيك، فيك» before his complete «أنا بحس فيك». The mixed dialect recording likewise places «فيك» in his initial turn, so Amal's repetition does not establish that she initiated the repair.",
+   "evidence": {
+    "t_start": 2779.0,
+    "t_end": 2815.0,
+    "quote": "Medi's dialect track: «أنا بحسك، بحس بيك، فييك. فيك، أنا بحس فيك».",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-30/FA-aa512301_Medi_Medi_Natanzi-c63caec08ce.mp3",
+      "sha256": "c2367f06a20fa980fd33045cde326b01661bcb930bfc155451baec84cddc95a4",
+      "source": "Medi_Natanzi-c63caec08ce05fe9.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-30/FA-aa512301_Amal_Amal_Abusrour-29f282304e.mp3",
+      "sha256": "28c962e01d96d96c7a6d0f88e84d1116d47c39dcc32d26c26633637bef7165df",
+      "source": "Amal_Abusrour-29f282304e6dd04f.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-30/FA-aa512301_mixed_lesson.mp3",
+      "sha256": "d3ae122c075e5ca7e33cb8daea3a6f6318fdad1a23d39ef3df52e566b97f361d",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "انا بحس بيك انا بحس بيك. انا بحس بيكي. بحث فيه",
+     "Amal": "Yes, when you tell someone I feel you Anna Fik Girl Great job أشعر بأنه",
+     "mixed": "هل أنت معك؟ نعم عندما تقول لشخصًا أشعر بك أشعر بك أنا أنا أشعر بك أنا أشعر بك أنا أشعر بك أنا أشعر بك أنا أشعر بك فتاة أنا أشعر بك عمل جيد أشعر بأنه بحس فيه"
+    }
+   },
+   "claim": {
+    "wrong": "بهسك / بهسبيك",
+    "right": "بحس فيك",
+    "bucket": "D3",
+    "tier": null
+   },
+   "at": "2026-12-02T12:14:10-08:00",
+   "run_id": "104cda341a9a49f6852c898761513dff"
+  },
+  {
+   "uid": "FA-aa8d24e2",
+   "date": "2026-11-30",
+   "kind": "grammar",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "rejected",
+   "confidence": "medium",
+   "reason": "Pronunciation only: Amal identifies the problem as stressing و in «بحول» instead of extending the vowel in «بحاول». Both mixed transcriptions give Medi a b-prefixed form, and her explanation does not establish a separate missing-prefix correction.",
+   "evidence": {
+    "t_start": 3060.0,
+    "t_end": 3092.0,
+    "quote": "Amal: «بحاول. If you stress on the W it turns into بحول»; mixed dialect Medi: «بحاول؟».",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-30/FA-aa8d24e2_Medi_Medi_Natanzi-c63caec08ce.mp3",
+      "sha256": "bf0085816a544d164ee23dc3f285f0e307969d1b4d4b2738adc1adc22ced3ebe",
+      "source": "Medi_Natanzi-c63caec08ce05fe9.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-30/FA-aa8d24e2_Amal_Amal_Abusrour-29f282304e.mp3",
+      "sha256": "6aa5cf39ba9dc87f20623b55cbe9adc55c1aaee712bf32df852544c5bc44bdd4",
+      "source": "Amal_Abusrour-29f282304e6dd04f.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-30/FA-aa8d24e2_mixed_lesson.mp3",
+      "sha256": "3404e58c568d7a2a1400b5b48f31423b3158a812b1c17fd78072bf84bfac5943",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "أحاول أحاول أحاول شكرا",
+     "Amal": "I attempt to I try بحاول If you stress on the W It turns into بحول Which literally means Turn something into يعني أنا أنا بحول الماء لتلج I turn the water into Ice ترجمة نانسي قنقر",
+     "mixed": "I mean I attempt to I try بحاول بحاول If you stress on the W It turns into بحاول Which literally means turn something into بحاول أنا بحاول الماء لتلج I turn the water into ice ترجمة نانسي قنقر"
+    }
+   },
+   "claim": {
+    "wrong": "أحول",
+    "right": "بحاول",
+    "bucket": "B1",
+    "tier": null
+   },
+   "at": "2026-12-02T12:14:10-08:00",
+   "run_id": "104cda341a9a49f6852c898761513dff"
+  },
+  {
+   "uid": "FA-796cc95f",
+   "date": "2026-11-30",
+   "kind": "vocab-A",
+   "method": "audio",
+   "method_detail": "independent ASR of the raw clip (faster-whisper large-v3 + Levantine dialect whisper, no prompt) + the transcript lines, judged by Codex",
+   "reviewer": "codex gpt-6-astra",
+   "role": "second-judge",
+   "verdict": "rejected",
+   "confidence": "high",
+   "reason": "Amal supplies «بوصل» after Medi’s «بسول / بسوال», but the alleged mistake is a sound-order/root-letter slip, which your rules exclude. Her response establishes the intended pronunciation, not a separate vocabulary or grammatical error.",
+   "evidence": {
+    "t_start": 3472.0,
+    "t_end": 3508.0,
+    "quote": "Medi: «بسول. No, بسول was…»; Amal: «بوصل»; Medi: «أوصل. Okay.»",
+    "clips": [
+     {
+      "who": "Medi",
+      "file": "data/accuracy/clips/2026-11-30/FA-796cc95f_Medi_Medi_Natanzi-c63caec08ce.mp3",
+      "sha256": "1958b2f6627d322bbd70571dd911e1f0d90adc67e6ae173d4fe9bd11c4836993",
+      "source": "Medi_Natanzi-c63caec08ce05fe9.mp3"
+     },
+     {
+      "who": "Amal",
+      "file": "data/accuracy/clips/2026-11-30/FA-796cc95f_Amal_Amal_Abusrour-29f282304e.mp3",
+      "sha256": "2101002edeeaaeaf4aa953f29207cccb700defbfc1e6ff8981de5b0d71d96105",
+      "source": "Amal_Abusrour-29f282304e6dd04f.mp3"
+     },
+     {
+      "who": "mixed",
+      "file": "data/accuracy/clips/2026-11-30/FA-796cc95f_mixed_lesson.mp3",
+      "sha256": "ead86e02db3551af71447d32828ef54fa02828d456ae04f055a41d4e1a2aa1d0",
+      "source": "lesson.mp3"
+     }
+    ],
+    "independent_asr_large_v3": {
+     "Medi": "نحن نحاول الوصول إليهم يا إلهي الوصول كان بسوال لا بسوال كان نعم لا بسوال كان أوسل حسنا بازور هو الوصول نعم بازور هو الوصول حسنا حسنا ما ما شكرا",
+     "Amal": "بوصل ماذا كان ذلك؟ كثير من الصوتات لا أعرف ماذا قالتك",
+     "mixed": "نحن نحاول الوصول إليهم. يا إلهي. وصلت. بسوال. بسوال. بسوال. بوصل. بوصل. بوصل. بوصل. بوصل. بوصل. اشتركوا في القناة"
+    }
+   },
+   "claim": {
+    "wrong": "بسول",
+    "right": "بوصل",
+    "bucket": null,
+    "tier": 2
+   },
+   "at": "2026-12-02T12:14:24-08:00",
+   "run_id": "8d93819f5eb145129c8d61bd0b61e939"
   }
  ]
 }
