@@ -43,8 +43,8 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 | 2026-11-17 | 96.9 | 304 -> **305** | 89.5 -> **89.4** | 30 | 258 -> **255** | 0 / 1 |
 | 2026-11-24 | 91.7 | 242 | 85.8 -> **85.7** | 29 | 197 -> **196** | 0 / 1 |
 | 2026-11-28 | 94.6 | 240 | 90.3 | 15 | 155 | 1 / 1 |
-| 2026-11-30 | None -> **21.4** | None -> **14** | None -> **88.8** | None -> **25** | None -> **223** | 0 / 0 |
-| 2026-12-01 | None | None -> **0** | None -> **100.0** | None -> **0** | None -> **177** | 0 / 0 |
+| 2026-11-30 | None -> **94.2** | None -> **225** | None -> **88.2** | None -> **25** | None -> **211** | 0 / 0 |
+| 2026-12-01 | None -> **96.0** | None -> **163** | None -> **84.1** | None -> **37** | None -> **214** | 0 / 1 |
 
 
 ## Conflicts
@@ -202,6 +202,8 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 - 2026-11-28 11:05 C1a both stand: بطاطا (word-bank right) vs بطاطا مفرومة (question) -> بطاطا مهروسة (readers not-scored) - he asked for another word: both stand
 - 2026-11-28 49:42 C1 settled: كسلان (word-bank right) vs كسلان -> سكران (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-11-28 59:26 C1q Medi?: Atis (word-bank right) vs Atis -> عطسة (readers wrong) - which word of the phrase was wrong: Medi
+- 2026-11-30 55:38 C1a both stand: شمس؟ (word-bank right) vs شمس -> شمسية (readers asked) - he asked for another word: both stand
+- 2026-12-01 19:12 C1q Medi?: بشرح (word-bank right) vs بشرح -> برشح (readers wrong) - which word of the phrase was wrong: Medi
 
 ## Medi's corrections (PR-15)
 

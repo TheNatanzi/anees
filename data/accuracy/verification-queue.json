@@ -1,6 +1,6 @@
 {
  "about": "Scored rows that need an independent audio or human check before they count in any verified total. Record each check in data/accuracy/verifications.json (append-only: uid, method audio|human, reviewer, verdict confirmed|rejected|changed, evidence {t_start, t_end, quote}, confidence, at).",
- "count": 16,
+ "count": 14,
  "by_date": {
   "2026-10-27": 1,
   "2026-11-10": 1,
@@ -9,7 +9,8 @@
   "2026-11-17": 2,
   "2026-11-24": 1,
   "2026-11-28": 3,
-  "2026-11-30": 5
+  "2026-11-30": 1,
+  "2026-12-01": 2
  },
  "rows": [
   {
@@ -291,17 +292,42 @@
    "listen_to": "43:30"
   },
   {
-   "uid": "FA-202b96c4",
+   "uid": "FA-fef1d8e7",
    "date": "2026-11-30",
-   "t": "14:35",
-   "t_amal": "14:53",
+   "t": "03:51",
+   "t_amal": "03:55",
+   "kind": "vocab-A",
+   "tier": 3,
+   "bucket": null,
+   "medi_said": "بالوزو أو كانوا influenced دين.",
+   "amal_said": "مفلوز، yes.",
+   "wrong": "influenced",
+   "right": "مفلوزين",
+   "why_check": [
+    "decided by the third reader alone, in one pass only"
+   ],
+   "check": "audio or human",
+   "stage": "waiting for Amal (the two AIs disagree)",
+   "second_judge": {
+    "reviewer": "codex gpt-6-astra",
+    "verdict": "unsure",
+    "reason": "The independent tracks suggest an Arabic attempt, «فلوزين / انفلوز ذين», rather than the English word “influenced.” Amal’s «فلوز- ياس» does not clearly distinguish correction from confirmation, so the claimed substitution cannot be established."
+   },
+   "listen_from": "03:41",
+   "listen_to": "04:15"
+  },
+  {
+   "uid": "FA-cf52acbd",
+   "date": "2026-12-01",
+   "t": "06:30",
+   "t_amal": "06:38",
    "kind": "vocab-A",
    "tier": 1,
    "bucket": null,
-   "medi_said": "أنا نسيت اسمه اللبناني مش شعر. ... Without hair. مش شهر. أنا بدون، بدون شهر.",
-   "amal_said": "بدون.",
-   "wrong": "مش شعر",
-   "right": "بدون شعر",
+   "medi_said": "مش طويل كبير.",
+   "amal_said": "مش طويل كتير.",
+   "wrong": "كبير",
+   "right": "كتير",
    "why_check": [
     "reader confidence low",
     "both readers found it but the third reader challenged it"
@@ -310,49 +336,24 @@
    "stage": "waiting for Amal (the two AIs disagree)",
    "second_judge": {
     "reviewer": "codex gpt-6-astra",
-    "verdict": "unsure",
-    "reason": "Medi says «مش شعر», but both speakers produce «بدون» at essentially the same time. The evidence cannot establish whether Amal supplied the correction before his self-fix or echoed it."
+    "verdict": "rejected",
+    "reason": "No correction of «كبير» is established. The independent transcripts consistently give «كتير»; Amal explains his earlier «بكفي» and repeats her suggested sentence when he asks what to say."
    },
-   "listen_from": "14:25",
-   "listen_to": "15:13"
+   "listen_from": "06:20",
+   "listen_to": "06:58"
   },
   {
-   "uid": "FA-a241ba73",
-   "date": "2026-11-30",
-   "t": "18:59",
-   "t_amal": "19:01",
+   "uid": "FA-717d7708",
+   "date": "2026-12-01",
+   "t": "08:06",
+   "t_amal": "08:15",
    "kind": "grammar",
    "tier": null,
-   "bucket": "D5",
-   "medi_said": "شوي من مسلسل؟ Little-- Oh yeah, a little of the،",
-   "amal_said": "أها. المسلسل.",
-   "wrong": "مسلسل",
-   "right": "المسلسل",
-   "why_check": [
-    "decided by the third reader alone, in one pass only"
-   ],
-   "check": "audio or human",
-   "stage": "waiting for Amal (the two AIs disagree)",
-   "second_judge": {
-    "reviewer": "codex gpt-6-astra",
-    "verdict": "unsure",
-    "reason": "The dialect transcriptions support «شوي من مسلسل», but other transcriptions retain the article. Amal's «أها، المسلسل» could correct its omission or complete the ongoing «من» repair while he already says “a little of the.”"
-   },
-   "listen_from": "18:49",
-   "listen_to": "19:21"
-  },
-  {
-   "uid": "FA-aa512301",
-   "date": "2026-11-30",
-   "t": "46:29",
-   "t_amal": "46:35",
-   "kind": "grammar",
-   "tier": null,
-   "bucket": "D3",
-   "medi_said": "أنا... Oh, I feel you. أنا بهسك. بهسبيك. يك. يك.",
-   "amal_said": "فيك.",
-   "wrong": "بهسك / بهسبيك",
-   "right": "بحس فيك",
+   "bucket": "C4",
+   "medi_said": "أنا مش جاهز، أنا ما بـ، ما بجاهز للآخر اليوم، آخر السنة.",
+   "amal_said": "أنا مش جاهز. ... What, what أنا ما بجهز مين؟",
+   "wrong": "ما بجاهز",
+   "right": "مش جاهز",
    "why_check": [
     "decided by the third reader alone, in one pass only"
    ],
@@ -361,60 +362,10 @@
    "second_judge": {
     "reviewer": "codex gpt-6-astra",
     "verdict": "rejected",
-    "reason": "Self-fix: the dialect transcription of Medi's own track includes «بحس بيك، فيك، فيك» before his complete «أنا بحس فيك». The mixed dialect recording likewise places «فيك» in his initial turn, so Amal's repetition does not establish that she initiated the repair."
+    "reason": "The claimed adjective-negation error is not established: Amal echoes «أنا ما بجهز» and asks its meaning, and Medi explains “I do not prepare for.” His initial «أنا مش جاهز» was already correct; her subsequent «أها» supports clarification rather than the alleged correction."
    },
-   "listen_from": "46:19",
-   "listen_to": "46:55"
-  },
-  {
-   "uid": "FA-aa8d24e2",
-   "date": "2026-11-30",
-   "t": "51:10",
-   "t_amal": "51:12",
-   "kind": "grammar",
-   "tier": null,
-   "bucket": "B1",
-   "medi_said": "أحول.",
-   "amal_said": "بحاول. If you stress on the W it turns into بحول",
-   "wrong": "أحول",
-   "right": "بحاول",
-   "why_check": [
-    "decided by the third reader alone, in one pass only"
-   ],
-   "check": "audio or human",
-   "stage": "waiting for Amal (the two AIs disagree)",
-   "second_judge": {
-    "reviewer": "codex gpt-6-astra",
-    "verdict": "rejected",
-    "reason": "Pronunciation only: Amal identifies the problem as stressing و in «بحول» instead of extending the vowel in «بحاول». Both mixed transcriptions give Medi a b-prefixed form, and her explanation does not establish a separate missing-prefix correction."
-   },
-   "listen_from": "51:00",
-   "listen_to": "51:32"
-  },
-  {
-   "uid": "FA-796cc95f",
-   "date": "2026-11-30",
-   "t": "58:02",
-   "t_amal": "58:08",
-   "kind": "vocab-A",
-   "tier": 2,
-   "bucket": null,
-   "medi_said": "Oh my God, arrive was بسول. No, بسول was-- Yeah.",
-   "amal_said": "بوصل.",
-   "wrong": "بسول",
-   "right": "بوصل",
-   "why_check": [
-    "decided by the third reader alone, in one pass only"
-   ],
-   "check": "audio or human",
-   "stage": "waiting for Amal (the two AIs disagree)",
-   "second_judge": {
-    "reviewer": "codex gpt-6-astra",
-    "verdict": "rejected",
-    "reason": "Amal supplies «بوصل» after Medi’s «بسول / بسوال», but the alleged mistake is a sound-order/root-letter slip, which your rules exclude. Her response establishes the intended pronunciation, not a separate vocabulary or grammatical error."
-   },
-   "listen_from": "57:52",
-   "listen_to": "58:28"
+   "listen_from": "07:56",
+   "listen_to": "08:35"
   }
  ]
 }
