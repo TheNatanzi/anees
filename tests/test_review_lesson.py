@@ -242,6 +242,27 @@ def test_source_audit_and_second_judge_run_for_every_new_lesson():
     assert re.search(r'failures\.append\(f"source_audit\.py', body)
 
 
+def test_a_second_new_word_pass_replaces_the_first_pass_failures():
+    """2026-12-02: 12-01's 3 unjudged taught words were moved to not_taught by the cross-check; the second pass found
+    none, but the first pass's failure stayed and blocked the push. Other failures (and the cross-check's) are kept."""
+    first = ["taught words: 3 word(s) Amal taught on 2026-12-01 not judged against the Doc (AM-19)",
+             "new words: 2 candidate(s) of 2026-12-01 not judged by the reader",
+             "source_audit.py 2026-12-01 exit 1", "taught words cross-check (LS-09/LS-10): x"]
+    assert RL.rejudged_failures(first, []) == ["source_audit.py 2026-12-01 exit 1", "taught words cross-check (LS-09/LS-10): x"]
+    still = "taught words: 1 word(s) Amal taught on 2026-12-01 not judged against the Doc (AM-19)"
+    assert RL.rejudged_failures(first, [still])[-1] == still
+
+
+def test_shaky_words_are_rebuilt_after_the_last_page_rebuild_and_before_the_commit():
+    """2026-12-02: the reviews of 11-30 / 12-01 changed both lessons' error rows after the hourly job built
+    shaky-words.json; the review committed without rebuilding it and the publish guard's test failed."""
+    src = (Path(__file__).resolve().parents[1] / "scripts" / "review_lesson.py").read_text(encoding="utf-8")
+    body = src[src.index("def main"):]
+    i_last_pages = body.rindex('"build_lessons_page_data.py"')
+    i_shaky = body.index('"build_student_data.py"), "--offline"')
+    assert i_last_pages < i_shaky < body.index("# 8 git")
+
+
 # ---------------------------------------------------------------- LS-01: the lesson type is read the same day
 def test_ls_01_the_same_day_review_reads_the_lesson_type_and_taught_words(repo, monkeypatch):
     """LS-01 (Medi 2026-10-02 "You need to tell from context when shes teaching me new words"): step 2b runs the type

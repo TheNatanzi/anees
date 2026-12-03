@@ -346,6 +346,17 @@ def new_words_step(d, dry_run, failures, repo=None, reader=None, run=None):
     return todo
 
 
+_NEW_WORDS_FAILURES = ("new words: ", "taught words: ")
+
+
+def rejudged_failures(failures, more):
+    """The new-word step ran again after the taught-words cross-check: its fresh result replaces the first pass's.
+    2026-12-02: 12-01's first pass left اصلح, بكف, هدف unjudged (AM-19); the cross-check moved all three to not_taught
+    (Medi said them), the second pass found nothing left, yet the stale "3 word(s) ... not judged" kept the run failed."""
+    kept = [x for x in failures if not x.startswith(_NEW_WORDS_FAILURES)]
+    return kept + [x for x in more if x not in kept]
+
+
 def taught_cross_step(d, dry_run, failures, repo=None, reader=None):
     """Step 7e, LS-09 / LS-10 (Medi 2026-10-02 "there was a new word from the lesson yesterday... you didnt catch it"):
     the Tutor new-words list (7d) is built after the type read (2b), so the two are cross-checked here. A Tutor word missing
@@ -585,7 +596,7 @@ def main():
         log("taught words changed by the cross-check: judging the new ones and rebuilding the page data")
         more = []
         new_words_step(d, a.dry_run, more)
-        failures += [x for x in more if x not in failures]
+        failures[:] = rejudged_failures(failures, more)
         rc = py(os.path.join(HERE, "build_lessons_page_data.py"), check=False).returncode
         if rc:
             failures.append(f"build_lessons_page_data.py (after the taught-words cross-check) exit {rc}")
@@ -595,6 +606,12 @@ def main():
     r_ = subprocess.run([sys.executable, os.path.join(HERE, "lesson_audit.py"), d], cwd=REPO, capture_output=True, text=True,
                         encoding="utf-8", env={**os.environ, "PYTHONIOENCODING": "utf-8"})
     log("lesson audit:", ((r_.stdout or "").strip().splitlines() or ["(no output)"])[-1])
+    # 6d the Flashcards' shaky words (docs/data/shaky-words.json) are read from the last 2 lessons' error rows, which the
+    # steps above just rebuilt. 2026-12-02: the hourly job built the file at 14:16, then the 11-30 / 12-01 reviews changed
+    # both lessons' rows (15:15, 16:31) and committed without it: the file was stale and its test failed the publish guard.
+    rc = py(os.path.join(HERE, "build_student_data.py"), "--offline", check=False).returncode
+    if rc:
+        failures.append(f"build_student_data.py --offline exit {rc}"); log("FAILED build_student_data.py --offline exit", rc)
     # 7c the Tutor page (Medi's menu) lists every open link with its total - rebuilt so the new after link shows up
     rc = py(os.path.join(HERE, "build_tutor_data.py"), check=False).returncode
     if rc:
