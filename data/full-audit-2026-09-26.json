@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T15:37:06-08:00",
+ "built": "2026-12-02T17:45:48-08:00",
  "method": "Step 3 of the full audit: reconcile the settled reader rows of all 13 lessons with what already exists\n(data/grammar-sweep-2026-09-24.json: 302 grammar rows + 31 unfiled + 147 vocab fixes) and write\n\n    data/full-audit-2026-09-26.json     rows (every error, one source of truth), per-pass counts, per-lesson agreement,\n                                        machine-caught / missed, sweep reconciliation\n    plan/FULL-AUDIT-2026-09-26.md       per-lesson tables + totals (Medi's reading copy)\n\nRules: nothing the sweep verified is dropped without a stated reason (a sweep row the readers did not find is KEPT,\ntagged source \"sweep-2026-09-24\", and listed under \"sweep rows the readers missed\"); everything new is added.\nVocab-B and grammar-B rows are never scored here: they go to Amal's review page (step 5).\n\n    python scripts/full_audit_build.py",
  "sweep_compat": {
   "built": "2026-09-26",
@@ -28464,24 +28464,24 @@
     "new_bucket_group": null
    },
    {
-    "id": "FA-4f2b69bc",
+    "id": "FA-8d2b3f30",
     "date": "2026-11-30",
     "t": "00:54",
     "t_amal": "01:19",
     "medi_said": "أنا ضليت على بيتي عشان آآآ عندي",
     "amal_said": "إنت ضليت في البيت أو على البيت؟",
     "chat": null,
-    "wrong": "على بيتي",
-    "right": "في البيت",
+    "wrong": "ضليت على بيتي",
+    "right": "ضليت في البيت",
     "confidence": "medium",
     "confidence_why": "r1+r2",
     "signal": "prompt-then-fix",
     "machine_audit": false,
     "mode": "speaking",
     "source": "audit-2026-09-26",
-    "uid": "FA-4f2b69bc",
+    "uid": "FA-8d2b3f30",
     "sweep_id": null,
-    "mistake": "Stayed at home takes fi, not 3ala; she voiced the choice fi el-beit or 3ala el-beit right after his line.",
+    "mistake": "Wrong preposition for staying home (على for في); she asked 'في البيت أو على البيت؟' and he answered 'feel big' (engine for fil bait).",
     "bucket": "D1",
     "bucket2": null,
     "new_bucket_group": null
@@ -28491,12 +28491,12 @@
     "date": "2026-11-30",
     "t": "01:08",
     "t_amal": "01:15",
-    "medi_said": "آآآ سيء.",
+    "medi_said": "أخا آآآ سيء",
     "amal_said": "سيئة.",
     "chat": null,
     "wrong": "سيء",
     "right": "سيئة",
-    "confidence": "medium",
+    "confidence": "high",
     "confidence_why": "r1+r2",
     "signal": "recast",
     "machine_audit": false,
@@ -28504,7 +28504,7 @@
     "source": "audit-2026-09-26",
     "uid": "FA-0bc30816",
     "sweep_id": null,
-    "mistake": "She recast the adjective to the feminine سيئة to match the (feminine) illness noun he was describing.",
+    "mistake": "The cough (engine wrote أخا for kaḥḥa) is feminine, so the adjective is sayy2a.",
     "bucket": "A8",
     "bucket2": null,
     "new_bucket_group": null
@@ -28514,7 +28514,7 @@
     "date": "2026-11-30",
     "t": "05:09",
     "t_amal": "05:11",
-    "medi_said": "آآآ، تنين أو عشرة. عشر.",
+    "medi_said": "تنين أو عشرة. عشر.",
     "amal_said": "الساعة.",
     "chat": "el-saa3a tentain u 3ashara",
     "wrong": "تنين أو عشرة",
@@ -28527,7 +28527,7 @@
     "source": "audit-2026-09-26",
     "uid": "FA-ae528ba1",
     "sweep_id": null,
-    "mistake": "Clock time needs el-saa3a in front; she prompted 'الساعة' twice and he did not add it.",
+    "mistake": "A clock time starts with el-saa3a; she prompted it twice.",
     "bucket": "E2",
     "bucket2": null,
     "new_bucket_group": null
@@ -28536,9 +28536,9 @@
     "id": "FA-80a035e0",
     "date": "2026-11-30",
     "t": "05:18",
-    "t_amal": "05:22",
+    "t_amal": "05:19",
     "medi_said": "تنين أو عشر.",
-    "amal_said": "اثنين. / No.",
+    "amal_said": "اثنين. ... No. ... Mm-hmm.",
     "chat": "el-saa3a tentain u 3ashara",
     "wrong": "تنين",
     "right": "تنتين",
@@ -28550,7 +28550,7 @@
     "source": "audit-2026-09-26",
     "uid": "FA-80a035e0",
     "sweep_id": null,
-    "mistake": "Clock time takes the feminine number tentain; she echoed his number, said No to his 'Yeah?', he found تن تن (tentain) and she said Mm-hmm.",
+    "mistake": "Clock hours take the feminine number; she said 'No' and he fixed to 'تن تن' (tentain) at 05:25.",
     "bucket": "E2",
     "bucket2": null,
     "new_bucket_group": null
@@ -28566,38 +28566,15 @@
     "wrong": "عشر",
     "right": "عشرة",
     "confidence": "high",
-    "confidence_why": "r1+r2",
-    "signal": "named-rule",
+    "confidence_why": "Real voiced fix with her own explanation; A4/A5 cover different pieces of the same answer.",
+    "signal": "recast",
     "machine_audit": false,
     "mode": "speaking",
     "source": "audit-2026-09-26",
     "uid": "FA-edb414d7",
     "sweep_id": null,
-    "mistake": "A number standing alone (clock) is 3ashara; 3ashr is only before a counted noun (عشر دقايق); she named the rule.",
+    "mistake": "He used عشر for the clock time; she recast عشرة and explained عشر only goes before دقايق - a separate piece from A4 (الساعة) and A5 (تنتين).",
     "bucket": "E2",
-    "bucket2": "E1",
-    "new_bucket_group": null
-   },
-   {
-    "id": "FA-001eef63",
-    "date": "2026-11-30",
-    "t": "07:44",
-    "t_amal": "08:31",
-    "medi_said": "آآآ، بتشيت هي would be ... is it Huweb Bashata or Shata?",
-    "amal_said": "هو. بس we're never gonna use شتا. What's the female؟",
-    "chat": "shattat",
-    "wrong": "بتشيت",
-    "right": "شتت",
-    "confidence": "medium",
-    "confidence_why": "Voiced: her 07:38 question set the task, 08:31 'What's the female?' is the prompt, 08:37 شتت the fix. So grammar (voiced), not grammar-B.",
-    "signal": "prompt-then-fix",
-    "machine_audit": false,
-    "mode": "speaking",
-    "source": "audit-2026-09-26",
-    "uid": "FA-001eef63",
-    "sweep_id": null,
-    "mistake": "Asked to make بتشتي past (07:38) he kept the b- present form; after the dropped call she prompted 'What's the female?' and he produced شتت (08:36), she confirmed شتت.",
-    "bucket": "B5",
     "bucket2": null,
     "new_bucket_group": null
    },
@@ -28606,45 +28583,45 @@
     "date": "2026-11-30",
     "t": "08:51",
     "t_amal": "08:55",
-    "medi_said": "uh, kul il-- wasn't it kul il?",
-    "amal_said": "كل. ... It's إضافة. Because it's ليلة بال.",
+    "medi_said": "uh, kul il--",
+    "amal_said": "كل. ... It's إضافة. ... Because it's ليلة بال.",
     "chat": "shattat kul lailet mbaare7.",
-    "wrong": "kul il--",
+    "wrong": "kul il",
     "right": "kul lailet mbaare7",
-    "confidence": "high",
-    "confidence_why": "r1+r2",
-    "signal": "named-rule",
-    "machine_audit": false,
-    "mode": "speaking",
-    "source": "audit-2026-09-26",
-    "uid": "FA-3d905101",
-    "sweep_id": null,
-    "mistake": "All of last night is kul + idafa (kul lailet mbaare7), no el-; she said كل and named it إضافة; he then said kul lilit imbari.",
-    "bucket": "A11",
-    "bucket2": "A2",
-    "new_bucket_group": null
-   },
-   {
-    "id": "FA-b1aae1c7",
-    "date": "2026-11-30",
-    "t": "12:00",
-    "t_amal": "12:03",
-    "medi_said": "Okay. Lama, uh, bit shetti ala lama...",
-    "amal_said": "لما تـ-- ... لما نبي تشتي.",
-    "chat": "ana bafaddel lamma tshatti 3ala ttallej",
-    "wrong": "Lama, uh, bit shetti",
-    "right": "لما تشتي",
     "confidence": "high",
     "confidence_why": "r1+r2",
     "signal": "prompt-then-fix",
     "machine_audit": false,
     "mode": "speaking",
     "source": "audit-2026-09-26",
-    "uid": "FA-b1aae1c7",
+    "uid": "FA-3d905101",
     "sweep_id": null,
-    "mistake": "lamma drops the b-; she prompted 'لما تـ--' and he said 'Lama it shetti'.",
+    "mistake": "He put el- after kul in an idafa; she said 'كل' and named idafa, he then said 'kul lilit imbari' at 09:18.",
+    "bucket": "A2",
+    "bucket2": "A11",
+    "new_bucket_group": null
+   },
+   {
+    "id": "FA-5413daad",
+    "date": "2026-11-30",
+    "t": "12:00",
+    "t_amal": "12:03",
+    "medi_said": "bit shetti ala lama...",
+    "amal_said": "لما تـ-- ... لما نبي تشتي.",
+    "chat": "ana bafaddel lamma tshatti 3ala ttallej",
+    "wrong": "bit shetti ala lama",
+    "right": "lamma tshatti 3ala ttallej",
+    "confidence": "high",
+    "confidence_why": "r1+r2",
+    "signal": "prompt-then-fix",
+    "machine_audit": false,
+    "mode": "speaking",
+    "source": "audit-2026-09-26",
+    "uid": "FA-5413daad",
+    "sweep_id": null,
+    "mistake": "After lamma the verb drops b- (and lamma comes first); she prompted 'لما تـ--' and he said 'Lama it shetti'.",
     "bucket": "B3",
-    "bucket2": null,
+    "bucket2": "C9",
     "new_bucket_group": null
    },
    {
@@ -28652,9 +28629,9 @@
     "date": "2026-11-30",
     "t": "15:48",
     "t_amal": "16:00",
-    "medi_said": "العربي Marrakech كان، آآآ، كان أكثر صعب.",
+    "medi_said": "العربي Marrakech كان، آآآ، كان أكثر ... صعب.",
     "amal_said": "صعب أكتر.",
-    "chat": "u lamma yesta3melu Inglizi kteer kaan sa3b aktar",
+    "chat": null,
     "wrong": "أكثر صعب",
     "right": "صعب أكتر",
     "confidence": "high",
@@ -28665,16 +28642,16 @@
     "source": "audit-2026-09-26",
     "uid": "FA-0bba7a72",
     "sweep_id": null,
-    "mistake": "aktar goes after the adjective (sa3b aktar); she recast and he repeated صعب أكثر three times.",
+    "mistake": "Comparative order: aktar goes after the adjective (or أصعب); she recast صعب أكتر and he repeated it.",
     "bucket": "C3",
-    "bucket2": "A7",
+    "bucket2": null,
     "new_bucket_group": null
    },
    {
     "id": "FA-b8a280ac",
     "date": "2026-11-30",
     "t": "18:51",
-    "t_amal": "18:58",
+    "t_amal": "18:56",
     "medi_said": "مم، شوي المسلسل عشان رناد...",
     "amal_said": "شوي ... من.",
     "chat": "ana 7deret shwai min el-musalsal",
@@ -28688,7 +28665,7 @@
     "source": "audit-2026-09-26",
     "uid": "FA-b8a280ac",
     "sweep_id": null,
-    "mistake": "'A little of' needs min (shwai min el-musalsal); she prompted شوي ... من and he said شوي من.",
+    "mistake": "'A little of' needs min; she said 'شوي ... من' and he added من.",
     "bucket": "D1",
     "bucket2": null,
     "new_bucket_group": null
@@ -28700,10 +28677,10 @@
     "t_amal": "19:01",
     "medi_said": "شوي من مسلسل؟",
     "amal_said": "أها. المسلسل.",
-    "chat": "ana 7deret shwai min el-musalsal 3ashaan Rinad kaan 3indha 3utle lamma ana ru7et 3ala shu8li",
+    "chat": "ana 7deret shwai min el-musalsal",
     "wrong": "من مسلسل",
     "right": "من المسلسل",
-    "confidence": "high",
+    "confidence": "medium",
     "confidence_why": "r1+r2",
     "signal": "recast",
     "machine_audit": false,
@@ -28711,9 +28688,9 @@
     "source": "audit-2026-09-26",
     "uid": "FA-a6a92145",
     "sweep_id": null,
-    "mistake": "A known series keeps el- after min.",
-    "bucket": "D5",
-    "bucket2": "A1",
+    "mistake": "On the fixed line he dropped the el- of a known series; she recast المسلسل and he repeated it.",
+    "bucket": "A1",
+    "bucket2": "D5",
     "new_bucket_group": null
    },
    {
@@ -28726,7 +28703,7 @@
     "chat": "ana 7aawalet a3mal el-waajeb",
     "wrong": "حاولت الواجب",
     "right": "حاولت أعمل الواجب",
-    "confidence": "high",
+    "confidence": "medium",
     "confidence_why": "r1+r2",
     "signal": "prompt-then-fix",
     "machine_audit": false,
@@ -28734,31 +28711,8 @@
     "source": "audit-2026-09-26",
     "uid": "FA-63b7ff28",
     "sweep_id": null,
-    "mistake": "7aawal (attempt) needs a bare verb after it like laazem (GR-27); she asked 'attempted to what?' and he said حاولت أعمل الواجب.",
+    "mistake": "حاول (attempt) takes a verb, like laazem (GR-27); she asked 'attempted to what?' and he said 'أنا حاولت أعمل الواجب'.",
     "bucket": "B2",
-    "bucket2": null,
-    "new_bucket_group": null
-   },
-   {
-    "id": "FA-b33120c2",
-    "date": "2026-11-30",
-    "t": "28:52",
-    "t_amal": "28:56",
-    "medi_said": "أنا ما، ما شفت.",
-    "amal_said": "ما شفته؟",
-    "chat": "keef shufto = what did you think of it",
-    "wrong": "ما شفت",
-    "right": "ما شفته",
-    "confidence": "medium",
-    "confidence_why": "r1+r2",
-    "signal": "recast",
-    "machine_audit": false,
-    "mode": "speaking",
-    "source": "audit-2026-09-26",
-    "uid": "FA-b33120c2",
-    "sweep_id": null,
-    "mistake": "The homework is the object, so the verb carries -o (shufto); she recast it as a question.",
-    "bucket": "D4",
     "bucket2": null,
     "new_bucket_group": null
    },
@@ -28780,7 +28734,7 @@
     "source": "audit-2026-09-26",
     "uid": "FA-dbb4338d",
     "sweep_id": null,
-    "mistake": "A verb is negated with ma, not mish; she said ما and he said ما شفت الصباح.",
+    "mistake": "Verbs are negated with ma not mish; she said 'ما.' and he said 'ما شفت الصباح.'",
     "bucket": "C4",
     "bucket2": null,
     "new_bucket_group": null
@@ -28790,7 +28744,7 @@
     "date": "2026-11-30",
     "t": "29:50",
     "t_amal": "29:59",
-    "medi_said": "اه، لازم أعمل عملت شغلي.",
+    "medi_said": "اه، لازم ... أعمل عملت ... شغلي.",
     "amal_said": "I should I had to. How do I say I had to؟",
     "chat": "ana s7eet mit2a55er u kaan laazem a3mal shu8li.",
     "wrong": "لازم أعمل",
@@ -28803,8 +28757,31 @@
     "source": "audit-2026-09-26",
     "uid": "FA-b3b990f0",
     "sweep_id": null,
-    "mistake": "Past obligation is kaan laazem; she asked 'how do I say I had to' and he said كان لازم أعمل شغلي.",
+    "mistake": "Past obligation needs kaan laazem; she asked 'how do I say I had to?' and he said 'كان لازم أعمل شغلي'.",
     "bucket": "B16",
+    "bucket2": null,
+    "new_bucket_group": null
+   },
+   {
+    "id": "FA-2656ff89",
+    "date": "2026-11-30",
+    "t": "31:11",
+    "t_amal": "31:15",
+    "medi_said": "مر-مرده، مرده؟",
+    "amal_said": "رد. ... ليش رد؟",
+    "chat": "ana 7aawalet arren 3alaih bas huwwe ma radd",
+    "wrong": "مرده",
+    "right": "ما رد",
+    "confidence": "medium",
+    "confidence_why": "r1+r2",
+    "signal": "recast",
+    "machine_audit": false,
+    "mode": "speaking",
+    "source": "audit-2026-09-26",
+    "uid": "FA-2656ff89",
+    "sweep_id": null,
+    "mistake": "Wrong past form of radd (he added an ending; he said he mixes it with the ما شاء rule); she recast رد.",
+    "bucket": "B5",
     "bucket2": null,
     "new_bucket_group": null
    },
@@ -28813,7 +28790,7 @@
     "date": "2026-11-30",
     "t": "35:02",
     "t_amal": "35:14",
-    "medi_said": "بديك بساعد-- بديك أساعد بساعدك.",
+    "medi_said": "بديك أساعد بساعدك.",
     "amal_said": "Help you. أساعدك.",
     "chat": "biddek asaa3dek bi-ishi taani?",
     "wrong": "بساعدك",
@@ -28826,9 +28803,9 @@
     "source": "audit-2026-09-26",
     "uid": "FA-214670b1",
     "sweep_id": null,
-    "mistake": "After biddek the verb drops b-; he said أساعد then went back to بساعدك, she recast أساعدك.",
+    "mistake": "After biddek the second verb drops b-; she recast أساعدك.",
     "bucket": "B2",
-    "bucket2": "D4",
+    "bucket2": null,
     "new_bucket_group": null
    },
    {
@@ -28843,13 +28820,13 @@
     "right": "مساعدتهم",
     "confidence": "high",
     "confidence_why": "r1+r2",
-    "signal": "named-rule",
+    "signal": "recast",
     "machine_audit": false,
     "mode": "speaking",
     "source": "audit-2026-09-26",
     "uid": "FA-9c3069c4",
     "sweep_id": null,
-    "mistake": "A feminine noun grows -t before an ending (musaa3adet-hom); she said 'It's feminine' and he said مساعدةهم.",
+    "mistake": "Feminine noun keeps its -t before the owner ending; she said 'It's feminine. مساعدة'.",
     "bucket": "A3",
     "bucket2": "A4",
     "new_bucket_group": null
@@ -28860,42 +28837,42 @@
     "t": "45:31",
     "t_amal": "45:33",
     "medi_said": "حسي بي؟",
-    "amal_said": "Be we can't say. We can't add pronouns to it.",
+    "amal_said": "Yeah. Be we can't say. We can't add pronouns to it.",
     "chat": "7essi fiyy",
     "wrong": "حسي بي",
     "right": "حسي فيي",
     "confidence": "high",
     "confidence_why": "r1+r2",
-    "signal": "explicit-no",
+    "signal": "named-rule",
     "machine_audit": false,
     "mode": "speaking",
     "source": "audit-2026-09-26",
     "uid": "FA-762cd1e3",
     "sweep_id": null,
-    "mistake": "bi takes no person endings, so 'with me' is fiyy; she named the rule and he later said حس فيي.",
+    "mistake": "bi takes no person ending; she named it and gave fi (fiyy).",
     "bucket": "D3",
     "bucket2": null,
     "new_bucket_group": null
    },
    {
-    "id": "FA-9a5a7f98",
+    "id": "FA-aa512301",
     "date": "2026-11-30",
     "t": "46:29",
     "t_amal": "46:35",
-    "medi_said": "أنا بهسك. بهسبيك. يك. يك.",
+    "medi_said": "أنا... Oh, I feel you. أنا بهسك. بهسبيك. يك. يك.",
     "amal_said": "فيك.",
     "chat": "ana ba7ess fik",
-    "wrong": "بهسبيك",
+    "wrong": "بهسك / بهسبيك",
     "right": "بحس فيك",
     "confidence": "high",
-    "confidence_why": "r1+r2",
+    "confidence_why": "D3 (bi takes no endings, use fi + ending) is what she explained at 45:33/45:52 and matches A28; D2 kept as bucket2.",
     "signal": "recast",
     "machine_audit": false,
     "mode": "speaking",
     "source": "audit-2026-09-26",
-    "uid": "FA-9a5a7f98",
+    "uid": "FA-aa512301",
     "sweep_id": null,
-    "mistake": "'I feel you' is ba7ess fiik, not bi- + ending or a direct object.",
+    "mistake": "He hung the 'you' ending on the verb or on bi; bi takes no endings, so the person goes on fi - she recast فيك. Same rule as agreed A28 (D3).",
     "bucket": "D3",
     "bucket2": "D2",
     "new_bucket_group": null
@@ -28905,7 +28882,7 @@
     "date": "2026-11-30",
     "t": "50:34",
     "t_amal": "50:36",
-    "medi_said": "بي صراحة بي غلط.",
+    "medi_said": "بي غلط.",
     "amal_said": "بالغلط.",
     "chat": "bil8alat",
     "wrong": "بي غلط",
@@ -28918,9 +28895,32 @@
     "source": "audit-2026-09-26",
     "uid": "FA-dfdfe589",
     "sweep_id": null,
-    "mistake": "'By mistake' keeps el- (bil-8alat); she recast and he said بي الغلط.",
+    "mistake": "The preposition keeps el-.",
     "bucket": "D5",
     "bucket2": "A1",
+    "new_bucket_group": null
+   },
+   {
+    "id": "FA-aa8d24e2",
+    "date": "2026-11-30",
+    "t": "51:10",
+    "t_amal": "51:12",
+    "medi_said": "أحول.",
+    "amal_said": "بحاول. If you stress on the W it turns into بحول",
+    "chat": null,
+    "wrong": "أحول",
+    "right": "بحاول",
+    "confidence": "medium",
+    "confidence_why": "r1+r2",
+    "signal": "recast",
+    "machine_audit": false,
+    "mode": "speaking",
+    "source": "audit-2026-09-26",
+    "uid": "FA-aa8d24e2",
+    "sweep_id": null,
+    "mistake": "Short vowel / doubled w makes a different verb; also missing b-.",
+    "bucket": "F2",
+    "bucket2": "B1",
     "new_bucket_group": null
    },
    {
@@ -28930,7 +28930,7 @@
     "t_amal": "52:13",
     "medi_said": "مم، ما بحب-- ما أحب-- آآآ، ما بحبه.",
     "amal_said": "ما I didn't like it.",
-    "chat": "bas ma 7abbaito",
+    "chat": "ana 7aawalet a7dar love is blind habibi bas ma 7abbaito",
     "wrong": "ما بحبه",
     "right": "ما حبيته",
     "confidence": "high",
@@ -28941,20 +28941,20 @@
     "source": "audit-2026-09-26",
     "uid": "FA-d66af77b",
     "sweep_id": null,
-    "mistake": "The story is past, so 'I didn't like it' is ma 7abbeito; she said it in English and he said ما حبيته.",
+    "mistake": "Past event needs past tense; she said 'I didn't like it' and he said ما حبيته.",
     "bucket": "B5",
     "bucket2": null,
     "new_bucket_group": null
    },
    {
-    "id": "FA-e773e171",
+    "id": "FA-d119c579",
     "date": "2026-11-30",
-    "t": "54:38",
+    "t": "54:44",
     "t_amal": "54:57",
-    "medi_said": "أبوي عشان، لازم، اشتغل، اشتغل، على حله. ... لازم أشتغل على-- أشتغل",
+    "medi_said": "لازم اشتغل، اشتغل، على حله. ... أشتغل على-- أشتغل",
     "amal_said": "عشان لازم ... يشتغل.",
     "chat": "ana ba7es bi abuy 3ashaan laazem yeshte8el 3ala 7aalo",
-    "wrong": "اشتغل",
+    "wrong": "أشتغل",
     "right": "يشتغل",
     "confidence": "high",
     "confidence_why": "r1+r2",
@@ -28962,32 +28962,32 @@
     "machine_audit": false,
     "mode": "speaking",
     "source": "audit-2026-09-26",
-    "uid": "FA-e773e171",
+    "uid": "FA-d119c579",
     "sweep_id": null,
-    "mistake": "His dad has to work, so the verb is the he-form yeshte8el, not the I-form; she prompted and gave يشتغل.",
+    "mistake": "Verb is about his father, so he-form; she recast يشتغل.",
     "bucket": "B18",
-    "bucket2": "B2",
+    "bucket2": null,
     "new_bucket_group": null
    },
    {
-    "id": "FA-0ba8a3f2",
+    "id": "FA-27f87234",
     "date": "2026-11-30",
-    "t": "56:02",
+    "t": "55:56",
     "t_amal": "56:04",
     "medi_said": "عشان طرا، آآآ، بشطي.",
     "amal_said": "Mm-hmm. بس it rained.",
     "chat": "jeebi shamsiytek 3ashaan ra7 tshatti / shattat",
     "wrong": "بشطي",
     "right": "شتت",
-    "confidence": "medium",
+    "confidence": "high",
     "confidence_why": "r1+r2",
     "signal": "prompt-then-fix",
     "machine_audit": false,
     "mode": "speaking",
     "source": "audit-2026-09-26",
-    "uid": "FA-0ba8a3f2",
+    "uid": "FA-27f87234",
     "sweep_id": null,
-    "mistake": "The sentence was 'because it rained'; he used the present, she said 'but it rained' and he gave شتات (shattat).",
+    "mistake": "Her sentence was 'because it rained'; he used present, she said 'بس it rained' and he said شتات (56:18).",
     "bucket": "B5",
     "bucket2": null,
     "new_bucket_group": null
@@ -29002,7 +29002,7 @@
     "chat": "e7na 7aawalna newsalhom",
     "wrong": "نوصل",
     "right": "نوصلهم",
-    "confidence": "high",
+    "confidence": "medium",
     "confidence_why": "r1+r2",
     "signal": "prompt-then-fix",
     "machine_audit": false,
@@ -29010,7 +29010,7 @@
     "source": "audit-2026-09-26",
     "uid": "FA-60b16b4a",
     "sweep_id": null,
-    "mistake": "'Reach them' needs the object ending; she prompted 'Them'.",
+    "mistake": "Object 'them' rides on the verb; she said 'Them.' and he said 'نوصل home' (= nowsalhom).",
     "bucket": "D4",
     "bucket2": null,
     "new_bucket_group": null
@@ -29020,11 +29020,11 @@
     "date": "2026-11-30",
     "t": "1:02:00",
     "t_amal": "1:02:04",
-    "medi_said": "كل إشي مستحي?",
+    "medi_said": "بـ الصراحة كل إشي مستحي?",
     "amal_said": "was",
     "chat": "bas bsaraa7a kulshi kaan mistiwi/jaahez",
     "wrong": "كل إشي مستحي",
-    "right": "كان كل إشي مستوي",
+    "right": "كل إشي كان مستوي",
     "confidence": "high",
     "confidence_why": "r1+r2",
     "signal": "prompt-then-fix",
@@ -29033,7 +29033,7 @@
     "source": "audit-2026-09-26",
     "uid": "FA-df314d5d",
     "sweep_id": null,
-    "mistake": "Past state needs kaan; she prompted 'was' and he said كان كل إشي كان.",
+    "mistake": "Past state needs kaan; she said 'was' and he said 'كان كل إشي كان'.",
     "bucket": "B6",
     "bucket2": null,
     "new_bucket_group": null
@@ -44528,14 +44528,14 @@
     "amal_gave_arabizi": null
    },
    {
-    "id": "FA-c43142b5",
+    "id": "FA-8f3586a6",
     "date": "2026-11-30",
     "t": "02:48",
     "t_amal": "03:21",
-    "medi_said": "fluent-- flu-fluenzity؟ Fluenzit؟ ... How do you say I was",
-    "amal_said": "فلوزت ... كنت مفلوز.",
+    "medi_said": "fluent-- flu-fluenzity؟ Fluenzit؟ ... كنت influencer",
+    "amal_said": "How do you say I was؟ كنت مفلوز.",
     "chat": "ma 7assait fi el-3utle 3ashaan falwazet / kunet mfalwez",
-    "wrong": "Fluenzit",
+    "wrong": "Fluenzit / كنت influenced",
     "right": "فلوزت / كنت مفلوز",
     "confidence": "high",
     "confidence_why": "r1+r2",
@@ -44543,38 +44543,13 @@
     "machine_audit": false,
     "mode": "speaking",
     "source": "audit-2026-09-26",
-    "uid": "FA-c43142b5",
+    "uid": "FA-8f3586a6",
     "sweep_id": null,
     "amal_gave": "فلوزت / كنت مفلوز",
-    "english": "I didn't enjoy the holiday because I had the flu.",
-    "why": "He did not know the verb for getting the flu, invented 'fluenzit' and asked; she supplied falwazet / kunet mfalwez.",
+    "english": "I didn't enjoy the weekend because I had the flu.",
+    "why": "He did not know 'I had the flu' and built English 'fluenzit/influenced'; Amal supplied falwazet / kunet mfalwez (new flu word of this lesson).",
     "kind": "didn't-know",
     "tier": 0,
-    "amal_gave_arabizi": null
-   },
-   {
-    "id": "FA-fef1d8e7",
-    "date": "2026-11-30",
-    "t": "03:51",
-    "t_amal": "03:55",
-    "medi_said": "بالوزو أو كانوا influenced دين.",
-    "amal_said": "مفلوز، yes.",
-    "chat": "falwazu / kaanu mfalwezeen",
-    "wrong": "influenced",
-    "right": "مفلوزين",
-    "confidence": "medium",
-    "confidence_why": "Real tier-3: Arabic on the sheet and just taught; she voiced مفلوز right after. Not a duplicate of A3 (02:48 didn't-know).",
-    "signal": "recast",
-    "machine_audit": false,
-    "mode": "speaking",
-    "source": "audit-2026-09-26",
-    "uid": "FA-fef1d8e7",
-    "sweep_id": null,
-    "amal_gave": "مفلوزين",
-    "english": "they were sick with the flu",
-    "why": "English 'influenced' inside an Arabic sentence 30 s after she taught كنت مفلوز (03:21); sheet row 'having the flu (adjective + current state) | Mfalwez | مفلوز'; she voiced مفلوز.",
-    "kind": "wrong-word",
-    "tier": 3,
     "amal_gave_arabizi": null
    },
    {
@@ -44584,7 +44559,7 @@
     "t_amal": "06:11",
     "medi_said": "امبارح، امبارح ليل. ليل امبارح.",
     "amal_said": "How do you say last night؟ ليلة.",
-    "chat": "ma66arat kul lailet mbaare7",
+    "chat": "el-jaww baared. ma66arat kul lailet mbaare7",
     "wrong": "ليل امبارح",
     "right": "ليلة امبارح",
     "confidence": "medium",
@@ -44597,34 +44572,9 @@
     "sweep_id": null,
     "amal_gave": "ليلة امبارح",
     "english": "last night",
-    "why": "Last night is lailet mbaare7 (laila), not lail; she supplied ليلة and he repeated ليلة امبارح.",
+    "why": "He used ليل (night-time) where 'last night' needs ليلة; she supplied ليلة and he said ليلة امبارح.",
     "kind": "wrong-word",
     "tier": 2,
-    "amal_gave_arabizi": null
-   },
-   {
-    "id": "FA-60b4802d",
-    "date": "2026-11-30",
-    "t": "09:50",
-    "t_amal": "09:53",
-    "medi_said": "uh, bit mata?",
-    "amal_said": "No, that's old. بتشتي.",
-    "chat": "kul addaish betshatti",
-    "wrong": "bit mata",
-    "right": "بتشتي",
-    "confidence": "low",
-    "confidence_why": "r1+r2",
-    "signal": "explicit-no",
-    "machine_audit": false,
-    "mode": "speaking",
-    "source": "audit-2026-09-26",
-    "uid": "FA-60b4802d",
-    "sweep_id": null,
-    "amal_gave": "بتشتي",
-    "english": "How often does it rain?",
-    "why": "She said No and gave the new verb betshatti for 'it rains'; btmattir is a real word, so this is her preferred replacement more than an error.",
-    "kind": "wrong-word",
-    "tier": 1,
     "amal_gave_arabizi": null
    },
    {
@@ -44633,11 +44583,11 @@
     "t": "10:40",
     "t_amal": "10:45",
     "medi_said": "if you wanna say once every, would you say wahda kul il?",
-    "amal_said": "مرة في ال-- أو مرة واحدة.",
+    "amal_said": "مرة في ال-- ... أو مرة واحدة.",
     "chat": "fi el-shita bitshatti marra wa7de fi el-usboo3",
     "wrong": "wahda kul il",
-    "right": "مرة واحدة في الأسبوع",
-    "confidence": "high",
+    "right": "marra fi el-",
+    "confidence": "medium",
     "confidence_why": "r1+r2",
     "signal": "asked",
     "machine_audit": false,
@@ -44645,11 +44595,36 @@
     "source": "audit-2026-09-26",
     "uid": "FA-b03aac8d",
     "sweep_id": null,
-    "amal_gave": "مرة واحدة في الأسبوع",
+    "amal_gave": "marra fi el-",
     "english": "once a week",
     "why": "He asked how to say 'once every'; she supplied marra (wa7de) fi el-.",
     "kind": "didn't-know",
     "tier": 0,
+    "amal_gave_arabizi": null
+   },
+   {
+    "id": "FA-89b42daa",
+    "date": "2026-11-30",
+    "t": "14:44",
+    "t_amal": "14:53",
+    "medi_said": "آآآ، شعر، شعر مش شهر. ... Without hair. مش شهر.",
+    "amal_said": "بدون.",
+    "chat": null,
+    "wrong": "مش شعر",
+    "right": "بدون شعر",
+    "confidence": "low",
+    "confidence_why": "r1+r2",
+    "signal": "recast",
+    "machine_audit": false,
+    "mode": "speaking",
+    "source": "audit-2026-09-26",
+    "uid": "FA-89b42daa",
+    "sweep_id": null,
+    "amal_gave": "بدون شعر",
+    "english": "the Lebanese guy without hair",
+    "why": "He used مش (not) for 'without'; she said بدون at the same moment his line 'أنا بدون' starts, so it may be his self-fix.",
+    "kind": "wrong-word",
+    "tier": 1,
     "amal_gave_arabizi": null
    },
    {
@@ -44663,8 +44638,8 @@
     "wrong": "saraha",
     "right": "صريح",
     "confidence": "high",
-    "confidence_why": "r1+r2",
-    "signal": "asked",
+    "confidence_why": "Tier 2 not 0: she quizzed him and he produced the wrong form (noun for adjective) of a word he was using; her لا is an explicit no.",
+    "signal": "explicit-no",
     "machine_audit": false,
     "mode": "speaking",
     "source": "audit-2026-09-26",
@@ -44672,9 +44647,9 @@
     "sweep_id": null,
     "amal_gave": "صريح",
     "english": "honest",
-    "why": "She asked how to say honest; he guessed by question and she supplied saree7.",
-    "kind": "didn't-know",
-    "tier": 0,
+    "why": "She quizzed 'How do you say honest?' and he offered the noun صراحة (honesty, a word he had just used) for the adjective; she said لا and gave صريح.",
+    "kind": "wrong-word",
+    "tier": 2,
     "amal_gave_arabizi": null
    },
    {
@@ -44688,8 +44663,8 @@
     "wrong": "kazib",
     "right": "كذبة",
     "confidence": "medium",
-    "confidence_why": "A guess phrased 'is it X?' after she asks 'how do you say' is a didn't-know, tier 0 asked - same as agreed A16 (Is it saraha?).",
-    "signal": "asked",
+    "confidence_why": "He attempted a wrong form of a root he just used (bakazib, kizab); tier 2.",
+    "signal": "recast",
     "machine_audit": false,
     "mode": "speaking",
     "source": "audit-2026-09-26",
@@ -44697,9 +44672,9 @@
     "sweep_id": null,
     "amal_gave": "كذبة",
     "english": "a lie",
-    "why": "She asked for 'a lie' (22:27); he guessed as a question and she supplied كذبة (sheet 'a lie | Kezbe | كذبة').",
-    "kind": "didn't-know",
-    "tier": 0,
+    "why": "She asked for the noun 'a lie' after he gave bakazib; he guessed kazib (adjective-like form of the root he knows) and she gave كذبة.",
+    "kind": "wrong-word",
+    "tier": 2,
     "amal_gave_arabizi": null
    },
    {
@@ -44708,12 +44683,12 @@
     "t": "32:55",
     "t_amal": "32:55",
     "medi_said": "God, is it صريحين or صراحين؟ صراحيت؟ ... صراحة؟",
-    "amal_said": "صريحين is a group. One is ... صريح.",
+    "amal_said": "صريحين is a group. One is صريح.",
     "chat": null,
     "wrong": "صراحة",
     "right": "صريح",
-    "confidence": "medium",
-    "confidence_why": "Taught 11 min earlier (A16), so this is a wrong form of a word he knows (noun for adjective), tier 2, not a fresh didn't-know.",
+    "confidence": "low",
+    "confidence_why": "r1+r2",
     "signal": "recast",
     "machine_audit": false,
     "mode": "speaking",
@@ -44721,58 +44696,33 @@
     "uid": "FA-dad81749",
     "sweep_id": null,
     "amal_gave": "صريح",
-    "english": "honest (person)",
-    "why": "Asked to describe someone as honest, he gave the noun صراحة (honesty) though she taught the adjective صريح at 21:48; she gave صريح.",
+    "english": "honest",
+    "why": "Recall of today's word: he offered plural/noun forms for 'honest'; she gave صريح.",
     "kind": "wrong-word",
     "tier": 2,
     "amal_gave_arabizi": null
    },
    {
-    "id": "FA-408ec41a",
-    "date": "2026-11-30",
-    "t": "33:01",
-    "t_amal": "33:02",
-    "medi_said": "Honest.",
-    "amal_said": "Honesty.",
-    "chat": null,
-    "wrong": "Honest",
-    "right": "Honesty",
-    "confidence": "medium",
-    "confidence_why": "r1+r2",
-    "signal": "recast",
-    "machine_audit": false,
-    "mode": "listening",
-    "source": "audit-2026-09-26",
-    "uid": "FA-408ec41a",
-    "sweep_id": null,
-    "amal_gave": "Honesty",
-    "english": "صراحة = honesty",
-    "why": "Asked what صراحة means he glossed the noun as the adjective; she fixed it to honesty.",
-    "kind": "wrong-word",
-    "tier": 2,
-    "amal_gave_arabizi": null
-   },
-   {
-    "id": "FA-54d87c7d",
+    "id": "FA-85d5e75b",
     "date": "2026-11-30",
     "t": "34:49",
     "t_amal": "35:00",
     "medi_said": "So بديك، آآ، أسيه. ... Is it بسيد؟",
     "amal_said": "As-- what's to help؟ ... بساعد.",
     "chat": "biddek asaa3dek bi-ishi taani?",
-    "wrong": "أسيه",
-    "right": "أساعد",
+    "wrong": "أسيه / بسيد",
+    "right": "أساعد / بساعد",
     "confidence": "medium",
-    "confidence_why": "Real: non-word for a sheet word he had used 1 min earlier; she prompted then supplied. D26 is the same moment and is dropped as its duplicate.",
+    "confidence_why": "Her 'what's to help?' is a prompt after his non-word; tier 1 non-word, t at his first try 34:49.",
     "signal": "prompt-then-fix",
     "machine_audit": false,
     "mode": "speaking",
     "source": "audit-2026-09-26",
-    "uid": "FA-54d87c7d",
+    "uid": "FA-85d5e75b",
     "sweep_id": null,
-    "amal_gave": "أساعد",
-    "english": "(do you want me to) help",
-    "why": "He could not produce saa3ed (sheet 'help | Saa3ed | ساعد', and he said ساعد himself at 33:50); he said non-words أسيه / بسيد, she asked 'what's to help?' and then supplied بساعد.",
+    "amal_gave": "أساعد / بساعد",
+    "english": "Do you want me to help you",
+    "why": "He produced a non-word for 'help' (أسيه, then بسيد); she asked 'what's to help?' and supplied بساعد. He had said ساعد at 33:50, so it is a failed recall of a known word, not a pure didn't-know.",
     "kind": "wrong-word",
     "tier": 1,
     "amal_gave_arabizi": null
@@ -44797,7 +44747,7 @@
     "sweep_id": null,
     "amal_gave": "مساعدة",
     "english": "help (noun)",
-    "why": "The noun 'help' is musaa3ada (sheet 'help | Musaa3ada | مساعدة'); musaa3ed is 'assistant'; she recast and he repeated.",
+    "why": "He gave the masculine/participle form for the noun 'help'; she recast مساعدة and he repeated it.",
     "kind": "wrong-word",
     "tier": 2,
     "amal_gave_arabizi": null
@@ -44806,7 +44756,7 @@
     "id": "FA-c4d8238a",
     "date": "2026-11-30",
     "t": "36:40",
-    "t_amal": "36:44",
+    "t_amal": "36:58",
     "medi_said": "آآ، بي الـ project.",
     "amal_said": "شو يعني project؟ ... مشروع.",
     "chat": "ana 7tajet musaa3adethom bi-el-mashroo3",
@@ -44821,8 +44771,8 @@
     "uid": "FA-c4d8238a",
     "sweep_id": null,
     "amal_gave": "مشروع",
-    "english": "I needed their help with the project.",
-    "why": "English 'project' in an Arabic sentence; sheet row 'project | Mashroo3 | مشروع'; she asked what project is in Arabic, he forgot, she gave مشروع.",
+    "english": "with the project",
+    "why": "English word in an Arabic sentence; sheet row 'project | Mashroo3 | مشروع'; she asked and supplied it.",
     "kind": "wrong-word",
     "tier": 3,
     "amal_gave_arabizi": null
@@ -44838,7 +44788,7 @@
     "wrong": "ألفنزا",
     "right": "أفلوز",
     "confidence": "medium",
-    "confidence_why": "He was taught the verb 34 min earlier; noun for verb of the same word family = tier 2, not a didn't-know.",
+    "confidence_why": "r1+r2",
     "signal": "recast",
     "machine_audit": false,
     "mode": "speaking",
@@ -44846,85 +44796,10 @@
     "uid": "FA-bc44d932",
     "sweep_id": null,
     "amal_gave": "أفلوز",
-    "english": "(when) I get the flu",
-    "why": "After lamma he needed the verb afalwez (sheet 'i get the flu | Bafalwez'), taught at the start of this lesson, but used the noun influenza (sheet 'flu | Enfluanza'); she supplied فلوز.",
+    "english": "when I get the flu",
+    "why": "He used the English-noun shape (influenza) where the verb afalwez is needed (sheet 'i get the flu | Bafalwez'); she recast فلوز.",
     "kind": "wrong-word",
     "tier": 2,
-    "amal_gave_arabizi": null
-   },
-   {
-    "id": "FA-5b66fd1c",
-    "date": "2026-11-30",
-    "t": "53:24",
-    "t_amal": "53:30",
-    "medi_said": "بوجه، and then is it بنواجه؟",
-    "amal_said": "No. ... Yes. بتوجع.",
-    "chat": null,
-    "wrong": "بنواجه",
-    "right": "بتوجع",
-    "confidence": "low",
-    "confidence_why": "Not a pure didn't-know: the word was taught 22 min earlier and she said an explicit No, so tier 2. Low: the ه for ع part is pronunciation.",
-    "signal": "explicit-no",
-    "machine_audit": false,
-    "mode": "speaking",
-    "source": "audit-2026-09-26",
-    "uid": "FA-5b66fd1c",
-    "sweep_id": null,
-    "amal_gave": "بتوجع",
-    "english": "it hurts / I get hurt",
-    "why": "Asked 'I get hurt' he guessed بوجه / بنواجه for the بتوجع she taught at 43:31 this lesson; she said No and then confirmed بتوجع (53:33).",
-    "kind": "wrong-word",
-    "tier": 2,
-    "amal_gave_arabizi": null
-   },
-   {
-    "id": "FA-370dee77",
-    "date": "2026-11-30",
-    "t": "55:38",
-    "t_amal": "55:39",
-    "medi_said": "شمس؟",
-    "amal_said": "شمسية.",
-    "chat": "jeebi shamsiytek",
-    "wrong": "شمس",
-    "right": "شمسية",
-    "confidence": "high",
-    "confidence_why": "r1+r2",
-    "signal": "asked",
-    "machine_audit": false,
-    "mode": "speaking",
-    "source": "audit-2026-09-26",
-    "uid": "FA-370dee77",
-    "sweep_id": null,
-    "amal_gave": "شمسية",
-    "english": "umbrella",
-    "why": "He said he did not remember umbrella; from her hint he asked شمس? and she supplied شمسية.",
-    "kind": "didn't-know",
-    "tier": 0,
-    "amal_gave_arabizi": null
-   },
-   {
-    "id": "FA-dd32b8d8",
-    "date": "2026-11-30",
-    "t": "58:58",
-    "t_amal": "59:06",
-    "medi_said": "baha- baham- bahamed? Baha... What was it again?",
-    "amal_said": "بحاول.",
-    "chat": "e7na 7aawalna newsalhom",
-    "wrong": "bahamed",
-    "right": "بحاول",
-    "confidence": "medium",
-    "confidence_why": "r1+r2",
-    "signal": "asked",
-    "machine_audit": false,
-    "mode": "speaking",
-    "source": "audit-2026-09-26",
-    "uid": "FA-dd32b8d8",
-    "sweep_id": null,
-    "amal_gave": "بحاول",
-    "english": "we tried",
-    "why": "He could not recall today's verb and asked 'What was it again?'; she supplied بحاول.",
-    "kind": "didn't-know",
-    "tier": 0,
     "amal_gave_arabizi": null
    },
    {
@@ -45362,7 +45237,7 @@
    },
    {
     "date": "2026-11-30",
-    "coverage": "Whole file read. Long English stretches: 06:31-08:39 (rain-word talk, phone drop 07:50-08:19), 19:30-24:09 (saraa7a / Z words), 47:02-48:56 (flashcards / Claude tokens), 1:02:40-end. Arabizi (Latin) stretches 08:49-13:47, 21:18-26:41, 49:18-51:00 read as Arabic. Engine reads: 01:25 'feel big' = probably fi el-beit (Amal 'أه'); 04:15/04:21 حيفا = he misheard her خايفة (listening; a name per the task, not flagged); 37:38 'أ followers' = afalwez; 42:06 أفلس = probably afalwez; 46:53 'بحس feel' = probably بحس فيه (not filed); 51:51 أختار = engine for أحضر (chat a7dar, TR-21); 52:32 'بس، بس أرد بي' = probably basaa3ed bi (Amal mm-hmm, earlier 39:50 right); 1:01:26 عشرة = engine for عشا (confusables el-3ashrah / el-3asha), 1:01:30 الأشعة = el-3asha; 1:01:52 السحرة = el-saraa7a; 1:02:00 مستحي = probably مستوي (Amal accepted mistiwi). Not filed: 16:40 أكثر صعب again but he self-fixed in the same turn (ما بعرف ليش صعب أكثر) before her 16:43 recast, and it is the 15:48 slip repeated; 18:18 مش فهمت self-fixed to ما فهمت before her 'ما.'; 32:00 بشيت she said No then 'I guess it is right'; 49:05 بي الليلة was her own prompt, she confirmed his الليلة was right; 11:45 bafattal = S4 (d/t); 26:00 hawalit vowel length = F2 pronunciation; 04:05 'escaped' English but not on her sheet (skip). echo: none of the echo-candidate lines are Arabic sound-alikes (Huh? / Yeah? / Two. / Three. are real English). / Read all 1185 turns. Gap 07:50-08:19 (call dropped). Latin-transliterated stretches (09:37-13:00, 21:18-26:45). Some speaker labels look swapped (03:17, 06:09 'How do I say' lines). Names not flagged. echo: fil loka? = باللغة; echo: um, hawali, = حوالي; echo: Three. = صريح; echo: Kizbra. = كذبة. Engine near-sounds not counted: القتلة=العطلة, أدا=الله, أختار=أحضر (51:51), الأشعة=العشا, عشرة=عشا (1:01:26), السحرة=صراحة, أملك=أعمل. ع sound slips (مشاريي, مشروحي) left out as pronunciation."
+    "coverage": "Engine noise: 'feel big' (01:25) = fil bait; 'أفلس' (42:06) likely afalwez; 'ستب دي' (44:46) = 5atibti; 'عشرة/الأشعة' (1:01:26-30) = 3asha/bil-3asha; 'مستحي' = mistiwi; 'طرا' (55:56) likely ra7; 'قتلة' (02:36) = 3utle. echo: 'Huh?' (03:06) after her عشان is real English; no Arabic sound-alike echoes found. Long English stretches 19:39-20:59, 47:34-48:47 (app talk), 57:20-58:36. 08:26 'is it hu bashata or shata?' and 47:16-47:28 bat2assaf were questions, not slips. 48:56-49:10 Amal prompted bi + الليلة then said he was right - no slip. 32:00 بشيت: Amal said No then 'I guess it is right' - left out. 14:12-14:17 sitteen fil miyya accepted. 'escaped' (04:05) and 'subtitles' are not on her sheet - not tier 3. Conjugation drills 24:16-26:41 and 59:20 had no errors beyond pronunciation (vowel length). / Long Latin-letter Medi stretches (08:56-12:13, 12:28-14:17, 21:18-26:41) read as his Arabic. echo: fi l-iswa = في الأسبوع. Engine near-sounds read from context: أخا = كحة, حيفا (04:15) = خايفة, القتلة = العطلة, أختار (51:51) = أحضر, أرد (52:32) = أساعد, طرا (55:56) = رح. 16:40 أكثر صعب self-fixed before her repeat (no row). 32:00 بشيت: she said No then withdrew it (no row). 47:10-47:30 apologize la/min treated as elicitation. English-only stretches 47:30-48:50 and 1:02:40-1:03:30."
    },
    {
     "date": "2026-12-01",
@@ -45374,23 +45249,23 @@
   "hand_check": {},
   "totals": {
    "speaking_grammar": 1196,
-   "vocab": 551,
+   "vocab": 547,
    "machine_caught_speaking": 105
   }
  },
  "decisions": "A counts (every fix Amal voiced; a chat-only fix never counts - GR-19, Medi 2026-10-02); B (she let it pass) is unscored until she rules on Amal's review page; tiers 1-3 vocab, tier 0 = she supplied a word he asked for; grammar filed by bucket; listening rows kept apart.",
  "lessons_missing": [],
  "totals": {
-  "rows": 2133,
+  "rows": 2127,
   "grammar_A": 1196,
-  "grammar_B": 157,
-  "grammar_proposed": 38,
-  "vocab_A": 551,
+  "grammar_B": 156,
+  "grammar_proposed": 39,
+  "vocab_A": 547,
   "vocab_A_by_tier": {
    "1": 268,
-   "0": 184,
+   "0": 180,
    "2": 133,
-   "3": 10
+   "3": 9
   },
   "vocab_B": 46,
   "vocab_B_by_tier": {
@@ -45398,10 +45273,10 @@
    "2": 8,
    "3": 5
   },
-  "listening": 78,
-  "from_readers": 2004,
+  "listening": 77,
+  "from_readers": 1998,
   "readers_also_in_sweep": 358,
-  "readers_new": 1646,
+  "readers_new": 1640,
   "sweep_only_kept": 129,
   "machine_had": 105,
   "sweep_before": {
@@ -45415,18 +45290,18 @@
  "by_bucket": {
   "D2": 104,
   "B18": 97,
-  "B5": 86,
+  "B5": 85,
   "A8": 79,
   "B12": 64,
   "A7": 57,
   "A9": 56,
-  "D4": 53,
+  "D4": 52,
   "D1": 50,
   "B1": 48,
-  "A1": 42,
-  "A2": 40,
+  "A1": 43,
+  "A2": 41,
   "A4": 39,
-  "PROPOSE": 38,
+  "PROPOSE": 39,
   "D3": 27,
   "E1": 27,
   "B2": 27,
@@ -45446,11 +45321,11 @@
   "A12": 13,
   "A3": 13,
   "A13": 13,
-  "D5": 13,
   "A14": 13,
-  "A11": 11,
+  "D5": 12,
   "B13": 11,
   "A20": 11,
+  "A11": 10,
   "E4": 9,
   "C9": 8,
   "B9": 7,
@@ -45484,6 +45359,7 @@
   "B4": 1,
   "A27": 1,
   "D7": 1,
+  "F2": 1,
   "A26": 1
  },
  "by_lesson": {
@@ -45840,10 +45716,10 @@
   },
   "2026-11-30": {
    "grammar_A": 25,
-   "grammar_B": 4,
-   "vocab_A": 15,
+   "grammar_B": 3,
+   "vocab_A": 11,
    "vocab_B": 0,
-   "listening": 1,
+   "listening": 0,
    "sweep_grammar_before": 0,
    "sweep_vocab_before": 0
   },
@@ -46875,27 +46751,27 @@
   {
    "date": "2026-11-30",
    "coverage": {
-    "r1": "Whole file read. Long English stretches: 06:31-08:39 (rain-word talk, phone drop 07:50-08:19), 19:30-24:09 (saraa7a / Z words), 47:02-48:56 (flashcards / Claude tokens), 1:02:40-end. Arabizi (Latin) stretches 08:49-13:47, 21:18-26:41, 49:18-51:00 read as Arabic. Engine reads: 01:25 'feel big' = probably fi el-beit (Amal 'أه'); 04:15/04:21 حيفا = he misheard her خايفة (listening; a name per the task, not flagged); 37:38 'أ followers' = afalwez; 42:06 أفلس = probably afalwez; 46:53 'بحس feel' = probably بحس فيه (not filed); 51:51 أختار = engine for أحضر (chat a7dar, TR-21); 52:32 'بس، بس أرد بي' = probably basaa3ed bi (Amal mm-hmm, earlier 39:50 right); 1:01:26 عشرة = engine for عشا (confusables el-3ashrah / el-3asha), 1:01:30 الأشعة = el-3asha; 1:01:52 السحرة = el-saraa7a; 1:02:00 مستحي = probably مستوي (Amal accepted mistiwi). Not filed: 16:40 أكثر صعب again but he self-fixed in the same turn (ما بعرف ليش صعب أكثر) before her 16:43 recast, and it is the 15:48 slip repeated; 18:18 مش فهمت self-fixed to ما فهمت before her 'ما.'; 32:00 بشيت she said No then 'I guess it is right'; 49:05 بي الليلة was her own prompt, she confirmed his الليلة was right; 11:45 bafattal = S4 (d/t); 26:00 hawalit vowel length = F2 pronunciation; 04:05 'escaped' English but not on her sheet (skip). echo: none of the echo-candidate lines are Arabic sound-alikes (Huh? / Yeah? / Two. / Three. are real English).",
-    "r2": "Read all 1185 turns. Gap 07:50-08:19 (call dropped). Latin-transliterated stretches (09:37-13:00, 21:18-26:45). Some speaker labels look swapped (03:17, 06:09 'How do I say' lines). Names not flagged. echo: fil loka? = باللغة; echo: um, hawali, = حوالي; echo: Three. = صريح; echo: Kizbra. = كذبة. Engine near-sounds not counted: القتلة=العطلة, أدا=الله, أختار=أحضر (51:51), الأشعة=العشا, عشرة=عشا (1:01:26), السحرة=صراحة, أملك=أعمل. ع sound slips (مشاريي, مشروحي) left out as pronunciation."
+    "r1": "Engine noise: 'feel big' (01:25) = fil bait; 'أفلس' (42:06) likely afalwez; 'ستب دي' (44:46) = 5atibti; 'عشرة/الأشعة' (1:01:26-30) = 3asha/bil-3asha; 'مستحي' = mistiwi; 'طرا' (55:56) likely ra7; 'قتلة' (02:36) = 3utle. echo: 'Huh?' (03:06) after her عشان is real English; no Arabic sound-alike echoes found. Long English stretches 19:39-20:59, 47:34-48:47 (app talk), 57:20-58:36. 08:26 'is it hu bashata or shata?' and 47:16-47:28 bat2assaf were questions, not slips. 48:56-49:10 Amal prompted bi + الليلة then said he was right - no slip. 32:00 بشيت: Amal said No then 'I guess it is right' - left out. 14:12-14:17 sitteen fil miyya accepted. 'escaped' (04:05) and 'subtitles' are not on her sheet - not tier 3. Conjugation drills 24:16-26:41 and 59:20 had no errors beyond pronunciation (vowel length).",
+    "r2": "Long Latin-letter Medi stretches (08:56-12:13, 12:28-14:17, 21:18-26:41) read as his Arabic. echo: fi l-iswa = في الأسبوع. Engine near-sounds read from context: أخا = كحة, حيفا (04:15) = خايفة, القتلة = العطلة, أختار (51:51) = أحضر, أرد (52:32) = أساعد, طرا (55:56) = رح. 16:40 أكثر صعب self-fixed before her repeat (no row). 32:00 بشيت: she said No then withdrew it (no row). 47:10-47:30 apologize la/min treated as elicitation. English-only stretches 47:30-48:50 and 1:02:40-1:03:30."
    },
-   "r3_note": "Engine slips: أحول = بحول (51:10, her echo), مستحي = مستوي (1:02:00), عشرة = عشا (1:01:26), 'تنين أو عشر' أو likely = u. D16/D17 share one PROPOSE rule (ba7ess bi + noun, enno ana + adjective). Duplicates resolved: D6->D22, D26->D12, D27->D19.",
+   "r3_note": "Lesson is heavy on Latin-transliterated stretches 09:00-13:50 and 21:00-26:40 (vowel length and ع/ح not visible). Medi mostly asked 'is it X?' this lesson, so several rows are tier 0 didn't-knows. Engine pairs: 1:01:26 عشرة = عشا; 1:01:52 السحرة = الصراحة; 44:46 ستب دي = خطيبتي (her chat).",
    "passes": [
     {
      "pass": 1,
-     "r1": 59,
-     "r2": 57,
-     "agreed": 38,
-     "disputed": 28,
-     "agreement_pct": 57.6,
-     "r3_kept": 14,
-     "r3_dropped": 14,
-     "final": 47
+     "r1": 46,
+     "r2": 54,
+     "agreed": 35,
+     "disputed": 26,
+     "agreement_pct": 57.4,
+     "r3_kept": 16,
+     "r3_dropped": 10,
+     "final": 41
     }
    ],
-   "agreement_pct": 57.6,
-   "readers_rows": 47,
+   "agreement_pct": 57.4,
+   "readers_rows": 41,
    "in_sweep_too": 0,
-   "new_vs_sweep": 47,
+   "new_vs_sweep": 41,
    "sweep_only_kept": 0
   },
   {
@@ -49183,7 +49059,7 @@
   {
    "id": "P-FA-65996a55",
    "name": null,
-   "proposed_rule": "After ba7ess bi- comes a noun (ba7ess bi-ta3ab, bi-waja3); with an adjective say ba7ess enno ana + adjective (ba7ess enno ana ta3baan), never ba7ess bi + adjective.",
+   "proposed_rule": "بحس بـ (feel) takes a noun (ba7ess bi-ta3ab, bi-waja3); for an adjective say ba7ess enno ana + adjective (ba7ess enno ana ta3baan), never ba7ess bi + adjective.",
    "family": null,
    "from": "audit-2026-09-26 row FA-65996a55 (no bucket fits)",
    "medi": null,
@@ -49194,14 +49070,40 @@
      "t": "42:00",
      "t_amal": "42:10",
      "medi_said": "أنا بحس بي سيئ عشان أفلس.",
-     "amal_said": "No. ... Because bad is a feeling. ... أنا بحس إنه أنا تعبان.",
-     "chat": "ba7ess bi-waja3 fi raasi",
+     "amal_said": "No. ... We don't have I feel bad like this، literally يعني، أنا بحس سيء.",
+     "chat": "bet7ess b-ishi",
      "wrong": "بحس بي سيئ",
-     "right": "بحس إنه أنا + adjective / بحس بـ + noun",
+     "right": "بحس إنه أنا ... (feeling as a clause) / بحس بـ + noun",
      "kind": "grammar-propose",
      "bucket": "PROPOSE",
      "confidence": "high",
-     "why": "She said No and explained (42:20-43:07) that bi- after ba7ess takes a noun and a feeling adjective goes with enno ana; no bucket covers bi + adjective (C11 is verb after a preposition, D2 is which preposition).",
+     "why": "She said No: بحس بـ takes a noun; an adjective feeling needs بحس إنه أنا + adjective. Engine wrote أفلس (likely afalwez).",
+     "also_counted_as": []
+    }
+   ]
+  },
+  {
+   "id": "P-FA-c6e330f8",
+   "name": null,
+   "proposed_rule": "بحس بـ (feel) takes a noun (ba7ess bi-ta3ab, bi-waja3); for an adjective say ba7ess enno ana + adjective (ba7ess enno ana ta3baan), never ba7ess bi + adjective.",
+   "family": null,
+   "from": "audit-2026-09-26 row FA-c6e330f8 (no bucket fits)",
+   "medi": null,
+   "moments": [
+    {
+     "uid": "FA-c6e330f8",
+     "date": "2026-11-30",
+     "t": "42:49",
+     "t_amal": "42:55",
+     "medi_said": "أنا-- okay، أنا بحس بتعبان.",
+     "amal_said": "بتعب. ... تعب is the noun for tired. If it's a feeling، أنا بحس إنه أنا تعبان.",
+     "chat": null,
+     "wrong": "بتعبان",
+     "right": "بتعب",
+     "kind": "grammar-propose",
+     "bucket": "PROPOSE",
+     "confidence": "high",
+     "why": "Same rule again after her explanation: adjective after بحس بـ; she recast the noun بتعب.",
      "also_counted_as": []
     }
    ]
@@ -121897,8 +121799,8 @@
    "medi_said": "أنا ضليت على بيتي عشان آآآ عندي",
    "amal_said": "إنت ضليت في البيت أو على البيت؟",
    "chat": null,
-   "wrong": "على بيتي",
-   "right": "في البيت",
+   "wrong": "ضليت على بيتي",
+   "right": "ضليت في البيت",
    "kind": "grammar",
    "tier": null,
    "bucket": "D1",
@@ -121906,8 +121808,8 @@
    "mode": "speaking",
    "signal": "prompt-then-fix",
    "confidence": "medium",
-   "why": "Stayed at home takes fi, not 3ala; she voiced the choice fi el-beit or 3ala el-beit right after his line.",
-   "english": "I stayed at home because I had...",
+   "why": "Wrong preposition for staying home (على for في); she asked 'في البيت أو على البيت؟' and he answered 'feel big' (engine for fil bait).",
+   "english": "I stayed at home because I had ...",
    "ids": [
     "1130-1",
     "1130-1"
@@ -121921,14 +121823,14 @@
    "source": "audit-2026-09-26",
    "machine_had": false,
    "bucket_name": "prepositions",
-   "uid": "FA-4f2b69bc",
+   "uid": "FA-8d2b3f30",
    "n": 2034
   },
   {
    "id": "A2",
    "t": "01:08",
    "t_amal": "01:15",
-   "medi_said": "آآآ سيء.",
+   "medi_said": "أخا آآآ سيء",
    "amal_said": "سيئة.",
    "chat": null,
    "wrong": "سيء",
@@ -121939,9 +121841,9 @@
    "bucket2": null,
    "mode": "speaking",
    "signal": "recast",
-   "confidence": "medium",
-   "why": "She recast the adjective to the feminine سيئة to match the (feminine) illness noun he was describing.",
-   "english": "(I had a) bad (flu).",
+   "confidence": "high",
+   "why": "The cough (engine wrote أخا for kaḥḥa) is feminine, so the adjective is sayy2a.",
+   "english": "a bad cough",
    "ids": [
     "1130-2",
     "1130-2"
@@ -121962,10 +121864,10 @@
    "id": "A3",
    "t": "02:48",
    "t_amal": "03:21",
-   "medi_said": "fluent-- flu-fluenzity؟ Fluenzit؟ ... How do you say I was",
-   "amal_said": "فلوزت ... كنت مفلوز.",
+   "medi_said": "fluent-- flu-fluenzity؟ Fluenzit؟ ... كنت influencer",
+   "amal_said": "How do you say I was؟ كنت مفلوز.",
    "chat": "ma 7assait fi el-3utle 3ashaan falwazet / kunet mfalwez",
-   "wrong": "Fluenzit",
+   "wrong": "Fluenzit / كنت influenced",
    "right": "فلوزت / كنت مفلوز",
    "kind": "vocab-A",
    "tier": 0,
@@ -121974,8 +121876,8 @@
    "mode": "speaking",
    "signal": "asked",
    "confidence": "high",
-   "why": "He did not know the verb for getting the flu, invented 'fluenzit' and asked; she supplied falwazet / kunet mfalwez.",
-   "english": "I didn't enjoy the holiday because I had the flu.",
+   "why": "He did not know 'I had the flu' and built English 'fluenzit/influenced'; Amal supplied falwazet / kunet mfalwez (new flu word of this lesson).",
+   "english": "I didn't enjoy the weekend because I had the flu.",
    "ids": [
     "1130-3",
     "1130-3"
@@ -121988,47 +121890,14 @@
    "date": "2026-11-30",
    "source": "audit-2026-09-26",
    "machine_had": false,
-   "uid": "FA-c43142b5",
+   "uid": "FA-8f3586a6",
    "n": 2036
-  },
-  {
-   "id": "1130-r3-1",
-   "t": "03:51",
-   "t_amal": "03:55",
-   "medi_said": "بالوزو أو كانوا influenced دين.",
-   "amal_said": "مفلوز، yes.",
-   "chat": "falwazu / kaanu mfalwezeen",
-   "wrong": "influenced",
-   "right": "مفلوزين",
-   "kind": "vocab-A",
-   "tier": 3,
-   "bucket": null,
-   "bucket2": null,
-   "mode": "speaking",
-   "signal": "recast",
-   "confidence": "medium",
-   "why": "English 'influenced' inside an Arabic sentence 30 s after she taught كنت مفلوز (03:21); sheet row 'having the flu (adjective + current state) | Mfalwez | مفلوز'; she voiced مفلوز.",
-   "english": "they were sick with the flu",
-   "ids": [
-    "1130-4"
-   ],
-   "agreed_by": "r3",
-   "r3_why": "Real tier-3: Arabic on the sheet and just taught; she voiced مفلوز right after. Not a duplicate of A3 (02:48 didn't-know).",
-   "fid": "1130-004",
-   "passes": [
-    1
-   ],
-   "date": "2026-11-30",
-   "source": "audit-2026-09-26",
-   "machine_had": false,
-   "uid": "FA-fef1d8e7",
-   "n": 2037
   },
   {
    "id": "A4",
    "t": "05:09",
    "t_amal": "05:11",
-   "medi_said": "آآآ، تنين أو عشرة. عشر.",
+   "medi_said": "تنين أو عشرة. عشر.",
    "amal_said": "الساعة.",
    "chat": "el-saa3a tentain u 3ashara",
    "wrong": "تنين أو عشرة",
@@ -122040,14 +121909,14 @@
    "mode": "speaking",
    "signal": "prompt-then-fix",
    "confidence": "high",
-   "why": "Clock time needs el-saa3a in front; she prompted 'الساعة' twice and he did not add it.",
-   "english": "It's 2:10.",
+   "why": "A clock time starts with el-saa3a; she prompted it twice.",
+   "english": "It's 2:10",
    "ids": [
-    "1130-5",
-    "1130-4"
+    "1130-4",
+    "1130-5"
    ],
    "agreed_by": "r1+r2",
-   "fid": "1130-005",
+   "fid": "1130-004",
    "passes": [
     1
    ],
@@ -122056,14 +121925,14 @@
    "machine_had": false,
    "bucket_name": "clock time",
    "uid": "FA-ae528ba1",
-   "n": 2038
+   "n": 2037
   },
   {
    "id": "A5",
    "t": "05:18",
-   "t_amal": "05:22",
+   "t_amal": "05:19",
    "medi_said": "تنين أو عشر.",
-   "amal_said": "اثنين. / No.",
+   "amal_said": "اثنين. ... No. ... Mm-hmm.",
    "chat": "el-saa3a tentain u 3ashara",
    "wrong": "تنين",
    "right": "تنتين",
@@ -122074,14 +121943,14 @@
    "mode": "speaking",
    "signal": "prompt-then-fix",
    "confidence": "high",
-   "why": "Clock time takes the feminine number tentain; she echoed his number, said No to his 'Yeah?', he found تن تن (tentain) and she said Mm-hmm.",
-   "english": "Two (o'clock).",
+   "why": "Clock hours take the feminine number; she said 'No' and he fixed to 'تن تن' (tentain) at 05:25.",
+   "english": "two (o'clock)",
    "ids": [
-    "1130-6",
-    "1130-5"
+    "1130-5",
+    "1130-6"
    ],
    "agreed_by": "r1+r2",
-   "fid": "1130-006",
+   "fid": "1130-005",
    "passes": [
     1
    ],
@@ -122090,10 +121959,10 @@
    "machine_had": false,
    "bucket_name": "clock time",
    "uid": "FA-80a035e0",
-   "n": 2039
+   "n": 2038
   },
   {
-   "id": "A6",
+   "id": "1130-r3-1",
    "t": "05:27",
    "t_amal": "05:30",
    "medi_said": "Oh، تن تن أو عشر.",
@@ -122104,18 +121973,18 @@
    "kind": "grammar",
    "tier": null,
    "bucket": "E2",
-   "bucket2": "E1",
+   "bucket2": null,
    "mode": "speaking",
-   "signal": "named-rule",
+   "signal": "recast",
    "confidence": "high",
-   "why": "A number standing alone (clock) is 3ashara; 3ashr is only before a counted noun (عشر دقايق); she named the rule.",
-   "english": "two ten",
+   "why": "He used عشر for the clock time; she recast عشرة and explained عشر only goes before دقايق - a separate piece from A4 (الساعة) and A5 (تنتين).",
+   "english": "It is two ten.",
    "ids": [
-    "1130-8",
     "1130-6"
    ],
-   "agreed_by": "r1+r2",
-   "fid": "1130-007",
+   "agreed_by": "r3",
+   "r3_why": "Real voiced fix with her own explanation; A4/A5 cover different pieces of the same answer.",
+   "fid": "1130-006",
    "passes": [
     1
    ],
@@ -122124,15 +121993,15 @@
    "machine_had": false,
    "bucket_name": "clock time",
    "uid": "FA-edb414d7",
-   "n": 2040
+   "n": 2039
   },
   {
-   "id": "A7",
+   "id": "A6",
    "t": "06:05",
    "t_amal": "06:11",
    "medi_said": "امبارح، امبارح ليل. ليل امبارح.",
    "amal_said": "How do you say last night؟ ليلة.",
-   "chat": "ma66arat kul lailet mbaare7",
+   "chat": "el-jaww baared. ma66arat kul lailet mbaare7",
    "wrong": "ليل امبارح",
    "right": "ليلة امبارح",
    "kind": "vocab-A",
@@ -122142,11 +122011,44 @@
    "mode": "speaking",
    "signal": "recast",
    "confidence": "medium",
-   "why": "Last night is lailet mbaare7 (laila), not lail; she supplied ليلة and he repeated ليلة امبارح.",
+   "why": "He used ليل (night-time) where 'last night' needs ليلة; she supplied ليلة and he said ليلة امبارح.",
    "english": "last night",
    "ids": [
-    "1130-9",
+    "1130-7",
     "1130-7"
+   ],
+   "agreed_by": "r1+r2",
+   "fid": "1130-007",
+   "passes": [
+    1
+   ],
+   "date": "2026-11-30",
+   "source": "audit-2026-09-26",
+   "machine_had": false,
+   "uid": "FA-8de2fabd",
+   "n": 2040
+  },
+  {
+   "id": "A7",
+   "t": "08:51",
+   "t_amal": "08:55",
+   "medi_said": "uh, kul il--",
+   "amal_said": "كل. ... It's إضافة. ... Because it's ليلة بال.",
+   "chat": "shattat kul lailet mbaare7.",
+   "wrong": "kul il",
+   "right": "kul lailet mbaare7",
+   "kind": "grammar",
+   "tier": null,
+   "bucket": "A2",
+   "bucket2": "A11",
+   "mode": "speaking",
+   "signal": "prompt-then-fix",
+   "confidence": "high",
+   "why": "He put el- after kul in an idafa; she said 'كل' and named idafa, he then said 'kul lilit imbari' at 09:18.",
+   "english": "It rained all last night.",
+   "ids": [
+    "1130-8",
+    "1130-9"
    ],
    "agreed_by": "r1+r2",
    "fid": "1130-008",
@@ -122156,33 +122058,33 @@
    "date": "2026-11-30",
    "source": "audit-2026-09-26",
    "machine_had": false,
-   "uid": "FA-8de2fabd",
+   "bucket_name": "idafa (possession)",
+   "uid": "FA-3d905101",
    "n": 2041
   },
   {
-   "id": "1130-r3-3",
-   "t": "07:44",
-   "t_amal": "08:31",
-   "medi_said": "آآآ، بتشيت هي would be ... is it Huweb Bashata or Shata?",
-   "amal_said": "هو. بس we're never gonna use شتا. What's the female؟",
-   "chat": "shattat",
-   "wrong": "بتشيت",
-   "right": "شتت",
-   "kind": "grammar",
-   "tier": null,
-   "bucket": "B5",
+   "id": "A8",
+   "t": "10:40",
+   "t_amal": "10:45",
+   "medi_said": "if you wanna say once every, would you say wahda kul il?",
+   "amal_said": "مرة في ال-- ... أو مرة واحدة.",
+   "chat": "fi el-shita bitshatti marra wa7de fi el-usboo3",
+   "wrong": "wahda kul il",
+   "right": "marra fi el-",
+   "kind": "vocab-A",
+   "tier": 0,
+   "bucket": null,
    "bucket2": null,
    "mode": "speaking",
-   "signal": "prompt-then-fix",
+   "signal": "asked",
    "confidence": "medium",
-   "why": "Asked to make بتشتي past (07:38) he kept the b- present form; after the dropped call she prompted 'What's the female?' and he produced شتت (08:36), she confirmed شتت.",
-   "english": "it rained (she-form past)",
+   "why": "He asked how to say 'once every'; she supplied marra (wa7de) fi el-.",
+   "english": "once a week",
    "ids": [
-    "1130-10",
-    "1130-8"
+    "1130-9",
+    "1130-11"
    ],
-   "agreed_by": "r3",
-   "r3_why": "Voiced: her 07:38 question set the task, 08:31 'What's the female?' is the prompt, 08:37 شتت the fix. So grammar (voiced), not grammar-B.",
+   "agreed_by": "r1+r2",
    "fid": "1130-009",
    "passes": [
     1
@@ -122190,31 +122092,30 @@
    "date": "2026-11-30",
    "source": "audit-2026-09-26",
    "machine_had": false,
-   "bucket_name": "past tense",
-   "uid": "FA-001eef63",
+   "uid": "FA-b03aac8d",
    "n": 2042
   },
   {
-   "id": "A8",
-   "t": "08:51",
-   "t_amal": "08:55",
-   "medi_said": "uh, kul il-- wasn't it kul il?",
-   "amal_said": "كل. ... It's إضافة. Because it's ليلة بال.",
-   "chat": "shattat kul lailet mbaare7.",
-   "wrong": "kul il--",
-   "right": "kul lailet mbaare7",
+   "id": "A9",
+   "t": "12:00",
+   "t_amal": "12:03",
+   "medi_said": "bit shetti ala lama...",
+   "amal_said": "لما تـ-- ... لما نبي تشتي.",
+   "chat": "ana bafaddel lamma tshatti 3ala ttallej",
+   "wrong": "bit shetti ala lama",
+   "right": "lamma tshatti 3ala ttallej",
    "kind": "grammar",
    "tier": null,
-   "bucket": "A11",
-   "bucket2": "A2",
+   "bucket": "B3",
+   "bucket2": "C9",
    "mode": "speaking",
-   "signal": "named-rule",
+   "signal": "prompt-then-fix",
    "confidence": "high",
-   "why": "All of last night is kul + idafa (kul lailet mbaare7), no el-; she said كل and named it إضافة; he then said kul lilit imbari.",
-   "english": "It rained all last night.",
+   "why": "After lamma the verb drops b- (and lamma comes first); she prompted 'لما تـ--' and he said 'Lama it shetti'.",
+   "english": "I prefer when it rains over when it snows.",
    "ids": [
     "1130-11",
-    "1130-9"
+    "1130-12"
    ],
    "agreed_by": "r1+r2",
    "fid": "1130-010",
@@ -122224,34 +122125,34 @@
    "date": "2026-11-30",
    "source": "audit-2026-09-26",
    "machine_had": false,
-   "bucket_name": "kul: all vs every",
-   "uid": "FA-3d905101",
+   "bucket_name": "b-drop after time words",
+   "uid": "FA-5413daad",
    "n": 2043
   },
   {
-   "id": "A9",
-   "t": "09:50",
-   "t_amal": "09:53",
-   "medi_said": "uh, bit mata?",
-   "amal_said": "No, that's old. بتشتي.",
-   "chat": "kul addaish betshatti",
-   "wrong": "bit mata",
-   "right": "بتشتي",
+   "id": "A10",
+   "t": "14:44",
+   "t_amal": "14:53",
+   "medi_said": "آآآ، شعر، شعر مش شهر. ... Without hair. مش شهر.",
+   "amal_said": "بدون.",
+   "chat": null,
+   "wrong": "مش شعر",
+   "right": "بدون شعر",
    "kind": "vocab-A",
    "tier": 1,
    "bucket": null,
    "bucket2": null,
    "mode": "speaking",
-   "signal": "explicit-no",
+   "signal": "recast",
    "confidence": "low",
-   "why": "She said No and gave the new verb betshatti for 'it rains'; btmattir is a real word, so this is her preferred replacement more than an error.",
-   "english": "How often does it rain?",
+   "why": "He used مش (not) for 'without'; she said بدون at the same moment his line 'أنا بدون' starts, so it may be his self-fix.",
+   "english": "the Lebanese guy without hair",
    "ids": [
     "1130-12",
-    "1130-10"
+    "1130-14"
    ],
    "agreed_by": "r1+r2",
-   "r3_challenge": "bit mata (بتمطر) is correct Arabic for 'it rains'; her 'No, that's old' means she wanted the new word بتشتي just taught, not that his word was wrong.",
+   "r3_challenge": "Possible self-fix: he said 'Without hair' at 14:49 and his 'أنا بدون، بدون شهر' carries the same 14:53 stamp as her بدون - check audio whether his بدون came before hers.",
    "fid": "1130-011",
    "passes": [
     1
@@ -122259,30 +122160,30 @@
    "date": "2026-11-30",
    "source": "audit-2026-09-26",
    "machine_had": false,
-   "uid": "FA-60b4802d",
+   "uid": "FA-89b42daa",
    "n": 2044
   },
   {
-   "id": "A10",
-   "t": "10:40",
-   "t_amal": "10:45",
-   "medi_said": "if you wanna say once every, would you say wahda kul il?",
-   "amal_said": "مرة في ال-- أو مرة واحدة.",
-   "chat": "fi el-shita bitshatti marra wa7de fi el-usboo3",
-   "wrong": "wahda kul il",
-   "right": "مرة واحدة في الأسبوع",
-   "kind": "vocab-A",
-   "tier": 0,
-   "bucket": null,
+   "id": "A11",
+   "t": "15:48",
+   "t_amal": "16:00",
+   "medi_said": "العربي Marrakech كان، آآآ، كان أكثر ... صعب.",
+   "amal_said": "صعب أكتر.",
+   "chat": null,
+   "wrong": "أكثر صعب",
+   "right": "صعب أكتر",
+   "kind": "grammar",
+   "tier": null,
+   "bucket": "C3",
    "bucket2": null,
    "mode": "speaking",
-   "signal": "asked",
+   "signal": "recast",
    "confidence": "high",
-   "why": "He asked how to say 'once every'; she supplied marra (wa7de) fi el-.",
-   "english": "once a week",
+   "why": "Comparative order: aktar goes after the adjective (or أصعب); she recast صعب أكتر and he repeated it.",
+   "english": "Marrakech Arabic was harder.",
    "ids": [
     "1130-13",
-    "1130-11"
+    "1130-16"
    ],
    "agreed_by": "r1+r2",
    "fid": "1130-012",
@@ -122292,30 +122193,31 @@
    "date": "2026-11-30",
    "source": "audit-2026-09-26",
    "machine_had": false,
-   "uid": "FA-b03aac8d",
+   "bucket_name": "comparatives",
+   "uid": "FA-0bba7a72",
    "n": 2045
   },
   {
-   "id": "A11",
-   "t": "12:00",
-   "t_amal": "12:03",
-   "medi_said": "Okay. Lama, uh, bit shetti ala lama...",
-   "amal_said": "لما تـ-- ... لما نبي تشتي.",
-   "chat": "ana bafaddel lamma tshatti 3ala ttallej",
-   "wrong": "Lama, uh, bit shetti",
-   "right": "لما تشتي",
-   "kind": "grammar",
+   "id": "A12",
+   "t": "15:48",
+   "t_amal": null,
+   "medi_said": "الـ فا-- العربي Marrakech كان",
+   "amal_said": "",
+   "chat": null,
+   "wrong": "العربي Marrakech",
+   "right": "عربي مراكش / العربي المراكشي (my reading)",
+   "kind": "grammar-B",
    "tier": null,
-   "bucket": "B3",
+   "bucket": "A2",
    "bucket2": null,
    "mode": "speaking",
-   "signal": "prompt-then-fix",
-   "confidence": "high",
-   "why": "lamma drops the b-; she prompted 'لما تـ--' and he said 'Lama it shetti'.",
-   "english": "I prefer when it rains over when it snows.",
+   "signal": "none",
+   "confidence": "low",
+   "why": "Idafa first word should not take el- (عربي مراكش); Amal let it pass.",
+   "english": "Marrakech Arabic",
    "ids": [
     "1130-14",
-    "1130-12"
+    "1130-15"
    ],
    "agreed_by": "r1+r2",
    "fid": "1130-013",
@@ -122325,83 +122227,15 @@
    "date": "2026-11-30",
    "source": "audit-2026-09-26",
    "machine_had": false,
-   "bucket_name": "b-drop after time words",
-   "uid": "FA-b1aae1c7",
-   "n": 2046
-  },
-  {
-   "id": "1130-r3-22",
-   "t": "15:42",
-   "t_amal": null,
-   "medi_said": "هو الـ Marrakech، العربي Marrakech الـ...",
-   "amal_said": "والله، we don't understand Marrakech Arabic.",
-   "chat": null,
-   "wrong": "العربي Marrakech",
-   "right": "عربي مراكش",
-   "kind": "grammar-B",
-   "tier": null,
-   "bucket": "A2",
-   "bucket2": null,
-   "mode": "speaking",
-   "signal": "none",
-   "confidence": "low",
-   "why": "'Marrakech Arabic' as thing + owner: the first word takes no el- (A2); she did not fix it (her 'Marrakech Arabic' is a joke, not a recast). Repeated at 15:48 (D6, same row).",
-   "english": "Marrakech Arabic",
-   "ids": [
-    "1130-14"
-   ],
-   "agreed_by": "r3",
-   "r3_why": "Real A2 slip she let pass; first of the two identical uses.",
-   "fid": "1130-014",
-   "passes": [
-    1
-   ],
-   "date": "2026-11-30",
-   "source": "audit-2026-09-26",
-   "machine_had": false,
    "bucket_name": "idafa (possession)",
-   "uid": "FA-48d28790",
-   "n": 2047
-  },
-  {
-   "id": "A12",
-   "t": "15:48",
-   "t_amal": "16:00",
-   "medi_said": "العربي Marrakech كان، آآآ، كان أكثر صعب.",
-   "amal_said": "صعب أكتر.",
-   "chat": "u lamma yesta3melu Inglizi kteer kaan sa3b aktar",
-   "wrong": "أكثر صعب",
-   "right": "صعب أكتر",
-   "kind": "grammar",
-   "tier": null,
-   "bucket": "C3",
-   "bucket2": "A7",
-   "mode": "speaking",
-   "signal": "recast",
-   "confidence": "high",
-   "why": "aktar goes after the adjective (sa3b aktar); she recast and he repeated صعب أكثر three times.",
-   "english": "Marrakech Arabic was harder.",
-   "ids": [
-    "1130-17",
-    "1130-15"
-   ],
-   "agreed_by": "r1+r2",
-   "fid": "1130-015",
-   "passes": [
-    1
-   ],
-   "date": "2026-11-30",
-   "source": "audit-2026-09-26",
-   "machine_had": false,
-   "bucket_name": "comparatives",
-   "uid": "FA-0bba7a72",
-   "n": 2048
+   "uid": "FA-aa4817ba",
+   "n": 2046
   },
   {
    "id": "A13",
    "t": "17:07",
    "t_amal": null,
-   "medi_said": "يستعملوا الكلمة أكيد كتير، كتير، كتير.",
+   "medi_said": "هو-- هما يستعملوا الكلمة أكيد كتير، كتير، كتير.",
    "amal_said": "شو يعني أكيد؟",
    "chat": "humme byeste3malu el-kelme akeed",
    "wrong": "يستعملوا",
@@ -122412,15 +122246,15 @@
    "bucket2": null,
    "mode": "speaking",
    "signal": "none",
-   "confidence": "high",
-   "why": "Plain present with no modal needs b-; she only typed byeste3malu.",
-   "english": "they use",
+   "confidence": "medium",
+   "why": "Plain habitual present needs b- (her chat byeste3malu); she only asked what akeed means.",
+   "english": "They use the word 'akeed' a lot.",
    "ids": [
-    "1130-19",
-    "1130-16"
+    "1130-16",
+    "1130-17"
    ],
    "agreed_by": "r1+r2",
-   "fid": "1130-016",
+   "fid": "1130-014",
    "passes": [
     1
    ],
@@ -122429,12 +122263,12 @@
    "machine_had": false,
    "bucket_name": "present with b-",
    "uid": "FA-081b6b09",
-   "n": 2049
+   "n": 2047
   },
   {
    "id": "A14",
    "t": "18:51",
-   "t_amal": "18:58",
+   "t_amal": "18:56",
    "medi_said": "مم، شوي المسلسل عشان رناد...",
    "amal_said": "شوي ... من.",
    "chat": "ana 7deret shwai min el-musalsal",
@@ -122447,14 +122281,14 @@
    "mode": "speaking",
    "signal": "prompt-then-fix",
    "confidence": "high",
-   "why": "'A little of' needs min (shwai min el-musalsal); she prompted شوي ... من and he said شوي من.",
-   "english": "I watched a little of the show because Rinad...",
+   "why": "'A little of' needs min; she said 'شوي ... من' and he added من.",
+   "english": "I watched a little of the series.",
    "ids": [
-    "1130-20",
-    "1130-18"
+    "1130-17",
+    "1130-19"
    ],
    "agreed_by": "r1+r2",
-   "fid": "1130-017",
+   "fid": "1130-015",
    "passes": [
     1
    ],
@@ -122463,7 +122297,7 @@
    "machine_had": false,
    "bucket_name": "prepositions",
    "uid": "FA-b8a280ac",
-   "n": 2050
+   "n": 2048
   },
   {
    "id": "A15",
@@ -122471,36 +122305,36 @@
    "t_amal": "19:01",
    "medi_said": "شوي من مسلسل؟",
    "amal_said": "أها. المسلسل.",
-   "chat": "ana 7deret shwai min el-musalsal 3ashaan Rinad kaan 3indha 3utle lamma ana ru7et 3ala shu8li",
+   "chat": "ana 7deret shwai min el-musalsal",
    "wrong": "من مسلسل",
    "right": "من المسلسل",
    "kind": "grammar",
    "tier": null,
-   "bucket": "D5",
-   "bucket2": "A1",
+   "bucket": "A1",
+   "bucket2": "D5",
    "mode": "speaking",
    "signal": "recast",
-   "confidence": "high",
-   "why": "A known series keeps el- after min.",
-   "english": "of the series",
+   "confidence": "medium",
+   "why": "On the fixed line he dropped the el- of a known series; she recast المسلسل and he repeated it.",
+   "english": "a little of the series",
    "ids": [
-    "1130-21",
-    "1130-19"
+    "1130-18",
+    "1130-20"
    ],
    "agreed_by": "r1+r2",
-   "fid": "1130-018",
+   "fid": "1130-016",
    "passes": [
     1
    ],
    "date": "2026-11-30",
    "source": "audit-2026-09-26",
    "machine_had": false,
-   "bucket_name": "preposition keeps el-",
+   "bucket_name": "el- (the)",
    "uid": "FA-a6a92145",
-   "n": 2051
+   "n": 2049
   },
   {
-   "id": "A16",
+   "id": "1130-r3-4",
    "t": "21:38",
    "t_amal": "21:48",
    "medi_said": "Is it im saraha? ... Is it saraha?",
@@ -122509,20 +122343,21 @@
    "wrong": "saraha",
    "right": "صريح",
    "kind": "vocab-A",
-   "tier": 0,
+   "tier": 2,
    "bucket": null,
    "bucket2": null,
    "mode": "speaking",
-   "signal": "asked",
+   "signal": "explicit-no",
    "confidence": "high",
-   "why": "She asked how to say honest; he guessed by question and she supplied saree7.",
+   "why": "She quizzed 'How do you say honest?' and he offered the noun صراحة (honesty, a word he had just used) for the adjective; she said لا and gave صريح.",
    "english": "honest",
    "ids": [
-    "1130-22",
-    "1130-20"
+    "1130-19",
+    "1130-21"
    ],
-   "agreed_by": "r1+r2",
-   "fid": "1130-019",
+   "agreed_by": "r3",
+   "r3_why": "Tier 2 not 0: she quizzed him and he produced the wrong form (noun for adjective) of a word he was using; her لا is an explicit no.",
+   "fid": "1130-017",
    "passes": [
     1
    ],
@@ -122530,10 +122365,10 @@
    "source": "audit-2026-09-26",
    "machine_had": false,
    "uid": "FA-81df2a2a",
-   "n": 2052
+   "n": 2050
   },
   {
-   "id": "1130-r3-7",
+   "id": "1130-r3-5",
    "t": "22:30",
    "t_amal": "22:33",
    "medi_said": "Uh, is it kazib?",
@@ -122542,21 +122377,21 @@
    "wrong": "kazib",
    "right": "كذبة",
    "kind": "vocab-A",
-   "tier": 0,
+   "tier": 2,
    "bucket": null,
    "bucket2": null,
    "mode": "speaking",
-   "signal": "asked",
+   "signal": "recast",
    "confidence": "medium",
-   "why": "She asked for 'a lie' (22:27); he guessed as a question and she supplied كذبة (sheet 'a lie | Kezbe | كذبة').",
+   "why": "She asked for the noun 'a lie' after he gave bakazib; he guessed kazib (adjective-like form of the root he knows) and she gave كذبة.",
    "english": "a lie",
    "ids": [
-    "1130-23",
-    "1130-21"
+    "1130-20",
+    "1130-22"
    ],
    "agreed_by": "r3",
-   "r3_why": "A guess phrased 'is it X?' after she asks 'how do you say' is a didn't-know, tier 0 asked - same as agreed A16 (Is it saraha?).",
-   "fid": "1130-020",
+   "r3_why": "He attempted a wrong form of a root he just used (bakazib, kizab); tier 2.",
+   "fid": "1130-018",
    "passes": [
     1
    ],
@@ -122564,10 +122399,10 @@
    "source": "audit-2026-09-26",
    "machine_had": false,
    "uid": "FA-250a48e0",
-   "n": 2053
+   "n": 2051
   },
   {
-   "id": "A17",
+   "id": "A16",
    "t": "27:48",
    "t_amal": "28:03",
    "medi_said": "أنا حاولت الواجب. ... حاولت الـ، حاولت الواجب.",
@@ -122581,15 +122416,15 @@
    "bucket2": null,
    "mode": "speaking",
    "signal": "prompt-then-fix",
-   "confidence": "high",
-   "why": "7aawal (attempt) needs a bare verb after it like laazem (GR-27); she asked 'attempted to what?' and he said حاولت أعمل الواجب.",
-   "english": "I attempted to do the homework.",
+   "confidence": "medium",
+   "why": "حاول (attempt) takes a verb, like laazem (GR-27); she asked 'attempted to what?' and he said 'أنا حاولت أعمل الواجب'.",
+   "english": "I tried to do the homework.",
    "ids": [
-    "1130-25",
-    "1130-24"
+    "1130-21",
+    "1130-23"
    ],
    "agreed_by": "r1+r2",
-   "fid": "1130-021",
+   "fid": "1130-019",
    "passes": [
     1
    ],
@@ -122598,44 +122433,10 @@
    "machine_had": false,
    "bucket_name": "b-drop after modals",
    "uid": "FA-63b7ff28",
-   "n": 2054
+   "n": 2052
   },
   {
-   "id": "A18",
-   "t": "28:52",
-   "t_amal": "28:56",
-   "medi_said": "أنا ما، ما شفت.",
-   "amal_said": "ما شفته؟",
-   "chat": "keef shufto = what did you think of it",
-   "wrong": "ما شفت",
-   "right": "ما شفته",
-   "kind": "grammar",
-   "tier": null,
-   "bucket": "D4",
-   "bucket2": null,
-   "mode": "speaking",
-   "signal": "recast",
-   "confidence": "medium",
-   "why": "The homework is the object, so the verb carries -o (shufto); she recast it as a question.",
-   "english": "I didn't look at it.",
-   "ids": [
-    "1130-26",
-    "1130-25"
-   ],
-   "agreed_by": "r1+r2",
-   "fid": "1130-022",
-   "passes": [
-    1
-   ],
-   "date": "2026-11-30",
-   "source": "audit-2026-09-26",
-   "machine_had": false,
-   "bucket_name": "endings on verbs",
-   "uid": "FA-b33120c2",
-   "n": 2055
-  },
-  {
-   "id": "A19",
+   "id": "A17",
    "t": "29:09",
    "t_amal": "29:14",
    "medi_said": "ليلة امبارح بس مش شفت الصباح.",
@@ -122650,14 +122451,14 @@
    "mode": "speaking",
    "signal": "prompt-then-fix",
    "confidence": "high",
-   "why": "A verb is negated with ma, not mish; she said ما and he said ما شفت الصباح.",
+   "why": "Verbs are negated with ma not mish; she said 'ما.' and he said 'ما شفت الصباح.'",
    "english": "I looked at it last night but not this morning.",
    "ids": [
-    "1130-27",
-    "1130-26"
+    "1130-22",
+    "1130-25"
    ],
    "agreed_by": "r1+r2",
-   "fid": "1130-023",
+   "fid": "1130-020",
    "passes": [
     1
    ],
@@ -122666,13 +122467,13 @@
    "machine_had": false,
    "bucket_name": "saying no",
    "uid": "FA-dbb4338d",
-   "n": 2056
+   "n": 2053
   },
   {
-   "id": "A20",
+   "id": "A18",
    "t": "29:50",
    "t_amal": "29:59",
-   "medi_said": "اه، لازم أعمل عملت شغلي.",
+   "medi_said": "اه، لازم ... أعمل عملت ... شغلي.",
    "amal_said": "I should I had to. How do I say I had to؟",
    "chat": "ana s7eet mit2a55er u kaan laazem a3mal shu8li.",
    "wrong": "لازم أعمل",
@@ -122684,14 +122485,14 @@
    "mode": "speaking",
    "signal": "prompt-then-fix",
    "confidence": "high",
-   "why": "Past obligation is kaan laazem; she asked 'how do I say I had to' and he said كان لازم أعمل شغلي.",
+   "why": "Past obligation needs kaan laazem; she asked 'how do I say I had to?' and he said 'كان لازم أعمل شغلي'.",
    "english": "I woke up late and had to do my work.",
    "ids": [
-    "1130-28",
-    "1130-27"
+    "1130-23",
+    "1130-26"
    ],
    "agreed_by": "r1+r2",
-   "fid": "1130-024",
+   "fid": "1130-021",
    "passes": [
     1
    ],
@@ -122700,14 +122501,48 @@
    "machine_had": false,
    "bucket_name": "kan laazem",
    "uid": "FA-b3b990f0",
-   "n": 2057
+   "n": 2054
   },
   {
-   "id": "1130-r3-11",
+   "id": "A19",
+   "t": "31:11",
+   "t_amal": "31:15",
+   "medi_said": "مر-مرده، مرده؟",
+   "amal_said": "رد. ... ليش رد؟",
+   "chat": "ana 7aawalet arren 3alaih bas huwwe ma radd",
+   "wrong": "مرده",
+   "right": "ما رد",
+   "kind": "grammar",
+   "tier": null,
+   "bucket": "B5",
+   "bucket2": null,
+   "mode": "speaking",
+   "signal": "recast",
+   "confidence": "medium",
+   "why": "Wrong past form of radd (he added an ending; he said he mixes it with the ما شاء rule); she recast رد.",
+   "english": "but he didn't answer",
+   "ids": [
+    "1130-24",
+    "1130-28"
+   ],
+   "agreed_by": "r1+r2",
+   "fid": "1130-022",
+   "passes": [
+    1
+   ],
+   "date": "2026-11-30",
+   "source": "audit-2026-09-26",
+   "machine_had": false,
+   "bucket_name": "past tense",
+   "uid": "FA-2656ff89",
+   "n": 2055
+  },
+  {
+   "id": "A20",
    "t": "32:55",
    "t_amal": "32:55",
    "medi_said": "God, is it صريحين or صراحين؟ صراحيت؟ ... صراحة؟",
-   "amal_said": "صريحين is a group. One is ... صريح.",
+   "amal_said": "صريحين is a group. One is صريح.",
    "chat": null,
    "wrong": "صراحة",
    "right": "صريح",
@@ -122717,16 +122552,15 @@
    "bucket2": null,
    "mode": "speaking",
    "signal": "recast",
-   "confidence": "medium",
-   "why": "Asked to describe someone as honest, he gave the noun صراحة (honesty) though she taught the adjective صريح at 21:48; she gave صريح.",
-   "english": "honest (person)",
+   "confidence": "low",
+   "why": "Recall of today's word: he offered plural/noun forms for 'honest'; she gave صريح.",
+   "english": "honest",
    "ids": [
-    "1130-31",
-    "1130-31"
+    "1130-25",
+    "1130-29"
    ],
-   "agreed_by": "r3",
-   "r3_why": "Taught 11 min earlier (A16), so this is a wrong form of a word he knows (noun for adjective), tier 2, not a fresh didn't-know.",
-   "fid": "1130-025",
+   "agreed_by": "r1+r2",
+   "fid": "1130-023",
    "passes": [
     1
    ],
@@ -122734,51 +122568,17 @@
    "source": "audit-2026-09-26",
    "machine_had": false,
    "uid": "FA-dad81749",
-   "n": 2058
+   "n": 2056
   },
   {
-   "id": "A21",
-   "t": "33:01",
-   "t_amal": "33:02",
-   "medi_said": "Honest.",
-   "amal_said": "Honesty.",
-   "chat": null,
-   "wrong": "Honest",
-   "right": "Honesty",
-   "kind": "vocab-A",
-   "tier": 2,
-   "bucket": null,
-   "bucket2": null,
-   "mode": "listening",
-   "signal": "recast",
-   "confidence": "medium",
-   "why": "Asked what صراحة means he glossed the noun as the adjective; she fixed it to honesty.",
-   "english": "صراحة = honesty",
-   "ids": [
-    "1130-32",
-    "1130-32"
-   ],
-   "agreed_by": "r1+r2",
-   "r3_challenge": "'Honest' is his English gloss of صراحة (a meaning check, not Arabic production) and is the same confusion as D11 (صراحة for صريح) 6 s earlier - likely a double count.",
-   "fid": "1130-026",
-   "passes": [
-    1
-   ],
-   "date": "2026-11-30",
-   "source": "audit-2026-09-26",
-   "machine_had": false,
-   "uid": "FA-408ec41a",
-   "n": 2059
-  },
-  {
-   "id": "1130-r3-12",
+   "id": "1130-r3-6",
    "t": "34:49",
    "t_amal": "35:00",
    "medi_said": "So بديك، آآ، أسيه. ... Is it بسيد؟",
    "amal_said": "As-- what's to help؟ ... بساعد.",
    "chat": "biddek asaa3dek bi-ishi taani?",
-   "wrong": "أسيه",
-   "right": "أساعد",
+   "wrong": "أسيه / بسيد",
+   "right": "أساعد / بساعد",
    "kind": "vocab-A",
    "tier": 1,
    "bucket": null,
@@ -122786,28 +122586,29 @@
    "mode": "speaking",
    "signal": "prompt-then-fix",
    "confidence": "medium",
-   "why": "He could not produce saa3ed (sheet 'help | Saa3ed | ساعد', and he said ساعد himself at 33:50); he said non-words أسيه / بسيد, she asked 'what's to help?' and then supplied بساعد.",
-   "english": "(do you want me to) help",
+   "why": "He produced a non-word for 'help' (أسيه, then بسيد); she asked 'what's to help?' and supplied بساعد. He had said ساعد at 33:50, so it is a failed recall of a known word, not a pure didn't-know.",
+   "english": "Do you want me to help you",
    "ids": [
-    "1130-33"
+    "1130-26",
+    "1130-30"
    ],
    "agreed_by": "r3",
-   "r3_why": "Real: non-word for a sheet word he had used 1 min earlier; she prompted then supplied. D26 is the same moment and is dropped as its duplicate.",
-   "fid": "1130-027",
+   "r3_why": "Her 'what's to help?' is a prompt after his non-word; tier 1 non-word, t at his first try 34:49.",
+   "fid": "1130-024",
    "passes": [
     1
    ],
    "date": "2026-11-30",
    "source": "audit-2026-09-26",
    "machine_had": false,
-   "uid": "FA-54d87c7d",
-   "n": 2060
+   "uid": "FA-85d5e75b",
+   "n": 2057
   },
   {
-   "id": "A22",
+   "id": "A21",
    "t": "35:02",
    "t_amal": "35:14",
-   "medi_said": "بديك بساعد-- بديك أساعد بساعدك.",
+   "medi_said": "بديك أساعد بساعدك.",
    "amal_said": "Help you. أساعدك.",
    "chat": "biddek asaa3dek bi-ishi taani?",
    "wrong": "بساعدك",
@@ -122815,18 +122616,18 @@
    "kind": "grammar",
    "tier": null,
    "bucket": "B2",
-   "bucket2": "D4",
+   "bucket2": null,
    "mode": "speaking",
    "signal": "recast",
    "confidence": "high",
-   "why": "After biddek the verb drops b-; he said أساعد then went back to بساعدك, she recast أساعدك.",
-   "english": "Do you want me to help you?",
+   "why": "After biddek the second verb drops b-; she recast أساعدك.",
+   "english": "Do you want me to help you",
    "ids": [
-    "1130-34",
-    "1130-34"
+    "1130-27",
+    "1130-31"
    ],
    "agreed_by": "r1+r2",
-   "fid": "1130-028",
+   "fid": "1130-025",
    "passes": [
     1
    ],
@@ -122835,10 +122636,10 @@
    "machine_had": false,
    "bucket_name": "b-drop after modals",
    "uid": "FA-214670b1",
-   "n": 2061
+   "n": 2058
   },
   {
-   "id": "A23",
+   "id": "A22",
    "t": "35:57",
    "t_amal": "35:58",
    "medi_said": "بس مساعد.",
@@ -122853,14 +122654,14 @@
    "mode": "speaking",
    "signal": "recast",
    "confidence": "high",
-   "why": "The noun 'help' is musaa3ada (sheet 'help | Musaa3ada | مساعدة'); musaa3ed is 'assistant'; she recast and he repeated.",
+   "why": "He gave the masculine/participle form for the noun 'help'; she recast مساعدة and he repeated it.",
    "english": "help (noun)",
    "ids": [
-    "1130-35",
-    "1130-35"
+    "1130-28",
+    "1130-32"
    ],
    "agreed_by": "r1+r2",
-   "fid": "1130-029",
+   "fid": "1130-026",
    "passes": [
     1
    ],
@@ -122868,44 +122669,10 @@
    "source": "audit-2026-09-26",
    "machine_had": false,
    "uid": "FA-4179f6ec",
-   "n": 2062
+   "n": 2059
   },
   {
-   "id": "A24",
-   "t": "36:18",
-   "t_amal": null,
-   "medi_said": "احتاجت،",
-   "amal_said": "Mm-hmm.",
-   "chat": "ana 7tajet musaa3adethom bi-el-mashroo3",
-   "wrong": "احتاجت",
-   "right": "احتجت",
-   "kind": "grammar-B",
-   "tier": null,
-   "bucket": "B5",
-   "bucket2": null,
-   "mode": "speaking",
-   "signal": "none",
-   "confidence": "low",
-   "why": "'I needed' is 7tajet; the transcript reads like the she-form 7taajat (same at 17:34 for Rinad, correct there); could be the engine.",
-   "english": "I needed",
-   "ids": [
-    "1130-36",
-    "1130-36"
-   ],
-   "agreed_by": "r1+r2",
-   "fid": "1130-030",
-   "passes": [
-    1
-   ],
-   "date": "2026-11-30",
-   "source": "audit-2026-09-26",
-   "machine_had": false,
-   "bucket_name": "past tense",
-   "uid": "FA-5badc0f1",
-   "n": 2063
-  },
-  {
-   "id": "A25",
+   "id": "A23",
    "t": "36:22",
    "t_amal": "36:33",
    "medi_said": "آآ، مس-مساعدهم",
@@ -122918,16 +122685,16 @@
    "bucket": "A3",
    "bucket2": "A4",
    "mode": "speaking",
-   "signal": "named-rule",
+   "signal": "recast",
    "confidence": "high",
-   "why": "A feminine noun grows -t before an ending (musaa3adet-hom); she said 'It's feminine' and he said مساعدةهم.",
-   "english": "their help",
+   "why": "Feminine noun keeps its -t before the owner ending; she said 'It's feminine. مساعدة'.",
+   "english": "I needed their help with the project.",
    "ids": [
-    "1130-37",
-    "1130-37"
+    "1130-29",
+    "1130-33"
    ],
    "agreed_by": "r1+r2",
-   "fid": "1130-031",
+   "fid": "1130-027",
    "passes": [
     1
    ],
@@ -122936,12 +122703,12 @@
    "machine_had": false,
    "bucket_name": "feminine -t in idafa",
    "uid": "FA-9c3069c4",
-   "n": 2064
+   "n": 2060
   },
   {
-   "id": "A26",
+   "id": "A24",
    "t": "36:40",
-   "t_amal": "36:44",
+   "t_amal": "36:58",
    "medi_said": "آآ، بي الـ project.",
    "amal_said": "شو يعني project؟ ... مشروع.",
    "chat": "ana 7tajet musaa3adethom bi-el-mashroo3",
@@ -122954,14 +122721,14 @@
    "mode": "speaking",
    "signal": "prompt-then-fix",
    "confidence": "high",
-   "why": "English 'project' in an Arabic sentence; sheet row 'project | Mashroo3 | مشروع'; she asked what project is in Arabic, he forgot, she gave مشروع.",
-   "english": "I needed their help with the project.",
+   "why": "English word in an Arabic sentence; sheet row 'project | Mashroo3 | مشروع'; she asked and supplied it.",
+   "english": "with the project",
    "ids": [
-    "1130-38",
-    "1130-38"
+    "1130-30",
+    "1130-34"
    ],
    "agreed_by": "r1+r2",
-   "fid": "1130-032",
+   "fid": "1130-028",
    "passes": [
     1
    ],
@@ -122969,10 +122736,10 @@
    "source": "audit-2026-09-26",
    "machine_had": false,
    "uid": "FA-c4d8238a",
-   "n": 2065
+   "n": 2061
   },
   {
-   "id": "1130-r3-13",
+   "id": "A25",
    "t": "37:34",
    "t_amal": "37:37",
    "medi_said": "ألفنـ-ألفنزا",
@@ -122987,15 +122754,14 @@
    "mode": "speaking",
    "signal": "recast",
    "confidence": "medium",
-   "why": "After lamma he needed the verb afalwez (sheet 'i get the flu | Bafalwez'), taught at the start of this lesson, but used the noun influenza (sheet 'flu | Enfluanza'); she supplied فلوز.",
-   "english": "(when) I get the flu",
+   "why": "He used the English-noun shape (influenza) where the verb afalwez is needed (sheet 'i get the flu | Bafalwez'); she recast فلوز.",
+   "english": "when I get the flu",
    "ids": [
-    "1130-39",
-    "1130-39"
+    "1130-31",
+    "1130-35"
    ],
-   "agreed_by": "r3",
-   "r3_why": "He was taught the verb 34 min earlier; noun for verb of the same word family = tier 2, not a didn't-know.",
-   "fid": "1130-033",
+   "agreed_by": "r1+r2",
+   "fid": "1130-029",
    "passes": [
     1
    ],
@@ -123003,34 +122769,33 @@
    "source": "audit-2026-09-26",
    "machine_had": false,
    "uid": "FA-bc44d932",
-   "n": 2066
+   "n": 2062
   },
   {
-   "id": "1130-r3-16",
+   "id": "A26",
    "t": "42:00",
    "t_amal": "42:10",
    "medi_said": "أنا بحس بي سيئ عشان أفلس.",
-   "amal_said": "No. ... Because bad is a feeling. ... أنا بحس إنه أنا تعبان.",
-   "chat": "ba7ess bi-waja3 fi raasi",
+   "amal_said": "No. ... We don't have I feel bad like this، literally يعني، أنا بحس سيء.",
+   "chat": "bet7ess b-ishi",
    "wrong": "بحس بي سيئ",
-   "right": "بحس إنه أنا + adjective / بحس بـ + noun",
+   "right": "بحس إنه أنا ... (feeling as a clause) / بحس بـ + noun",
    "kind": "grammar-propose",
    "tier": null,
    "bucket": "PROPOSE",
-   "bucket2": "D2",
+   "bucket2": "C11",
    "mode": "speaking",
    "signal": "explicit-no",
    "confidence": "high",
-   "why": "She said No and explained (42:20-43:07) that bi- after ba7ess takes a noun and a feeling adjective goes with enno ana; no bucket covers bi + adjective (C11 is verb after a preposition, D2 is which preposition).",
-   "english": "I feel bad",
-   "proposed_rule": "After ba7ess bi- comes a noun (ba7ess bi-ta3ab, bi-waja3); with an adjective say ba7ess enno ana + adjective (ba7ess enno ana ta3baan), never ba7ess bi + adjective.",
+   "why": "She said No: بحس بـ takes a noun; an adjective feeling needs بحس إنه أنا + adjective. Engine wrote أفلس (likely afalwez).",
+   "english": "I feel bad because I have the flu.",
+   "proposed_rule": "بحس بـ (feel) takes a noun (ba7ess bi-ta3ab, bi-waja3); for an adjective say ba7ess enno ana + adjective (ba7ess enno ana ta3baan), never ba7ess bi + adjective.",
    "ids": [
-    "1130-42",
-    "1130-40"
+    "1130-33",
+    "1130-36"
    ],
-   "agreed_by": "r3",
-   "r3_why": "Real voiced correction. ba7ess bi is the right preposition (so not D2's 'wrong preposition'); the rule is what may follow bi - no bucket fits, so PROPOSE (GR-18).",
-   "fid": "1130-034",
+   "agreed_by": "r1+r2",
+   "fid": "1130-030",
    "passes": [
     1
    ],
@@ -123038,17 +122803,54 @@
    "source": "audit-2026-09-26",
    "machine_had": false,
    "uid": "FA-65996a55",
-   "n": 2067,
+   "n": 2063,
    "kind_before_proposal": "grammar",
    "bucket_before_proposal": "PROPOSE",
    "proposal": "P-FA-65996a55"
   },
   {
    "id": "A27",
+   "t": "42:49",
+   "t_amal": "42:55",
+   "medi_said": "أنا-- okay، أنا بحس بتعبان.",
+   "amal_said": "بتعب. ... تعب is the noun for tired. If it's a feeling، أنا بحس إنه أنا تعبان.",
+   "chat": null,
+   "wrong": "بتعبان",
+   "right": "بتعب",
+   "kind": "grammar-propose",
+   "tier": null,
+   "bucket": "PROPOSE",
+   "bucket2": "C11",
+   "mode": "speaking",
+   "signal": "recast",
+   "confidence": "high",
+   "why": "Same rule again after her explanation: adjective after بحس بـ; she recast the noun بتعب.",
+   "english": "I feel tired.",
+   "proposed_rule": "بحس بـ (feel) takes a noun (ba7ess bi-ta3ab, bi-waja3); for an adjective say ba7ess enno ana + adjective (ba7ess enno ana ta3baan), never ba7ess bi + adjective.",
+   "ids": [
+    "1130-34",
+    "1130-37"
+   ],
+   "agreed_by": "r1+r2",
+   "fid": "1130-031",
+   "passes": [
+    1
+   ],
+   "date": "2026-11-30",
+   "source": "audit-2026-09-26",
+   "machine_had": false,
+   "uid": "FA-c6e330f8",
+   "n": 2064,
+   "kind_before_proposal": "grammar",
+   "bucket_before_proposal": "PROPOSE",
+   "proposal": "P-FA-c6e330f8"
+  },
+  {
+   "id": "A28",
    "t": "45:31",
    "t_amal": "45:33",
    "medi_said": "حسي بي؟",
-   "amal_said": "Be we can't say. We can't add pronouns to it.",
+   "amal_said": "Yeah. Be we can't say. We can't add pronouns to it.",
    "chat": "7essi fiyy",
    "wrong": "حسي بي",
    "right": "حسي فيي",
@@ -123057,16 +122859,16 @@
    "bucket": "D3",
    "bucket2": null,
    "mode": "speaking",
-   "signal": "explicit-no",
+   "signal": "named-rule",
    "confidence": "high",
-   "why": "bi takes no person endings, so 'with me' is fiyy; she named the rule and he later said حس فيي.",
-   "english": "Feel with me / sympathize with me.",
+   "why": "bi takes no person ending; she named it and gave fi (fiyy).",
+   "english": "Feel with me.",
    "ids": [
-    "1130-44",
-    "1130-42"
+    "1130-35",
+    "1130-38"
    ],
    "agreed_by": "r1+r2",
-   "fid": "1130-035",
+   "fid": "1130-032",
    "passes": [
     1
    ],
@@ -123075,16 +122877,16 @@
    "machine_had": false,
    "bucket_name": "endings on prepositions",
    "uid": "FA-762cd1e3",
-   "n": 2068
+   "n": 2065
   },
   {
-   "id": "A28",
+   "id": "1130-r3-8",
    "t": "46:29",
    "t_amal": "46:35",
-   "medi_said": "أنا بهسك. بهسبيك. يك. يك.",
+   "medi_said": "أنا... Oh, I feel you. أنا بهسك. بهسبيك. يك. يك.",
    "amal_said": "فيك.",
    "chat": "ana ba7ess fik",
-   "wrong": "بهسبيك",
+   "wrong": "بهسك / بهسبيك",
    "right": "بحس فيك",
    "kind": "grammar",
    "tier": null,
@@ -123093,14 +122895,15 @@
    "mode": "speaking",
    "signal": "recast",
    "confidence": "high",
-   "why": "'I feel you' is ba7ess fiik, not bi- + ending or a direct object.",
-   "english": "I feel you",
+   "why": "He hung the 'you' ending on the verb or on bi; bi takes no endings, so the person goes on fi - she recast فيك. Same rule as agreed A28 (D3).",
+   "english": "I feel you.",
    "ids": [
-    "1130-45",
-    "1130-43"
+    "1130-36",
+    "1130-40"
    ],
-   "agreed_by": "r1+r2",
-   "fid": "1130-036",
+   "agreed_by": "r3",
+   "r3_why": "D3 (bi takes no endings, use fi + ending) is what she explained at 45:33/45:52 and matches A28; D2 kept as bucket2.",
+   "fid": "1130-033",
    "passes": [
     1
    ],
@@ -123108,14 +122911,14 @@
    "source": "audit-2026-09-26",
    "machine_had": false,
    "bucket_name": "endings on prepositions",
-   "uid": "FA-9a5a7f98",
-   "n": 2069
+   "uid": "FA-aa512301",
+   "n": 2066
   },
   {
    "id": "A29",
    "t": "50:34",
    "t_amal": "50:36",
-   "medi_said": "بي صراحة بي غلط.",
+   "medi_said": "بي غلط.",
    "amal_said": "بالغلط.",
    "chat": "bil8alat",
    "wrong": "بي غلط",
@@ -123127,14 +122930,14 @@
    "mode": "speaking",
    "signal": "recast",
    "confidence": "high",
-   "why": "'By mistake' keeps el- (bil-8alat); she recast and he said بي الغلط.",
+   "why": "The preposition keeps el-.",
    "english": "by mistake",
    "ids": [
-    "1130-47",
-    "1130-44"
+    "1130-38",
+    "1130-42"
    ],
    "agreed_by": "r1+r2",
-   "fid": "1130-037",
+   "fid": "1130-034",
    "passes": [
     1
    ],
@@ -123143,44 +122946,41 @@
    "machine_had": false,
    "bucket_name": "preposition keeps el-",
    "uid": "FA-dfdfe589",
-   "n": 2070
+   "n": 2067
   },
   {
    "id": "A30",
-   "t": "50:50",
-   "t_amal": null,
-   "medi_said": "Uh, بي قصد.",
-   "amal_said": "Yes.",
-   "chat": "bil-azd",
-   "wrong": "بي قصد",
-   "right": "بالقصد",
-   "kind": "rejected",
+   "t": "51:10",
+   "t_amal": "51:12",
+   "medi_said": "أحول.",
+   "amal_said": "بحاول. If you stress on the W it turns into بحول",
+   "chat": null,
+   "wrong": "أحول",
+   "right": "بحاول",
+   "kind": "grammar",
    "tier": null,
-   "bucket": "D5",
-   "bucket2": "A1",
+   "bucket": "F2",
+   "bucket2": "B1",
    "mode": "speaking",
-   "signal": "none",
+   "signal": "recast",
    "confidence": "medium",
-   "why": "On purpose is bel2asd with el- (sheet 'intentionally / on purpose | Bel2asd | بالقصد'); she said Yes and typed bil-azd.",
-   "english": "on purpose",
+   "why": "Short vowel / doubled w makes a different verb; also missing b-.",
+   "english": "I try",
    "ids": [
-    "1130-48",
-    "1130-45"
+    "1130-39",
+    "1130-44"
    ],
    "agreed_by": "r1+r2",
-   "fid": "1130-038",
+   "fid": "1130-035",
    "passes": [
     1
    ],
    "date": "2026-11-30",
    "source": "audit-2026-09-26",
    "machine_had": false,
-   "kind_before_rejection": "grammar-B",
-   "rejected_rule": "GR-33",
-   "rejected_why": "GR-33: the tutor praised it right after (50:55 «Great job.»), so he said it right",
-   "bucket_name": "preposition keeps el-",
-   "uid": "FA-ad249668",
-   "n": 2071
+   "bucket_name": "vowel length",
+   "uid": "FA-aa8d24e2",
+   "n": 2068
   },
   {
    "id": "A31",
@@ -123188,7 +122988,7 @@
    "t_amal": "52:13",
    "medi_said": "مم، ما بحب-- ما أحب-- آآآ، ما بحبه.",
    "amal_said": "ما I didn't like it.",
-   "chat": "bas ma 7abbaito",
+   "chat": "ana 7aawalet a7dar love is blind habibi bas ma 7abbaito",
    "wrong": "ما بحبه",
    "right": "ما حبيته",
    "kind": "grammar",
@@ -123198,14 +122998,14 @@
    "mode": "speaking",
    "signal": "prompt-then-fix",
    "confidence": "high",
-   "why": "The story is past, so 'I didn't like it' is ma 7abbeito; she said it in English and he said ما حبيته.",
-   "english": "I tried to watch Love is Blind Habibi but I didn't like it.",
+   "why": "Past event needs past tense; she said 'I didn't like it' and he said ما حبيته.",
+   "english": "but I didn't like it",
    "ids": [
-    "1130-50",
-    "1130-48"
+    "1130-40",
+    "1130-45"
    ],
    "agreed_by": "r1+r2",
-   "fid": "1130-039",
+   "fid": "1130-036",
    "passes": [
     1
    ],
@@ -123214,66 +123014,32 @@
    "machine_had": false,
    "bucket_name": "past tense",
    "uid": "FA-d66af77b",
-   "n": 2072
-  },
-  {
-   "id": "1130-r3-20",
-   "t": "53:24",
-   "t_amal": "53:30",
-   "medi_said": "بوجه، and then is it بنواجه؟",
-   "amal_said": "No. ... Yes. بتوجع.",
-   "chat": null,
-   "wrong": "بنواجه",
-   "right": "بتوجع",
-   "kind": "vocab-A",
-   "tier": 2,
-   "bucket": null,
-   "bucket2": null,
-   "mode": "speaking",
-   "signal": "explicit-no",
-   "confidence": "low",
-   "why": "Asked 'I get hurt' he guessed بوجه / بنواجه for the بتوجع she taught at 43:31 this lesson; she said No and then confirmed بتوجع (53:33).",
-   "english": "it hurts / I get hurt",
-   "ids": [
-    "1130-51",
-    "1130-49"
-   ],
-   "agreed_by": "r3",
-   "r3_why": "Not a pure didn't-know: the word was taught 22 min earlier and she said an explicit No, so tier 2. Low: the ه for ع part is pronunciation.",
-   "fid": "1130-040",
-   "passes": [
-    1
-   ],
-   "date": "2026-11-30",
-   "source": "audit-2026-09-26",
-   "machine_had": false,
-   "uid": "FA-5b66fd1c",
-   "n": 2073
+   "n": 2069
   },
   {
    "id": "A32",
-   "t": "54:38",
+   "t": "54:44",
    "t_amal": "54:57",
-   "medi_said": "أبوي عشان، لازم، اشتغل، اشتغل، على حله. ... لازم أشتغل على-- أشتغل",
+   "medi_said": "لازم اشتغل، اشتغل، على حله. ... أشتغل على-- أشتغل",
    "amal_said": "عشان لازم ... يشتغل.",
    "chat": "ana ba7es bi abuy 3ashaan laazem yeshte8el 3ala 7aalo",
-   "wrong": "اشتغل",
+   "wrong": "أشتغل",
    "right": "يشتغل",
    "kind": "grammar",
    "tier": null,
    "bucket": "B18",
-   "bucket2": "B2",
+   "bucket2": null,
    "mode": "speaking",
    "signal": "recast",
    "confidence": "high",
-   "why": "His dad has to work, so the verb is the he-form yeshte8el, not the I-form; she prompted and gave يشتغل.",
-   "english": "I feel for my dad because he has to work alone.",
+   "why": "Verb is about his father, so he-form; she recast يشتغل.",
+   "english": "because he has to work on his own",
    "ids": [
-    "1130-52",
-    "1130-50"
+    "1130-41",
+    "1130-47"
    ],
    "agreed_by": "r1+r2",
-   "fid": "1130-041",
+   "fid": "1130-037",
    "passes": [
     1
    ],
@@ -123281,45 +123047,12 @@
    "source": "audit-2026-09-26",
    "machine_had": false,
    "bucket_name": "verb matches its subject",
-   "uid": "FA-e773e171",
-   "n": 2074
+   "uid": "FA-d119c579",
+   "n": 2070
   },
   {
    "id": "A33",
-   "t": "55:38",
-   "t_amal": "55:39",
-   "medi_said": "شمس؟",
-   "amal_said": "شمسية.",
-   "chat": "jeebi shamsiytek",
-   "wrong": "شمس",
-   "right": "شمسية",
-   "kind": "vocab-A",
-   "tier": 0,
-   "bucket": null,
-   "bucket2": null,
-   "mode": "speaking",
-   "signal": "asked",
-   "confidence": "high",
-   "why": "He said he did not remember umbrella; from her hint he asked شمس? and she supplied شمسية.",
-   "english": "umbrella",
-   "ids": [
-    "1130-53",
-    "1130-51"
-   ],
-   "agreed_by": "r1+r2",
-   "fid": "1130-042",
-   "passes": [
-    1
-   ],
-   "date": "2026-11-30",
-   "source": "audit-2026-09-26",
-   "machine_had": false,
-   "uid": "FA-370dee77",
-   "n": 2075
-  },
-  {
-   "id": "A34",
-   "t": "56:02",
+   "t": "55:56",
    "t_amal": "56:04",
    "medi_said": "عشان طرا، آآآ، بشطي.",
    "amal_said": "Mm-hmm. بس it rained.",
@@ -123332,15 +123065,15 @@
    "bucket2": null,
    "mode": "speaking",
    "signal": "prompt-then-fix",
-   "confidence": "medium",
-   "why": "The sentence was 'because it rained'; he used the present, she said 'but it rained' and he gave شتات (shattat).",
+   "confidence": "high",
+   "why": "Her sentence was 'because it rained'; he used present, she said 'بس it rained' and he said شتات (56:18).",
    "english": "Bring your umbrella because it rained.",
    "ids": [
-    "1130-54",
-    "1130-52"
+    "1130-42",
+    "1130-49"
    ],
    "agreed_by": "r1+r2",
-   "fid": "1130-043",
+   "fid": "1130-038",
    "passes": [
     1
    ],
@@ -123348,44 +123081,11 @@
    "source": "audit-2026-09-26",
    "machine_had": false,
    "bucket_name": "past tense",
-   "uid": "FA-0ba8a3f2",
-   "n": 2076
+   "uid": "FA-27f87234",
+   "n": 2071
   },
   {
-   "id": "A35",
-   "t": "58:58",
-   "t_amal": "59:06",
-   "medi_said": "baha- baham- bahamed? Baha... What was it again?",
-   "amal_said": "بحاول.",
-   "chat": "e7na 7aawalna newsalhom",
-   "wrong": "bahamed",
-   "right": "بحاول",
-   "kind": "vocab-A",
-   "tier": 0,
-   "bucket": null,
-   "bucket2": null,
-   "mode": "speaking",
-   "signal": "asked",
-   "confidence": "medium",
-   "why": "He could not recall today's verb and asked 'What was it again?'; she supplied بحاول.",
-   "english": "we tried",
-   "ids": [
-    "1130-55",
-    "1130-53"
-   ],
-   "agreed_by": "r1+r2",
-   "fid": "1130-044",
-   "passes": [
-    1
-   ],
-   "date": "2026-11-30",
-   "source": "audit-2026-09-26",
-   "machine_had": false,
-   "uid": "FA-dd32b8d8",
-   "n": 2077
-  },
-  {
-   "id": "A36",
+   "id": "A34",
    "t": "59:29",
    "t_amal": "59:33",
    "medi_said": "uh, now نوصل.",
@@ -123399,15 +123099,15 @@
    "bucket2": null,
    "mode": "speaking",
    "signal": "prompt-then-fix",
-   "confidence": "high",
-   "why": "'Reach them' needs the object ending; she prompted 'Them'.",
-   "english": "to reach them",
+   "confidence": "medium",
+   "why": "Object 'them' rides on the verb; she said 'Them.' and he said 'نوصل home' (= nowsalhom).",
+   "english": "We tried to reach them.",
    "ids": [
-    "1130-56",
-    "1130-54"
+    "1130-44",
+    "1130-51"
    ],
    "agreed_by": "r1+r2",
-   "fid": "1130-045",
+   "fid": "1130-039",
    "passes": [
     1
    ],
@@ -123416,15 +123116,15 @@
    "machine_had": false,
    "bucket_name": "endings on verbs",
    "uid": "FA-60b16b4a",
-   "n": 2078
+   "n": 2072
   },
   {
-   "id": "A37",
+   "id": "1130-r3-25",
    "t": "1:01:55",
    "t_amal": null,
    "medi_said": "بـ الصراحة",
-   "amal_said": null,
-   "chat": "7aawalet assa3ed bi-el-3asha, bas bsaraa7a kulshi kaan mistiwi/jaahez",
+   "amal_said": "صراحة.",
+   "chat": "... bas bsaraa7a ...",
    "wrong": "بـ الصراحة",
    "right": "بصراحة",
    "kind": "grammar-B",
@@ -123433,15 +123133,15 @@
    "bucket2": null,
    "mode": "speaking",
    "signal": "none",
-   "confidence": "medium",
-   "why": "'Honestly' is bi-saraa7a without el- (sheet: honestly | bi-saraa7a).",
+   "confidence": "low",
+   "why": "'Honestly' is bi-saraa7a with no el- (sheet: honestly | bi-saraa7a | بصراحة; she drilled بصراحة at 21:02); he added el- and she let it pass. Low: no voiced signal.",
    "english": "honestly",
    "ids": [
-    "1130-58",
-    "1130-55"
+    "1130-52"
    ],
-   "agreed_by": "r1+r2",
-   "fid": "1130-046",
+   "agreed_by": "r3",
+   "r3_why": "Let-pass; the sheet and her drill show no el-.",
+   "fid": "1130-040",
    "passes": [
     1
    ],
@@ -123450,17 +123150,17 @@
    "machine_had": false,
    "bucket_name": "el- (the)",
    "uid": "FA-97cf058c",
-   "n": 2079
+   "n": 2073
   },
   {
-   "id": "A38",
+   "id": "A35",
    "t": "1:02:00",
    "t_amal": "1:02:04",
-   "medi_said": "كل إشي مستحي?",
+   "medi_said": "بـ الصراحة كل إشي مستحي?",
    "amal_said": "was",
    "chat": "bas bsaraa7a kulshi kaan mistiwi/jaahez",
    "wrong": "كل إشي مستحي",
-   "right": "كان كل إشي مستوي",
+   "right": "كل إشي كان مستوي",
    "kind": "grammar",
    "tier": null,
    "bucket": "B6",
@@ -123468,14 +123168,14 @@
    "mode": "speaking",
    "signal": "prompt-then-fix",
    "confidence": "high",
-   "why": "Past state needs kaan; she prompted 'was' and he said كان كل إشي كان.",
+   "why": "Past state needs kaan; she said 'was' and he said 'كان كل إشي كان'.",
    "english": "Honestly everything was ready.",
    "ids": [
-    "1130-59",
-    "1130-56"
+    "1130-46",
+    "1130-53"
    ],
    "agreed_by": "r1+r2",
-   "fid": "1130-047",
+   "fid": "1130-041",
    "passes": [
     1
    ],
@@ -123484,7 +123184,7 @@
    "machine_had": false,
    "bucket_name": "kaan = was / were",
    "uid": "FA-df314d5d",
-   "n": 2080
+   "n": 2074
   },
   {
    "id": "A1",
@@ -123518,7 +123218,7 @@
    "machine_had": false,
    "bucket_name": "prepositions",
    "uid": "FA-a9477820",
-   "n": 2081
+   "n": 2075
   },
   {
    "id": "A2",
@@ -123552,7 +123252,7 @@
    "machine_had": false,
    "bucket_name": "make-X vs get-X",
    "uid": "FA-7136b778",
-   "n": 2082
+   "n": 2076
   },
   {
    "id": "A3",
@@ -123586,7 +123286,7 @@
    "machine_had": false,
    "bucket_name": "past tense",
    "uid": "FA-904e2d49",
-   "n": 2083
+   "n": 2077
   },
   {
    "id": "A4",
@@ -123619,7 +123319,7 @@
    "source": "audit-2026-09-26",
    "machine_had": false,
    "uid": "FA-dbab6f2a",
-   "n": 2084
+   "n": 2078
   },
   {
    "id": "A5",
@@ -123653,7 +123353,7 @@
    "source": "audit-2026-09-26",
    "machine_had": false,
    "uid": "FA-cf52acbd",
-   "n": 2085
+   "n": 2079
   },
   {
    "id": "A6",
@@ -123687,7 +123387,7 @@
    "machine_had": false,
    "bucket_name": "b-drop after time words",
    "uid": "FA-b27ee431",
-   "n": 2086,
+   "n": 2080,
    "duplicates_merged": [
     "FA-b27ee431x"
    ]
@@ -123724,7 +123424,7 @@
    "machine_had": false,
    "bucket_name": "endings on verbs",
    "uid": "FA-b27ee431x",
-   "n": 2087,
+   "n": 2081,
    "kind_before_rejection": "grammar",
    "duplicate_of": "FA-b27ee431",
    "rejected_why": "duplicate of FA-b27ee431: same lesson, second, wrong piece and kind (eng audit 2026-09-29)"
@@ -123761,7 +123461,7 @@
    "machine_had": false,
    "bucket_name": "aa5er / a5eer: before or after the noun",
    "uid": "FA-42cebd58",
-   "n": 2088
+   "n": 2082
   },
   {
    "id": "1201-r3-2",
@@ -123796,7 +123496,7 @@
    "machine_had": false,
    "bucket_name": "saying no",
    "uid": "FA-717d7708",
-   "n": 2089
+   "n": 2083
   },
   {
    "id": "A8",
@@ -123830,7 +123530,7 @@
    "machine_had": false,
    "bucket_name": "past tense",
    "uid": "FA-cc2c53b8",
-   "n": 2090
+   "n": 2084
   },
   {
    "id": "A9",
@@ -123864,7 +123564,7 @@
    "machine_had": false,
    "bucket_name": "the pointer rule",
    "uid": "FA-b3c16bc6",
-   "n": 2091
+   "n": 2085
   },
   {
    "id": "A10",
@@ -123898,7 +123598,7 @@
    "machine_had": false,
    "bucket_name": "endings on verbs",
    "uid": "FA-c1ac8c36",
-   "n": 2092
+   "n": 2086
   },
   {
    "id": "A11",
@@ -123932,7 +123632,7 @@
    "machine_had": false,
    "bucket_name": "b-drop after time words",
    "uid": "FA-c33e30d1",
-   "n": 2093
+   "n": 2087
   },
   {
    "id": "A12",
@@ -123966,7 +123666,7 @@
    "machine_had": false,
    "bucket_name": "a8lab and nafs + definite noun",
    "uid": "FA-5f5a1fa7",
-   "n": 2094
+   "n": 2088
   },
   {
    "id": "A13",
@@ -124000,7 +123700,7 @@
    "machine_had": false,
    "bucket_name": "non-human plurals act feminine",
    "uid": "FA-b5d46e88",
-   "n": 2095
+   "n": 2089
   },
   {
    "id": "1201-r3-5",
@@ -124033,7 +123733,7 @@
    "source": "audit-2026-09-26",
    "machine_had": false,
    "uid": "FA-4a1b5fb3",
-   "n": 2096
+   "n": 2090
   },
   {
    "id": "A14",
@@ -124067,7 +123767,7 @@
    "machine_had": false,
    "bucket_name": "bakoon / ykoon",
    "uid": "FA-041f7a5e",
-   "n": 2097
+   "n": 2091
   },
   {
    "id": "A15",
@@ -124101,7 +123801,7 @@
    "machine_had": false,
    "bucket_name": "present with b-",
    "uid": "FA-28e88dbc",
-   "n": 2098
+   "n": 2092
   },
   {
    "id": "1201-r3-6",
@@ -124135,7 +123835,7 @@
    "source": "audit-2026-09-26",
    "machine_had": false,
    "uid": "FA-82baa7b7",
-   "n": 2099
+   "n": 2093
   },
   {
    "id": "A16",
@@ -124168,7 +123868,7 @@
    "source": "audit-2026-09-26",
    "machine_had": false,
    "uid": "FA-7481c29e",
-   "n": 2100
+   "n": 2094
   },
   {
    "id": "A17",
@@ -124201,7 +123901,7 @@
    "source": "audit-2026-09-26",
    "machine_had": false,
    "uid": "FA-17c06f26",
-   "n": 2101
+   "n": 2095
   },
   {
    "id": "A18",
@@ -124235,7 +123935,7 @@
    "machine_had": false,
    "bucket_name": "past tense",
    "uid": "FA-369de2bb",
-   "n": 2102
+   "n": 2096
   },
   {
    "id": "A19",
@@ -124269,7 +123969,7 @@
    "machine_had": false,
    "bucket_name": "preposition keeps el-",
    "uid": "FA-12457c34",
-   "n": 2103
+   "n": 2097
   },
   {
    "id": "A20",
@@ -124302,7 +124002,7 @@
    "source": "audit-2026-09-26",
    "machine_had": false,
    "uid": "FA-4cfe462e",
-   "n": 2104
+   "n": 2098
   },
   {
    "id": "A21",
@@ -124335,7 +124035,7 @@
    "source": "audit-2026-09-26",
    "machine_had": false,
    "uid": "FA-da2fc1be",
-   "n": 2105
+   "n": 2099
   },
   {
    "id": "A22",
@@ -124370,7 +124070,7 @@
    "machine_had": false,
    "bucket_name": "b-drop after time words",
    "uid": "FA-80871466",
-   "n": 2106
+   "n": 2100
   },
   {
    "id": "A23",
@@ -124404,7 +124104,7 @@
    "machine_had": false,
    "bucket_name": "el- (the)",
    "uid": "FA-e159976e",
-   "n": 2107
+   "n": 2101
   },
   {
    "id": "A24",
@@ -124438,7 +124138,7 @@
    "machine_had": false,
    "bucket_name": "present with b-",
    "uid": "FA-594154b5",
-   "n": 2108
+   "n": 2102
   },
   {
    "id": "1201-r3-21",
@@ -124472,7 +124172,7 @@
    "machine_had": false,
    "bucket_name": "sarli",
    "uid": "FA-5c04d516",
-   "n": 2109
+   "n": 2103
   },
   {
    "id": "A25",
@@ -124506,7 +124206,7 @@
    "machine_had": false,
    "bucket_name": "number + noun",
    "uid": "FA-0036d298",
-   "n": 2110
+   "n": 2104
   },
   {
    "id": "1201-r3-8",
@@ -124541,7 +124241,7 @@
    "machine_had": false,
    "bucket_name": "participles",
    "uid": "FA-7d161c59",
-   "n": 2111
+   "n": 2105
   },
   {
    "id": "A26",
@@ -124575,7 +124275,7 @@
    "machine_had": false,
    "bucket_name": "verb matches its subject",
    "uid": "FA-41939c1f",
-   "n": 2112
+   "n": 2106
   },
   {
    "id": "A27",
@@ -124609,7 +124309,7 @@
    "machine_had": false,
    "bucket_name": "gender on adjectives",
    "uid": "FA-90c4acee",
-   "n": 2113
+   "n": 2107
   },
   {
    "id": "A28",
@@ -124643,7 +124343,7 @@
    "machine_had": false,
    "bucket_name": "verb + its fixed preposition",
    "uid": "FA-745577bb",
-   "n": 2114
+   "n": 2108
   },
   {
    "id": "A29",
@@ -124677,7 +124377,7 @@
    "machine_had": false,
    "bucket_name": "verb + its fixed preposition",
    "uid": "FA-659d3e2b",
-   "n": 2115
+   "n": 2109
   },
   {
    "id": "A30",
@@ -124711,7 +124411,7 @@
    "machine_had": false,
    "bucket_name": "possessive endings",
    "uid": "FA-bb73846c",
-   "n": 2116
+   "n": 2110
   },
   {
    "id": "A31",
@@ -124745,7 +124445,7 @@
    "machine_had": false,
    "bucket_name": "plurals",
    "uid": "FA-f8a9b290",
-   "n": 2117
+   "n": 2111
   },
   {
    "id": "A32",
@@ -124779,7 +124479,7 @@
    "machine_had": false,
    "bucket_name": "hidden gender nouns",
    "uid": "FA-dd7bc587",
-   "n": 2118
+   "n": 2112
   },
   {
    "id": "A33",
@@ -124813,7 +124513,7 @@
    "machine_had": false,
    "bucket_name": "taani and 8eir",
    "uid": "FA-fe5be6df",
-   "n": 2119
+   "n": 2113
   },
   {
    "id": "A34",
@@ -124847,7 +124547,7 @@
    "machine_had": false,
    "bucket_name": "possessive endings",
    "uid": "FA-ecf1dbbd",
-   "n": 2120
+   "n": 2114
   },
   {
    "id": "A35",
@@ -124881,7 +124581,7 @@
    "machine_had": false,
    "bucket_name": "past tense",
    "uid": "FA-b62fe3d3",
-   "n": 2121
+   "n": 2115
   },
   {
    "id": "A36",
@@ -124914,7 +124614,7 @@
    "source": "audit-2026-09-26",
    "machine_had": false,
    "uid": "FA-dd782eb9",
-   "n": 2122
+   "n": 2116
   },
   {
    "id": "A37",
@@ -124948,7 +124648,7 @@
    "machine_had": false,
    "bucket_name": "el- (the)",
    "uid": "FA-8d190a58",
-   "n": 2123
+   "n": 2117
   },
   {
    "id": "1201-r3-22",
@@ -124981,7 +124681,7 @@
    "source": "audit-2026-09-26",
    "machine_had": false,
    "uid": "FA-510c4c2d",
-   "n": 2124
+   "n": 2118
   },
   {
    "id": "A38",
@@ -125014,7 +124714,7 @@
    "source": "audit-2026-09-26",
    "machine_had": false,
    "uid": "FA-f3ff5fe9",
-   "n": 2125
+   "n": 2119
   },
   {
    "id": "1201-r3-12",
@@ -125048,7 +124748,7 @@
    "machine_had": false,
    "bucket_name": "b-drop after time words",
    "uid": "FA-011f20e8",
-   "n": 2126
+   "n": 2120
   },
   {
    "id": "A39",
@@ -125082,7 +124782,7 @@
    "machine_had": false,
    "bucket_name": "past tense",
    "uid": "FA-072c7281",
-   "n": 2127
+   "n": 2121
   },
   {
    "id": "A40",
@@ -125116,7 +124816,7 @@
    "machine_had": false,
    "bucket_name": "illi",
    "uid": "FA-92b6b1a6",
-   "n": 2128
+   "n": 2122
   },
   {
    "id": "A41",
@@ -125150,7 +124850,7 @@
    "machine_had": false,
    "bucket_name": "iyyaa - the second object",
    "uid": "FA-e748371b",
-   "n": 2129
+   "n": 2123
   },
   {
    "id": "A42",
@@ -125184,7 +124884,7 @@
    "machine_had": false,
    "bucket_name": "verb matches its subject",
    "uid": "FA-0724bbb2",
-   "n": 2130
+   "n": 2124
   },
   {
    "id": "A43",
@@ -125218,7 +124918,7 @@
    "machine_had": false,
    "bucket_name": "past tense",
    "uid": "FA-00fcd81f",
-   "n": 2131
+   "n": 2125
   },
   {
    "id": "A44",
@@ -125252,7 +124952,7 @@
    "machine_had": false,
    "bucket_name": "endings on verbs",
    "uid": "FA-33a1bbfc",
-   "n": 2132
+   "n": 2126
   },
   {
    "id": "A45",
@@ -125286,12 +124986,12 @@
    "machine_had": false,
    "bucket_name": "past tense",
    "uid": "FA-41d153b9",
-   "n": 2133
+   "n": 2127
   }
  ],
  "rulings_applied": [
   {
-   "at": "2026-12-02T23:37:08.035529+00:00",
+   "at": "2026-12-03T01:45:51.059871+00:00",
    "rules": [
     1928,
     1929,

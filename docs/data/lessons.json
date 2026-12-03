@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:30:19-08:00",
+ "updated": "2026-12-02T17:57:48-08:00",
  "method": "    python scripts/build_lessons_page_data.py            -> docs/data/lessons.json + docs/data/lessons/<date>.json\n    python scripts/build_lessons_page_data.py --dump D   -> print a condensed transcript of lesson D (for reading)\n\nEverything is on the LESSON CLOCK = the audio the lesson page plays (docs/lessons/<date>/audio/...).\nWord timings come from the raw engine files, put on that clock by calibrating against the page itself:\nevery page line carries data-t (its first word's time on the page audio) and data-row\n(<source>:row:<index into that source's Scribe words>), so offset = data-t - words[index].start, which is\nconstant per track (checked: spread < 0.02 s).\n\nSources per lesson (C:/dev/anees/data/lessons/<date>/):\n  per-speaker Scribe (scribe_Medi.json / scribe_Amal.json [+ scribe_Amal_seg33.json on 09-15])  09-11 .. 09-23 except 09-18\n  one diarized Scribe (scribe.json), speaker taken from the page line each word falls in         09-18\n  words_labeled.json (already on the lesson clock, speaker labelled)                              08-25, 09-04, 09-05\n  nothing with word timings (page has line start times only)                                       09-10 -> timing metrics null\n  + data/backfill/gapfill/<date>/gapfill_<side>.json: a side whose track was empty, recovered from the mixed Meet\n    recording or the person's own late-transcribed track (scripts/fill_meet_gaps.py); its lines join the turns tagged\n    gap_fill + source (+ from_meet for Meet lines), its words join the timings.\n\nWord scores run the Word Bank page's own JS (scripts/lessons_page_node.cjs) so they count exactly like it.\nGrammar mistakes = the 2026-09-24 hand sweep (data/grammar-sweep-2026-09-24.json), speaking rows in an\napproved bucket (docs/data/grammar-buckets.json) + unfiled rows in NEW-B18 (approved as B18).\nGrammar uses = docs/data/grammar-usage.json (owned by another worker; read at build time).\nLesson types are Claude's reading of each lesson (LESSON_TYPES by hand, else the same-day reader's\ndata/lesson-work/lesson-types/<date>.json - LS-01), marked type_source 'claude-read'.\nNo paid APIs, nothing re-transcribed. Missing data -> null + a note, never a guess.",
  "definitions": {
   "start_local": "When the recording started, local time with offset. From the Meet recording's tracks.json, its folder name, or source.json. Null if none of these exist.",
@@ -17770,39 +17770,39 @@
     ]
    },
    "words": {
-    "unique": 120,
-    "right": 208,
+    "unique": 119,
+    "right": 216,
     "wrong": 9,
-    "partial": 8,
-    "pct": 94.2,
-    "scored": 225,
+    "partial": 4,
+    "pct": 95.2,
+    "scored": 229,
     "audit_wrong": 9,
-    "audit_partial": 5,
-    "not_on_sheet": 2,
+    "audit_partial": 1,
+    "not_on_sheet": 1,
     "rehear_word_conflicts": 0,
-    "unique_rows": 108,
-    "eligible": 225,
+    "unique_rows": 107,
+    "eligible": 229,
     "excluded": 0,
     "pending": 1,
-    "eligible_pct": 94.2,
+    "eligible_pct": 95.2,
     "excluded_why": {},
     "verified_pct": null
    },
    "grammar": {
-    "uses": 211,
+    "uses": 210,
     "mistakes": 25,
-    "pct": 88.2,
+    "pct": 88.6,
     "estimate": false,
-    "scored_mistakes": 25,
-    "unscored_mistakes": 0,
+    "scored_mistakes": 24,
+    "unscored_mistakes": 1,
     "eligible": 25,
     "excluded": 0,
-    "pending": 0,
+    "pending": 1,
     "denominator": {
      "valid": false,
      "reasons": [
       "8 slips are in rules the counter found 0 uses of in this lesson",
-      "6 rules have more slips than counted uses (A3, B16, B18, B2, D4, E2)"
+      "7 rules have more slips than counted uses (A3, B16, B18, B2, D4, E2, F2)"
      ],
      "uses": 186,
      "slips": 25,
@@ -17814,7 +17814,8 @@
       "B18",
       "B2",
       "D4",
-      "E2"
+      "E2",
+      "F2"
      ]
     },
     "verified_pct": null
@@ -18039,9 +18040,10 @@
      "t": "1:01:32"
     }
    ],
-   "coverage": "Whole file read. Long English stretches: 06:31-08:39 (rain-word talk, phone drop 07:50-08:19), 19:30-24:09 (saraa7a / Z words), 47:02-48:56 (flashcards / Claude tokens), 1:02:40-end. Arabizi (Latin) stretches 08:49-13:47, 21:18-26:41, 49:18-51:00 read as Arabic. Engine reads: 01:25 'feel big' = probably fi el-beit (Amal 'أه'); 04:15/04:21 حيفا = he misheard her خايفة (listening; a name per the task, not flagged); 37:38 'أ followers' = afalwez; 42:06 أفلس = probably afalwez; 46:53 'بحس feel' = probably بحس فيه (not filed); 51:51 أختار = engine for أحضر (chat a7dar, TR-21); 52:32 'بس، بس أرد بي' = probably basaa3ed bi (Amal mm-hmm, earlier 39:50 right); 1:01:26 عشرة = engine for عشا (confusables el-3ashrah / el-3asha), 1:01:30 الأشعة = el-3asha; 1:01:52 السحرة = el-saraa7a; 1:02:00 مستحي = probably مستوي (Amal accepted mistiwi). Not filed: 16:40 أكثر صعب again but he self-fixed in the same turn (ما بعرف ليش صعب أكثر) before her 16:43 recast, and it is the 15:48 slip repeated; 18:18 مش فهمت self-fixed to ما فهمت before her 'ما.'; 32:00 بشيت she said No then 'I guess it is right'; 49:05 بي الليلة was her own prompt, she confirmed his الليلة was right; 11:45 bafattal = S4 (d/t); 26:00 hawalit vowel length = F2 pronunciation; 04:05 'escaped' English but not on her sheet (skip). echo: none of the echo-candidate lines are Arabic sound-alikes (Huh? / Yeah? / Two. / Three. are real English). / Read all 1185 turns. Gap 07:50-08:19 (call dropped). Latin-transliterated stretches (09:37-13:00, 21:18-26:45). Some speaker labels look swapped (03:17, 06:09 'How do I say' lines). Names not flagged. echo: fil loka? = باللغة; echo: um, hawali, = حوالي; echo: Three. = صريح; echo: Kizbra. = كذبة. Engine near-sounds not counted: القتلة=العطلة, أدا=الله, أختار=أحضر (51:51), الأشعة=العشا, عشرة=عشا (1:01:26), السحرة=صراحة, أملك=أعمل. ع sound slips (مشاريي, مشروحي) left out as pronunciation.",
+   "coverage": "Engine noise: 'feel big' (01:25) = fil bait; 'أفلس' (42:06) likely afalwez; 'ستب دي' (44:46) = 5atibti; 'عشرة/الأشعة' (1:01:26-30) = 3asha/bil-3asha; 'مستحي' = mistiwi; 'طرا' (55:56) likely ra7; 'قتلة' (02:36) = 3utle. echo: 'Huh?' (03:06) after her عشان is real English; no Arabic sound-alike echoes found. Long English stretches 19:39-20:59, 47:34-48:47 (app talk), 57:20-58:36. 08:26 'is it hu bashata or shata?' and 47:16-47:28 bat2assaf were questions, not slips. 48:56-49:10 Amal prompted bi + الليلة then said he was right - no slip. 32:00 بشيت: Amal said No then 'I guess it is right' - left out. 14:12-14:17 sitteen fil miyya accepted. 'escaped' (04:05) and 'subtitles' are not on her sheet - not tier 3. Conjugation drills 24:16-26:41 and 59:20 had no errors beyond pronunciation (vowel length). / Long Latin-letter Medi stretches (08:56-12:13, 12:28-14:17, 21:18-26:41) read as his Arabic. echo: fi l-iswa = في الأسبوع. Engine near-sounds read from context: أخا = كحة, حيفا (04:15) = خايفة, القتلة = العطلة, أختار (51:51) = أحضر, أرد (52:32) = أساعد, طرا (55:56) = رح. 16:40 أكثر صعب self-fixed before her repeat (no row). 32:00 بشيت: she said No then withdrew it (no row). 47:10-47:30 apologize la/min treated as elicitation. English-only stretches 47:30-48:50 and 1:02:40-1:03:30.",
    "notes": [
-    "timings: anees-20261130-recall-medi-seg0: page/engine offset spread 58.82s"
+    "timings: anees-20261130-recall-medi-seg0: page/engine offset spread 58.82s",
+    "grammar: 1 of the 25 slips are in rules no counter can see his right uses of (the console's Unscored rules, e.g. B18); they are listed and counted as slips but left out of grammar.pct."
    ],
    "page": "lessons/2026-11-30.html",
    "detail": "data/lessons/2026-11-30.json",
@@ -18054,20 +18056,20 @@
    "counts": {
     "turns": 1131,
     "chat_lines": 54,
-    "vocab_errors": 16,
-    "vocab_correct": 211,
+    "vocab_errors": 11,
+    "vocab_correct": 219,
     "grammar_errors": 25,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
      "wrong": 9,
-     "half": 5,
-     "off_list": 2
+     "half": 1,
+     "off_list": 1
     }
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-11-30.json",
-    "marks": 504,
-    "conflicts": 1,
+    "marks": 508,
+    "conflicts": 0,
     "resolved": 0,
     "needs_medi": 0,
     "mode": "on",
@@ -18076,21 +18078,21 @@
    "release": {
     "status": "not verified",
     "reasons": [
-     "reader agreement: pass 1 57.6 %; 2 consecutive passes at >= 95 % are needed",
+     "reader agreement: pass 1 57.4 %; 2 consecutive passes at >= 95 % are needed",
      "coverage: speaker labels agree with an independent check on only 89.7 % of 921 lines (own-track loudness (each labelled line: is the labelled person's own track >= 6 dB louder?))",
      "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3822 s) compared with a second model",
-     "checks: 1 scored rows need an audio or human check (1 words, 0 grammar)"
+     "checks: 2 scored rows need an audio or human check (1 words, 1 grammar)"
     ],
     "agreement": {
      "status": "withheld",
      "passes": [
       {
        "pass": 1,
-       "r1": 59,
-       "r2": 57,
-       "agreed": 38,
-       "disputed": 28,
-       "agreement_pct": 57.6
+       "r1": 46,
+       "r2": 54,
+       "agreed": 35,
+       "disputed": 26,
+       "agreement_pct": 57.4
       }
      ],
      "between": [],
@@ -18290,9 +18292,9 @@
     "verified_pct": null
    },
    "grammar": {
-    "uses": 214,
+    "uses": 197,
     "mistakes": 37,
-    "pct": 84.1,
+    "pct": 82.7,
     "estimate": false,
     "scored_mistakes": 34,
     "unscored_mistakes": 3,
@@ -18302,18 +18304,19 @@
     "denominator": {
      "valid": false,
      "reasons": [
-      "6 slips are in rules the counter found 0 uses of in this lesson",
-      "6 rules have more slips than counted uses (A18, A21, A22, B12, B18, B3)"
+      "7 slips are in rules the counter found 0 uses of in this lesson",
+      "7 rules have more slips than counted uses (A18, A21, A22, B12, B17, B18, B3)"
      ],
-     "uses": 186,
+     "uses": 166,
      "slips": 37,
      "slips_latin": 19,
-     "slips_in_zero_use_rules": 6,
+     "slips_in_zero_use_rules": 7,
      "rules_slips_over_uses": [
       "A18",
       "A21",
       "A22",
       "B12",
+      "B17",
       "B18",
       "B3"
      ]
@@ -18591,7 +18594,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-12-01.json",
-    "marks": 426,
+    "marks": 427,
     "conflicts": 1,
     "resolved": 0,
     "needs_medi": 1,

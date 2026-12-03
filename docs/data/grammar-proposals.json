@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:37:06-08:00",
+ "updated": "2026-12-02T17:45:48-08:00",
  "rule": "GR-18",
  "about": "Grammar corrections Amal made that fit no existing rule. Each is a proposed new rule for Medi's yes or no; nothing here is scored until he says yes. Built by scripts/full_audit_build.py from the audit rows and data/lesson-work/full-audit/proposed-buckets.json.",
  "proposals": [
@@ -1306,7 +1306,7 @@
   {
    "id": "P-FA-65996a55",
    "name": null,
-   "proposed_rule": "After ba7ess bi- comes a noun (ba7ess bi-ta3ab, bi-waja3); with an adjective say ba7ess enno ana + adjective (ba7ess enno ana ta3baan), never ba7ess bi + adjective.",
+   "proposed_rule": "بحس بـ (feel) takes a noun (ba7ess bi-ta3ab, bi-waja3); for an adjective say ba7ess enno ana + adjective (ba7ess enno ana ta3baan), never ba7ess bi + adjective.",
    "family": null,
    "from": "audit-2026-09-26 row FA-65996a55 (no bucket fits)",
    "medi": null,
@@ -1317,14 +1317,40 @@
      "t": "42:00",
      "t_amal": "42:10",
      "medi_said": "أنا بحس بي سيئ عشان أفلس.",
-     "amal_said": "No. ... Because bad is a feeling. ... أنا بحس إنه أنا تعبان.",
-     "chat": "ba7ess bi-waja3 fi raasi",
+     "amal_said": "No. ... We don't have I feel bad like this، literally يعني، أنا بحس سيء.",
+     "chat": "bet7ess b-ishi",
      "wrong": "بحس بي سيئ",
-     "right": "بحس إنه أنا + adjective / بحس بـ + noun",
+     "right": "بحس إنه أنا ... (feeling as a clause) / بحس بـ + noun",
      "kind": "grammar-propose",
      "bucket": "PROPOSE",
      "confidence": "high",
-     "why": "She said No and explained (42:20-43:07) that bi- after ba7ess takes a noun and a feeling adjective goes with enno ana; no bucket covers bi + adjective (C11 is verb after a preposition, D2 is which preposition).",
+     "why": "She said No: بحس بـ takes a noun; an adjective feeling needs بحس إنه أنا + adjective. Engine wrote أفلس (likely afalwez).",
+     "also_counted_as": []
+    }
+   ]
+  },
+  {
+   "id": "P-FA-c6e330f8",
+   "name": null,
+   "proposed_rule": "بحس بـ (feel) takes a noun (ba7ess bi-ta3ab, bi-waja3); for an adjective say ba7ess enno ana + adjective (ba7ess enno ana ta3baan), never ba7ess bi + adjective.",
+   "family": null,
+   "from": "audit-2026-09-26 row FA-c6e330f8 (no bucket fits)",
+   "medi": null,
+   "moments": [
+    {
+     "uid": "FA-c6e330f8",
+     "date": "2026-11-30",
+     "t": "42:49",
+     "t_amal": "42:55",
+     "medi_said": "أنا-- okay، أنا بحس بتعبان.",
+     "amal_said": "بتعب. ... تعب is the noun for tired. If it's a feeling، أنا بحس إنه أنا تعبان.",
+     "chat": null,
+     "wrong": "بتعبان",
+     "right": "بتعب",
+     "kind": "grammar-propose",
+     "bucket": "PROPOSE",
+     "confidence": "high",
+     "why": "Same rule again after her explanation: adjective after بحس بـ; she recast the noun بتعب.",
      "also_counted_as": []
     }
    ]
