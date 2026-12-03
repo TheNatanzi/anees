@@ -1,7 +1,7 @@
 {
  "about": "Rows two AIs disagree on (Claude readers: a mistake Amal signalled; Codex, listening to an independent transcription of the audio: not so, or cannot tell). Built by scripts/codex_rejudge.py. Amal answers on the Tutor page; her 'Correction is correct' makes the row a scored mistake, her reason drops it (scripts/apply_amal_audit_rulings.py).",
- "built": "2026-12-02T15:06:19-08:00",
- "count": 13,
+ "built": "2026-12-02T15:54:12-08:00",
+ "count": 15,
  "items": [
   {
    "id": "verify:FA-d11dd16d",
@@ -275,6 +275,48 @@
    "codex_verdict": "unsure",
    "audio": "lessons/2026-11-30/audio/lesson.mp3#t=221,256",
    "sec": 231.0
+  },
+  {
+   "id": "verify:FA-cf52acbd",
+   "uid": "FA-cf52acbd",
+   "date": "2026-12-01",
+   "t": "06:30",
+   "t_amal": "06:38",
+   "kind": "vocab-A",
+   "bucket": null,
+   "tier": 1,
+   "medi_said": "مش طويل كبير.",
+   "amal_said": "مش طويل كتير.",
+   "chat": null,
+   "wrong": "كبير",
+   "right": "كتير",
+   "english": "not very tall",
+   "readers_say": "Repeating her fix he said كبير (big) for كتير; she said كتير again at 06:38 (engine may have swapped كتير/كبير - low).",
+   "codex_says": "No correction of «كبير» is established. The independent transcripts consistently give «كتير»; the tutor explains his earlier «بكفي» and repeats her suggested sentence when he asks what to say.",
+   "codex_verdict": "rejected",
+   "audio": "lessons/2026-12-01/audio/lesson.mp3#t=380,419",
+   "sec": 390.0
+  },
+  {
+   "id": "verify:FA-717d7708",
+   "uid": "FA-717d7708",
+   "date": "2026-12-01",
+   "t": "08:06",
+   "t_amal": "08:15",
+   "kind": "grammar",
+   "bucket": "C4",
+   "tier": null,
+   "medi_said": "أنا مش جاهز، أنا ما بـ، ما بجاهز للآخر اليوم، آخر السنة.",
+   "amal_said": "أنا مش جاهز. ... What, what أنا ما بجهز مين؟",
+   "chat": null,
+   "wrong": "ما بجاهز",
+   "right": "مش جاهز",
+   "english": "I'm not ready for the end of the year",
+   "readers_say": "ma + b- put on the adjective jaahez; the tutor recast أنا مش جاهز and queried his ما بجهز; adjectives take mish (C4).",
+   "codex_says": "The claimed adjective-negation error is not established: the tutor echoes «أنا ما بجهز» and asks its meaning, and the student explains “I do not prepare for.” His initial «أنا مش جاهز» was already correct; her subsequent «أها» supports clarification rather than the alleged correction.",
+   "codex_verdict": "rejected",
+   "audio": "lessons/2026-12-01/audio/lesson.mp3#t=476,516",
+   "sec": 486.0
   }
  ],
  "answered": [

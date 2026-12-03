@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:11:27-08:00",
+ "updated": "2026-12-02T16:30:19-08:00",
  "method": "    python scripts/build_lessons_page_data.py            -> docs/data/lessons.json + docs/data/lessons/<date>.json\n    python scripts/build_lessons_page_data.py --dump D   -> print a condensed transcript of lesson D (for reading)\n\nEverything is on the LESSON CLOCK = the audio the lesson page plays (docs/lessons/<date>/audio/...).\nWord timings come from the raw engine files, put on that clock by calibrating against the page itself:\nevery page line carries data-t (its first word's time on the page audio) and data-row\n(<source>:row:<index into that source's Scribe words>), so offset = data-t - words[index].start, which is\nconstant per track (checked: spread < 0.02 s).\n\nSources per lesson (C:/dev/anees/data/lessons/<date>/):\n  per-speaker Scribe (scribe_Medi.json / scribe_Amal.json [+ scribe_Amal_seg33.json on 09-15])  09-11 .. 09-23 except 09-18\n  one diarized Scribe (scribe.json), speaker taken from the page line each word falls in         09-18\n  words_labeled.json (already on the lesson clock, speaker labelled)                              08-25, 09-04, 09-05\n  nothing with word timings (page has line start times only)                                       09-10 -> timing metrics null\n  + data/backfill/gapfill/<date>/gapfill_<side>.json: a side whose track was empty, recovered from the mixed Meet\n    recording or the person's own late-transcribed track (scripts/fill_meet_gaps.py); its lines join the turns tagged\n    gap_fill + source (+ from_meet for Meet lines), its words join the timings.\n\nWord scores run the Word Bank page's own JS (scripts/lessons_page_node.cjs) so they count exactly like it.\nGrammar mistakes = the 2026-09-24 hand sweep (data/grammar-sweep-2026-09-24.json), speaking rows in an\napproved bucket (docs/data/grammar-buckets.json) + unfiled rows in NEW-B18 (approved as B18).\nGrammar uses = docs/data/grammar-usage.json (owned by another worker; read at build time).\nLesson types are Claude's reading of each lesson (LESSON_TYPES by hand, else the same-day reader's\ndata/lesson-work/lesson-types/<date>.json - LS-01), marked type_source 'claude-read'.\nNo paid APIs, nothing re-transcribed. Missing data -> null + a note, never a guess.",
  "definitions": {
   "start_local": "When the recording started, local time with offset. From the Meet recording's tracks.json, its folder name, or source.json. Null if none of these exist.",
@@ -18136,47 +18136,187 @@
     "timing": "engine"
    },
    "duration_min": 68.3,
-   "type": "free-speak",
-   "review_mode": null,
-   "type_why": "Not read yet: default until the same-day reader (review_lesson.py, scripts/lesson_type_read.py) reads this lesson. The publish guard blocks while this shows.",
+   "type": "review-words",
+   "review_mode": "speaking",
+   "type_why": "Mostly a speaking review of the illness words and the collocation verbs from 11-28 / 11-30: a quiz on sickness words (18:35 'شو أنواع الأمراض اللي تعلمناها؟', 18:35-29:42) and a translation drill of her typed sick-day sentences (34:17 'هلأ translation part', 34:36 'Hopefully we finish this topic today', 34:17-1:04:29), about 41 of 67 min. 01:27-18:35 is warm-up talk (basketball, the date, his goals for the year, the weather) with a few new words (هدف / أهداف, بتأكد 'to make sure'); 1:04:32-1:07:04 they plan to review 'beku' (bakoon) with adjectives next.",
    "type_source": "claude-read",
-   "type_read_by": null,
+   "type_read_by": "claude -p (review_lesson.py)",
+   "summary": {
+    "headline": "Review of the sickness words and the collocation verbs, through translating sick-day sentences",
+    "rules": [
+     {
+      "title": "8eir takes 3an: 8eir 3an = other than",
+      "pattern": "8eir 3an + noun",
+      "bullets": [
+       "not 8eir min, not 8eir la",
+       "dawa 8eir 3an adwiytek = a medicine other than your medicines"
+      ],
+      "examples": [
+       {
+        "t": "45:16",
+        "line": "عن - 8eir 3an (he tried 8eir min, 8eir la)"
+       },
+       {
+        "t": "45:51",
+        "line": "el-9aidaliyye baa3atni dawa 8eir 3an adwiytek - the pharmacy sold me a medicine other than yours"
+       }
+      ]
+     },
+     {
+      "title": "'any other' = ay + noun + taani: ay waja3 taani",
+      "pattern": "ay + noun + taani",
+      "bullets": [
+       "taani goes after the noun",
+       "ba7ess takes bi: bt7essi bi-ay waja3 taani?",
+       "taani alone = second; after the noun = other"
+      ],
+      "examples": [
+       {
+        "t": "39:10",
+        "line": "تاني صح، بس any other pain، مش any second pain"
+       },
+       {
+        "t": "39:43",
+        "line": "bt7essi bi-ay waja3 taani - do you feel any other pain?"
+       },
+       {
+        "t": "42:27",
+        "line": "heyye 6albat minni ajeebilha dawaay el-taani - she asked me to bring her my other medicine"
+       }
+      ]
+     },
+     {
+      "title": "A verb holds one pronoun; the second goes on iyya: sa2latni iyyah",
+      "pattern": "verb + -ni + iyyah",
+      "bullets": [
+       "sa2latni = she asked me; the question goes on iyyah",
+       "el-su2aal el-a5eer illi ... needs illi; aa5er su2aal does too"
+      ],
+      "examples": [
+       {
+        "t": "52:16",
+        "line": "Saalatni can only hold one pronoun, and it has to refer back to the question"
+       },
+       {
+        "t": "52:36",
+        "line": "ana nseet el-su2aal el-a5eer illi el-mummareda sa2latni iyyah - I forgot the last question the nurse asked me"
+       }
+      ]
+     },
+     {
+      "title": "Some verbs with a long aa change the vowel in the past: bakhaaf -> khufet",
+      "bullets": [
+       "bakhaaf (I am afraid) -> khufet (I was afraid)",
+       "banaam -> nimet; also basaa, bansa, baji are irregular",
+       "memorise them; there are not many"
+      ],
+      "examples": [
+       {
+        "t": "54:26",
+        "line": "la. Khufit - not khafit"
+       },
+       {
+        "t": "55:24",
+        "line": "banaam, bakhaaf - the irregular ones"
+       },
+       {
+        "t": "57:11",
+        "line": "ana 5ufet amrad - I was afraid to get sick"
+       }
+      ]
+     },
+     {
+      "title": "Habit with abadan keeps the b-: abadan ma bakoon mit2akked",
+      "pattern": "abadan ma + b-present",
+      "bullets": [
+       "abadan changes nothing in the verb",
+       "a habit uses the b- present, not the past"
+      ],
+      "examples": [
+       {
+        "t": "15:37",
+        "line": "ما بكون - not ما أكون"
+       },
+       {
+        "t": "15:46",
+        "line": "أبدًا ما بكون متأكد - I'm never sure"
+       }
+      ]
+     },
+     {
+      "title": "saarli + time + adjective = I have been ... for: ana saarli talat ayyaam mrashe7",
+      "pattern": "saarli + time + adjective",
+      "bullets": [
+       "mrashe7 = having a cold (an adjective, not a verb)",
+       "kunt + present = I was ... / I used to (30:29)"
+      ],
+      "examples": [
+       {
+        "t": "35:05",
+        "line": "مرشح - ana saarli talat ayyaam mrashe7, I have been sick for 3 days"
+       },
+       {
+        "t": "30:29",
+        "line": "أنا plus كان plus present means I was or I used to - شو كنا نحكي؟ what were we saying?"
+       }
+      ]
+     }
+    ],
+    "also": [
+     "Collocations drilled again: basaa3ed bi (30:50), ba7ess bi (38:14), bat2assaf la (36:36), ba7aawel (1:00:46)",
+     "Sickness word quiz 18:35-29:42: rashe7, falwez, 3atas, waja3 raas, 6ibti, 3iyaade, 9aidaliyye, betshatti, bsaraa7a",
+     "Warm-up 01:27-18:35: basketball (la2la3abha, it's a la3be), the date, his goals (أهداف) for the year, the weather",
+     "New in warm-up: هدف / أهداف (goals), بتأكد (to make sure), خيمة / تخييم (tent / camping), وأخيرًا (finally)",
+     "Next: review bakoon with a set of adjectives she will assign (1:05:49)"
+    ]
+   },
    "words": {
-    "unique": 97,
-    "right": 159,
-    "wrong": 0,
-    "partial": 2,
-    "pct": 99.4,
-    "scored": 161,
-    "audit_wrong": 0,
-    "audit_partial": 0,
+    "unique": 103,
+    "right": 154,
+    "wrong": 4,
+    "partial": 5,
+    "pct": 96.0,
+    "scored": 163,
+    "audit_wrong": 4,
+    "audit_partial": 3,
+    "not_on_sheet": 4,
     "rehear_word_conflicts": 0,
-    "unique_rows": 93,
-    "eligible": 161,
+    "unique_rows": 101,
+    "eligible": 163,
     "excluded": 0,
-    "pending": 0,
-    "eligible_pct": 99.4,
+    "pending": 1,
+    "eligible_pct": 96.0,
     "excluded_why": {},
     "verified_pct": null
    },
    "grammar": {
-    "uses": 177,
-    "mistakes": 0,
-    "pct": 100.0,
+    "uses": 214,
+    "mistakes": 37,
+    "pct": 84.1,
     "estimate": false,
-    "scored_mistakes": 0,
-    "unscored_mistakes": 0,
-    "eligible": 0,
+    "scored_mistakes": 34,
+    "unscored_mistakes": 3,
+    "eligible": 37,
     "excluded": 0,
-    "pending": 0,
+    "pending": 1,
     "denominator": {
-     "valid": true,
-     "reasons": [],
-     "uses": 180,
-     "slips": 0,
-     "slips_latin": 0,
-     "slips_in_zero_use_rules": 0,
-     "rules_slips_over_uses": []
+     "valid": false,
+     "reasons": [
+      "6 slips are in rules the counter found 0 uses of in this lesson",
+      "6 rules have more slips than counted uses (A18, A21, A22, B12, B18, B3)"
+     ],
+     "uses": 186,
+     "slips": 37,
+     "slips_latin": 19,
+     "slips_in_zero_use_rules": 6,
+     "rules_slips_over_uses": [
+      "A18",
+      "A21",
+      "A22",
+      "B12",
+      "B18",
+      "B3"
+     ]
     },
     "verified_pct": null
    },
@@ -18233,11 +18373,200 @@
     "arabic_words": 351
    },
    "new_words": [],
-   "taught": [],
-   "taught_words": [],
-   "coverage": null,
+   "taught": [
+    {
+     "latin": "Ana ba6eeb",
+     "arabic": "أنا بطيب",
+     "review": true
+    },
+    {
+     "latin": "betshatti / tshatti",
+     "arabic": "بتشتي / تشتي",
+     "review": true
+    },
+    {
+     "latin": "Ana basaa3ed bi",
+     "arabic": "أنا بساعد بـ",
+     "review": true
+    },
+    {
+     "latin": "Ana ba7ess bi",
+     "arabic": "أنا بحس بـ",
+     "review": true
+    },
+    {
+     "latin": "Ana bat2assaf la",
+     "arabic": "أنا بتأسف لـ",
+     "review": true
+    },
+    {
+     "latin": "Ana ba5aaf",
+     "arabic": "أنا بخاف",
+     "review": true
+    },
+    {
+     "latin": "Ana ba7aawel",
+     "arabic": "أنا بحاول",
+     "review": true
+    }
+   ],
+   "taught_words": [
+    {
+     "latin": null,
+     "arabic": "رياضة",
+     "english": "a sport (basketball is a لعبة or a رياضة)",
+     "t": "07:18"
+    },
+    {
+     "latin": null,
+     "arabic": "وأخيرًا",
+     "english": "finally (he asked 'what is وا')",
+     "t": "07:54"
+    },
+    {
+     "latin": null,
+     "arabic": "أهداف",
+     "english": "goals (plural of هدف, which he reached for himself)",
+     "t": "09:12"
+    },
+    {
+     "latin": null,
+     "arabic": "كيف شفته",
+     "english": "what did you think of it (review from 11-30)",
+     "t": "14:26"
+    },
+    {
+     "latin": null,
+     "arabic": "بتأكد",
+     "english": "I make sure (from متأكد, change one letter)",
+     "t": "16:33"
+    },
+    {
+     "latin": "a6eeb",
+     "arabic": "بطيب",
+     "english": "I get well / recover (on the cards; he forgot it)",
+     "t": "17:23"
+    },
+    {
+     "latin": null,
+     "arabic": "برشح",
+     "english": "I catch a cold (he said بشرح = I explain)",
+     "t": "19:14"
+    },
+    {
+     "latin": null,
+     "arabic": "بنعطس",
+     "english": "we sneeze",
+     "t": "20:31"
+    },
+    {
+     "latin": null,
+     "arabic": "بطس",
+     "english": "I hit (slang in some dialects; why she laughed at his 'ubentos')",
+     "t": "20:57"
+    },
+    {
+     "latin": null,
+     "arabic": "أوجاع",
+     "english": "pains (plural of وجع)",
+     "t": "21:31"
+    },
+    {
+     "latin": null,
+     "arabic": "وجع راس",
+     "english": "headache",
+     "t": "22:27"
+    },
+    {
+     "latin": null,
+     "arabic": "طبتي",
+     "english": "you got well (f), past of بطيب",
+     "t": "23:25"
+    },
+    {
+     "latin": null,
+     "arabic": "بمرض / بنمرض",
+     "english": "I get sick / we get sick",
+     "t": "24:10"
+    },
+    {
+     "latin": "tshatti",
+     "arabic": "بتشتي",
+     "english": "it rains (review from 11-30; he said بتشتة)",
+     "t": "25:19"
+    },
+    {
+     "latin": null,
+     "arabic": "خيمة",
+     "english": "tent",
+     "t": "26:15"
+    },
+    {
+     "latin": null,
+     "arabic": "تخييم",
+     "english": "camping",
+     "t": "26:27"
+    },
+    {
+     "latin": null,
+     "arabic": "بصراحة",
+     "english": "honestly (review from 11-30; not بالصراحة)",
+     "t": "27:20"
+    },
+    {
+     "latin": "mrashe7",
+     "arabic": "مرشح",
+     "english": "having a cold",
+     "t": "35:05"
+    },
+    {
+     "latin": "ye3tos",
+     "arabic": "يعطس",
+     "english": "he sneezes",
+     "t": "37:40"
+    },
+    {
+     "latin": null,
+     "arabic": "حتى لو",
+     "english": "even though / even if (he asked)",
+     "t": "44:49"
+    },
+    {
+     "latin": "8eir 3an",
+     "arabic": "غير عن",
+     "english": "other than (8eir takes 3an, not min)",
+     "t": "45:16"
+    },
+    {
+     "latin": "byeskar",
+     "arabic": "يسكر",
+     "english": "he gets drunk",
+     "t": "47:57"
+    },
+    {
+     "latin": "sakraan",
+     "arabic": "سكران",
+     "english": "drunk (person)",
+     "t": "48:00"
+    },
+    {
+     "latin": "mummareda",
+     "arabic": "ممرضة",
+     "english": "nurse (f)",
+     "t": "53:36"
+    },
+    {
+     "latin": "5ufet",
+     "arabic": "خفت",
+     "english": "I was afraid (bakhaaf -> khufet)",
+     "t": "54:26"
+    }
+   ],
+   "coverage": "No echo-candidates file for 2026-12-01. From ~36:00 to end Medi's Arabic is mostly Latin-transliterated by the engine (English-sounding garble: 'the TV?' = بتطيب؟, 'Is this bowed?' = بقول؟, Amal 'إلسى كرام' = el-sakraan, Amal 'شاطئ' at 26:44 = تشتي, 'Mumanada' = mumarreda). 32:25/32:54 'أبحث بي وجه' and 34:03 'ما بحث' read as engine for بحس / ما بحب (not written as vocab). S4 skipped: 20:13 benaha/بنعح (cough), 20:28 Natos/بطس for بعطس (dropped ع, Amal laughed), 21:29 wajad, 07:29 يوم الثلاث. Self-fixes skipped: 10:06 مش->ما, 10:43 إشي->أشياء, 29:05 ما تمشي, 31:15 هذي->هذا, 42:19 ajibilli->ajibilla. Questions skipped: 11:12 منك/عليك (both fine), 43:30, 59:43 enno?, 1:04:48 bi mni7?. 1:02:21 and 1:03:15-1:03:21 '[speaking Arabic]' are holes. 1:05+ English planning talk. / Latin-transliterated stretches from about 18:46 on (heavy 45:00-1:05:00). Holes: [speaking Arabic] at 1:02:21, 1:03:15-1:03:21, 1:06:56. No echo-candidates file for this date. echo: the TV = بتطيبي (23:15); echo: أبحث = بحس (32:25-32:54); echo: إلسى كرام = السكران (49:48); echo: C'mon, ready = تمرضي (50:34); echo: شاطئ = تشتي (26:44); echo: أ ク ラ ブ = أغلب (35:45). Not counted: dropped ع in cough/sneeze (20:10-20:33, S4); 10:06 ma-biballesh self-fix; 1:04:43 'ana bahes (bi) emni' with her 'لا، ... an adjective' is too garbled to name the right form; 'مع خطيبتي' garbled as ما خطفتي (engine).",
    "notes": [
-    "4 stretches of Medi's Arabic are '[speaking Arabic]' (engine heard speech, wrote no words): counted as talk time, but their fillers and words are missing from fillers and flow."
+    "4 stretches of Medi's Arabic are '[speaking Arabic]' (engine heard speech, wrote no words): counted as talk time, but their fillers and words are missing from fillers and flow.",
+    "grammar: 3 of the 37 slips are in rules no counter can see his right uses of (the console's Unscored rules, e.g. B18); they are listed and counted as slips but left out of grammar.pct.",
+    "1 moment(s) wait for Medi (counted as before until he picks): 19:12."
    ],
    "page": "lessons/2026-12-01.html",
    "detail": "data/lessons/2026-12-01.json",
@@ -18250,36 +18579,76 @@
    "counts": {
     "turns": 1154,
     "chat_lines": 31,
-    "vocab_errors": 0,
-    "vocab_correct": 161,
-    "grammar_errors": 0,
-    "grammar_not_counted": 0,
+    "vocab_errors": 11,
+    "vocab_correct": 156,
+    "grammar_errors": 37,
+    "grammar_not_counted": 1,
     "vocab_errors_split": {
-     "wrong": 0,
-     "half": 0,
-     "off_list": 0
+     "wrong": 4,
+     "half": 3,
+     "off_list": 4
     }
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-12-01.json",
-    "marks": 368,
-    "conflicts": 0,
+    "marks": 426,
+    "conflicts": 1,
     "resolved": 0,
-    "needs_medi": 0,
+    "needs_medi": 1,
     "mode": "on",
-    "items": []
+    "items": [
+     {
+      "id": "C1q-e9dc50520a",
+      "kind": "C1q",
+      "t": 1151.9,
+      "mmss": "19:12",
+      "line": "بشرح.",
+      "question": "Was «بشرح» wrong here?",
+      "options": [
+       "wrong",
+       "other",
+       "none"
+      ],
+      "now": "once, as the slip (one utterance, one judgment, WS-39), until Amal answers",
+      "also": [],
+      "a": {
+       "by": "word-bank",
+       "verdict": "right",
+       "word": "بشرح",
+       "word_key": "ana bashra7 la"
+      },
+      "b": {
+       "by": "readers",
+       "verdict": "wrong",
+       "wrong": "بشرح",
+       "fix": "برشح",
+       "bucket": null,
+       "signal": "recast"
+      },
+      "ask": "amal"
+     }
+    ]
    },
    "release": {
     "status": "not verified",
     "reasons": [
-     "reader agreement: no reader pass; 2 consecutive passes at >= 95 % are needed",
+     "reader agreement: pass 1 67.2 %; 2 consecutive passes at >= 95 % are needed",
      "coverage: 4 stretches of Medi's speech written as '[speaking ...]' markers (01:22 in all)",
-     "coverage: no source audit of the raw audio for this lesson (run scripts/source_audit.py)",
-     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 4098 s) compared with a second model"
+     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 4098 s) compared with a second model",
+     "checks: 2 scored rows need an audio or human check (1 words, 1 grammar)"
     ],
     "agreement": {
      "status": "withheld",
-     "passes": [],
+     "passes": [
+      {
+       "pass": 1,
+       "r1": 59,
+       "r2": 59,
+       "agreed": 45,
+       "disputed": 22,
+       "agreement_pct": 67.2
+      }
+     ],
      "between": [],
      "threshold_pct": 95.0
     },
