@@ -1,6 +1,6 @@
 {
  "about": "Scored rows that need an independent audio or human check before they count in any verified total. Record each check in data/accuracy/verifications.json (append-only: uid, method audio|human, reviewer, verdict confirmed|rejected|changed, evidence {t_start, t_end, quote}, confidence, at).",
- "count": 14,
+ "count": 13,
  "by_date": {
   "2026-10-27": 1,
   "2026-11-10": 1,
@@ -9,8 +9,7 @@
   "2026-11-17": 2,
   "2026-11-24": 1,
   "2026-11-28": 3,
-  "2026-11-30": 1,
-  "2026-12-01": 2
+  "2026-11-30": 2
  },
  "rows": [
   {
@@ -292,42 +291,17 @@
    "listen_to": "43:30"
   },
   {
-   "uid": "FA-fef1d8e7",
+   "uid": "FA-89b42daa",
    "date": "2026-11-30",
-   "t": "03:51",
-   "t_amal": "03:55",
-   "kind": "vocab-A",
-   "tier": 3,
-   "bucket": null,
-   "medi_said": "بالوزو أو كانوا influenced دين.",
-   "amal_said": "مفلوز، yes.",
-   "wrong": "influenced",
-   "right": "مفلوزين",
-   "why_check": [
-    "decided by the third reader alone, in one pass only"
-   ],
-   "check": "audio or human",
-   "stage": "waiting for Amal (the two AIs disagree)",
-   "second_judge": {
-    "reviewer": "codex gpt-6-astra",
-    "verdict": "unsure",
-    "reason": "The independent tracks suggest an Arabic attempt, «فلوزين / انفلوز ذين», rather than the English word “influenced.” Amal’s «فلوز- ياس» does not clearly distinguish correction from confirmation, so the claimed substitution cannot be established."
-   },
-   "listen_from": "03:41",
-   "listen_to": "04:15"
-  },
-  {
-   "uid": "FA-cf52acbd",
-   "date": "2026-12-01",
-   "t": "06:30",
-   "t_amal": "06:38",
+   "t": "14:44",
+   "t_amal": "14:53",
    "kind": "vocab-A",
    "tier": 1,
    "bucket": null,
-   "medi_said": "مش طويل كبير.",
-   "amal_said": "مش طويل كتير.",
-   "wrong": "كبير",
-   "right": "كتير",
+   "medi_said": "آآآ، شعر، شعر مش شهر. ... Without hair. مش شهر.",
+   "amal_said": "بدون.",
+   "wrong": "مش شعر",
+   "right": "بدون شعر",
    "why_check": [
     "reader confidence low",
     "both readers found it but the third reader challenged it"
@@ -336,24 +310,24 @@
    "stage": "waiting for Amal (the two AIs disagree)",
    "second_judge": {
     "reviewer": "codex gpt-6-astra",
-    "verdict": "rejected",
-    "reason": "No correction of «كبير» is established. The independent transcripts consistently give «كتير»; Amal explains his earlier «بكفي» and repeats her suggested sentence when he asks what to say."
+    "verdict": "unsure",
+    "reason": "Both speakers say «بدون», but the evidence does not establish whether Amal supplies it before Medi's «أنا بدون». The mixed transcriptions disagree on the sequence, leaving a possible self-fix unresolved."
    },
-   "listen_from": "06:20",
-   "listen_to": "06:58"
+   "listen_from": "14:34",
+   "listen_to": "15:13"
   },
   {
-   "uid": "FA-717d7708",
-   "date": "2026-12-01",
-   "t": "08:06",
-   "t_amal": "08:15",
+   "uid": "FA-aa512301",
+   "date": "2026-11-30",
+   "t": "46:29",
+   "t_amal": "46:35",
    "kind": "grammar",
    "tier": null,
-   "bucket": "C4",
-   "medi_said": "أنا مش جاهز، أنا ما بـ، ما بجاهز للآخر اليوم، آخر السنة.",
-   "amal_said": "أنا مش جاهز. ... What, what أنا ما بجهز مين؟",
-   "wrong": "ما بجاهز",
-   "right": "مش جاهز",
+   "bucket": "D3",
+   "medi_said": "أنا... Oh, I feel you. أنا بهسك. بهسبيك. يك. يك.",
+   "amal_said": "فيك.",
+   "wrong": "بهسك / بهسبيك",
+   "right": "بحس فيك",
    "why_check": [
     "decided by the third reader alone, in one pass only"
    ],
@@ -362,10 +336,10 @@
    "second_judge": {
     "reviewer": "codex gpt-6-astra",
     "verdict": "rejected",
-    "reason": "The claimed adjective-negation error is not established: Amal echoes «أنا ما بجهز» and asks its meaning, and Medi explains “I do not prepare for.” His initial «أنا مش جاهز» was already correct; her subsequent «أها» supports clarification rather than the alleged correction."
+    "reason": "Self-fix: the dialect transcription of Medi's own track includes «بحس بيك، فيك، فيك» before his complete «أنا بحس فيك». The mixed dialect recording likewise places «فيك» in his initial turn, so Amal's repetition does not establish that she initiated the repair."
    },
-   "listen_from": "07:56",
-   "listen_to": "08:35"
+   "listen_from": "46:19",
+   "listen_to": "46:55"
   }
  ]
 }
