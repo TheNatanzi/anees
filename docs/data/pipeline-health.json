@@ -1,18 +1,21 @@
 {
  "about": "Is the hourly robot publishing? Written by scripts/pipeline_health.py (publish guard + hourly job); read by js/stale.js. stalled = no hourly publish for more than 2 h while work waits.",
- "last_publish_utc": "2026-12-01T00:20:13Z",
- "last_publish_sha": "00feb5af9be6f438de32e4aec5930330b6e00dee",
- "last_block_reason": "lesson_coverage: 2 gap(s): 2026-11-30 missing from: docs/data/sentence-ladder/2026-11-30.json, sentence-ladder.json (Progress fluency ladder), word-bank-evidence.json (Word Bank), word-bank-audit.json (Word Bank audit); 2026-12-01 missing from: docs/data/sentence-ladder/2026-12-01.json, sentence-ladder.json (Progress fluency ladder), word-bank-evidence.json (Word Bank), word-bank-audit.json (Wo...",
- "last_block_utc": "2026-12-02T22:21:53Z",
- "first_block_reason": "lesson_coverage: 2 gap(s): 2026-11-30: lesson page but not in lessons.json (Lessons, Progress); 2026-11-30 missing from: lesson detail docs/data/lessons/2026-11-30.json, docs/data/sentence-ladder/2026-11-30.json, lesson audio (nothing committed under docs/lessons/<date>/audio/), sentence-ladder.json (Progress fluency ladder), grammar-console.json (Grammar), grammar-usage.json (Grammar %), accur...",
- "blocked_since_utc": "2026-12-01T00:27:02Z",
- "open_failures": [],
+ "last_publish_utc": "2026-12-03T00:37:04Z",
+ "last_publish_sha": "a538a740c64c6d0ef51b203734a4bf3ea4f1ca99",
+ "last_block_reason": null,
+ "last_block_utc": null,
+ "first_block_reason": null,
+ "blocked_since_utc": null,
+ "open_failures": [
+  "refresh:2026-11-30: review_lesson.py 2026-12-01 exit 1",
+  "refresh:2026-12-01: review_lesson.py 2026-12-01 exit 1"
+ ],
  "pending": [
-  "59 blocked push(es) since the last publish",
+  "2 open failure(s): refresh:2026-11-30, refresh:2026-12-01",
   "second listen not applied: 2026-10-26, 2026-11-16, 2026-11-24, 2026-11-28, 2026-11-30, 2026-12-01"
  ],
- "hours_since_publish": 46.0,
- "stalled": true,
- "generated_at": "2026-12-02T22:21:53Z",
- "plain_reason": "lesson_coverage: 2 gap(s): 2026-11-30 missing from: docs/data/sentence-ladder/2026-11-3..."
+ "hours_since_publish": 0.0,
+ "stalled": false,
+ "generated_at": "2026-12-03T00:37:04Z",
+ "plain_reason": "waiting: 2 open failure(s): refresh:2026-11-30, refresh:2026-12-01; second listen not applied: 2..."
 }
