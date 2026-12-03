@@ -115756,29 +115756,6 @@
         "audit_created": true
       }
     },
-    "9bb38078c40e82b47d35e9ce4fe6ecff2861ecde63ebd54dc7604d19ae22b91c": {
-      "expected": {
-        "source_sha256": "fc8307365c23740eb717738f3d02063a49607da2ebc7eff6ad50e8f624879444",
-        "row_id": "anees-20261201-recall-medi:row:457",
-        "word_key": "kbIr",
-        "text": "كبير.",
-        "t_start": 391.057669304,
-        "t_end": 391.457669304,
-        "assessment": "unresolved",
-        "reason": "Tutor cue/repetition or recall language needs contextual adjudication; not automatically an error"
-      },
-      "changes": {
-        "audit_by": "Claude audit 2026-09-28",
-        "reviewer": "Claude audit 2026-09-28",
-        "audit_run": "2026-09-28-vocab-unresolved-audit",
-        "audit_bin": "open",
-        "audit_kind": "question",
-        "audit_note": "",
-        "contextual_audit": true,
-        "audit_question": "Not classified by the audit: Tutor cue/repetition or recall language needs contextual adjudication; not automatically an error",
-        "audit_created": true
-      }
-    },
     "9d9ecbff8625cef1a6ba76a3b9f3187165b8ca13566a975211e98506d99b0353": {
       "expected": {
         "source_sha256": "fc8307365c23740eb717738f3d02063a49607da2ebc7eff6ad50e8f624879444",
@@ -153366,6 +153343,26 @@
         }
       }
     },
+    "9bb38078c40e82b47d35e9ce4fe6ecff2861ecde63ebd54dc7604d19ae22b91c": {
+      "expected": {
+        "source_sha256": "fc8307365c23740eb717738f3d02063a49607da2ebc7eff6ad50e8f624879444",
+        "row_id": "anees-20261201-recall-medi:row:457",
+        "word_key": "kbIr",
+        "text": "كبير.",
+        "t_start": 391.057669304,
+        "t_end": 391.457669304,
+        "assessment": "unresolved",
+        "reason": "Tutor cue/repetition or recall language needs contextual adjudication; not automatically an error"
+      },
+      "changes": {
+        "assessment": "independent",
+        "reason": "Word he said on his own: the tutor's 'no' right after was not about it - the three readers wrote no slip on it (WS-30) (WS-30)",
+        "by": "word-coverage",
+        "rule": "WS-30",
+        "classification": "lexical",
+        "vocab_points": 1
+      }
+    },
     "37635453877530b5b4e3e67728bffe8d241015c68e27bfe404bbc5354cffb4bb": {
       "expected": {
         "source_sha256": "fc8307365c23740eb717738f3d02063a49607da2ebc7eff6ad50e8f624879444",
@@ -153379,7 +153376,7 @@
       },
       "changes": {
         "assessment": "helped",
-        "reason": "Repeat of the tutor's fix of a counted slip at 06:38 («مش طويل كتير.»): not credited, not a mistake (WS-31)",
+        "reason": "Repeat of the tutor's recast of his line at 06:38 («مش طويل كتير.»): not credited, not a mistake (WS-31)",
         "by": "word-coverage",
         "rule": "WS-31",
         "immediate_repeat": true,
@@ -153586,7 +153583,7 @@
       },
       "changes": {
         "assessment": "helped",
-        "reason": "Repeat of the tutor's fix of a counted slip at 12:40 («نوبي يتغير cuz لما.»): not credited, not a mistake (WS-31)",
+        "reason": "Repeat of the tutor's recast of his line at 12:40 («نوبي يتغير cuz لما.»): not credited, not a mistake (WS-31)",
         "by": "word-coverage",
         "rule": "WS-31",
         "immediate_repeat": true,
@@ -153716,16 +153713,12 @@
         "reason": "Isolated production; insufficient evidence of independent contextual success"
       },
       "changes": {
-        "assessment": "helped",
-        "reason": "Repeat of the tutor's fix of a counted slip at 14:45 («The other version of أكيد.»): not credited, not a mistake (WS-31)",
+        "assessment": "independent",
+        "reason": "Word he said on his own (WS-30: a word said alone counts like any other) (WS-30)",
         "by": "word-coverage",
-        "rule": "WS-31",
-        "immediate_repeat": true,
-        "repeat": true,
-        "repeat_of": {
-          "t": 885.5,
-          "text": "The other version of أكيد."
-        }
+        "rule": "WS-30",
+        "classification": "lexical",
+        "vocab_points": 1
       }
     },
     "c244043c09c98f4cbd354bfdb4341b27a69a4f2db01b2dcb2686cce0d5bd83aa": {
@@ -153828,7 +153821,7 @@
       },
       "changes": {
         "assessment": "helped",
-        "reason": "Repeat of the tutor's fix of a counted slip at 16:16 («No. فل متأكد. You just, you just change one w-- one letter.»): not credited, not a mistake (WS-31)",
+        "reason": "He says the tutor's words back (16:16 «No. فل متأكد. You just, you just change one w-- one letter.»): a repeat, not credited, not a mistake (WS-31)",
         "by": "word-coverage",
         "rule": "WS-31",
         "immediate_repeat": true,
@@ -153852,7 +153845,7 @@
       },
       "changes": {
         "assessment": "helped",
-        "reason": "Repeat of the tutor's recast of his line at 16:32 («بتأكد.»): not credited, not a mistake (WS-31)",
+        "reason": "Repeat of the tutor's fix of a counted slip at 16:32 («بتأكد.»): not credited, not a mistake (WS-31)",
         "by": "word-coverage",
         "rule": "WS-31",
         "immediate_repeat": true,
@@ -517880,6 +517873,57 @@
       "anchor_id": "ebac206baf105260415dc518db09d130c0a32b41680eea10e51f114db4674dee",
       "expected_source": "fc8307365c23740eb717738f3d02063a49607da2ebc7eff6ad50e8f624879444",
       "event": {
+        "id": "f59ae0c68076b0baa5f29250f916a6163e99b079aa82650da729a0985e2230a0",
+        "lesson_date": "2026-12-01",
+        "word_key": "wa a5Iran",
+        "local_start": 471.832,
+        "local_end": 472.332,
+        "candidate_keys": [
+          "wa a5Iran"
+        ],
+        "source_id": "anees-20261201-recall-medi",
+        "source_sha256": "fc8307365c23740eb717738f3d02063a49607da2ebc7eff6ad50e8f624879444",
+        "row_id": "cover:2026-12-01:471.84",
+        "item_ids": [],
+        "t_start": 471.84,
+        "t_end": 472.34,
+        "speaker": "Medi",
+        "speaker_basis": "participant_track_not_voice_verified",
+        "text": "وأخيرا",
+        "original_text": "What is وا؟",
+        "match_method": "word_coverage",
+        "assessment": "helped",
+        "assessment_status": "provisional",
+        "spoken": true,
+        "wording_status": "asr",
+        "review_ids": [],
+        "version": "speaking-evidence-1",
+        "context": [
+          {
+            "row_id": "cover:2026-12-01:471.84",
+            "speaker": "Medi",
+            "text": "What is وأخيرا؟",
+            "timeline_start": 471.84,
+            "timeline_end": 472.34
+          }
+        ],
+        "reason": "He says the tutor's words back (07:39 «وأخيرًا شهر 11 خلص. نعم. وأخيرًا.»): a repeat, not credited, not a mistake (WS-31)",
+        "rule": "WS-31",
+        "classification": "lexical",
+        "coverage": true,
+        "immediate_repeat": true,
+        "repeat": true,
+        "repeat_of": {
+          "t": 459.72,
+          "text": "وأخيرًا شهر 11 خلص. نعم. وأخيرًا."
+        }
+      },
+      "by": "word-coverage"
+    },
+    {
+      "anchor_id": "ebac206baf105260415dc518db09d130c0a32b41680eea10e51f114db4674dee",
+      "expected_source": "fc8307365c23740eb717738f3d02063a49607da2ebc7eff6ad50e8f624879444",
+      "event": {
         "id": "c653fedff9c3084638fb8be8f316d12c36c92e7cc5ae1e0dd6feecf9dac937fc",
         "lesson_date": "2026-12-01",
         "word_key": "2A5er",
@@ -518783,7 +518827,7 @@
         "text": "بحبه",
         "original_text": "أنا بحبه، بحبها.",
         "match_method": "word_coverage",
-        "assessment": "unresolved",
+        "assessment": "independent",
         "assessment_status": "provisional",
         "spoken": true,
         "wording_status": "asr",
@@ -518798,10 +518842,11 @@
             "timeline_end": 723.78
           }
         ],
-        "reason": "A correction cue from the tutor right after; the readers decide",
+        "reason": "Word he said on his own: the tutor's 'no' right after was not about it - the three readers wrote no slip on it (WS-30)",
         "rule": "WS-30",
         "classification": "lexical",
         "coverage": true,
+        "vocab_points": 1,
         "entry_id": "ana ba7eb:present"
       },
       "by": "word-coverage"
@@ -518829,7 +518874,7 @@
         "text": "بحبها",
         "original_text": "أنا بحبه، بحبها.",
         "match_method": "word_coverage",
-        "assessment": "unresolved",
+        "assessment": "independent",
         "assessment_status": "provisional",
         "spoken": true,
         "wording_status": "asr",
@@ -518844,10 +518889,11 @@
             "timeline_end": 723.78
           }
         ],
-        "reason": "A correction cue from the tutor right after; the readers decide",
+        "reason": "Word he said on his own: the tutor's 'no' right after was not about it - the three readers wrote no slip on it (WS-30)",
         "rule": "WS-30",
         "classification": "lexical",
         "coverage": true,
+        "vocab_points": 1,
         "entry_id": "ana ba7eb:present"
       },
       "by": "word-coverage"
@@ -519078,7 +519124,7 @@
             "timeline_end": 759.94
           }
         ],
-        "reason": "Repeat of the tutor's recast of his line at 12:38 («يتغير.»): not credited, not a mistake (WS-31)",
+        "reason": "Repeat of the tutor's fix of a counted slip at 12:38 («يتغير.»): not credited, not a mistake (WS-31)",
         "rule": "WS-31",
         "classification": "lexical",
         "coverage": true,
@@ -519130,7 +519176,7 @@
             "timeline_end": 763.88
           }
         ],
-        "reason": "Repeat of the tutor's fix of a counted slip at 12:40 («نوبي يتغير cuz لما.»): not credited, not a mistake (WS-31)",
+        "reason": "Repeat of the tutor's recast of his line at 12:40 («نوبي يتغير cuz لما.»): not credited, not a mistake (WS-31)",
         "rule": "WS-31",
         "classification": "lexical",
         "coverage": true,
@@ -519778,7 +519824,7 @@
             "timeline_end": 1155.6
           }
         ],
-        "reason": "Repeat of the tutor's recast of his line at 19:13 («برشح.»): not credited, not a mistake (WS-31)",
+        "reason": "Repeat of the tutor's fix of a counted slip at 19:13 («برشح.»): not credited, not a mistake (WS-31)",
         "rule": "WS-31",
         "classification": "lexical",
         "coverage": true,
@@ -519815,7 +519861,7 @@
         "text": "بشرح",
         "original_text": "Bashra has to explain.",
         "match_method": "word_coverage",
-        "assessment": "helped",
+        "assessment": "independent",
         "assessment_status": "provisional",
         "spoken": true,
         "wording_status": "asr",
@@ -519830,16 +519876,11 @@
             "timeline_end": 1160.06
           }
         ],
-        "reason": "Repeat of the tutor's fix of a counted slip at 19:16 («What's بشرح؟»): not credited, not a mistake (WS-31)",
-        "rule": "WS-31",
+        "reason": "His own answer to her question (19:16 «What's بشرح؟»): counts like any word, not a repeat (WS-38)",
+        "rule": "WS-30",
         "classification": "lexical",
         "coverage": true,
-        "immediate_repeat": true,
-        "repeat": true,
-        "repeat_of": {
-          "t": 1156.18,
-          "text": "What's بشرح؟"
-        }
+        "vocab_points": 1
       },
       "by": "word-coverage"
     },
@@ -520227,6 +520268,58 @@
           "text": "Yes. Also you could just say وجع رأس to say headache."
         },
         "entry_id": "ana bawaje3:past"
+      },
+      "by": "word-coverage"
+    },
+    {
+      "anchor_id": "ebac206baf105260415dc518db09d130c0a32b41680eea10e51f114db4674dee",
+      "expected_source": "fc8307365c23740eb717738f3d02063a49607da2ebc7eff6ad50e8f624879444",
+      "event": {
+        "id": "cd1694854b32c9550996154d9c4cd0895a0f177c50381104e3332b81bd675c04",
+        "lesson_date": "2026-12-01",
+        "word_key": "ana ba6Ib",
+        "local_start": 1403.672,
+        "local_end": 1405.492,
+        "candidate_keys": [
+          "ana ba6Ib"
+        ],
+        "source_id": "anees-20261201-recall-medi",
+        "source_sha256": "fc8307365c23740eb717738f3d02063a49607da2ebc7eff6ad50e8f624879444",
+        "row_id": "cover:2026-12-01:1403.68",
+        "item_ids": [],
+        "t_start": 1403.68,
+        "t_end": 1405.5,
+        "speaker": "Medi",
+        "speaker_basis": "participant_track_not_voice_verified",
+        "text": "طبتي",
+        "original_text": "the beti or tapeti?",
+        "match_method": "word_coverage",
+        "assessment": "helped",
+        "assessment_status": "provisional",
+        "spoken": true,
+        "wording_status": "asr",
+        "review_ids": [],
+        "version": "speaking-evidence-1",
+        "context": [
+          {
+            "row_id": "cover:2026-12-01:1403.68",
+            "speaker": "Medi",
+            "text": "the طبتي or tapeti?",
+            "timeline_start": 1403.68,
+            "timeline_end": 1405.5
+          }
+        ],
+        "reason": "Repeat of the tutor's fix of a counted slip at 23:18 («That's present. كيف بعملها ماضي؟»): not credited, not a mistake (WS-31)",
+        "rule": "WS-31",
+        "classification": "lexical",
+        "coverage": true,
+        "immediate_repeat": true,
+        "repeat": true,
+        "repeat_of": {
+          "t": 1398.38,
+          "text": "That's present. كيف بعملها ماضي؟"
+        },
+        "entry_id": "ana ba6Ib:past"
       },
       "by": "word-coverage"
     },
@@ -521141,7 +521234,7 @@
         "text": "صار",
         "original_text": "أنا صار لي",
         "match_method": "word_coverage",
-        "assessment": "helped",
+        "assessment": "independent",
         "assessment_status": "provisional",
         "spoken": true,
         "wording_status": "asr",
@@ -521156,16 +521249,11 @@
             "timeline_end": 2086.27
           }
         ],
-        "reason": "Repeat of the tutor's fix of a counted slip at 34:43 («I have been.»): not credited, not a mistake (WS-31)",
-        "rule": "WS-31",
+        "reason": "Word he said on his own (WS-30: a word said alone counts like any other)",
+        "rule": "WS-30",
         "classification": "lexical",
         "coverage": true,
-        "immediate_repeat": true,
-        "repeat": true,
-        "repeat_of": {
-          "t": 2083.15,
-          "text": "I have been."
-        },
+        "vocab_points": 1,
         "entry_id": "ana ba9Ir:past"
       },
       "by": "word-coverage"
@@ -522291,6 +522379,99 @@
       "anchor_id": "ebac206baf105260415dc518db09d130c0a32b41680eea10e51f114db4674dee",
       "expected_source": "fc8307365c23740eb717738f3d02063a49607da2ebc7eff6ad50e8f624879444",
       "event": {
+        "id": "3a44b9ec44bc7fb409d3699650d6c55fefbe32efcfd0e5a4dfcb0c70d81e9b67",
+        "lesson_date": "2026-12-01",
+        "word_key": "ana bas2al",
+        "local_start": 3149.382,
+        "local_end": 3154.482,
+        "candidate_keys": [
+          "ana bas2al"
+        ],
+        "source_id": "anees-20261201-recall-medi",
+        "source_sha256": "fc8307365c23740eb717738f3d02063a49607da2ebc7eff6ad50e8f624879444",
+        "row_id": "cover:2026-12-01:3149.39",
+        "item_ids": [],
+        "t_start": 3149.39,
+        "t_end": 3154.49,
+        "speaker": "Medi",
+        "speaker_basis": "participant_track_not_voice_verified",
+        "text": "سألتني",
+        "original_text": "Okay. Salatni iya. Yeah. It's been a while. The iya has been a while.",
+        "match_method": "word_coverage",
+        "assessment": "independent",
+        "assessment_status": "provisional",
+        "spoken": true,
+        "wording_status": "asr",
+        "review_ids": [],
+        "version": "speaking-evidence-1",
+        "context": [
+          {
+            "row_id": "cover:2026-12-01:3149.39",
+            "speaker": "Medi",
+            "text": "Okay. سألتني iya. Yeah. It's been a while. The iya has been a while.",
+            "timeline_start": 3149.39,
+            "timeline_end": 3154.49
+          }
+        ],
+        "reason": "Word he said on his own (WS-30: a word said alone counts like any other)",
+        "rule": "WS-30",
+        "classification": "lexical",
+        "coverage": true,
+        "vocab_points": 1,
+        "entry_id": "ana bas2al:past"
+      },
+      "by": "word-coverage"
+    },
+    {
+      "anchor_id": "ebac206baf105260415dc518db09d130c0a32b41680eea10e51f114db4674dee",
+      "expected_source": "fc8307365c23740eb717738f3d02063a49607da2ebc7eff6ad50e8f624879444",
+      "event": {
+        "id": "0736ce11597ea2db977f509d0747c10d74b5445fa77d562d4b12030b1cc43e9b",
+        "lesson_date": "2026-12-01",
+        "word_key": "Iyah",
+        "local_start": 3149.382,
+        "local_end": 3154.482,
+        "candidate_keys": [
+          "Iyah"
+        ],
+        "source_id": "anees-20261201-recall-medi",
+        "source_sha256": "fc8307365c23740eb717738f3d02063a49607da2ebc7eff6ad50e8f624879444",
+        "row_id": "cover:2026-12-01:3149.39",
+        "item_ids": [],
+        "t_start": 3149.39,
+        "t_end": 3154.49,
+        "speaker": "Medi",
+        "speaker_basis": "participant_track_not_voice_verified",
+        "text": "iya",
+        "original_text": "Okay. Salatni iya. Yeah. It's been a while. The iya has been a while.",
+        "match_method": "word_coverage",
+        "assessment": "independent",
+        "assessment_status": "provisional",
+        "spoken": true,
+        "wording_status": "asr",
+        "review_ids": [],
+        "version": "speaking-evidence-1",
+        "context": [
+          {
+            "row_id": "cover:2026-12-01:3149.39",
+            "speaker": "Medi",
+            "text": "Okay. سألتني iya. Yeah. It's been a while. The iya has been a while.",
+            "timeline_start": 3149.39,
+            "timeline_end": 3154.49
+          }
+        ],
+        "reason": "Word he said on his own (WS-30: a word said alone counts like any other)",
+        "rule": "WS-30",
+        "classification": "lexical",
+        "coverage": true,
+        "vocab_points": 1
+      },
+      "by": "word-coverage"
+    },
+    {
+      "anchor_id": "ebac206baf105260415dc518db09d130c0a32b41680eea10e51f114db4674dee",
+      "expected_source": "fc8307365c23740eb717738f3d02063a49607da2ebc7eff6ad50e8f624879444",
+      "event": {
         "id": "6cbea47aa33a81dea03d9c84ea033c617c91c29ccba1c3a4d479448b69d01525",
         "lesson_date": "2026-12-01",
         "word_key": "mumared",
@@ -522449,7 +522630,7 @@
         "text": "shufito",
         "original_text": "shufit, shufito,",
         "match_method": "word_coverage",
-        "assessment": "helped",
+        "assessment": "independent",
         "assessment_status": "provisional",
         "spoken": true,
         "wording_status": "asr",
@@ -522464,16 +522645,11 @@
             "timeline_end": 3400.56
           }
         ],
-        "reason": "Repeat of the tutor's fix of a counted slip at 56:36 («it.»): not credited, not a mistake (WS-31)",
-        "rule": "WS-31",
+        "reason": "Word he said on his own (WS-30: a word said alone counts like any other)",
+        "rule": "WS-30",
         "classification": "lexical",
         "coverage": true,
-        "immediate_repeat": true,
-        "repeat": true,
-        "repeat_of": {
-          "t": 3396.44,
-          "text": "it."
-        },
+        "vocab_points": 1,
         "entry_id": "ana bashuf:past"
       },
       "by": "word-coverage"

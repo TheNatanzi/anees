@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:57:48-08:00",
+ "updated": "2026-12-02T19:14:48-08:00",
  "method": "    python scripts/build_lessons_page_data.py            -> docs/data/lessons.json + docs/data/lessons/<date>.json\n    python scripts/build_lessons_page_data.py --dump D   -> print a condensed transcript of lesson D (for reading)\n\nEverything is on the LESSON CLOCK = the audio the lesson page plays (docs/lessons/<date>/audio/...).\nWord timings come from the raw engine files, put on that clock by calibrating against the page itself:\nevery page line carries data-t (its first word's time on the page audio) and data-row\n(<source>:row:<index into that source's Scribe words>), so offset = data-t - words[index].start, which is\nconstant per track (checked: spread < 0.02 s).\n\nSources per lesson (C:/dev/anees/data/lessons/<date>/):\n  per-speaker Scribe (scribe_Medi.json / scribe_Amal.json [+ scribe_Amal_seg33.json on 09-15])  09-11 .. 09-23 except 09-18\n  one diarized Scribe (scribe.json), speaker taken from the page line each word falls in         09-18\n  words_labeled.json (already on the lesson clock, speaker labelled)                              08-25, 09-04, 09-05\n  nothing with word timings (page has line start times only)                                       09-10 -> timing metrics null\n  + data/backfill/gapfill/<date>/gapfill_<side>.json: a side whose track was empty, recovered from the mixed Meet\n    recording or the person's own late-transcribed track (scripts/fill_meet_gaps.py); its lines join the turns tagged\n    gap_fill + source (+ from_meet for Meet lines), its words join the timings.\n\nWord scores run the Word Bank page's own JS (scripts/lessons_page_node.cjs) so they count exactly like it.\nGrammar mistakes = the 2026-09-24 hand sweep (data/grammar-sweep-2026-09-24.json), speaking rows in an\napproved bucket (docs/data/grammar-buckets.json) + unfiled rows in NEW-B18 (approved as B18).\nGrammar uses = docs/data/grammar-usage.json (owned by another worker; read at build time).\nLesson types are Claude's reading of each lesson (LESSON_TYPES by hand, else the same-day reader's\ndata/lesson-work/lesson-types/<date>.json - LS-01), marked type_source 'claude-read'.\nNo paid APIs, nothing re-transcribed. Missing data -> null + a note, never a guess.",
  "definitions": {
   "start_local": "When the recording started, local time with offset. From the Meet recording's tracks.json, its folder name, or source.json. Null if none of these exist.",
@@ -17789,9 +17789,9 @@
     "verified_pct": null
    },
    "grammar": {
-    "uses": 210,
+    "uses": 212,
     "mistakes": 25,
-    "pct": 88.6,
+    "pct": 88.7,
     "estimate": false,
     "scored_mistakes": 24,
     "unscored_mistakes": 1,
@@ -17804,7 +17804,7 @@
       "8 slips are in rules the counter found 0 uses of in this lesson",
       "7 rules have more slips than counted uses (A3, B16, B18, B2, D4, E2, F2)"
      ],
-     "uses": 186,
+     "uses": 188,
      "slips": 25,
      "slips_latin": 2,
      "slips_in_zero_use_rules": 8,
@@ -18273,50 +18273,48 @@
     ]
    },
    "words": {
-    "unique": 103,
-    "right": 154,
+    "unique": 106,
+    "right": 163,
     "wrong": 4,
-    "partial": 5,
-    "pct": 96.0,
-    "scored": 163,
+    "partial": 3,
+    "pct": 96.8,
+    "scored": 170,
     "audit_wrong": 4,
-    "audit_partial": 3,
-    "not_on_sheet": 4,
+    "audit_partial": 1,
+    "not_on_sheet": 6,
     "rehear_word_conflicts": 0,
-    "unique_rows": 101,
-    "eligible": 163,
+    "unique_rows": 104,
+    "eligible": 170,
     "excluded": 0,
-    "pending": 1,
-    "eligible_pct": 96.0,
+    "pending": 0,
+    "eligible_pct": 96.8,
     "excluded_why": {},
     "verified_pct": null
    },
    "grammar": {
-    "uses": 197,
-    "mistakes": 37,
-    "pct": 82.7,
+    "uses": 196,
+    "mistakes": 33,
+    "pct": 84.2,
     "estimate": false,
-    "scored_mistakes": 34,
-    "unscored_mistakes": 3,
-    "eligible": 37,
+    "scored_mistakes": 31,
+    "unscored_mistakes": 2,
+    "eligible": 33,
     "excluded": 0,
-    "pending": 1,
+    "pending": 0,
     "denominator": {
      "valid": false,
      "reasons": [
-      "7 slips are in rules the counter found 0 uses of in this lesson",
-      "7 rules have more slips than counted uses (A18, A21, A22, B12, B17, B18, B3)"
+      "6 slips are in rules the counter found 0 uses of in this lesson",
+      "5 rules have more slips than counted uses (A18, A22, B12, B18, B3)"
      ],
-     "uses": 166,
-     "slips": 37,
-     "slips_latin": 19,
-     "slips_in_zero_use_rules": 7,
+     "uses": 168,
+     "slips": 33,
+     "slips_latin": 17,
+     "slips_in_zero_use_rules": 6,
      "rules_slips_over_uses": [
       "A18",
-      "A21",
       "A22",
       "B12",
-      "B17",
       "B18",
       "B3"
      ]
@@ -18565,10 +18563,10 @@
      "t": "54:26"
     }
    ],
-   "coverage": "No echo-candidates file for 2026-12-01. From ~36:00 to end Medi's Arabic is mostly Latin-transliterated by the engine (English-sounding garble: 'the TV?' = بتطيب؟, 'Is this bowed?' = بقول؟, Amal 'إلسى كرام' = el-sakraan, Amal 'شاطئ' at 26:44 = تشتي, 'Mumanada' = mumarreda). 32:25/32:54 'أبحث بي وجه' and 34:03 'ما بحث' read as engine for بحس / ما بحب (not written as vocab). S4 skipped: 20:13 benaha/بنعح (cough), 20:28 Natos/بطس for بعطس (dropped ع, Amal laughed), 21:29 wajad, 07:29 يوم الثلاث. Self-fixes skipped: 10:06 مش->ما, 10:43 إشي->أشياء, 29:05 ما تمشي, 31:15 هذي->هذا, 42:19 ajibilli->ajibilla. Questions skipped: 11:12 منك/عليك (both fine), 43:30, 59:43 enno?, 1:04:48 bi mni7?. 1:02:21 and 1:03:15-1:03:21 '[speaking Arabic]' are holes. 1:05+ English planning talk. / Latin-transliterated stretches from about 18:46 on (heavy 45:00-1:05:00). Holes: [speaking Arabic] at 1:02:21, 1:03:15-1:03:21, 1:06:56. No echo-candidates file for this date. echo: the TV = بتطيبي (23:15); echo: أبحث = بحس (32:25-32:54); echo: إلسى كرام = السكران (49:48); echo: C'mon, ready = تمرضي (50:34); echo: شاطئ = تشتي (26:44); echo: أ ク ラ ブ = أغلب (35:45). Not counted: dropped ع in cough/sneeze (20:10-20:33, S4); 10:06 ma-biballesh self-fix; 1:04:43 'ana bahes (bi) emni' with her 'لا، ... an adjective' is too garbled to name the right form; 'مع خطيبتي' garbled as ما خطفتي (engine).",
+   "coverage": "Latin-letter transliteration from about 34:41 to 1:05 (translation drill); Arabic forms there read from sound. Holes: 1:02:21 and 1:03:15-1:03:21 '[speaking Arabic]' not transcribed. Unclear and left out: 01:34 'أكتر من ناس', 01:55/02:58 'أحدي', 05:42 'تذكرة من شغل شولها', 05:50 'ما حفتي', 11:41 'كلت الربع' (time), 07:29 'يوم الثلاث' (engine), 37:29 'dolly yaha' (dal ye3tos; she said 'sneeze'), 57:46 'nazesh' (enza3aj, she accepted), 1:04:43 'ana bahes emni / bahes bi emni' (a question; her reply garbled). 34:03 'ما بحث الـ grammar Englishي' = engine for ما بحب; her 'مش إنجليزي' may be a fix of Englishي or A7 el- on the adjective (not on the sheet, not filed). 20:28 'ubentos' = بنعطس with dropped ع (S4; she laughed that بطس means hit), not filed. 10:30 laazem_noun flag: he supplied the verb أصلح himself before her, so no B2 slip. 11:07 بتعصب مني: she agreed منك/عليك both fine. 12:28 'changes' self-fixed to بيتغير. Echo: 01:31 'İyilik.' unclear (not Arabic I can read); other echo candidates are his Latin Arabic, left as is. 26:44 her 'شاطئ' = engine for تشتي. 49:48 her 'إلسى كرام' = el-sakraan. 53:41 'Mumanada' = mumarrida. / Much of 38:00-1:05:00 is Latin-transliterated. Holes: [speaking Arabic] at 1:02:21, 1:03:15, 1:03:21. Unreadable, not filed: 01:34, 02:58 أحدي, 11:41 كلت الربع. S4 (not filed): 20:28 U-ubentos for بنعطس, 21:29 wajad, 27:22 سراحة. echo: خطفتي / حفتي = خطيبتي; echo: the TV? = طبتي-type form; echo: أنا أبحث بي وجه = أنا بحس بوجع; echo: شاطئ (Amal 26:44) = تشتي; echo: إلسى كرام (Amal 49:48) = el-sakraan; echo: U-ubentos = وبنعطس; echo: Benuh = بنقح. medi_turns = 236 Arabic-script + 138 Latin-Arabic lines (word-list match).",
    "notes": [
     "4 stretches of Medi's Arabic are '[speaking Arabic]' (engine heard speech, wrote no words): counted as talk time, but their fillers and words are missing from fillers and flow.",
-    "grammar: 3 of the 37 slips are in rules no counter can see his right uses of (the console's Unscored rules, e.g. B18); they are listed and counted as slips but left out of grammar.pct.",
+    "grammar: 2 of the 33 slips are in rules no counter can see his right uses of (the console's Unscored rules, e.g. B18); they are listed and counted as slips but left out of grammar.pct.",
     "1 moment(s) wait for Medi (counted as before until he picks): 19:12."
    ],
    "page": "lessons/2026-12-01.html",
@@ -18583,18 +18581,18 @@
     "turns": 1154,
     "chat_lines": 31,
     "vocab_errors": 11,
-    "vocab_correct": 156,
-    "grammar_errors": 37,
+    "vocab_correct": 165,
+    "grammar_errors": 33,
     "grammar_not_counted": 1,
     "vocab_errors_split": {
      "wrong": 4,
-     "half": 3,
-     "off_list": 4
+     "half": 1,
+     "off_list": 6
     }
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-12-01.json",
-    "marks": 427,
+    "marks": 434,
     "conflicts": 1,
     "resolved": 0,
     "needs_medi": 1,
@@ -18635,21 +18633,20 @@
    "release": {
     "status": "not verified",
     "reasons": [
-     "reader agreement: pass 1 67.2 %; 2 consecutive passes at >= 95 % are needed",
+     "reader agreement: pass 1 61.2 %; 2 consecutive passes at >= 95 % are needed",
      "coverage: 4 stretches of Medi's speech written as '[speaking ...]' markers (01:22 in all)",
-     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 4098 s) compared with a second model",
-     "checks: 2 scored rows need an audio or human check (1 words, 1 grammar)"
+     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 4098 s) compared with a second model"
     ],
     "agreement": {
      "status": "withheld",
      "passes": [
       {
        "pass": 1,
-       "r1": 59,
-       "r2": 59,
-       "agreed": 45,
-       "disputed": 22,
-       "agreement_pct": 67.2
+       "r1": 55,
+       "r2": 61,
+       "agreed": 41,
+       "disputed": 26,
+       "agreement_pct": 61.2
       }
      ],
      "between": [],
