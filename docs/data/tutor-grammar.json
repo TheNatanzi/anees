@@ -1,9 +1,89 @@
 {
  "rule": "AM-31",
- "updated": "2026-12-03T18:00:28-08:00",
+ "updated": "2026-12-03T19:06:42-08:00",
  "about": "Grammar the tutor added on her Tutor page: her words, Claude's rewrite as a rule with a letter-number, and her answer. Only her 'Yes, add it' adds the rule (scripts/tutor_grammar.py).",
- "waiting_for_tutor": 6,
+ "waiting_for_tutor": 7,
  "items": [
+  {
+   "sid": "heard-20261203-2049",
+   "text": "they just don't say رح أكون they just say بكون and you just imply that it's future.",
+   "example": "",
+   "at": "2026-12-04T03:06:23+00:00",
+   "state": "proposed",
+   "versions": [
+    {
+     "grammar": true,
+     "id": "B24",
+     "family": "B",
+     "name": "bakoon alone as 'will be'",
+     "one_line": "People often say bakoon without ra7 to mean 'I will be' when the future is understood, for example from a time like 'tomorrow' or 'in an hour'.",
+     "formula": "future time or context + bakoon = ra7 akoon",
+     "examples": [
+      {
+       "arabizi": "",
+       "arabic": "بكرا بكون بالبيت الساعة عشرة",
+       "english": "Tomorrow I'll be home at ten o'clock.",
+       "hers": true,
+       "date": "2026-12-03",
+       "t": "20:49"
+      },
+      {
+       "arabizi": "",
+       "arabic": "أنا بكرا بكون بالبيت",
+       "english": "I'll be home tomorrow.",
+       "hers": true,
+       "date": "2026-12-03",
+       "t": "20:29"
+      },
+      {
+       "arabizi": "",
+       "arabic": "بعد ساعة بكون هون",
+       "english": "I'll be here in an hour.",
+       "hers": true,
+       "date": "2026-12-03",
+       "t": "21:16"
+      },
+      {
+       "arabizi": "",
+       "arabic": "بتكون هون لما آجي؟",
+       "english": "Will you be here when I come?",
+       "hers": true,
+       "date": "2026-12-03",
+       "t": "21:31"
+      }
+     ],
+     "why": "She explained that this is very common and the student will hear it, though she wants him to say ra7 akoon himself so he does not forget ra7.",
+     "overlaps": {
+      "id": "B8",
+      "name": "bakoon / ykoon",
+      "why": "B8 covers bikoon for habits and 'probably', but not bikoon on its own as a plain future 'will be'."
+     },
+     "checked": {
+      "new": true,
+      "covered_by": null,
+      "why": "B8 covers when bikoon appears (habits, probability, with biddi/3indi), but none says bakoon alone, without ra7, can mean 'will be' when the future is clear from context.",
+      "her_examples": 4,
+      "cost_usd": 0.021242
+     },
+     "v": 1,
+     "made_at": "2026-12-04T03:06:23+00:00",
+     "model": "claude-sonnet-5-5",
+     "cost_usd": null,
+     "asked": null,
+     "heard_run": "2026-12-03",
+     "readers": [
+      "a"
+     ]
+    }
+   ],
+   "heard": {
+    "date": "2026-12-03",
+    "t": "20:49",
+    "quote": "they just don't say رح أكون they just say بكون and you just imply that it's future.",
+    "line": "they just don't say رح أكون they just say بكون and you just imply that it's future. For example، بكرا بكون بالبيت الساعة عشرة.",
+    "before": "Wait, wait. Can-- one more time."
+   }
+  },
   {
    "sid": "heard-20261201-5456",
    "text": "Basbkha turns into khufit.",

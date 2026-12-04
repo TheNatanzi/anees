@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:14:48-08:00",
+ "updated": "2026-12-03T19:05:50-08:00",
  "method": "    python scripts/build_lessons_page_data.py            -> docs/data/lessons.json + docs/data/lessons/<date>.json\n    python scripts/build_lessons_page_data.py --dump D   -> print a condensed transcript of lesson D (for reading)\n\nEverything is on the LESSON CLOCK = the audio the lesson page plays (docs/lessons/<date>/audio/...).\nWord timings come from the raw engine files, put on that clock by calibrating against the page itself:\nevery page line carries data-t (its first word's time on the page audio) and data-row\n(<source>:row:<index into that source's Scribe words>), so offset = data-t - words[index].start, which is\nconstant per track (checked: spread < 0.02 s).\n\nSources per lesson (C:/dev/anees/data/lessons/<date>/):\n  per-speaker Scribe (scribe_Medi.json / scribe_Amal.json [+ scribe_Amal_seg33.json on 09-15])  09-11 .. 09-23 except 09-18\n  one diarized Scribe (scribe.json), speaker taken from the page line each word falls in         09-18\n  words_labeled.json (already on the lesson clock, speaker labelled)                              08-25, 09-04, 09-05\n  nothing with word timings (page has line start times only)                                       09-10 -> timing metrics null\n  + data/backfill/gapfill/<date>/gapfill_<side>.json: a side whose track was empty, recovered from the mixed Meet\n    recording or the person's own late-transcribed track (scripts/fill_meet_gaps.py); its lines join the turns tagged\n    gap_fill + source (+ from_meet for Meet lines), its words join the timings.\n\nWord scores run the Word Bank page's own JS (scripts/lessons_page_node.cjs) so they count exactly like it.\nGrammar mistakes = the 2026-09-24 hand sweep (data/grammar-sweep-2026-09-24.json), speaking rows in an\napproved bucket (docs/data/grammar-buckets.json) + unfiled rows in NEW-B18 (approved as B18).\nGrammar uses = docs/data/grammar-usage.json (owned by another worker; read at build time).\nLesson types are Claude's reading of each lesson (LESSON_TYPES by hand, else the same-day reader's\ndata/lesson-work/lesson-types/<date>.json - LS-01), marked type_source 'claude-read'.\nNo paid APIs, nothing re-transcribed. Missing data -> null + a note, never a guess.",
  "definitions": {
   "start_local": "When the recording started, local time with offset. From the Meet recording's tracks.json, its folder name, or source.json. Null if none of these exist.",
@@ -18292,9 +18292,9 @@
     "verified_pct": null
    },
    "grammar": {
-    "uses": 196,
+    "uses": 205,
     "mistakes": 33,
-    "pct": 84.2,
+    "pct": 84.9,
     "estimate": false,
     "scored_mistakes": 31,
     "unscored_mistakes": 2,
@@ -18307,7 +18307,7 @@
       "6 slips are in rules the counter found 0 uses of in this lesson",
       "5 rules have more slips than counted uses (A18, A22, B12, B18, B3)"
      ],
-     "uses": 168,
+     "uses": 179,
      "slips": 33,
      "slips_latin": 17,
      "slips_in_zero_use_rules": 6,
@@ -18696,6 +18696,472 @@
      "_lesson_s": 4098.0,
      "first_t": 88.69,
      "last_t": 4084.13,
+     "missing": [],
+     "holes": [],
+     "missing_s": 0,
+     "hole_s": 0,
+     "covered_pct": 100.0
+    }
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "start_local": "2026-12-03T15:07:48-07:00",
+   "start_source": "tracks.json (recording start = page-audio 0:00)",
+   "source": {
+    "attribution": "per-speaker-tracks",
+    "timing": "engine"
+   },
+   "duration_min": 63.3,
+   "type": "review-grammar",
+   "review_mode": "speaking",
+   "type_why": "Almost the whole lesson (07:50-1:02:22, about 54 of 63 min) is a planned speaking review of bakoon (07:50 'طيب، بيكون. شو بتتذكر عن بيكون؟'; 10:01 'an easy way to deal with بيكون is ... when not to use it'): habit and condition, when not to use it, bakoon = probably (29:03), bakoon as future (20:22), then one adjective per case (40:42-59:55). Mixed in are two new items - كلما 'whenever' (44:30 'there's one more, بس we haven't learned it') and the verb بصرخ 'yell' he asked for (52:17), drilled in present, past and command; 00:05-07:50 is warm-up (dry/wet, a sound check, the date, clothes, rain).",
+   "type_source": "claude-read",
+   "type_read_by": "claude -p (review_lesson.py)",
+   "summary": {
+    "headline": "Bakoon review: habits, when not to use it, probably, future; new kulma (whenever) and basrokh (yell)",
+    "rules": [
+     {
+      "title": "Use bakoon for habits and conditions (لما, عادة, كل, حتى لو)",
+      "pattern": "لما / كل / حتى لو + أكون / بكون + adjective",
+      "bullets": [
+       "If you can say 'usually', you can use bakoon",
+       "After لما use أكون: لما أكون مريض",
+       "One bakoon in the sentence is enough"
+      ],
+      "examples": [
+       {
+        "t": "12:41",
+        "line": "أنا بكون تعبان لما أكون مريض - I'm tired when I'm sick"
+       },
+       {
+        "t": "14:16",
+        "line": "الجو بيكون بارد في الشتاء - it's cold in winter"
+       },
+       {
+        "t": "17:13",
+        "line": "حتى لو أنا ما بكون بالشغل بكون كسول - even if I'm not at work I'm lazy"
+       },
+       {
+        "t": "50:31",
+        "line": "كل Thanksgiving المحل بيكون مفتوح - every Thanksgiving the store is open"
+       }
+      ]
+     },
+     {
+      "title": "Do not use bakoon for now, permanent facts or identity",
+      "bullets": [
+       "Current state: الغرفة مرتبة = the room is tidy (now)",
+       "Permanent: tall, short, a doctor, your job, nationality, gender",
+       "'Cold in winter' can go either way"
+      ],
+      "examples": [
+       {
+        "t": "10:34",
+        "line": "I don't use بيكون when I'm talking about something now or something permanent"
+       },
+       {
+        "t": "38:43",
+        "line": "the house is big - no بيكون"
+       },
+       {
+        "t": "59:32",
+        "line": "الغرفة مرتبة - the room is organised (now)"
+       }
+      ]
+     },
+     {
+      "title": "bakoon before a verb = probably / must be (present and past, not future)",
+      "pattern": "بيكون + verb",
+      "bullets": [
+       "بيكون stays the same; the verb after it changes",
+       "For the future use على الأغلب instead"
+      ],
+      "examples": [
+       {
+        "t": "34:51",
+        "line": "بيكون بيشتغل بهذا الوقت - he's probably working at this time"
+       },
+       {
+        "t": "36:07",
+        "line": "بتكون بدها تاكل هلأ - she probably wants to eat now"
+       },
+       {
+        "t": "33:33",
+        "line": "على الأغلب أنا راح أروح عالمحل - most likely I'll go to the store"
+       }
+      ]
+     },
+     {
+      "title": "bakoon alone can mean 'will be' (you'll hear it; say راح أكون)",
+      "bullets": [
+       "رح أكون = I will be",
+       "People also just say بكون with a time word",
+       "She wants him to keep using راح"
+      ],
+      "examples": [
+       {
+        "t": "20:49",
+        "line": "بكرا بكون بالبيت الساعة عشرة - tomorrow I'll be home at ten"
+       },
+       {
+        "t": "21:16",
+        "line": "بعد ساعة بكون هون - in an hour I'll be here"
+       }
+      ]
+     },
+     {
+      "title": "كلما = whenever (كل + ما), then a present verb",
+      "pattern": "كلما + present verb",
+      "bullets": [
+       "Short for 'each time I'",
+       "New today: 'we haven't learned it'"
+      ],
+      "examples": [
+       {
+        "t": "45:42",
+        "line": "كلما آجي بشوفك - whenever I come, I see you"
+       },
+       {
+        "t": "53:37",
+        "line": "كل ما الباب يكون مفتوح خطيبتي بتصرخ علي - whenever the door is open my fiancee yells at me"
+       }
+      ]
+     },
+     {
+      "title": "بصرخ / صرّخ = to yell, with على for 'at'",
+      "bullets": [
+       "Present: بصرخ, بتصرخ, بتصرخي, بنصرخ, بتصرخوا",
+       "Past: صرّخ (double r), صرخت",
+       "Command: ما تصرخي علي = don't yell at me"
+      ],
+      "examples": [
+       {
+        "t": "52:27",
+        "line": "بصرخ - I yell"
+       },
+       {
+        "t": "54:49",
+        "line": "صرّخ، صرخت، بصرخ"
+       },
+       {
+        "t": "55:02",
+        "line": "ما تصرخي علي - don't yell at me"
+       }
+      ]
+     }
+    ],
+    "also": [
+     "Warm-up 00:05-07:50: dry and wet from the cards, a sound check, the date, his clothes, the rain (بتشتي)",
+     "22:13-28:55: he told her he spoke Arabic with Rinad's aunt and they laughed",
+     "29:54-31:18: talk about the flashcard app updating from her document",
+     "1:00:02-1:02:22: he says back what he learned (بصرخ, كلما, bakoon = probably)",
+     "Homework: the bakoon lesson in the Arabic materials and the physical and descriptive adjectives cards"
+    ]
+   },
+   "words": {
+    "unique": 118,
+    "right": 239,
+    "wrong": 4,
+    "partial": 6,
+    "pct": 97.2,
+    "scored": 249,
+    "audit_wrong": 4,
+    "audit_partial": 2,
+    "not_on_sheet": 4,
+    "rehear_word_conflicts": 0,
+    "unique_rows": 113,
+    "eligible": 249,
+    "excluded": 0,
+    "pending": 3,
+    "eligible_pct": 97.2,
+    "excluded_why": {},
+    "verified_pct": null
+   },
+   "grammar": {
+    "uses": 267,
+    "mistakes": 26,
+    "pct": 90.6,
+    "estimate": false,
+    "scored_mistakes": 25,
+    "unscored_mistakes": 1,
+    "eligible": 26,
+    "excluded": 0,
+    "pending": 5,
+    "denominator": {
+     "valid": false,
+     "reasons": [
+      "3 slips are in rules the counter found 0 uses of in this lesson",
+      "3 rules have more slips than counted uses (A12, B18, C9)"
+     ],
+     "uses": 246,
+     "slips": 26,
+     "slips_latin": 0,
+     "slips_in_zero_use_rules": 3,
+     "rules_slips_over_uses": [
+      "A12",
+      "B18",
+      "C9"
+     ]
+    },
+    "verified_pct": null
+   },
+   "talk": {
+    "medi_s": 1056.9,
+    "amal_s": 1643.5,
+    "speak_pct": 39.1,
+    "listen_pct": 60.9,
+    "window": [
+     0.0,
+     3790.1
+    ]
+   },
+   "fillers": {
+    "count": 172,
+    "per_min": 9.76,
+    "top": [
+     [
+      "uh",
+      101
+     ],
+     [
+      "um",
+      43
+     ],
+     [
+      "آآ",
+      23
+     ],
+     [
+      "ah",
+      2
+     ],
+     [
+      "mm",
+      2
+     ],
+     [
+      "امم",
+      1
+     ]
+    ],
+    "in_turns": 172,
+    "comparable": true
+   },
+   "latency": {
+    "median_s": 1.23,
+    "p75_s": 1.96,
+    "n": 208
+   },
+   "flow": {
+    "wpm": 67.6,
+    "n_turns": 182,
+    "arabic_words": 574
+   },
+   "new_words": [],
+   "taught": [
+    {
+     "latin": "Ana bakoon",
+     "arabic": "أنا بكون",
+     "review": true
+    }
+   ],
+   "taught_words": [
+    {
+     "latin": "Naashef",
+     "arabic": "ناشف / ناشفة",
+     "english": "dry (from the cards; he did not know it)",
+     "t": "00:55"
+    },
+    {
+     "latin": "Mablool",
+     "arabic": "مبلول",
+     "english": "wet (he asked 'what is wet')",
+     "t": "01:39"
+    },
+    {
+     "latin": null,
+     "arabic": "لو",
+     "english": "if (another way to say if; حتى لو = even if)",
+     "t": "18:01"
+    },
+    {
+     "latin": "3ala8lab",
+     "arabic": "على الأغلب",
+     "english": "most likely (he did not remember it)",
+     "t": "29:35"
+    },
+    {
+     "latin": null,
+     "arabic": "معاني",
+     "english": "meanings (plural of معنى)",
+     "t": "28:27"
+    },
+    {
+     "latin": "Daafi",
+     "arabic": "دافي",
+     "english": "warm (he forgot it)",
+     "t": "39:51"
+    },
+    {
+     "latin": null,
+     "arabic": "ربيع",
+     "english": "spring (season; he reached for it)",
+     "t": "40:28"
+    },
+    {
+     "latin": null,
+     "arabic": "كلما",
+     "english": "whenever (كل + ما; new, 'we haven't learned it')",
+     "t": "44:43"
+    },
+    {
+     "latin": null,
+     "arabic": "مرتاح",
+     "english": "relaxed (she gave it when he guessed for open)",
+     "t": "48:27"
+    },
+    {
+     "latin": "Maftoo7",
+     "arabic": "مفتوح",
+     "english": "open (opposite of closed)",
+     "t": "48:50"
+    },
+    {
+     "latin": null,
+     "arabic": "أصرخ / بصرخ / صرّخ",
+     "english": "(to) yell / shout; I yell / he yelled (he asked how to say yell, she said بس أصرخ)",
+     "t": "52:27"
+    },
+    {
+     "latin": null,
+     "arabic": "احتجت",
+     "english": "I needed (he said احتاجت)",
+     "t": "1:01:21"
+    }
+   ],
+   "coverage": "No echo-candidates file for 12-03. Engine: 00:25 'أنا يسلمك' likely 'الله يسلمك' (allah/ana swap, not flagged); 09:09-09:21 بيتي = بدي; 12:23/12:37 طبعا = تعبان (tired); 23:44 'لخالد رناز' = لخالة رناد; 24:32 نهوت = نحط; 31:49 باخت = بحط; 33:59/34:47 كاميرا = كمان مرة; 47:23 مش فين = ناشفين; 56:51 بندف = بنضف; 57:17 tehtili/ihtili = btiḥkili; 1:03:00 على فيكى = يعطيكي العافية. 06:13 'How do I say...' is labelled Amal but is likely Medi. 56:30-57:37 is a Latin-transliterated stretch. Long English stretches about بيكون rules (08:00-14:00, 20:00-22:10, 29:00-31:10). Rule questions not scored: 14:08, 32:44/33:10 'أنا راح أكون أروح' (Amal: لا لا, راح أروح عالمحل). Self-fixes skipped: 05:33 إحداش->اثناش, 24:21 يوم الواحد->يوم الأحد, 25:31 شهر->شهور, 26:59 بالو->بالهم, 39:38 يكونوا->بيكونوا, 52:46 باردة->بردانة, 53:05 النفس الجلمة->نفس. Names not flagged: أريحا, Palestine, رناد/Rinat, Thanksgiving, Black Friday. Medi turns: 344 with Arabic script plus ~15 Latin-Arabic lines. / Latin-transliterated stretches at 39:45-40:27, 47:27, 56:30-57:37, 58:53-59:30. Garbled/untranscribed: 00:25-00:55, 02:35, 51:02. Long English-only rule explanations 07:57-14:00, 29:42-31:18, 34:18-38:30. No echo-candidates file for this date. Likely engine errors, not counted: طبعا = تعبان (12:23, 12:37), مافش بقى = ما بطبخ (19:49), بيتي = بدي (09:09-09:21), متى = مرتاح (48:25). Pronunciation/shadda not counted: صرخ vs صرّخ (54:22-54:49), banasif = بنضف (56:45), hawaina = أواعينا (46:52). 15:18 etc. repeats of her fixes not counted.",
+   "notes": [
+    "timings: anees-20261203-recall-amal-seg4: page/engine offset spread 383.94s",
+    "1 stretches of Medi's Arabic are '[speaking Arabic]' (engine heard speech, wrote no words): counted as talk time, but their fillers and words are missing from fillers and flow.",
+    "grammar: 1 of the 26 slips are in rules no counter can see his right uses of (the console's Unscored rules, e.g. B18); they are listed and counted as slips but left out of grammar.pct.",
+    "1 moment(s) wait for Medi (counted as before until he picks): 53:45."
+   ],
+   "page": "lessons/2026-12-03.html",
+   "detail": "data/lessons/2026-12-03.json",
+   "rehear": {
+    "status": "pending",
+    "since": "2026-12-04",
+    "label": "Second listen: pending",
+    "tip": "The second AI listen of your microphone (Gemini) has not been run for the transcript of this lesson yet. The transcript is ElevenLabs only."
+   },
+   "counts": {
+    "turns": 1073,
+    "chat_lines": 0,
+    "vocab_errors": 10,
+    "vocab_correct": 243,
+    "grammar_errors": 26,
+    "grammar_not_counted": 0,
+    "vocab_errors_split": {
+     "wrong": 4,
+     "half": 2,
+     "off_list": 4
+    }
+   },
+   "ledger": {
+    "file": "data/lesson-work/ledger/2026-12-03.json",
+    "marks": 551,
+    "conflicts": 2,
+    "resolved": 0,
+    "needs_medi": 1,
+    "mode": "on",
+    "items": [
+     {
+      "id": "C1q-383b1ba2af",
+      "kind": "C1q",
+      "t": 3225.38,
+      "mmss": "53:45",
+      "line": "بتشخ-- بوظه.",
+      "question": "Which of the student's words was wrong here?",
+      "options": [
+       "بتشخ",
+       "بوظه",
+       "other",
+       "none"
+      ],
+      "now": "both judgments count as before until Amal answers",
+      "also": [],
+      "a": {
+       "by": "word-bank",
+       "verdict": "right",
+       "word": "بوظه",
+       "word_key": "buzah"
+      },
+      "b": {
+       "by": "readers",
+       "verdict": "not-scored",
+       "wrong": "بتشخ-- بوظه",
+       "fix": "بتصرخ",
+       "bucket": null,
+       "signal": "recast"
+      },
+      "ask": "amal"
+     }
+    ]
+   },
+   "release": {
+    "status": "not verified",
+    "reasons": [
+     "reader agreement: pass 1 55.1 %; 2 consecutive passes at >= 95 % are needed",
+     "coverage: 1 stretches of Medi's speech written as '[speaking ...]' markers (00:09 in all)",
+     "coverage: speaker labels agree with an independent check on only 85.3 % of 882 lines (own-track loudness (each labelled line: is the labelled person's own track >= 6 dB louder?))",
+     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3798 s) compared with a second model",
+     "checks: 8 scored rows need an audio or human check (3 words, 5 grammar)"
+    ],
+    "agreement": {
+     "status": "withheld",
+     "passes": [
+      {
+       "pass": 1,
+       "r1": 56,
+       "r2": 61,
+       "agreed": 38,
+       "disputed": 31,
+       "agreement_pct": 55.1
+      }
+     ],
+     "between": [],
+     "threshold_pct": 95.0
+    },
+    "asr": {
+     "model_compared_excerpts": 0,
+     "model_compared_s": 0,
+     "lesson_s": 3798.0,
+     "human_listened_s": 0,
+     "reviewed": false
+    }
+   },
+   "coverage_by_person": {
+    "Medi": {
+     "_lesson_s": 3798.0,
+     "first_t": 5.2,
+     "last_t": 3783.74,
+     "missing": [],
+     "holes": [
+      [
+       2057.71,
+       2067.05,
+       "engine heard speech but wrote a marker, not words"
+      ]
+     ],
+     "missing_s": 0,
+     "hole_s": 9.3,
+     "covered_pct": 100.0
+    },
+    "Amal": {
+     "_lesson_s": 3798.0,
+     "first_t": 6.78,
+     "last_t": 3782.78,
      "missing": [],
      "holes": [],
      "missing_s": 0,

@@ -1,0 +1,420 @@
+{
+ "date": "2026-12-03",
+ "reader": "r3",
+ "note": "Speech-to-text often merges the el- into على (على أغلب = عالأغلب); do not score on that alone. 41:00-60:00 has long Latin-letter stretches (nashif, hawaina, banasif, daiman). bandif = بنضف, مش فين = ناشفين, hawaina = أواعينا.",
+ "rulings": [
+  {
+   "id": "D1",
+   "verdict": "keep",
+   "row": {
+    "id": "1203-r3-1",
+    "t": "04:04",
+    "t_amal": "04:11",
+    "medi_said": "أنا أرجع محلي.",
+    "amal_said": "رجعت to؟ / على. / So أنا رجعت على المحل.",
+    "chat": null,
+    "wrong": "أرجع محلي",
+    "right": "رجعت على المحل",
+    "kind": "grammar",
+    "tier": null,
+    "bucket": "D2",
+    "bucket2": null,
+    "mode": "speaking",
+    "signal": "prompt-then-fix",
+    "confidence": "high",
+    "why": "رجع takes على before the place; he left it out, Amal prompted 'رجعت to?' and then said على (tense is A2).",
+    "english": "I went back to my store."
+   },
+   "why": "Transcript 04:04-04:31: she prompts 'رجعت to?' then gives على - the fixed preposition of رجع, so D2 (verb + its preposition), not D1."
+  },
+  {
+   "id": "D2",
+   "verdict": "drop",
+   "why": "Meta question in English ('Oh, it's not suit. It's suit, right?' 06:25) about the word, not English dropped into an Arabic sentence; not tier 3."
+  },
+  {
+   "id": "D3",
+   "verdict": "keep",
+   "row": {
+    "id": "1203-r3-3",
+    "t": "22:13",
+    "t_amal": null,
+    "medi_said": "قبل أنا نسيت أنا / حكيت مع ... خالة رناد",
+    "amal_said": "Yes.",
+    "chat": null,
+    "wrong": "قبل أنا نسيت",
+    "right": "قبل ما أنسى",
+    "kind": "grammar-B",
+    "tier": null,
+    "bucket": "C4b",
+    "bucket2": null,
+    "mode": "speaking",
+    "signal": "none",
+    "confidence": "medium",
+    "why": "'Before I forget' needs قبل ما + bare present (قبل ما أنسى); he said قبل أنا نسيت (past, no ما) and Amal let it pass. Right form is my reading.",
+    "english": "Before I forget, I talked with Renad's aunt."
+   },
+   "why": "Real: 22:13 قبل أنا نسيت for 'before I forget'; abel needs ma + bare present (C4b). Amal did not fix it."
+  },
+  {
+   "id": "D4",
+   "verdict": "drop",
+   "why": "Not an error: at 23:28-23:42 he was searching for the phrase (خالت-- الخالت-- خالة) and asked 'זה خالة رناد؟'; her 23:44 line is the phrase given back. Also حكيتلها لخالة رناد (pronoun + noun) is normal Levantine."
+  },
+  {
+   "id": "D5",
+   "verdict": "keep",
+   "row": {
+    "id": "1203-r3-5",
+    "t": "25:01",
+    "t_amal": null,
+    "medi_said": "ما، uh, اسمعوا، ... ما اسمعوا... Let me speak. أحكي عربي",
+    "amal_said": "Wow.",
+    "chat": null,
+    "wrong": "ما اسمعوا",
+    "right": "ما سمعوني",
+    "kind": "grammar-B",
+    "tier": null,
+    "bucket": "B5",
+    "bucket2": "D4",
+    "mode": "speaking",
+    "signal": "none",
+    "confidence": "low",
+    "why": "'They hadn't heard me speak Arabic' needs the past سمعوا plus the me-ending (سمعوني); he said اسمعوا (a command shape) twice. Amal let it pass; the engine may have garbled it.",
+    "english": "They hadn't heard me speak Arabic in more than four months."
+   },
+   "why": "Both readers saw the same slip. The main fault is the verb form: اسمعوا is a command shape, not the past (B5). The missing -ني goes in bucket2 D4."
+  },
+  {
+   "id": "D6",
+   "verdict": "drop",
+   "why": "Pronunciation (S4): he said يديروا right at 26:49, then 26:55 يدرو is the same word with a vowel dropped mid-stutter; at 26:59 he said يديرو بالهم."
+  },
+  {
+   "id": "D7",
+   "verdict": "keep",
+   "row": {
+    "id": "1203-r3-7",
+    "t": "29:26",
+    "t_amal": "29:35",
+    "medi_said": "No. / أغلب مرة.",
+    "amal_said": "على، / على الأغلب.",
+    "chat": null,
+    "wrong": "(did not know) أغلب مرة",
+    "right": "على الأغلب",
+    "kind": "vocab-A",
+    "tier": 0,
+    "bucket": null,
+    "bucket2": null,
+    "mode": "speaking",
+    "signal": "asked",
+    "confidence": "high",
+    "why": "Amal quizzed him on 'most likely'. He said 'No' and then 'Oh, I don't remember this one' (29:37); her hint got a guess (أغلب مرة) and she gave على الأغلب.",
+    "english": "most likely"
+   },
+   "why": "Tier 0: he said he did not remember the word (29:26 'No', 29:37 'I don't remember this one'). أغلب مرة was a guess after her hint, not a word he knew and misused."
+  },
+  {
+   "id": "D8",
+   "verdict": "drop",
+   "why": "Probably the engine: on 33:36 على أغلب is how the engine writes عالأغلب (the el- merges into على). Amal herself was written as على أغلب at 31:22 and gave no signal."
+  },
+  {
+   "id": "D9",
+   "verdict": "keep",
+   "row": {
+    "id": "1203-r3-9",
+    "t": "37:05",
+    "t_amal": null,
+    "medi_said": "who, uh, يكون / راح، / uh, برا",
+    "amal_said": "Had fun. / Yes, sometimes.",
+    "chat": null,
+    "wrong": "يكون",
+    "right": "بيكون",
+    "kind": "grammar-B",
+    "tier": null,
+    "bucket": "B1",
+    "bucket2": null,
+    "mode": "speaking",
+    "signal": "none",
+    "confidence": "low",
+    "why": "Amal had just said 'بيكون stays بيكون' (36:53). He used يكون (no b-) for 'probably' (he probably went out), and she let it pass ('Yes, sometimes').",
+    "english": "He probably went out and will come back."
+   },
+   "why": "Real by context: 36:53 'لا، بيكون stays بيكون', then 37:05 يكون راح برا. One row only; D23 is the same moment."
+  },
+  {
+   "id": "D10",
+   "verdict": "drop",
+   "why": "Same phrase as A23. She fixed بيوت -> البيوت at 39:33, he said 'El بيوت' at 39:36, and 40:12 is that same sentence rebuilt: one row. Also she accepted daffyine at 40:05 ('A and yes'), so it is not an A26 slip."
+  },
+  {
+   "id": "D11",
+   "verdict": "keep",
+   "row": {
+    "id": "1203-r3-11",
+    "t": "42:31",
+    "t_amal": "42:33",
+    "medi_said": "بتحب تكون مشفى",
+    "amal_said": "ناشفة.",
+    "chat": null,
+    "wrong": "مشفى",
+    "right": "ناشفة",
+    "kind": "vocab-A",
+    "tier": 2,
+    "bucket": null,
+    "bucket2": null,
+    "mode": "speaking",
+    "signal": "recast",
+    "confidence": "medium",
+    "why": "He was using ناشف, a word he had just practised (Nashif at 41:29), and came out with مشفى (hospital); Amal gave ناشفة and he repeated it. This is the wrong form of a word he knows.",
+    "english": "Cats like to be dry."
+   },
+   "why": "Tier 2, not 1: ناشف was the adjective they were drilling and he said it himself at 41:29. مشفى is a broken form of it, not a different word he chose."
+  },
+  {
+   "id": "D12",
+   "verdict": "drop",
+   "why": "Not an error: 'hawaina' is أواعينا (our clothes) said with the ع dropped (S4). Her أواعي confirms the word, and at 47:02 he used 'كل ما hawaina'."
+  },
+  {
+   "id": "D13",
+   "verdict": "keep",
+   "row": {
+    "id": "1203-r3-13",
+    "t": "47:13",
+    "t_amal": "47:23",
+    "medi_said": "na-nashif or no, يكونوا، يكون، يكون nashif. / يكونوا nashif.",
+    "amal_said": "لا. ... يكون، no. / مش فين (ناشفين).",
+    "chat": null,
+    "wrong": "يكون nashif",
+    "right": "يكونوا ناشفين",
+    "kind": "grammar",
+    "tier": null,
+    "bucket": "B18",
+    "bucket2": "A8",
+    "mode": "speaking",
+    "signal": "explicit-no",
+    "confidence": "high",
+    "why": "Clothes are plural, so the verb and the adjective must be plural. He landed on يكون nashif; Amal said 'يكون, no', he said يكونوا nashif, and she gave ناشفين (engine wrote مش فين).",
+    "english": "Whenever our clothes are dry..."
+   },
+   "why": "One moment with two corrections from her: يكون -> يكونوا (B18), then nashif -> ناشفين (A8 agreement, in bucket2)."
+  },
+  {
+   "id": "D14",
+   "verdict": "keep",
+   "row": {
+    "id": "1203-r3-14",
+    "t": "53:45",
+    "t_amal": "53:48",
+    "medi_said": "خطيبتي بتشخ-- بوظه.",
+    "amal_said": "بتصرخ.",
+    "chat": null,
+    "wrong": "بتشخ-- بوظه",
+    "right": "بتصرخ",
+    "kind": "vocab-A",
+    "tier": 1,
+    "bucket": null,
+    "bucket2": null,
+    "mode": "speaking",
+    "signal": "recast",
+    "confidence": "low",
+    "why": "He was told بصرخ at 52:27 and again at 53:24, then at 53:45 came out with a non-word (بتشخ / بوظه); Amal gave بتصرخ again.",
+    "english": "my fiancée yells"
+   },
+   "why": "He made something up (a non-word), so tier 1. Low because it could be a sound slip on a word only minutes old."
+  },
+  {
+   "id": "D15",
+   "verdict": "drop",
+   "why": "Pronunciation (S4 / F family): صرخ vs صرّخ is only the doubled r ('It's a double R'), the same verb and meaning. Sound shape is not scored as vocab."
+  },
+  {
+   "id": "D16",
+   "verdict": "drop",
+   "why": "Pronunciation (S4): banasif / Banatif is بنضف (I clean) with the ض said as س / ت. Amal's بندف is the same word."
+  },
+  {
+   "id": "D17",
+   "verdict": "keep",
+   "row": {
+    "id": "1203-r3-17",
+    "t": "57:20",
+    "t_amal": "57:23",
+    "medi_said": "آآآ، khatiti daiman hakiti ... daiman، دaiman yekoon، دaiman akoon، tekoon.",
+    "amal_said": "لا، لا. احكيلي.",
+    "chat": null,
+    "wrong": "دaiman yekoon، دaiman akoon، tekoon",
+    "right": "دايمًا بتحكيلي",
+    "kind": "grammar",
+    "tier": null,
+    "bucket": "B8",
+    "bucket2": "B1",
+    "mode": "speaking",
+    "signal": "explicit-no",
+    "confidence": "medium",
+    "why": "For 'she always tells me' he reached for yekoon / akoon / tekoon (and past hakiti at 57:09) instead of a plain habitual verb. Amal said 'لا، لا. احكيلي' and he said daiman ihtili. Right form (بتحكيلي) is my reading.",
+    "english": "My fiancée always tells me the house is not tidy."
+   },
+   "why": "Her 'لا، لا' comes right after the yekoon/akoon/tekoon line, so the thing she rejected is بيكون used where none is needed (B8). The missing b- / past hakiti goes in bucket2 B1."
+  },
+  {
+   "id": "D18",
+   "verdict": "keep",
+   "row": {
+    "id": "1203-r3-18",
+    "t": "1:00:21",
+    "t_amal": "1:00:28",
+    "medi_said": "Was it برخت؟ برخ-- / أنا نسيتو.",
+    "amal_said": "بصرخ.",
+    "chat": null,
+    "wrong": "برخت",
+    "right": "بصرخ",
+    "kind": "vocab-A",
+    "tier": 0,
+    "bucket": null,
+    "bucket2": null,
+    "mode": "speaking",
+    "signal": "asked",
+    "confidence": "medium",
+    "why": "He asked 'Was it برخت?' and said 'أنا نسيتو' (I forgot it); Amal supplied بصرخ.",
+    "english": "yell"
+   },
+   "why": "He asked and said he forgot, so this is a didn't-know (tier 0, asked), not a misused word."
+  },
+  {
+   "id": "D19",
+   "verdict": "keep",
+   "row": {
+    "id": "1203-r3-19",
+    "t": "03:43",
+    "t_amal": null,
+    "medi_said": "Uh, كمان مرة شو حكيت، حكيت إلي؟",
+    "amal_said": null,
+    "chat": null,
+    "wrong": "شو حكيت",
+    "right": "شو حكيتي",
+    "kind": "grammar-B",
+    "tier": null,
+    "bucket": "B18",
+    "bucket2": null,
+    "mode": "speaking",
+    "signal": "none",
+    "confidence": "low",
+    "why": "He was talking to Amal (a woman), so 'what did you say' needs حكيتي. The engine wrote حكيت twice; it may have dropped a final -i, so this cannot be proven from the transcript.",
+    "english": "Again, what did you say to me?"
+   },
+   "why": "Plausible, and it was written the same way twice, but a dropped final vowel is a common engine loss. Kept at low confidence."
+  },
+  {
+   "id": "D20",
+   "verdict": "drop",
+   "why": "Not an error and a duplicate of D1: محلي (my store) is a fine word. Her المحل in 04:31 is part of the على fix in D1."
+  },
+  {
+   "id": "D21",
+   "verdict": "drop",
+   "why": "Not an error: her prompt at 14:52 was 'on Fridays, I, we are at home', so the I-form بكون fits."
+  },
+  {
+   "id": "D22",
+   "verdict": "drop",
+   "why": "A question about the rule, not a slip: 32:44 'Does this make sense though? أنا راح أكون أروح' and 33:10 'So is it أنا راح أكون أروح...?'. Her 32:47 fix belongs to A22."
+  },
+  {
+   "id": "D23",
+   "verdict": "drop",
+   "why": "Duplicate of D9 (same 37:05 يكون line)."
+  },
+  {
+   "id": "D24",
+   "verdict": "drop",
+   "why": "Cannot be shown wrong: he picked his own season (Amal's 39:16 list allowed any), and she accepted ربيع at 40:28 (A25 is the slip at that moment)."
+  },
+  {
+   "id": "D25",
+   "verdict": "drop",
+   "why": "Meta talk about a word she had just taught ('So it should be كل امتى' while reasoning about how كلما is built), not using it in a sentence."
+  },
+  {
+   "id": "D26",
+   "verdict": "drop",
+   "why": "Not an error: يكونوا is inside the كلما clause, and a bare verb is right there (her model at 45:42: كلما آجي بشوفك). Her 47:54 'بيكون بـ that' is unclear and he answered about fit."
+  },
+  {
+   "id": "D27",
+   "verdict": "drop",
+   "why": "Cannot be verified: 47:42-47:47 is garbled (بسطي / biti-- ابداها / تنام فيه) and Amal gave no signal."
+  },
+  {
+   "id": "D28",
+   "verdict": "keep",
+   "row": {
+    "id": "1203-r3-28",
+    "t": "49:29",
+    "t_amal": "49:45",
+    "medi_said": "كل Thanksgiving. ... Isn't it, isn't it like Thanksgiving as a whole, no?",
+    "amal_said": "ليش؟ / Do you wanna say all Thanksgiving or every Thanksgiving؟",
+    "chat": null,
+    "wrong": "كل Thanksgiving",
+    "right": "كل Thanksgiving (every, no el-)",
+    "kind": "grammar",
+    "tier": null,
+    "bucket": "A11",
+    "bucket2": null,
+    "mode": "speaking",
+    "signal": "prompt-then-fix",
+    "confidence": "low",
+    "why": "Her 'ليش؟' and 'all or every?', plus his defence 'as a whole', show he said كل الـ Thanksgiving (engine wrote كل Thanksgiving). He then said 'you're right' and gave كل Thanksgiving.",
+    "english": "every Thanksgiving"
+   },
+   "why": "Her 'why?' and 'all or every?' only make sense if he said kul el- (all). Engine wrote no el-, so low confidence."
+  },
+  {
+   "id": "D29",
+   "verdict": "keep",
+   "row": {
+    "id": "1203-r3-29",
+    "t": "51:27",
+    "t_amal": "51:29",
+    "medi_said": "hat salou.",
+    "amal_said": "No. Whenever. مش even though.",
+    "chat": null,
+    "wrong": "hat salou",
+    "right": "كلما",
+    "kind": "vocab-A",
+    "tier": 1,
+    "bucket": null,
+    "bucket2": null,
+    "mode": "speaking",
+    "signal": "explicit-no",
+    "confidence": "high",
+    "why": "She asked for a whenever sentence; he said حتى لو (even though), and Amal said 'No. Whenever. مش even though.' Wrong word.",
+    "english": "whenever"
+   },
+   "why": "Clear explicit no, and it is the wrong word for the meaning: tier 1."
+  },
+  {
+   "id": "D30",
+   "verdict": "drop",
+   "why": "Not an error: at 53:53 he said the same بتصرخ علي إنه هي بردانة and Amal said 'Nice.' Her 52:51 عشان was a rewording."
+  },
+  {
+   "id": "D31",
+   "verdict": "drop",
+   "why": "Self-fix before help: at 53:05 he said النفس الجلمة, then نفس himself, with no fix from Amal between."
+  }
+ ],
+ "added": [],
+ "challenges": [
+  {
+   "id": "A38",
+   "why": "At 1:02:00 Amal asked 'شو يعني على الأغلب؟', a question about meaning, not a fix. على أغلب is likely the engine writing عالأغلب."
+  },
+  {
+   "id": "A10",
+   "why": "At 15:55 'جمعة-- في الجمعة' repeats the في الجمعة she fixed at 15:14 (A8), while he was still building the same sentence. It may be the same moment (the rule is one row for a repeated wrong phrase)."
+  }
+ ]
+}
