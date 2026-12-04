@@ -2,17 +2,17 @@
  "about": "Is the hourly robot publishing? Written by scripts/pipeline_health.py (publish guard + hourly job); read by js/stale.js. stalled = no hourly publish for more than 2 h while work waits.",
  "last_publish_utc": "2026-12-04T03:13:00Z",
  "last_publish_sha": "15e883ef16b7e310f7a7adeb0a6466e0229236d6",
- "last_block_reason": "lesson_coverage: 42 gap(s): 2026-08-25 missing from: lesson audio (nothing committed under docs/lessons/<date>/audio/); 2026-09-04 missing from: lesson audio (nothing committed under docs/lessons/<date>/audio/); 2026-09-05 missing from: lesson audio (nothing committed under docs/lessons/<date>/audio/); 2026-09-10 missing from: lesson audio (nothing committed under docs/lessons/<date>/audio/); 2...",
- "last_block_utc": "2026-12-04T03:28:30Z",
+ "last_block_reason": "lesson_ledger: exit 1: 2026-11-28: ledger is older than its inputs (docs/data/words.json): rebuild (build_lessons_page_data.py) | 2026-11-30: ledger is older than its inputs (docs/data/words.json): rebuild (build_lessons_page_data.py) | ledger: FAIL 42 problem(s); check_numbers: exit 1: numbers: FAIL 2026-12-03: Progress › Vocab counts 119 different words, the Lessons page 118; check_rules: exi...",
+ "last_block_utc": "2026-12-04T14:50:57Z",
  "first_block_reason": "lesson_coverage: 42 gap(s): 2026-08-25 missing from: lesson audio (nothing committed under docs/lessons/<date>/audio/); 2026-09-04 missing from: lesson audio (nothing committed under docs/lessons/<date>/audio/); 2026-09-05 missing from: lesson audio (nothing committed under docs/lessons/<date>/audio/); 2026-09-10 missing from: lesson audio (nothing committed under docs/lessons/<date>/audio/); 2...",
  "blocked_since_utc": "2026-12-04T03:28:24Z",
  "open_failures": [],
  "pending": [
-  "2 blocked push(es) since the last publish",
+  "3 blocked push(es) since the last publish",
   "second listen not applied: 2026-10-26, 2026-11-16, 2026-11-24, 2026-11-28, 2026-11-30, 2026-12-01, 2026-12-03"
  ],
- "hours_since_publish": 11.4,
+ "hours_since_publish": 11.6,
  "stalled": true,
- "generated_at": "2026-12-04T14:35:22Z",
- "plain_reason": "lesson_coverage: 42 gap(s): 2026-08-25 missing from: lesson audio (nothing committed un..."
+ "generated_at": "2026-12-04T14:50:57Z",
+ "plain_reason": "the lesson ledger check failed"
 }
