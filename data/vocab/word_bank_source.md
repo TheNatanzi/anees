@@ -575,182 +575,181 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 
 | Transliteration | Arabic | English |
 | :---- | :---- | :---- |
-| Baared / Baarda | بارد/ة | Cold (food / drink) |
+| Baared / Baarde/a | بارد/ة | Cold (food / drink) |
 | Murr / Murra | مرّ/مرّة | Bitter |
-| Mistwi / Mistwye | مستوي/ة | Cooked through / Done |
-| Zaaki / Zaakya | زاكي/ة | Tasty / Delicious |
+| Mistwi / Mistwye/a | مستوي/ة | Cooked through / Done |
+| Zaaki / Zaakye/a | زاكي/ة | Tasty / Delicious |
 | 6aaza | طازة | Fresh (M/F) |
-| 7aamed / 7aamda | حامض/ة | Sour |
+| 7aamed / 7aamde/a | حامض/ة | Sour |
 | Maale7 / Maal7a | مالح/ة | Salty |
 | Su5un / Sukhun / Su5na | سخن/ة | Hot (food / drink) |
-| 7ilu / 7ilwa | حلو/ة | Sweet (taste) |
-| Mesh zaaki / zaakya | مش زاكي/زاكية | Not tasty / Doesn't taste good |
+| 7ilu / 7ilwe/a | حلو/ة | Sweet (taste) |
+| Mesh zaaki / zaakye/a | مش زاكي/زاكية | Not tasty / Doesn't taste good |
 
 ### Physical and Descriptive Adjectives
 
 | Transliteration | Arabic | English |
 | ----- | :---- | :---- |
-| Ba3eed / Ba3eeda | بعيد/ة | Far |
-| Saree3 / saree3a | سريع/ة | Fast |
-| 2areeb / 2areeba | قريب/ة | Near / Close |
-| 2awi / 2awiyya | قوي/ة | Strong |
+| Ba3eed / Ba3eede/a / B3aad | بعيد/ة / بعاد | Far |
+| Saree3 / Saree3a | سريع/ة | Fast |
+| 2areeb / 2areebe/a / 2raab | قريب/ة / قراب | Near / Close |
+| 2awi / 2awiyye/a | قوي/ة | Strong |
 | Naase7 / Naas7a | ناصح/ة | Fat / Overweight |
-| 7ilu / 7ilwa | حلو/ة | Pretty / Beautiful / Nice / Sweet |
-| Z8eer / z8eera | صغير/ة | Small / Young |
+| 7ilu / 7ilwe/a | حلو/ة | Pretty / Beautiful / Nice / Sweet |
+| Z8eer / Z8eere/a / Z8aar | صغير/ة / صغار | Small / Young |
 | Batee2 / Batee2a | بطيء/بطيئة | Slow |
-| Bishe3 / bish3a | بشع/ة | Ugly / Hideous |
-| D3eef / D3eefa | ضعيف/ة | Weak / Thin / Skinny |
-| Wese5 / Wes5a | وسخ/ة | Dirty |
-| Kbeer / Kbeera | كبير/ة | Big / Large / Older |
-| Ndeef / ndeefa | نضيف/ة | Clean |
-| Taweel / taweela | طويل/ة | Tall / Long |
-| Qaseer / 2aseer / 2aseera | قصير/ة | Short |
-| 3aali / 3aalya | عالي/ة | High / Loud (e.g. صوت عالي \= loud voice / sound) |
-| Waa6i / Waa6ye | واطي/ة | Low / Quiet (e.g. صوت واطي \= low voice / sound) |
-| Qaasi / 2aasi / 2aasya | قاسي/ة | Hard / Harsh |
-| Naa3em / naa3ma | ناعم/ة | Soft / Smooth |
-| Tqeel / T2eel / T2eela | ثقيل/ة | Heavy |
-| 5afeef / 5afeefe | خفيف/ة | Light (weight) |
-| Malyaan / Malaane | مليان / ملانة | Full (object) |
-| Faadi / Faadye | فاضي/ة | Empty (object) |
-| Mrattab/e/a | مرتب/ة | Tidy / Organized / Put together |
-| Maksoor /a | مكسور/ة | Broken / Fractured |
-| 5arbaan/e/a | خربان/ة | Broken / Out of order / Not working properly |
-| Naashef/e/a | ناشف/ة | Dry |
-| Mablool/e/a | مبلول/ة | Wet |
-| Maftoo7/a | مفتوح/ة | Open |
-| Msakkar/e | مسكر/ة | Closed / Shut |
-| Madwi / Madwiyye | مضوي/ة | On / Lit up |
-| Ma6fi / Ma6fiyye | مطفي/ة | Off / Turned off |
+| Bishe3 / Bish3a | بشع/ة | Ugly / Hideous |
+| D3eef / D3eefe/a / D3aaf | ضعيف/ة / ضعاف | Weak / Thin / Skinny |
+| Wese5 / Wes5e/a | وسخ/ة | Dirty |
+| Kbeer / Kbeere/a / Kbaar | كبير/ة / كبار | Big / Large / Older |
+| Ndeef / Ndeefe/a / Ndaaf | نضيف/ة / نضاف | Clean |
+| Taweel / Taweele/a / Twaal | طويل/ة / طوال | Tall / Long |
+| Qaseer / 2aseer / 2aseere/a / 2saar | قصير/ة / قصار | Short |
+| 3aali / 3aalye/a | عالي/ة | High / Loud (e.g. صوت عالي \= loud voice / sound) |
+| Waa6i / Waa6ye/a | واطي/ة | Low / Quiet (e.g. صوت واطي \= low voice / sound) |
+| Qaasi / 2aasi / 2aasye/a | قاسي/ة | Hard / Harsh |
+| Naa3em / Naa3me/a | ناعم/ة | Soft / Smooth |
+| Tqeel / T2eel / T2eele/a / T2aal | ثقيل/ة / تقال | Heavy |
+| 5afeef / 5afeefe/a / 5faaf | خفيف/ة / خفاف | Light (weight) |
+| Malyaan / Malaane/a | مليان / ملانة | Full (object) |
+| Faadi / Faadye/a | فاضي/ة | Empty (object) |
+| Mrattab / Mrattabe/a | مرتب/ة | Tidy / Organized / Put together |
+| Maksoor / Maksoora | مكسور/ة | Broken / Fractured |
+| 5arbaan / 5arbaane/a | خربان/ة | Broken / Out of order / Not working properly |
+| Naashef / Naashfe/a | ناشف/ة | Dry |
+| Mablool / Mabloole/a | مبلول/ة | Wet |
+| Maftoo7 / Maftoo7a | مفتوح/ة | Open |
+| Msakkar / Msakkare/a | مسكر/ة | Closed / Shut |
+| Madwi / Madwiyye/a | مضوي/ة | On / Lit up |
+| Ma6fi / Ma6fiyye/a | مطفي/ة | Off / Turned off |
 
 ### Feelings and Personal States
 
 | Transliteration | Arabic | English |
 | :---- | ----- | ----- |
 | Mabsoo6 / Mabsoo6a | مبسوط/ة | Happy / Pleased |
-| Mabsoo6een | مبسوطين | Happy (P) |
-| Za3laan / za3laane | زعلان/ة | Sad / Upset |
-| Ta3baan / Ta3baane | تعبان/ة | Tired |
-| Ta3baaneen | تعبانين | Tired (P) |
-| Mitdaayeq / Mitdaay2/a | متضايق/ة | Upset / Bothered |
-| M3asseb / M3asbe | معصب/ة | Angry / Mad |
-| 5aayef / 5aayfa | خايف/ة | Scared |
-| 5aayfeen | خايفين | Scared (P) |
+| Za3laan / Za3laane/a | زعلان/ة | Sad / Upset |
+| Ta3baan / Ta3baane/a | تعبان/ة | Tired |
+| Mitdaayeq / Mitdaay2a | متضايق/ة | Upset / Bothered |
+| M3asseb / M3asbe/a | معصب/ة | Angry / Mad |
+| 5aayef / 5aayfe/a | خايف/ة | Scared |
 | Mertaa7 / Mirtaa7 / Mertaa7a | مرتاح/ة | Comfortable / Relaxed / At ease |
-| Qalqaan / 2al2aan/e/a | قلقان/ة | Worried |
-| Ju3aan / Ju3aane | جعان/ة | Hungry |
-| Shab3aan / Shab3aane | شبعان/ة | Full / Satiated (after eating) |
-| 3a6shaan / 3a6shaane | عطشان/ة | Thirsty |
-| Na3saan / Na3saane | نعسان/ة | Sleepy |
-| Maz3ooj / Maz3ooje | مزعوج/ة | Annoyed |
-| Zahqaan / Zah2aan/a/e | زهقان/ة | Bored / Fed up |
+| Qalqaan / 2al2aan / 2al2aane/a | قلقان/ة | Worried |
+| Ju3aan / Ju3aane/a | جعان/ة | Hungry |
+| Shab3aan / Shab3aane/a | شبعان/ة | Full / Satiated (after eating) |
+| 3a6shaan / 3a6shaane/a | عطشان/ة | Thirsty |
+| Na3saan / Na3saane/a | نعسان/ة | Sleepy |
+| Maz3ooj / Maz3ooje/a | مزعوج/ة | Annoyed |
+| Zahqaan / Zah2aan / Zah2aane/a | زهقان/ة | Bored / Fed up |
 | Bardaan / Bardaane/a | بردان/ة | Feeling cold |
 | Sa23aan / Sa23aane/a | سقعان/ة | Feeling cold / Freezing |
-| Shawbaan / Shawbaane | شوبان/ة | Feeling hot |
-| Mash8ool / Mash8oole | مشغول/ة | Busy |
-| Faadi / Faadye | فاضي/ة | Free / Available |
-| Jaahez / Jaahze | جاهز/ة | Ready |
-| Mitwatter / Mitwatre | متوتر/ة | Nervous / Anxious |
-| Mnarfez / Mnarfeze | منرفز/ة | Irritated / On edge / Agitated / Grumpy |
+| Shawbaan / Shawbaane/a | شوبان/ة | Feeling hot |
+| Mash8ool / Mash8oole/a | مشغول/ة | Busy |
+| Faadi / Faadye/a | فاضي/ة | Free / Available |
+| Jaahez / Jaahze/a | جاهز/ة | Ready |
+| Mitwatter / Mitwatre/a | متوتر/ة | Nervous / Anxious |
+| Mnarfez / Mnarfeze/a | منرفز/ة | Irritated / On edge / Agitated / Grumpy |
 | Mad8oo6 / Mad8oo6a | مضغوط/ة | Stressed / Under pressure |
-| Mit7ammes/e/a la- | متحمس/ة لـ | Excited about |
-| Mawjoo3/a | موجوع/ة | In pain / Hurting |
-| Majroo7/a | مجروح/ة | Wounded / Hurt (physically or emotionally) |
-| Mishtaaq/2/a la- | مشتاق/ة لـ | Missing / Longing for someone or something |
-| Ma7rooj/e/a | محروج/ة | Embarrassed |
-| Mfalwez/e | مفلوز/ة | Having the flu (adjective \+ current state) |
-| Mrashe7/a | مرشح/ة | Having a cold (adjective \+ current state) |
-| Sakraan/e/a | سكران/ة | Drunk |
-| Marid/a | مريض/ة | Sick |
-| Mista3jel/e/a | مستعجل/ة | In a hurry / Rushed |
-| 3ayaan/e/a | عيان/ة | Sick |
-| Mitshajje3/a | متشجع/ة | Encouraged / Motivated |
-| Meste7i / Mest7iyye | مستحي/ة | Shy / Feeling embarrassed |
-| Kaslaan / Kaslaane | كسلان/ة | Lazy / Feeling too lazy to do something |
-| Se77i / Se77iyye | صحي/ة | Healthy / Healthful |
+| Mit7ammes / Mit7ammse/a la- | متحمس/ة لـ | Excited about |
+| Mawjoo3 / Mawjoo3a | موجوع/ة | In pain / Hurting |
+| Majroo7 / Majroo7a | مجروح/ة | Wounded / Hurt (physically or emotionally) |
+| Mishtaaq/2 / Mishtaaqa la- | مشتاق/ة لـ | Missing / Longing for someone or something |
+| Ma7rooj / Ma7rooje/a | محروج/ة | Embarrassed |
+| Mfalwez / Mfalweze/a | مفلوز/ة | Having the flu (adjective \+ current state) |
+| Mrashe7 / Mrash7a | مرشح/ة | Having a cold (adjective \+ current state) |
+| Sakraan / Sakraane/a | سكران/ة | Drunk |
+| Marid / Marida | مريض/ة | Sick |
+| Mista3jel / Mista3jle/a | مستعجل/ة | In a hurry / Rushed |
+| 3ayaan / 3ayaane/a | عيان/ة | Sick |
+| Mitshajje3 / Mitshajje3a | متشجع/ة | Encouraged / Motivated |
+| Meste7i / Mest7iyye/a | مستحي/ة | Shy / Feeling embarrassed |
+| Kaslaan / Kaslaane/a | كسلان/ة | Lazy / Feeling too lazy to do something |
+| Se77i / Se77iyye/a | صحي/ة | Healthy / Healthful |
 
 ### Personality and Character Traits
 
 | Transliteration | Arabic | English |
 | :---- | ----- | ----- |
-| Lateef / Lateefa | لطيف/ة | Nice / Pleasant / Kind |
-| M2addab / M2addabe | مؤدب/ة | Polite / Well-mannered |
+| Lateef / Lateefe/a | لطيف/ة | Nice / Pleasant / Kind |
+| M2addab / M2addabe/a | مؤدب/ة | Polite / Well-mannered |
 | Weqe7 / We2e7a | وقح/ة | Rude |
-| La2eem / La2eema | لئيم/ة | Mean / Spiteful / Malicious |
-| Kareem / Kareema | كريم/ة | Generous |
-| Ba5eel / Ba5eela | بخيل/ة | Stingy |
-| Naaje7 / Naaje7a | ناجح/ة | Successful |
-| Fudooli / Fudooliyye | فضولي/ة | Curious / Inquisitive / Nosy |
-| Zaki / Zakiyye | ذكي/ة | Smart |
-| Ahbal / Habla | أهبل/هبلة | Silly / Foolish / Stupid |
-| 8abi / 8abiyye/a | غبي/ة | Stupid |
-| Anaani / Anaaniyya | أناني/ة | Selfish |
-| Jaddi / Jaddiye | جدي/ة | Serious |
-| Ne8esh / Ne8she | نغش/ة | Fun / Charming / Playful / Cute |
-| Baaye5 / Baay5a | بايخ/ة | Lame / Corny / Unfunny |
+| La2eem / La2eeme/a | لئيم/ة | Mean / Spiteful / Malicious |
+| Kareem / Kareeme/a | كريم/ة | Generous |
+| Ba5eel / Ba5eele/a | بخيل/ة | Stingy |
+| Naaje7 / Naaj7a | ناجح/ة | Successful |
+| Fudooli / Fudooliyye/a | فضولي/ة | Curious / Inquisitive / Nosy |
+| Zaki / Zakiyye/a / Azkiya | ذكي/ة / أذكياء | Smart |
+| Ahbal / Hable/a / Habaayel | أهبل/هبلة / هبايل | Silly / Foolish / Stupid |
+| 8abi / 8abiyye/a / A8biya | غبي/ة / أغبياء | Stupid |
+| Anaani / Anaaniyye/a | أناني/ة | Selfish |
+| Jaddi / Jaddiyye/a | جدي/ة | Serious |
+| Ne8esh / Ne8she/a | نغش/ة | Fun / Charming / Playful / Cute |
+| Baaye5 / Baay5e/a | بايخ/ة | Lame / Corny / Unfunny |
 | 5afeef dam | خفيف دم | Funny / Witty / Pleasant company (literally: light-blooded) |
 | T2eel dam | ثقيل دم | Unfunny / Annoying / Tiresome / Cringey (literally: heavy-blooded) |
-| 5ajool / 5ajoole | خجول/ة | Shy / Timid (character trait) |
-| 7anoon / 7anoone | حنون/ة | Affectionate / Caring / Tender / Compassionate |
-| Kasool / Kasoole | كسول/ة | Lazy |
-| Haadi / Haadye | هادي/ة | Calm |
+| 5ajool / 5ajoole/a | خجول/ة | Shy / Timid (character trait) |
+| 7anoon / 7anoone/a | حنون/ة | Affectionate / Caring / Tender / Compassionate |
+| Kasool / Kasoole/a | كسول/ة | Lazy |
+| Haadi / Haadye/a | هادي/ة | Calm |
 | Beyda77ek | بيضحك | Funny (verb: makes you laugh) |
-| 3aneed/e/a | عنيد/ة | Stubborn |
-| Majnoon/e/a | مجنون/ة | Crazy (مجنون في \= crazy about) |
-| Shaa6er/a | شاطر/ة | Skilled / Clever / Good at something |
-| kazzaab/e/a | كذاب/ة | Liar / Dishonest |
-| saree7/a | صريح/ة | Frank / Direct / Outspoken |
-| Ma7zooz/a | محظوظ/ة | Lucky |
+| 3aneed / 3aneede/a | عنيد/ة | Stubborn |
+| Majnoon / Majnoone/a / Majaneen | مجنون/ة / مجانين | Crazy (مجنون في \= crazy about) |
+| Shaa6er / Shaa6re/a / Shu66aar | شاطر/ة / شطار | Skilled / Clever / Good at something |
+| Kazzaab / Kazzaabe/a | كذاب/ة | Liar / Dishonest |
+| Saree7 / Saree7a | صريح/ة | Frank / Direct / Outspoken |
+| Ma7zooz / Ma7zooze/a | محظوظ/ة | Lucky |
 
 ### General Adjectives
 
 | Transliteration | Arabic | English |
 | ----- | ----- | :---- |
-| 8aali / 8aalia | غالي/ة | Expensive |
-| 8areeb / 8areeba | غريب/ة | Weird / Strange |
-| Jdeed / Jdeeda | جديد/ة | New |
-| 3aadi / 3aadia | عادي/ة | Normal / Okay |
-| 2adeem / 2adeema | قديم/ة | Old (object) |
-| Sahel / Sahla | سهل/ة | Easy |
-| sa3b / Sa3ba | صعب/ة | Difficult |
+| 8aali / 8aalye/a | غالي/ة | Expensive |
+| 8areeb / 8areebe/a | غريب/ة | Weird / Strange |
+| Jdeed / Jdeede/a / Jdaad | جديد/ة / جداد | New |
+| 3aadi / 3aadiyye/a | عادي/ة | Normal / Okay |
+| 2adeem / 2adeeme/a / 2daam | قديم/ة / قدام | Old (object) |
+| Sahel / Sahle/a | سهل/ة | Easy |
+| Sa3b / Sa3be/a | صعب/ة | Difficult |
 | Sayyi2 / Sayyi2a | سيئ/ة | Bad |
 | beyzahheq/2 | بيزهق | Boring (verb: makes you bored) |
-| Mumell/e/a | ممل/ة | Boring |
+| Mumell / Mumelle/a | ممل/ة | Boring |
 | beysalli | بيسلي | Entertaining / Fun (verb: entertains) |
 | beyjannen | بيجنن | Amazing / Drives you crazy (verb) |
-| 8al6aan | غلطان/ة | Mistaken / In the wrong |
-| Muhem / Muhemme | مهم/ة | Important |
-| Mumayyaz / Mummayaze | مميز/ة | Special / Distinctive |
+| 8al6aan / 8al6aane/a | غلطان/ة | Mistaken / In the wrong |
+| Muhem / Muhemme/a | مهم/ة | Important |
+| Mumayyaz / Mumayyaze/a | مميز/ة | Special / Distinctive |
 | Sa7 | صح | Right / Correct / True |
-| Mazboo6/a | مزبوط/ة | Correct / Accurate / Right |
+| Mazboo6 / Mazboo6a | مزبوط/ة | Correct / Accurate / Right |
 | 8ala6/t | غلط | Wrong / Incorrect |
 | a7san | أحسن | Better |
 | Aswa2 | أسوأ | Worse |
-| mu5talef/e/a (3an) | مختلف/ة | Different (from) |
-| kaamel/e/a | كامل/ة | Whole / Complete / Entire |
-| Muz3ej/e/a | مزعج/ة | Annoying / Bothersome |
+| Mu5talef / Mu5talfe/a (3an) | مختلف/ة | Different (from) |
+| Kaamel / Kaamle/a | كامل/ة | Whole / Complete / Entire |
+| Muz3ej / Muz3je/a | مزعج/ة | Annoying / Bothersome |
 | Bey7uk | بيحك | Itchy (verb: itches) |
-| Mut3eb | متعب | Tiring / Exhausting |
+| Mut3eb / Mut3be/a | متعب/ة | Tiring / Exhausting |
 | bey5awwef | بيخوف | Scary (verb: makes you scared) |
 | bey7ammes | بيحمس | Exciting (verb: makes you excited) |
 | beyza33el | بيزعل | Upsetting / Saddening (verb: makes you sad or upset) |
 | beydaaye2 | بيدايق | Annoying / Upsetting (verb: bothers or upsets) |
-| ma3roof | معروف | Known / Well-known |
-| Mashhoor | مشهور | Famous / Well-known |
-| waade7 | واضح | Clear / Obvious |
-| Mufaddal / Mufaddala | مفضل/ة | Favorite |
+| Ma3roof / Ma3roofa | معروف/ة | Known / Well-known |
+| Mashhoor / Mashhoore/a | مشهور/ة | Famous / Well-known |
+| Waade7 / Waad7a | واضح/ة | Clear / Obvious |
+| Mufaddal / Mufaddale/a | مفضل/ة | Favorite |
+| Mnee7 / Mnee7a / Mnaa7 | منيح/ة / مناح | Good / Fine |
+| R5ees / R5eese/a / R5aas | رخيص/ة / رخاص | Cheap / Inexpensive |
 
 ### Colors
 
 | Transliteration | Arabic | English |
 | ----: | ----: | ----: |
 | Loan / Alwaan | لون / ألوان | Color / Colors |
-| A5dar / 5adra | أخضر / خضرا | Green (M/F) |
-| A7mar / 7amra | أحمر / حمرا | Red (M/F) |
-| Aswad / Sowda | أسود / سودة | Black (M/F) |
-| Abyad / Baida | أبيض / بيضا | White (M/F) |
-| A9far / 9afra | أصفر / صفرا | Yellow (M/F) |
-| Azraq/2 / Zarq/2a | أزرق / زرقا | Blue (M/F) |
+| A5dar / 5adra / 5odor | أخضر / خضرا / خضر | Green (M/F) |
+| A7mar / 7amra / 7omor | أحمر / حمرا / حمر | Red (M/F) |
+| Aswad / Sowda / Sood | أسود / سودة / سود | Black (M/F) |
+| Abyad / Baida / BeeD | أبيض / بيضا / بيض | White (M/F) |
+| A9far / 9afra / 9ofor | أصفر / صفرا / صفر | Yellow (M/F) |
+| Azraq/2 / Zarq/2a / Zoro2 | أزرق / زرقا / زرق | Blue (M/F) |
 | Zahri / Zahriyye/a | زهري / زهرية | Pink (M/F) |
 | Lailaki / Lailakiyye/a | ليلكي / ليلكية | Purple (M/F) |
 | Benni / Benniyye/a | بني / بنية | Brown (M/F) |
