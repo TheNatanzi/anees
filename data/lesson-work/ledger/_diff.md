@@ -43,8 +43,9 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 | 2026-11-17 | 96.9 | 305 | 89.4 | 30 | 255 | 0 / 1 |
 | 2026-11-24 | 91.7 | 242 | 85.7 | 29 | 196 | 0 / 1 |
 | 2026-11-28 | 94.6 | 240 | 90.3 | 15 | 155 | 1 / 1 |
-| 2026-11-30 | 94.2 -> **95.2** | 225 -> **229** | 88.2 -> **88.7** | 25 | 211 -> **212** | 0 / 0 |
-| 2026-12-01 | 96.0 -> **96.8** | 163 -> **170** | 84.1 -> **84.2** | 37 -> **33** | 214 -> **196** | 0 / 1 |
+| 2026-11-30 | 95.2 | 229 | 88.7 | 25 | 212 | 0 / 0 |
+| 2026-12-01 | 96.8 | 170 | 84.2 -> **84.9** | 33 | 196 -> **205** | 0 / 1 |
+| 2026-12-03 | None -> **97.2** | None -> **249** | None -> **90.6** | None -> **26** | None -> **267** | 0 / 1 |
 
 
 ## Conflicts
@@ -203,6 +204,8 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 - 2026-11-28 49:42 C1 settled: كسلان (word-bank right) vs كسلان -> سكران (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-11-28 59:26 C1q Medi?: Atis (word-bank right) vs Atis -> عطسة (readers wrong) - which word of the phrase was wrong: Medi
 - 2026-12-01 19:12 C1q Medi?: بشرح (word-bank right) vs بشرح -> برشح (readers wrong) - which word of the phrase was wrong: Medi
+- 2026-12-03 53:45 C1q Medi?: بوظه (word-bank right) vs بتشخ-- بوظه -> بتصرخ (readers not-scored) - which word of the phrase was wrong: Medi
+- 2026-12-03 55:29 C1r both stand: خفيف، (word-bank right) vs خفيف -> ثقيل (readers wrong) - the Word Bank's context review already settled it: unchanged
 
 ## Medi's corrections (PR-15)
 

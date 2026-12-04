@@ -1,6 +1,6 @@
 {
  "about": "Scored rows that need an independent audio or human check before they count in any verified total. Record each check in data/accuracy/verifications.json (append-only: uid, method audio|human, reviewer, verdict confirmed|rejected|changed, evidence {t_start, t_end, quote}, confidence, at).",
- "count": 13,
+ "count": 21,
  "by_date": {
   "2026-10-27": 1,
   "2026-11-10": 1,
@@ -9,7 +9,8 @@
   "2026-11-17": 2,
   "2026-11-24": 1,
   "2026-11-28": 3,
-  "2026-11-30": 2
+  "2026-11-30": 2,
+  "2026-12-03": 8
  },
  "rows": [
   {
@@ -340,6 +341,175 @@
    },
    "listen_from": "46:19",
    "listen_to": "46:55"
+  },
+  {
+   "uid": "FA-6b15b433",
+   "date": "2026-12-03",
+   "t": "04:04",
+   "t_amal": "04:11",
+   "kind": "grammar",
+   "tier": null,
+   "bucket": "D2",
+   "medi_said": "أنا أرجع محلي.",
+   "amal_said": "رجعت to؟ / على. / So أنا رجعت على المحل.",
+   "wrong": "أرجع محلي",
+   "right": "رجعت على المحل",
+   "why_check": [
+    "decided by the third reader alone, in one pass only"
+   ],
+   "check": "audio or human",
+   "stage": "needs the second judge (audio)",
+   "second_judge": null,
+   "listen_from": "03:54",
+   "listen_to": "04:31"
+  },
+  {
+   "uid": "FA-1bde8f36",
+   "date": "2026-12-03",
+   "t": "09:15",
+   "t_amal": "09:19",
+   "kind": "grammar",
+   "tier": null,
+   "bucket": "B8",
+   "medi_said": "كان راح، كان راح بيتي، كان راح.",
+   "amal_said": "راح يكون بدي.",
+   "wrong": "كان راح بيتي",
+   "right": "راح يكون بدي",
+   "why_check": [
+    "the transcript under it is disputed (engine wrote something else)"
+   ],
+   "check": "audio",
+   "stage": "needs the second judge (audio)",
+   "second_judge": null,
+   "listen_from": "09:05",
+   "listen_to": "09:39"
+  },
+  {
+   "uid": "FA-6bdcde3e",
+   "date": "2026-12-03",
+   "t": "15:55",
+   "t_amal": "15:58",
+   "kind": "grammar",
+   "tier": null,
+   "bucket": "E4",
+   "medi_said": "uh, جمعة-- في الجمعة.",
+   "amal_said": "الجمعة صح.",
+   "wrong": "في الجمعة",
+   "right": "الجمعة",
+   "why_check": [
+    "both readers found it but the third reader challenged it"
+   ],
+   "check": "audio or human",
+   "stage": "needs the second judge (audio)",
+   "second_judge": null,
+   "listen_from": "15:45",
+   "listen_to": "16:18"
+  },
+  {
+   "uid": "FA-fc2d7a89",
+   "date": "2026-12-03",
+   "t": "29:26",
+   "t_amal": "29:35",
+   "kind": "vocab-A",
+   "tier": 0,
+   "bucket": null,
+   "medi_said": "No. / أغلب مرة.",
+   "amal_said": "على، / على الأغلب.",
+   "wrong": "(did not know) أغلب مرة",
+   "right": "على الأغلب",
+   "why_check": [
+    "decided by the third reader alone, in one pass only"
+   ],
+   "check": "audio or human",
+   "stage": "needs the second judge (audio)",
+   "second_judge": null,
+   "listen_from": "29:16",
+   "listen_to": "29:55"
+  },
+  {
+   "uid": "FA-3cbb9a0f",
+   "date": "2026-12-03",
+   "t": "42:31",
+   "t_amal": "42:33",
+   "kind": "vocab-A",
+   "tier": 2,
+   "bucket": null,
+   "medi_said": "بتحب تكون مشفى",
+   "amal_said": "ناشفة.",
+   "wrong": "مشفى",
+   "right": "ناشفة",
+   "why_check": [
+    "decided by the third reader alone, in one pass only"
+   ],
+   "check": "audio or human",
+   "stage": "needs the second judge (audio)",
+   "second_judge": null,
+   "listen_from": "42:21",
+   "listen_to": "42:53"
+  },
+  {
+   "uid": "FA-af05d2e1",
+   "date": "2026-12-03",
+   "t": "47:13",
+   "t_amal": "47:23",
+   "kind": "grammar",
+   "tier": null,
+   "bucket": "B18",
+   "medi_said": "na-nashif or no, يكونوا، يكون، يكون nashif. / يكونوا nashif.",
+   "amal_said": "لا. ... يكون، no. / مش فين (ناشفين).",
+   "wrong": "يكون nashif",
+   "right": "يكونوا ناشفين",
+   "why_check": [
+    "decided by the third reader alone, in one pass only",
+    "the transcript under it is disputed (engine wrote something else)"
+   ],
+   "check": "audio",
+   "stage": "needs the second judge (audio)",
+   "second_judge": null,
+   "listen_from": "47:03",
+   "listen_to": "47:43"
+  },
+  {
+   "uid": "FA-d8a07c37",
+   "date": "2026-12-03",
+   "t": "48:25",
+   "t_amal": "48:27",
+   "kind": "vocab-A",
+   "tier": 1,
+   "bucket": null,
+   "medi_said": "Uh, متى؟",
+   "amal_said": "مرتاح is relaxed.",
+   "wrong": "متى",
+   "right": "مفتوح",
+   "why_check": [
+    "the transcript under it is disputed (engine wrote something else)"
+   ],
+   "check": "audio",
+   "stage": "needs the second judge (audio)",
+   "second_judge": null,
+   "listen_from": "48:15",
+   "listen_to": "48:47"
+  },
+  {
+   "uid": "FA-c14fcffd",
+   "date": "2026-12-03",
+   "t": "57:20",
+   "t_amal": "57:23",
+   "kind": "grammar",
+   "tier": null,
+   "bucket": "B8",
+   "medi_said": "آآآ، khatiti daiman hakiti ... daiman، دaiman yekoon، دaiman akoon، tekoon.",
+   "amal_said": "لا، لا. احكيلي.",
+   "wrong": "دaiman yekoon، دaiman akoon، tekoon",
+   "right": "دايمًا بتحكيلي",
+   "why_check": [
+    "decided by the third reader alone, in one pass only"
+   ],
+   "check": "audio or human",
+   "stage": "needs the second judge (audio)",
+   "second_judge": null,
+   "listen_from": "57:10",
+   "listen_to": "57:43"
   }
  ]
 }

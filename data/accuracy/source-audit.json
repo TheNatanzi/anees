@@ -3771,6 +3771,100 @@
     "human_listened_s": 0
    },
    "gap_fill": []
+  },
+  "2026-12-03": {
+   "date": "2026-12-03",
+   "lesson_s": 3798.0,
+   "attribution": "per-speaker-tracks",
+   "timing": "engine",
+   "people": {
+    "Medi": {
+     "segments": [
+      {
+       "offset": 0.024,
+       "duration_s": 3795.4,
+       "status": "ok",
+       "file": "Medi_Natanzi-d04ffec8e2f228c1.mp3"
+      }
+     ],
+     "audio_s": 3795.3,
+     "audio_pct": 99.9,
+     "no_audio": [],
+     "lost_segments": [],
+     "lines": 618,
+     "first_line": 5.2,
+     "speech_s": 1138.7,
+     "speech_transcribed_pct": 96.3,
+     "untranscribed_s": 41.8,
+     "holes": [],
+     "empty_audio": []
+    },
+    "Amal": {
+     "segments": [
+      {
+       "offset": 4.204,
+       "duration_s": 585.8,
+       "status": "ok",
+       "file": "Amal_Abusrour-8b3197eb72354aed.mp3"
+      },
+      {
+       "offset": 590.924,
+       "duration_s": 3196.6,
+       "status": "ok",
+       "file": "Amal_Abusrour-d2c15edf794b79e9.mp3"
+      }
+     ],
+     "audio_s": 3782.3,
+     "audio_pct": 99.6,
+     "no_audio": [
+      [
+       3787.5,
+       3798.1
+      ]
+     ],
+     "lost_segments": [],
+     "lines": 455,
+     "first_line": 6.78,
+     "speech_s": 970.1,
+     "speech_transcribed_pct": 99.5,
+     "untranscribed_s": 4.8,
+     "holes": [],
+     "empty_audio": []
+    }
+   },
+   "flags": [
+    {
+     "who": null,
+     "kind": "labels-doubtful",
+     "text": "speaker labels agree with an independent check on only 85.3 % of 882 lines (own-track loudness (each labelled line: is the labelled person's own track >= 6 dB louder?))"
+    }
+   ],
+   "recording": "per-person tracks",
+   "swap_check": {
+    "method": "own-track loudness (each labelled line: is the labelled person's own track >= 6 dB louder?)",
+    "checked": 882,
+    "agree_pct": 85.3,
+    "by_person": {
+     "Medi": {
+      "own_track_louder": 498,
+      "other_track_louder": 40
+     },
+     "Amal": {
+      "own_track_louder": 254,
+      "other_track_louder": 90
+     }
+    },
+    "cutoffs": {
+     "swapped_below": 50.0,
+     "doubtful_below": 90.0
+    }
+   },
+   "asr_review": {
+    "second_model_excerpts": 0,
+    "second_model_s": 0,
+    "human_listened_s": 0
+   },
+   "gap_fill": []
   }
  },
  "about": "Per lesson x per person source audit (scripts/source_audit.py): audio present, speech on each person's own track, untranscribed speech, independent speaker-label check, ASR review. Read by scripts/accuracy_gates.py.",
@@ -3781,5 +3875,5 @@
   "loud_db": 6.0,
   "speech": "own-track frame energy > max(20th percentile + 15 dB, -50 dBFS), 0.1-s frames"
  },
- "built": "2026-12-02T18:57:24-08:00"
+ "built": "2026-12-03T18:44:15-08:00"
 }
