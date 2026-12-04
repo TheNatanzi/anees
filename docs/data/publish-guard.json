@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-03T18:05:42-08:00",
+ "updated": "2026-12-03T19:12:57-08:00",
  "result": "pass",
- "source": "hourly: tutor refresh",
- "checked_commit": "c2dda687ae75",
- "secs": 258.0,
+ "source": "hourly: lessons 2026-12-03",
+ "checked_commit": "08366110dd6f",
+ "secs": 236.2,
  "checks": [
   {
    "id": "step_failures",
@@ -17,7 +17,7 @@
    "id": "clean_tree",
    "required": true,
    "ok": true,
-   "secs": 0.1,
+   "secs": 0.2,
    "what": "what is checked is exactly what gets published",
    "detail": "nothing uncommitted under docs, data/full-audit-2026-09-26.json, data/accuracy, RULE-BOOK.md, data/lesson-work/ledger, data/lesson-work/ledger-amal.json"
   },
@@ -25,15 +25,15 @@
    "id": "json_data",
    "required": true,
    "ok": true,
-   "secs": 3.7,
+   "secs": 4.5,
    "what": "every docs/data JSON file parses and has its shape",
-   "detail": "210 JSON files parse"
+   "detail": "213 JSON files parse"
   },
   {
    "id": "rule_registry",
    "required": true,
    "ok": true,
-   "secs": 2.5,
+   "secs": 2.9,
    "what": "every correction is a registry entry whose rule is proven: code + a guard test, or the readers' brief + a real moment (RULES.md S6, rules/registry.json)",
    "detail": "rule_registry: OK - 286 rules: enforced 194 (code 185, brief 9), written 72, moment-only 12, needs Medi 0, superseded 8"
   },
@@ -41,9 +41,9 @@
    "id": "lesson_coverage",
    "required": true,
    "ok": true,
-   "secs": 1.1,
+   "secs": 1.2,
    "what": "every lesson reaches every page (Lessons, Word Bank, Grammar, Progress, audio)",
-   "detail": "all 41 lessons reach every page"
+   "detail": "all 42 lessons reach every page"
   },
   {
    "id": "review_done",
@@ -51,7 +51,7 @@
    "ok": true,
    "secs": 0.0,
    "what": "every lesson has a finished same-day review",
-   "detail": "all 41 lessons reviewed"
+   "detail": "all 42 lessons reviewed"
   },
   {
    "id": "lesson_type_read",
@@ -59,7 +59,7 @@
    "ok": true,
    "secs": 0.0,
    "what": "no default lesson type shown as a reading",
-   "detail": "every lesson type was read (41 lessons)"
+   "detail": "every lesson type was read (42 lessons)"
   },
   {
    "id": "taught_words_cross_check",
@@ -67,13 +67,13 @@
    "ok": true,
    "secs": 1.0,
    "what": "every Tutor new word of a lesson is in its taught words (or says why not); no off-lesson window hides Amal teaching",
-   "detail": "31 lesson type read(s) cover their Tutor new words; no off-lesson window has Amal teaching"
+   "detail": "32 lesson type read(s) cover their Tutor new words; no off-lesson window has Amal teaching"
   },
   {
    "id": "lesson_ledger",
    "required": true,
    "ok": true,
-   "secs": 8.6,
+   "secs": 9.5,
    "what": "LS-11 one lesson ledger: every number on Lessons, Word Bank and Grammar is a count over the marked transcript; every producer item is one mark; every disagreement is settled by a rule or listed for Medi",
    "detail": "ledger: OK"
   },
@@ -81,7 +81,7 @@
    "id": "accuracy_gates",
    "required": true,
    "ok": true,
-   "secs": 2.5,
+   "secs": 2.9,
    "what": "Lessons, Word Bank, Grammar and the audit agree; verified only above the 95% agreement bar",
    "detail": "accuracy check: OK"
   },
@@ -89,31 +89,31 @@
    "id": "check_numbers",
    "required": true,
    "ok": true,
-   "secs": 5.1,
+   "secs": 5.2,
    "what": "every number shown on every page is recomputed from raw and matches",
-   "detail": "numbers: OK 1437 checks"
+   "detail": "numbers: OK 1465 checks"
   },
   {
    "id": "check_rules",
    "required": true,
    "ok": true,
-   "secs": 10.0,
+   "secs": 12.7,
    "what": "the standing rules (RULES.md + Medi's rules) hold in the data (worker D, eng-audit-d)",
-   "detail": "...5 checked) | PASS block  AMAL-onsite         0  Amal's pages and Tutor data link only to Anees itself (no claude.ai, Google Docs/Drive or other login-only site)"
+   "detail": "...0 checked) | PASS block  AMAL-onsite         0  Amal's pages and Tutor data link only to Anees itself (no claude.ai, Google Docs/Drive or other login-only site)"
   },
   {
    "id": "check_pages",
    "required": true,
    "ok": true,
-   "secs": 13.7,
+   "secs": 15.8,
    "what": "page health: links, audio clips, no blank numbers (worker F)",
-   "detail": "pages OK: 95 pages, every link, data file and clip resolves (0 references to unpublished clips play from the full lesson recording)"
+   "detail": "pages OK: 96 pages, every link, data file and clip resolves (0 references to unpublished clips play from the full lesson recording)"
   },
   {
    "id": "arabizi_gaps",
    "required": true,
    "ok": true,
-   "secs": 2.2,
+   "secs": 3.1,
    "what": "no Arabic-only word on the error cards (RULES.md S1)",
    "detail": "arabizi gaps on error cards and transcript lines: 0 words, 0 uses"
   },
@@ -121,7 +121,7 @@
    "id": "recordings_complete",
    "required": true,
    "ok": true,
-   "secs": 1.4,
+   "secs": 1.8,
    "what": "freshness: every recording of every lesson in the raw archive (ANEES_RAW) is transcribed - none dropped (rule TR-17)",
    "detail": "recordings: every recording of every lesson is transcribed"
   },
@@ -129,23 +129,23 @@
    "id": "tests_py",
    "required": true,
    "ok": false,
-   "secs": 180.0,
+   "secs": 152.7,
    "what": "fast offline tests on the committed data (no network, no paid API)",
-   "detail": "timed out after 180 s"
+   "detail": "exit 1: FAILED tests/test_meet_chat.py::test_pg_47_meet_chat_is_in_the_transcript_in_its_own_colour | 1 failed, 993 passed, 1 skipped, 3 xfailed in 148.66s (0:02:28)"
   },
   {
    "id": "tests_node",
    "required": true,
    "ok": true,
-   "secs": 9.1,
+   "secs": 9.4,
    "what": "page math tests (FSRS, word bank, flashcard stats, the guard's own status line)",
-   "detail": "ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 8973.233"
+   "detail": "ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 9330.4953"
   },
   {
    "id": "rehear_rows",
    "required": true,
    "ok": true,
-   "secs": 14.0,
+   "secs": 10.8,
    "what": "every Gemini re-hear row (TR-22, by: gemini-rehear) changes exactly its own line to its planned text and no other line, on the page builder's own lines; a lesson marked 'Second listen: applied' holds exactly its plan's rows (PG-27)",
    "detail": "rehear rows: OK"
   },
@@ -153,7 +153,7 @@
    "id": "review_freshness",
    "required": false,
    "ok": false,
-   "secs": 2.0,
+   "secs": 1.3,
    "what": "the two readers read the transcript the pages show now",
    "detail": "2026-10-05: transcript changed after the readers read it; 2026-10-06: transcript changed after the readers read it; 2026-10-08: transcript changed after the readers read it; 2026-10-09: transcript changed after the readers read it; 2026-10-10: transcript changed after the readers read it; 2026-10-12: transcript changed after the readers read it; 2026-10-14: transcript changed after the readers read it; 2026-10-27: transcript changed after the readers read it; 2026-10-28: transcript changed after the readers read it"
   },
@@ -161,32 +161,31 @@
    "id": "data_freshness",
    "required": false,
    "ok": true,
-   "secs": 0.7,
+   "secs": 0.1,
    "what": "the pages are not older than their newest source (raw lessons, Amal trigger, last publish)",
    "detail": "every lesson in the raw archive is on the site; Amal trigger, Amal's word Doc and publishing are current"
   },
   {
    "id": "medi_corrections",
    "required": false,
-   "ok": false,
+   "ok": true,
    "secs": 0.1,
    "what": "Medi's transcript corrections: none orphaned, held or quarantined, no rule paused by probation (PR-15; a warning only, never blocks)",
-   "detail": "exit 1: mirror older than 2 h (run: python scripts/medi_corrections.py pull)"
+   "detail": "corrections: none orphaned, none held, no paused rule"
   },
   {
    "id": "foreign_script",
    "required": false,
    "ok": false,
-   "secs": 0.4,
+   "secs": 0.9,
    "what": "no transcript line shows the engine's language switch (Chinese/Japanese/Russian/Hebrew/Hindi letters) unfixed (TR-25; a warning only)",
-   "detail": "exit 1: ...ودا сода is قهوة، right? على، sorry، '; 2026-11-28 2564.5 'الممرض أو الـ دكتور، да.'; 2026-11-28 3240.91 'So سوت علا، no سوت، اه ви-- no سوت علا، '; 2026-12-01 1468.68 'عياד-- عيادة هي مكتب الدكتور.'; 2026-12-01 2145.39 'أ ク ラ ブ المراض.'; 2026-12-01 2149.07 \"Oh, that's right. Plural. أ ク ラ ブ المرا-\""
+   "detail": "exit 1: ...-28 2564.5 'الممرض أو الـ دكتور، да.'; 2026-11-28 3240.91 'So سوت علا، no سوت، اه ви-- no سوت علا، '; 2026-12-01 1468.68 'عياד-- عيادة هي مكتب الدكتور.'; 2026-12-01 2145.39 'أ ク ラ ブ المراض.'; 2026-12-01 2149.07 \"Oh, that's right. Plural. أ ク ラ ブ المرا-\"; 2026-12-03 1422.09 'خالة رناد. זה خالة رناد؟'"
   }
  ],
  "warnings": [
-  "tests_py: timed out after 180 s",
+  "tests_py: exit 1: FAILED tests/test_meet_chat.py::test_pg_47_meet_chat_is_in_the_transcript_in_its_own_colour | 1 failed, 993 passed, 1 skipped, 3 xfailed in 148.66s (0:02:28)",
   "review_freshness: 2026-10-05: transcript changed after the readers read it; 2026-10-06: transcript changed after the readers read it; 2026-10-08: transcript changed after the readers read it; 2026-10-09: transcript changed after the readers read it; 2026-10-10: transcript changed after the readers read it; 2026-10-12: transcript changed after the readers read it; 2026-10-14: transcript changed after the readers read it; 2026-10-27: transcript changed after the readers read it; 2026-10-28: transcript changed after the readers read it",
-  "medi_corrections: exit 1: mirror older than 2 h (run: python scripts/medi_corrections.py pull)",
-  "foreign_script: exit 1: ...ودا сода is قهوة، right? على، sorry، '; 2026-11-28 2564.5 'الممرض أو الـ دكتور، да.'; 2026-11-28 3240.91 'So سوت علا، no سوت، اه ви-- no سوت علا، '; 2026-12-01 1468.68 'عياד-- عيادة هي مكتب الدكتور.'; 2026-12-01 2145.39 'أ ク ラ ブ المراض.'; 2026-12-01 2149.07 \"Oh, that's right. Plural. أ ク ラ ブ المرا-\""
+  "foreign_script: exit 1: ...-28 2564.5 'الممرض أو الـ دكتور، да.'; 2026-11-28 3240.91 'So سوت علا، no سوت، اه ви-- no سوت علا، '; 2026-12-01 1468.68 'عياד-- عيادة هي مكتب الدكتور.'; 2026-12-01 2145.39 'أ ク ラ ブ المراض.'; 2026-12-01 2149.07 \"Oh, that's right. Plural. أ ク ラ ブ المرا-\"; 2026-12-03 1422.09 'خالة رناد. זה خالة رناد؟'"
  ],
  "last_block": {
   "at": "2026-12-02T14:21:53-08:00",
