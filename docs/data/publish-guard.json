@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-04T06:35:22-08:00",
+ "updated": "2026-12-04T20:01:39-08:00",
  "result": "pass",
- "source": "amal trigger",
- "checked_commit": "e24e9bb74bc6",
- "secs": 231.5,
+ "source": "hourly: lessons 2026-12-04",
+ "checked_commit": "654ee9d8c800",
+ "secs": 242.5,
  "checks": [
   {
    "id": "step_failures",
@@ -25,15 +25,15 @@
    "id": "json_data",
    "required": true,
    "ok": true,
-   "secs": 3.9,
+   "secs": 4.7,
    "what": "every docs/data JSON file parses and has its shape",
-   "detail": "213 JSON files parse"
+   "detail": "216 JSON files parse"
   },
   {
    "id": "rule_registry",
    "required": true,
    "ok": true,
-   "secs": 2.7,
+   "secs": 2.8,
    "what": "every correction is a registry entry whose rule is proven: code + a guard test, or the readers' brief + a real moment (RULES.md S6, rules/registry.json)",
    "detail": "rule_registry: OK - 286 rules: enforced 194 (code 185, brief 9), written 72, moment-only 12, needs Medi 0, superseded 8"
   },
@@ -41,9 +41,9 @@
    "id": "lesson_coverage",
    "required": true,
    "ok": true,
-   "secs": 1.2,
+   "secs": 1.1,
    "what": "every lesson reaches every page (Lessons, Word Bank, Grammar, Progress, audio)",
-   "detail": "all 42 lessons reach every page"
+   "detail": "all 43 lessons reach every page"
   },
   {
    "id": "review_done",
@@ -51,7 +51,7 @@
    "ok": true,
    "secs": 0.0,
    "what": "every lesson has a finished same-day review",
-   "detail": "all 42 lessons reviewed"
+   "detail": "all 43 lessons reviewed"
   },
   {
    "id": "lesson_type_read",
@@ -59,21 +59,21 @@
    "ok": true,
    "secs": 0.0,
    "what": "no default lesson type shown as a reading",
-   "detail": "every lesson type was read (42 lessons)"
+   "detail": "every lesson type was read (43 lessons)"
   },
   {
    "id": "taught_words_cross_check",
    "required": true,
    "ok": true,
-   "secs": 1.3,
+   "secs": 1.0,
    "what": "every Tutor new word of a lesson is in its taught words (or says why not); no off-lesson window hides Amal teaching",
-   "detail": "32 lesson type read(s) cover their Tutor new words; no off-lesson window has Amal teaching"
+   "detail": "33 lesson type read(s) cover their Tutor new words; no off-lesson window has Amal teaching"
   },
   {
    "id": "lesson_ledger",
    "required": true,
    "ok": true,
-   "secs": 15.6,
+   "secs": 10.7,
    "what": "LS-11 one lesson ledger: every number on Lessons, Word Bank and Grammar is a count over the marked transcript; every producer item is one mark; every disagreement is settled by a rule or listed for Medi",
    "detail": "ledger: OK"
   },
@@ -81,7 +81,7 @@
    "id": "accuracy_gates",
    "required": true,
    "ok": true,
-   "secs": 2.8,
+   "secs": 3.7,
    "what": "Lessons, Word Bank, Grammar and the audit agree; verified only above the 95% agreement bar",
    "detail": "accuracy check: OK"
   },
@@ -89,31 +89,31 @@
    "id": "check_numbers",
    "required": true,
    "ok": true,
-   "secs": 7.0,
+   "secs": 5.9,
    "what": "every number shown on every page is recomputed from raw and matches",
-   "detail": "numbers: OK 1465 checks"
+   "detail": "numbers: OK 1493 checks"
   },
   {
    "id": "check_rules",
    "required": true,
    "ok": true,
-   "secs": 11.7,
+   "secs": 10.8,
    "what": "the standing rules (RULES.md + Medi's rules) hold in the data (worker D, eng-audit-d)",
-   "detail": "...0 checked) | PASS block  AMAL-onsite         0  Amal's pages and Tutor data link only to Anees itself (no claude.ai, Google Docs/Drive or other login-only site)"
+   "detail": "...6 checked) | PASS block  AMAL-onsite         0  Amal's pages and Tutor data link only to Anees itself (no claude.ai, Google Docs/Drive or other login-only site)"
   },
   {
    "id": "check_pages",
    "required": true,
    "ok": true,
-   "secs": 13.6,
+   "secs": 13.2,
    "what": "page health: links, audio clips, no blank numbers (worker F)",
-   "detail": "pages OK: 96 pages, every link, data file and clip resolves (0 references to unpublished clips play from the full lesson recording)"
+   "detail": "pages OK: 97 pages, every link, data file and clip resolves (0 references to unpublished clips play from the full lesson recording)"
   },
   {
    "id": "arabizi_gaps",
    "required": true,
    "ok": true,
-   "secs": 2.9,
+   "secs": 2.3,
    "what": "no Arabic-only word on the error cards (RULES.md S1)",
    "detail": "arabizi gaps on error cards and transcript lines: 0 words, 0 uses"
   },
@@ -121,31 +121,31 @@
    "id": "recordings_complete",
    "required": true,
    "ok": true,
-   "secs": 1.5,
+   "secs": 1.0,
    "what": "freshness: every recording of every lesson in the raw archive (ANEES_RAW) is transcribed - none dropped (rule TR-17)",
    "detail": "recordings: every recording of every lesson is transcribed"
   },
   {
    "id": "tests_py",
    "required": true,
-   "ok": true,
-   "secs": 146.0,
+   "ok": false,
+   "secs": 164.1,
    "what": "fast offline tests on the committed data (no network, no paid API)",
-   "detail": ".................. [ 93%] | ..............................................................           [100%] | 994 passed, 1 skipped, 3 xfailed in 142.25s (0:02:22)"
+   "detail": "exit 1: FAILED tests/test_repeats_coverage.py::test_ws_30_10_08_08_36_every_word_of_his_outfit_line_is_credited | 1 failed, 994 passed, 1 skipped, 3 xfailed in 160.97s (0:02:40)"
   },
   {
    "id": "tests_node",
    "required": true,
-   "ok": true,
-   "secs": 9.6,
+   "ok": false,
+   "secs": 8.5,
    "what": "page math tests (FSRS, word bank, flashcard stats, the guard's own status line)",
-   "detail": "ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 9536.9421"
+   "detail": "exit 1: ✖ adjectives retain documented M/F and plural forms in one group (3.537ms) | }"
   },
   {
    "id": "rehear_rows",
    "required": true,
    "ok": true,
-   "secs": 10.2,
+   "secs": 10.9,
    "what": "every Gemini re-hear row (TR-22, by: gemini-rehear) changes exactly its own line to its planned text and no other line, on the page builder's own lines; a lesson marked 'Second listen: applied' holds exactly its plan's rows (PG-27)",
    "detail": "rehear rows: OK"
   },
@@ -153,25 +153,25 @@
    "id": "review_freshness",
    "required": false,
    "ok": false,
-   "secs": 0.7,
+   "secs": 0.9,
    "what": "the two readers read the transcript the pages show now",
    "detail": "2026-10-05: transcript changed after the readers read it; 2026-10-06: transcript changed after the readers read it; 2026-10-08: transcript changed after the readers read it; 2026-10-09: transcript changed after the readers read it; 2026-10-10: transcript changed after the readers read it; 2026-10-12: transcript changed after the readers read it; 2026-10-14: transcript changed after the readers read it; 2026-10-27: transcript changed after the readers read it; 2026-10-28: transcript changed after the readers read it; 2026-12-03: transcript changed after the readers read it"
   },
   {
    "id": "data_freshness",
    "required": false,
-   "ok": true,
+   "ok": false,
    "secs": 0.0,
    "what": "the pages are not older than their newest source (raw lessons, Amal trigger, last publish)",
-   "detail": "every lesson in the raw archive is on the site; Amal trigger, Amal's word Doc and publishing are current"
+   "detail": "nothing published for 13 h (3 blocked pushes; last: lesson_ledger: exit 1: 2026-12-01: Word Bank audit has 165 Correct, the ledger 163 | 2026-12-03: Word Bank audit has 241)"
   },
   {
    "id": "medi_corrections",
    "required": false,
-   "ok": false,
+   "ok": true,
    "secs": 0.1,
    "what": "Medi's transcript corrections: none orphaned, held or quarantined, no rule paused by probation (PR-15; a warning only, never blocks)",
-   "detail": "exit 1: mirror older than 2 h (run: python scripts/medi_corrections.py pull)"
+   "detail": "corrections: none orphaned, none held, no paused rule"
   },
   {
    "id": "foreign_script",
@@ -183,19 +183,21 @@
   }
  ],
  "warnings": [
+  "tests_py: exit 1: FAILED tests/test_repeats_coverage.py::test_ws_30_10_08_08_36_every_word_of_his_outfit_line_is_credited | 1 failed, 994 passed, 1 skipped, 3 xfailed in 160.97s (0:02:40)",
+  "tests_node: exit 1: ✖ adjectives retain documented M/F and plural forms in one group (3.537ms) | }",
   "review_freshness: 2026-10-05: transcript changed after the readers read it; 2026-10-06: transcript changed after the readers read it; 2026-10-08: transcript changed after the readers read it; 2026-10-09: transcript changed after the readers read it; 2026-10-10: transcript changed after the readers read it; 2026-10-12: transcript changed after the readers read it; 2026-10-14: transcript changed after the readers read it; 2026-10-27: transcript changed after the readers read it; 2026-10-28: transcript changed after the readers read it; 2026-12-03: transcript changed after the readers read it",
-  "medi_corrections: exit 1: mirror older than 2 h (run: python scripts/medi_corrections.py pull)",
+  "data_freshness: nothing published for 13 h (3 blocked pushes; last: lesson_ledger: exit 1: 2026-12-01: Word Bank audit has 165 Correct, the ledger 163 | 2026-12-03: Word Bank audit has 241)",
   "foreign_script: exit 1: ...-28 2564.5 'الممرض أو الـ دكتور، да.'; 2026-11-28 3240.91 'So سوت علا، no سوت، اه ви-- no سوت علا، '; 2026-12-01 1468.68 'عياד-- عيادة هي مكتب الدكتور.'; 2026-12-01 2145.39 'أ ク ラ ブ المراض.'; 2026-12-01 2149.07 \"Oh, that's right. Plural. أ ク ラ ブ المرا-\"; 2026-12-03 1422.09 'خالة رناد. זה خالة رناد؟'"
  ],
  "last_block": {
-  "at": "2026-12-03T19:28:30-08:00",
-  "source": "lesson_pipeline: Lesson 2099-01-01: report page + clips",
+  "at": "2026-12-04T18:20:41-08:00",
+  "source": "hourly: tutor refresh",
   "outcome": "blocked",
-  "sha": null,
-  "reason": "lesson_coverage: 42 gap(s): 2026-08-25 missing from: lesson audio (nothing committed under docs/lessons/<date>/audio/); 2026-09-04 missing from: lesson audio (nothing committed under docs/lessons/<date>/audio/); 2026-09-05 missing from: lesson audio (nothing committed under docs/lessons/<date>/audio/); 2026-09-10 missing from: lesson audio (nothing committed under docs/lessons/<date>/audio/); 2026-09-11 missing from: lesson audio (nothing committed under docs/lessons/<date>/audio/); 2026-09-14 missing from: lesson audio (nothing committed under docs/lessons/<date>/audio/) (+36 more)",
-  "secs": 5.7,
-  "commits_waiting": ""
+  "sha": "bd5224c83c29ed14b17ad1480cdf2b4aae9e846d",
+  "reason": "lesson_ledger: exit 1: 2026-12-01: Word Bank audit has 165 Correct, the ledger 163 | 2026-12-03: Word Bank audit has 241 Correct, the ledger 239 | ledger: FAIL 22 problem(s); accuracy_gates: exit 1: ...OBLEM 2026-12-01: Lessons words.right=163 but the Word Bank audit has 165 Correct | PROBLEM 2026-12-03: Lessons words.right=239 but the Word Bank audit has 241 Correct | accuracy check: 21 problem(s) - do not publish. First: 2026-09-10: Lessons words.right=193 but the Word Bank audit has 194 Correct; check_numbers: exit 1: numbers: FAIL 2026-09-10: the Word Bank scores 194 right word uses, the Lessons page 193 (+21 more); check_rules: exit 1: ... pinned runs use the pinned model (1449 checked) | PASS block  AI-paid-logged      0  Every paid AI call since 2026-09-28 has a run line (810 checked) | PASS block  AMAL-onsite         0  Amal's pages and Tutor data link only to Anees itself (no claude.ai, Google Docs/Drive or other login-only site); check_pages: exit 1: pages NOT OK: 6 dead audio clip problems. First: lessons/2026-09-26.html: plays clips from data/word-bank-audit.json (1 missing, e.g. lessons/2026-09-26/clips/context-c16c3522ea3b5afb.mp3) but does not load js/clip-fallback.js, so they are silent",
+  "secs": 262.9,
+  "commits_waiting": "3"
  },
- "blocks_before_this_pass": 0,
+ "blocks_before_this_pass": 3,
  "note": "Written only when every required check passed, right before the push. When a check fails the hourly job does not publish, so this page keeps showing the last pass until the next one; the reason for a block is in the hourly log (C:/dev/anees/data/lessons/hourly.log) and in data/publish-guard/state.json on the PC, and appears here as \"last block\" once a later run passes."
 }
