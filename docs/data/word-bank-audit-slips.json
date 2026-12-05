@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:41:09-08:00",
+ "updated": "2026-12-04T18:11:02-08:00",
  "version": 1,
  "about": "Word slips from the full audit (data/full-audit-2026-09-26.json) that are on Medi’s list, as Word Bank events. Built by scripts/build_lessons_page_data.py (pass 2 of scripts/lessons_page_node.cjs); every page that scores words appends these to the lesson evidence. unplaced = on-list slips the Word Bank has no form for; they count on the Lessons page only.",
  "events": [
@@ -538,7 +538,7 @@
   {
    "id": "audit:FA-8095eaa6",
    "word_key": "mut3eb",
-   "entry_id": "mut3eb:word",
+   "entry_id": "mut3eb:singular",
    "lesson_date": "2026-09-05",
    "t_start": 1438,
    "t_end": 1438,
@@ -1507,7 +1507,7 @@
   {
    "id": "audit:FA-2892100b",
    "word_key": "mut3eb",
-   "entry_id": "mut3eb:word",
+   "entry_id": "mut3eb:singular",
    "lesson_date": "2026-09-18",
    "t_start": 1317,
    "t_end": 1317,
@@ -5797,6 +5797,25 @@
    "reason": "Asked for 'heavy' he said خفيف (light); Amal told him it means light, he then said تعيل (ثقيل).",
    "source": "audit-2026-09-26",
    "audit_uid": "FA-27f604bf"
+  },
+  {
+   "id": "audit:FA-47df7a1b",
+   "word_key": "ana basare5",
+   "entry_id": "ana basare5:present",
+   "lesson_date": "2026-12-03",
+   "t_start": 3621,
+   "t_end": 3621,
+   "speaker": "Medi",
+   "spoken": true,
+   "review_locked": true,
+   "classification": "lexical",
+   "assessment": "helped",
+   "vocab_points": 0.5,
+   "text": "برخت",
+   "said": "Was it برخت؟ برخ-- / أنا نسيتو.",
+   "reason": "He asked 'Was it برخت?' and said 'أنا نسيتو' (I forgot it); Amal supplied بصرخ.",
+   "source": "audit-2026-09-26",
+   "audit_uid": "FA-47df7a1b"
   }
  ],
  "unplaced": [
@@ -6801,6 +6820,28 @@
    "kind": "wrong",
    "said": "بتحب تكون مشفى",
    "wrong": "مشفى",
+   "why": "which list word it is waits for a reader (the automatic match was part)",
+   "keyed_by": "auto-part"
+  },
+  {
+   "uid": "FA-a627b8cd",
+   "date": "2026-12-03",
+   "t": 3141,
+   "key": "ana basare5",
+   "kind": "asked",
+   "said": "I need to learn the verb \"yell.\"",
+   "wrong": "yell (English)",
+   "why": "which list word it is waits for a reader (the automatic match was part)",
+   "keyed_by": "auto-part"
+  },
+  {
+   "uid": "FA-703fce50",
+   "date": "2026-12-03",
+   "t": 3225,
+   "key": "ana basare5",
+   "kind": "wrong",
+   "said": "خطيبتي بتشخ-- بوظه.",
+   "wrong": "بتشخ-- بوظه",
    "why": "which list word it is waits for a reader (the automatic match was part)",
    "keyed_by": "auto-part"
   }
