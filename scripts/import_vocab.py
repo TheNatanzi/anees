@@ -116,6 +116,10 @@ def arabizi_forms(s):
     base = parts[0]
     out = [base]
     for p in parts[1:]:
+        # A short suffix replaces the ending of the word right before it: Amal's 2026-12-04 Doc row
+        # "Baared / Baarde/a" means Baarde or Baarda, not Baared+a ("Baareda").
+        if len(p) <= 2 and len(out[-1]) > 3:
+            base = out[-1]
         if len(p) <= 2 and len(base) > 3:          # feminine / short suffix variant
             out.append(re.sub(r'[aeiou]?$', '', base) + p if base[-1:] in 'aeiou' else base + p)
         else:

@@ -287,6 +287,19 @@ def main():
         variants=arabizi_forms(r['arabizi']);base=variants[0]
         ar_parts=[x.strip() for x in r['arabic'].split('/')]
         male_ar=ar_parts[0]
+        # Amal 2026-12-04 dropped her separate "(P)" rows and writes the plural last on the row itself:
+        # "Aswad / Sowda / Sood" = "أسود / سودة / سود", "Zaki / Zakiyye/a / Azkiya" = "ذكي/ة / أذكياء". The last spelling is
+        # the plural when the last " / "-separated Arabic is a whole word that is neither the masculine nor feminine (ة / ا).
+        inline_plural=None
+        ar_spaced=[x.strip() for x in re.split(r'\s+/\s+',r['arabic']) if x.strip()]
+        if not marker(r) and len(variants)>=3 and len(ar_spaced)>=2:
+            p_ar=ar_spaced[-1]
+            # The plural spelling is the row's last " / " piece ("Azraq/2 / Zarq/2a / Zoro2" -> Zoro2), not the last
+            # expanded variant (q/2 expansion reorders those).
+            p_forms=arabizi_forms([x.strip() for x in re.split(r'\s+/\s+',r['arabizi']) if x.strip()][-1])
+            if '/' not in p_ar and p_ar!=male_ar and not re.search(r'[ةا]$',p_ar) and base not in p_forms:
+                inline_plural=(p_forms[0],p_ar);variants=[v for v in variants if v not in p_forms]
+                ar_parts=[x.strip() for x in ' / '.join(ar_spaced[:-1]).split('/')]
         gender_forms=[];singular_keys=[k];keys=[k]
         female_rows=[x for x in adjectives if marker(x)=='f' and same_meaning(x,r) and x['subtopic']==r['subtopic']]
         if marker(r)=='m' and len(female_rows)==1:
@@ -302,6 +315,12 @@ def main():
                 female_ar=''
                 if len(ar_parts)>1:
                     female_ar=male_ar+'ة' if ar_parts[-1]=='ة' else ar_parts[-1]
+                    # Amal 2026-12-04 added the plural to "Aswad / Sowda / Sood" = "أسود / سودة / سود": when the Doc
+                    # gives one Arabic per spelling, the feminine Arabic is the one in the feminine spelling's slot.
+                    # A bare ة in that slot is the suffix shorthand ("منيح/ة / مناح" = منيحة).
+                    if len(ar_parts)==len(variants) and fem[0] in variants:
+                        slot=ar_parts[variants.index(fem[0])]
+                        female_ar=male_ar+'ة' if slot=='ة' else slot
                 gender_forms=[{'person':'Masculine','word':base,'arabic':male_ar,'provenance':'document'},
                               {'person':'Feminine','word':' / '.join(fem),'arabic':female_ar,'provenance':'document'}]
                 # Amal 2026-12-02 merged "Baared (M)" + "Baarda (F)" into one Doc row "Baared / Baarda": the old
@@ -326,6 +345,10 @@ def main():
             if pk:
                 entries.append({'id':k+':plural','label':'Plural','word':p_row['arabizi'],'arabic':p_row['arabic'],'keys':[pk],'persons':[],'provenance':'document','uses':[]})
                 keys.append(pk);display_forms.append({'person':'Plural','word':p_row['arabizi'],'arabic':p_row['arabic'],'provenance':'document'})
+        elif inline_plural and not plural_rows:
+            # Same Doc row as the singular, so no key of its own (the row's key already sits on the singular entry).
+            entries.append({'id':k+':plural','label':'Plural','word':inline_plural[0],'arabic':inline_plural[1],'keys':[],'persons':[],'provenance':'document','uses':[]})
+            display_forms.append({'person':'Plural','word':inline_plural[0],'arabic':inline_plural[1],'provenance':'document'})
         claimed.update(keys)
         groups.append({'id':k,'key':k,'keys':list(dict.fromkeys(keys)),'name':base,'arabic':male_ar,'english':r['english'],
                        'topic':r['topic'],'type':'Adjective','entries':entries,'display_forms':display_forms,'root':'','pattern':''})

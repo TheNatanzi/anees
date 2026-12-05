@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:54:07-08:00",
+ "updated": "2026-12-04T20:27:13-08:00",
  "method": "    python scripts/build_lessons_page_data.py            -> docs/data/lessons.json + docs/data/lessons/<date>.json\n    python scripts/build_lessons_page_data.py --dump D   -> print a condensed transcript of lesson D (for reading)\n\nEverything is on the LESSON CLOCK = the audio the lesson page plays (docs/lessons/<date>/audio/...).\nWord timings come from the raw engine files, put on that clock by calibrating against the page itself:\nevery page line carries data-t (its first word's time on the page audio) and data-row\n(<source>:row:<index into that source's Scribe words>), so offset = data-t - words[index].start, which is\nconstant per track (checked: spread < 0.02 s).\n\nSources per lesson (C:/dev/anees/data/lessons/<date>/):\n  per-speaker Scribe (scribe_Medi.json / scribe_Amal.json [+ scribe_Amal_seg33.json on 09-15])  09-11 .. 09-23 except 09-18\n  one diarized Scribe (scribe.json), speaker taken from the page line each word falls in         09-18\n  words_labeled.json (already on the lesson clock, speaker labelled)                              08-25, 09-04, 09-05\n  nothing with word timings (page has line start times only)                                       09-10 -> timing metrics null\n  + data/backfill/gapfill/<date>/gapfill_<side>.json: a side whose track was empty, recovered from the mixed Meet\n    recording or the person's own late-transcribed track (scripts/fill_meet_gaps.py); its lines join the turns tagged\n    gap_fill + source (+ from_meet for Meet lines), its words join the timings.\n\nWord scores run the Word Bank page's own JS (scripts/lessons_page_node.cjs) so they count exactly like it.\nGrammar mistakes = the 2026-09-24 hand sweep (data/grammar-sweep-2026-09-24.json), speaking rows in an\napproved bucket (docs/data/grammar-buckets.json) + unfiled rows in NEW-B18 (approved as B18).\nGrammar uses = docs/data/grammar-usage.json (owned by another worker; read at build time).\nLesson types are Claude's reading of each lesson (LESSON_TYPES by hand, else the same-day reader's\ndata/lesson-work/lesson-types/<date>.json - LS-01), marked type_source 'claude-read'.\nNo paid APIs, nothing re-transcribed. Missing data -> null + a note, never a guess.",
  "definitions": {
   "start_local": "When the recording started, local time with offset. From the Meet recording's tracks.json, its folder name, or source.json. Null if none of these exist.",
@@ -1133,7 +1133,7 @@
    "type_source": "claude-read",
    "type_read_by": "hand (LESSON_TYPES)",
    "words": {
-    "unique": 109,
+    "unique": 110,
     "right": 167,
     "wrong": 10,
     "partial": 4,
@@ -4377,7 +4377,7 @@
     ]
    },
    "words": {
-    "unique": 180,
+    "unique": 181,
     "right": 336,
     "wrong": 15,
     "partial": 18,
@@ -6338,18 +6338,18 @@
    },
    "words": {
     "unique": 73,
-    "right": 198,
+    "right": 199,
     "wrong": 7,
     "partial": 5,
     "pct": 95.5,
-    "scored": 210,
+    "scored": 211,
     "audit_wrong": 7,
     "audit_partial": 1,
     "not_on_sheet": 1,
     "first_read_cards": 0,
     "rehear_word_conflicts": 0,
     "unique_rows": 70,
-    "eligible": 210,
+    "eligible": 211,
     "excluded": 0,
     "pending": 0,
     "eligible_pct": 95.5,
@@ -6522,7 +6522,7 @@
     "turns": 1003,
     "chat_lines": 44,
     "vocab_errors": 9,
-    "vocab_correct": 202,
+    "vocab_correct": 203,
     "grammar_errors": 27,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
@@ -6533,7 +6533,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-10-02.json",
-    "marks": 497,
+    "marks": 498,
     "conflicts": 5,
     "resolved": 3,
     "needs_medi": 1,
@@ -10812,18 +10812,18 @@
     ]
    },
    "words": {
-    "unique": 129,
-    "right": 218,
+    "unique": 130,
+    "right": 219,
     "wrong": 5,
     "partial": 9,
     "pct": 95.9,
-    "scored": 232,
+    "scored": 233,
     "audit_wrong": 5,
     "audit_partial": 0,
     "not_on_sheet": 2,
     "rehear_word_conflicts": 1,
     "unique_rows": 122,
-    "eligible": 232,
+    "eligible": 233,
     "excluded": 0,
     "pending": 1,
     "eligible_pct": 95.9,
@@ -11004,7 +11004,7 @@
     "turns": 1067,
     "chat_lines": 52,
     "vocab_errors": 7,
-    "vocab_correct": 227,
+    "vocab_correct": 228,
     "grammar_errors": 23,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
@@ -11015,7 +11015,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-10-27.json",
-    "marks": 509,
+    "marks": 510,
     "conflicts": 0,
     "resolved": 0,
     "needs_medi": 0,
@@ -11367,7 +11367,7 @@
     ]
    },
    "words": {
-    "unique": 109,
+    "unique": 110,
     "right": 171,
     "wrong": 5,
     "partial": 3,
@@ -13941,7 +13941,7 @@
     ]
    },
    "words": {
-    "unique": 147,
+    "unique": 149,
     "right": 305,
     "wrong": 8,
     "partial": 9,
@@ -18305,18 +18305,18 @@
     ]
    },
    "words": {
-    "unique": 108,
-    "right": 165,
+    "unique": 107,
+    "right": 164,
     "wrong": 4,
     "partial": 3,
     "pct": 96.8,
-    "scored": 172,
+    "scored": 171,
     "audit_wrong": 4,
     "audit_partial": 1,
     "not_on_sheet": 6,
     "rehear_word_conflicts": 0,
-    "unique_rows": 106,
-    "eligible": 172,
+    "unique_rows": 105,
+    "eligible": 171,
     "excluded": 0,
     "pending": 0,
     "eligible_pct": 96.8,
@@ -18613,7 +18613,7 @@
     "turns": 1154,
     "chat_lines": 31,
     "vocab_errors": 11,
-    "vocab_correct": 167,
+    "vocab_correct": 166,
     "grammar_errors": 33,
     "grammar_not_counted": 1,
     "vocab_errors_split": {
@@ -18624,7 +18624,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-12-01.json",
-    "marks": 435,
+    "marks": 434,
     "conflicts": 1,
     "resolved": 0,
     "needs_medi": 1,
@@ -18892,7 +18892,7 @@
     ]
    },
    "words": {
-    "unique": 120,
+    "unique": 119,
     "right": 239,
     "wrong": 5,
     "partial": 8,
@@ -18902,7 +18902,7 @@
     "audit_partial": 4,
     "not_on_sheet": 1,
     "rehear_word_conflicts": 0,
-    "unique_rows": 115,
+    "unique_rows": 114,
     "eligible": 252,
     "excluded": 0,
     "pending": 5,
@@ -19371,21 +19371,21 @@
     ]
    },
    "words": {
-    "unique": 130,
-    "right": 267,
+    "unique": 132,
+    "right": 264,
     "wrong": 7,
     "partial": 7,
-    "pct": 96.3,
-    "scored": 281,
+    "pct": 96.2,
+    "scored": 278,
     "audit_wrong": 7,
     "audit_partial": 4,
     "not_on_sheet": 3,
     "rehear_word_conflicts": 0,
     "unique_rows": 126,
-    "eligible": 281,
+    "eligible": 278,
     "excluded": 0,
     "pending": 2,
-    "eligible_pct": 96.3,
+    "eligible_pct": 96.2,
     "excluded_why": {},
     "verified_pct": null
    },
@@ -19632,7 +19632,7 @@
     "turns": 1103,
     "chat_lines": 49,
     "vocab_errors": 14,
-    "vocab_correct": 270,
+    "vocab_correct": 267,
     "grammar_errors": 32,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
@@ -19643,7 +19643,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-12-04.json",
-    "marks": 603,
+    "marks": 600,
     "conflicts": 3,
     "resolved": 2,
     "needs_medi": 1,

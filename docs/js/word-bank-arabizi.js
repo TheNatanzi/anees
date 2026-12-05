@@ -62,6 +62,11 @@ function create(words=[],catalog={},extra={},opts={}){
  }
  for(const w of words)add(w.arabic,w.house_spelling||w.arabizi);
  for(const g of catalog.groups||[])for(const f of g.entries||[]){add(f.arabic,f.word);for(const p of f.persons||[])if(p.provenance==='document')add(p.arabic,p.word);}
+ // Her Doc gives some feminines two spellings on one Arabic word ("Zaki / Zakiyye/a" -> ذكية = "Zakiyye / Zakiyya"). add()
+ // skips a slashed spelling; when nothing else spells that one word, her first spelling does (gap fill only, 2026-12-04).
+ for(const g of catalog.groups||[])for(const f of g.entries||[])for(const p of f.persons||[]){
+  if(p.provenance!=='document')continue;const ar=String(p.arabic||'').trim(),lat=String(p.word||'').split('/')[0].trim();
+  if(ar&&!/[\s\/()]/.test(ar)&&AR.test(ar)&&/^[\p{L}0-9'’\-]+$/u.test(lat)&&!lexicon.has(norm(ar)))lexicon.set(norm(ar),lat);}
  // AZ-14: her one-word row spells the word (على = her 3ala, not "'ala" out of "tesbah 'ala kheir"); only when all her one-word
  // rows for it agree (من is her Meen 'who' AND min 'from': not decided here) and not for a capital letter alone
  for(const [k,set] of single){if(set.size!==1)continue;const lat=[...words].map(w=>{const a=String(w.arabic||'').replace(/\([^)]*\)?/g,' ').trim();return norm(a)===k&&!/\s/.test(a)?String(w.house_spelling||w.arabizi||'').replace(/\([^)]*\)?/g,' ').trim():null;}).find(Boolean);
