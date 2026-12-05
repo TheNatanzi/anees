@@ -1,9 +1,141 @@
 {
  "rule": "AM-31",
- "updated": "2026-12-04T18:14:56-08:00",
+ "updated": "2026-12-04T19:55:23-08:00",
  "about": "Grammar the tutor added on her Tutor page: her words, Claude's rewrite as a rule with a letter-number, and her answer. Only her 'Yes, add it' adds the rule (scripts/tutor_grammar.py).",
- "waiting_for_tutor": 7,
+ "waiting_for_tutor": 9,
  "items": [
+  {
+   "sid": "heard-20261204-1828",
+   "text": "you can't say كنت عندي. So safe is to, to, to be safe we just use شو؟ كان.",
+   "example": "",
+   "at": "2026-12-05T03:55:00+00:00",
+   "state": "proposed",
+   "versions": [
+    {
+     "grammar": true,
+     "id": "B25",
+     "family": "B",
+     "name": "kaan 3indi, never kunt 3indi",
+     "one_line": "In the past, 3indi takes kaan and never kunt; with biddi you can say kunt biddi, but kaan is the safe choice for both.",
+     "formula": "kaan + 3indi / biddi (also kunt biddi; not kunt 3indi)",
+     "examples": [
+      {
+       "arabizi": "",
+       "arabic": "كان عندي.",
+       "english": "I had.",
+       "hers": true,
+       "date": "2026-09-14",
+       "t": "02:22"
+      },
+      {
+       "arabizi": "",
+       "arabic": "كان عندي.",
+       "english": "I had.",
+       "hers": true,
+       "date": "2026-11-24",
+       "t": "04:19"
+      },
+      {
+       "arabizi": "",
+       "arabic": "لما كنت مريض كان عندك إشي، شو هو؟",
+       "english": "When you were sick you had something, what was it?",
+       "hers": true,
+       "date": "2026-11-28",
+       "t": "16:43"
+      }
+     ],
+     "why": "She explained that kunt can go with biddi but not with 3indi, so a learner who matches kaan to 'I' would make a mistake with 3indi.",
+     "overlaps": {
+      "id": "B9",
+      "name": "person on ykoon",
+      "why": "B9 says to match the 'to be' form to the person, while here kaan can stay unchanged and kunt is ruled out with 3indi."
+     },
+     "checked": {
+      "new": true,
+      "covered_by": null,
+      "why": "No rule or proposal teaches that past 3indi takes kaan and never kunt; B8 only covers bikoon, B6 only kaan as was/were, and P-FA-ff3d87bd is about a different choice.",
+      "her_examples": 3,
+      "cost_usd": 0.020618
+     },
+     "v": 1,
+     "made_at": "2026-12-05T03:55:00+00:00",
+     "model": "claude-sonnet-5-5",
+     "cost_usd": null,
+     "asked": null,
+     "heard_run": "2026-12-04",
+     "readers": [
+      "a"
+     ]
+    }
+   ],
+   "heard": {
+    "date": "2026-12-04",
+    "t": "18:28",
+    "quote": "you can't say كنت عندي. So safe is to, to, to be safe we just use شو؟ كان.",
+    "line": "بس you can't say، you can't say كنت عندي. So safe is to, to, to be safe we just use شو؟ كان. طيب، uh، I will want to",
+    "before": "[يضحك] You know؟"
+   }
+  },
+  {
+   "sid": "heard-20261204-4447",
+   "text": "Hawalay, Hawalek. I'd remove the N.",
+   "example": "",
+   "at": "2026-12-05T03:55:00+00:00",
+   "state": "proposed",
+   "versions": [
+    {
+     "grammar": true,
+     "id": "A32",
+     "family": "A",
+     "name": "drop -n of -ain before endings",
+     "one_line": "Words like idain, hawalain and ijrain drop their final n before you add a pronoun ending.",
+     "formula": "word in -ain minus n + pronoun ending",
+     "examples": [
+      {
+       "arabizi": "",
+       "arabic": "Hawalay, Hawalek.",
+       "english": "Around me, around you.",
+       "hers": true
+      },
+      {
+       "arabizi": "eedaiha beykoonu naa3meen kulma t7ut craim 3alaihom",
+       "arabic": "eedaiha beykoonu naa3meen kulma t7ut craim 3alaihom",
+       "english": "Her hands are soft whenever she puts cream on them.",
+       "hers": false
+      }
+     ],
+     "why": "She asked how to add pronouns to idain, hawalain and ijrain and explained that the n is removed.",
+     "overlaps": {
+      "id": "A4",
+      "name": "possessive endings",
+      "why": "A4 adds the owner to the end of a word but does not say that this n drops first."
+     },
+     "checked": {
+      "new": true,
+      "covered_by": null,
+      "why": "No rule or proposal teaches that nouns ending in -ain (idain, ijrain, hawalain) drop the n before a pronoun ending; A4 and D3 only cover adding endings in general.",
+      "her_examples": 0,
+      "cost_usd": 0.01615
+     },
+     "v": 1,
+     "made_at": "2026-12-05T03:55:00+00:00",
+     "model": "claude-sonnet-5-5",
+     "cost_usd": null,
+     "asked": null,
+     "heard_run": "2026-12-04",
+     "readers": [
+      "a"
+     ]
+    }
+   ],
+   "heard": {
+    "date": "2026-12-04",
+    "t": "44:47",
+    "quote": "Hawalay, Hawalek. I'd remove the N.",
+    "line": "Hawalay, Hawalek. I'd remove the N.",
+    "before": "ها وليني."
+   }
+  },
   {
    "sid": "heard-20261203-2049",
    "text": "they just don't say رح أكون they just say بكون and you just imply that it's future.",

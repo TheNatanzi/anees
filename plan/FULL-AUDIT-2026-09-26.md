@@ -1,4 +1,4 @@
-# Full vocab + grammar audit - 2026-12-03
+# Full vocab + grammar audit - 2026-12-04
 
 Two independent readers per lesson, a third settles disagreements, reconciled with the 2026-09-24 hand sweep. A = Amal fixed it out loud (scored; a fix she only typed in the chat is not a correction - GR-19). B = she let it pass (unscored until she rules on her review page). Tier 0 = she supplied a word he asked for. Nothing the sweep verified was dropped.
 
@@ -6,14 +6,14 @@ Two independent readers per lesson, a third settles disagreements, reconciled wi
 
 | | count |
 |---|---|
-| Grammar fixes Amal voiced (A) | **1218** (sweep had 312) |
-| Grammar she let pass (B, to Amal) | 162 |
+| Grammar fixes Amal voiced (A) | **1250** (sweep had 312) |
+| Grammar she let pass (B, to Amal) | 169 |
 | Grammar fixes that fit no rule (proposed new rules, unscored until Medi's yes - GR-18) | 40 |
-| Vocab fixes Amal voiced (A) | **557** (sweep had 147; lesson pages showed 23) |
-| - by tier (0 asked / 1 wrong word / 2 wrong form / 3 English-in-Arabic) | {'1': 272, '0': 184, '2': 135, '3': 9} |
+| Vocab fixes Amal voiced (A) | **571** (sweep had 147; lesson pages showed 23) |
+| - by tier (0 asked / 1 wrong word / 2 wrong form / 3 English-in-Arabic) | {'1': 277, '0': 190, '2': 138, '3': 9} |
 | Vocab she let pass (B, to Amal) | **47** by tier {'1': 33, '2': 8, '3': 6} |
 | Listening-drill misreads (kept apart) | 77 |
-| Rows the readers found that the sweep did not have | 1681 |
+| Rows the readers found that the sweep did not have | 1735 |
 | Sweep rows the readers did not list (kept) | 129 |
 | Machine audit already had | 105 |
 
@@ -63,6 +63,7 @@ Two independent readers per lesson, a third settles disagreements, reconciled wi
 | 2026-11-30 | 25 | 3 | 11 | 0 | 0 | 0 | 0 | 57.4 % |
 | 2026-12-01 | 34 | 1 | 11 | 0 | 0 | 0 | 0 | 61.2 % |
 | 2026-12-03 | 26 | 8 | 10 | 1 | 0 | 0 | 0 | 55.1 % |
+| 2026-12-04 | 32 | 7 | 14 | 0 | 0 | 0 | 0 | 46.8 % |
 
 ## Reader passes (the loop)
 
@@ -108,32 +109,33 @@ Two independent readers per lesson, a third settles disagreements, reconciled wi
 - **2026-11-30**: pass 1: r1 46 r2 54 agreed 35 disputed 26 (57.4 %), r3 kept 16 dropped 10 -> 41 rows
 - **2026-12-01**: pass 1: r1 55 r2 61 agreed 41 disputed 26 (61.2 %), r3 kept 16 dropped 10 -> 48 rows
 - **2026-12-03**: pass 1: r1 56 r2 61 agreed 38 disputed 31 (55.1 %), r3 kept 13 dropped 18 -> 46 rows
+- **2026-12-04**: pass 1: r1 61 r2 69 agreed 36 disputed 41 (46.8 %), r3 kept 31 dropped 10 -> 54 rows
 
 ## Grammar by bucket (A, speaking)
 
 | bucket | name | fixes |
 |---|---|---|
-| D2 | verb + its fixed preposition | 106 |
-| B18 | verb matches its subject | 100 |
-| B5 | past tense | 89 |
-| A8 | gender on adjectives | 80 |
+| D2 | verb + its fixed preposition | 108 |
+| B18 | verb matches its subject | 102 |
+| B5 | past tense | 90 |
+| A8 | gender on adjectives | 81 |
 | B12 | make-X vs get-X | 64 |
-| A7 | noun + adjective | 57 |
-| A9 | plurals | 56 |
+| A9 | plurals | 60 |
+| A7 | noun + adjective | 58 |
+| B1 | present with b- | 53 |
 | D1 | prepositions | 52 |
 | D4 | endings on verbs | 51 |
-| B1 | present with b- | 50 |
-| A1 | el- (the) | 47 |
+| A1 | el- (the) | 48 |
 | A2 | idafa (possession) | 42 |
+| A4 | possessive endings | 41 |
 | PROPOSE | ? | 40 |
-| A4 | possessive endings | 39 |
+| B8 | bakoon / ykoon | 37 |
 | E1 | number + noun | 28 |
 | B2 | b-drop after modals | 28 |
 | D3 | endings on prepositions | 27 |
-| B8 | bakoon / ykoon | 24 |
+| B3 | b-drop after time words | 26 |
 | C4 | saying no | 23 |
-| B3 | b-drop after time words | 21 |
-| B6 | kaan = was / were | 21 |
+| B6 | kaan = was / were | 22 |
 | B10 | commands | 20 |
 | A15 | aa5er / a5eer: before or after the noun | 20 |
 | C7 | illi | 19 |
@@ -142,8 +144,8 @@ Two independent readers per lesson, a third settles disagreements, reconciled wi
 | A10 | hada / hadi | 16 |
 | E2 | clock time | 15 |
 | B15 | participles | 15 |
+| B11 | negative commands | 15 |
 | A12 | pronoun matches who you mean | 14 |
-| B11 | negative commands | 14 |
 | A3 | feminine -t in idafa | 13 |
 | A13 | awal / oola: before or after the noun | 13 |
 | A14 | taani: before or after the noun | 13 |
@@ -163,10 +165,10 @@ Two independent readers per lesson, a third settles disagreements, reconciled wi
 | E3 | time units, two-of and many-of | 5 |
 | A16 | 8eir: other / different, no el- | 5 |
 | A22 | a8lab and nafs + definite noun | 5 |
+| A21 | taani and 8eir | 5 |
 | C6 | iza / lamma | 4 |
 | A10b | demonstrative keeps el- | 4 |
 | A5 | chain possession | 4 |
-| A21 | taani and 8eir | 4 |
 | A9b | broken plurals are patterns | 3 |
 | E5 | kam + singular | 3 |
 | B17 | sarli | 3 |
@@ -174,11 +176,11 @@ Two independent readers per lesson, a third settles disagreements, reconciled wi
 | A6 | professions | 2 |
 | D6 | iyyaa - the second object | 2 |
 | C11 | noun, not verb, after a preposition | 2 |
+| C4b | words that drag a ma along | 2 |
 | A17 | nafs + el-: the same | 2 |
 | C5 | u / aw / willa / wala | 1 |
 | B14 | 3am = right now | 1 |
 | F3 | causative verbs: 3 forms | 1 |
-| C4b | words that drag a ma along | 1 |
 | E6 | ago = qabel + number + noun | 1 |
 | E7 | hundreds: miyya becomes meet | 1 |
 | B4 | the drop carries down a chain | 1 |
@@ -2770,3 +2772,64 @@ _No echo-candidates file for 12-03. Engine: 00:25 'أنا يسلمك' likely 'ا
 | FA-47df7a1b | 1:00:21 | vocab-A | tier 0 | Was it برخت؟ برخ-- / أنا نسيتو. | بصرخ. | برخت -> بصرخ | He asked 'Was it برخت?' and said 'أنا نسيتو' (I forgot it); Amal supplied بصرخ. | medium | r3 |
 | FA-6c665571 | 1:01:09 | grammar | B5 | أنا تحت-- تحتاجت المراجعة الـ probably | احتجت. / أنا احتجت. | تحتاجت -> احتجت | Wrong past form for 'I needed'; Amal recast احتجت twice. | high | r1+r2 |
 | FA-e67228f2 | 1:01:57 | grammar-B | A1 | على أغلب كمان. | شو يعني على الأغلب؟ | على أغلب -> على الأغلب | The set phrase has el-; Amal's question used على الأغلب but she did not flag it. | low | r1+r2 |
+
+### 2026-12-04
+
+_No echo-candidates file for 2026-12-04. Echo: 'kinda' (22:16, 22:57) = ndaaf; 'be cool' (51:37) = bikoon; 'indeed' (22:08) maybe ndeef; 'بتيجي' (59:21) = ba6ee2a; 'عرب' (31:12) = 2raab; 'معًا' (24:46) = malaan; 'يذبحين' (11:53) = zabaayen; 'مراد' (48:35) = ma radd; 'شارك' (35:27) = sha3rek; 'ليس سوتها علي' (28:51) = laish soatha 3aali; '12' in Amal 08:17-08:25 = tult. حمص at 34:27 treated as the name given (Homs), not flagged. Unclear stretches 14:20-14:44 (إذا شربا, أنا راح أخير هناك, ما أسأل يا, لا يصدق) and 07:04 (يزايد chips) not scored. 13:27 أنفخس->أتنفس treated as pronunciation/self-fix. 39:59 'marine'/40:11 'kalwis'/40:56 'amflawza' = struggle with mfalwez, not scored. Long English stretches: 04:15-06:43, 16:33-17:13, 52:23-53:28, 1:04:14-1:06:05. Several Latin-letter Medi stretches 36:20-41:10. / Speech-to-text noise throughout (e.g. 14:30-14:44 unintelligible); about 36:31-42:10 is Latin-transliterated; English-only stretches during connection trouble and drills. No echo-candidates file for this date. Engine mishearings left out: shift = الشتا, يذبحين = الزباين, وسفين = وسخين, عرب = قراب. Names (حمص, Amman) not flagged._
+
+| id | time | kind | tier/bucket | Medi said | Amal said | wrong -> right | why | conf | source |
+|---|---|---|---|---|---|---|---|---|---|
+| FA-5b4efbce | 08:08 | vocab-A | tier 1 | uh، تلاتة إلا تلت. | Is 12 quarter؟ | تلت -> ربع | Said third for a quarter (2:45); she asked "Is 12 quarter?" and he took ربع. | high | r1+r2 |
+| FA-a71610c0 | 08:45 | grammar | C4b | قبل، قبل ما حكيت معنا. | أبل. ... What's أبل's role؟ | قبل ما حكيت -> قبل ما نحكي | After 2abel ma the verb is a bare present; he used past حكيت, Amal repeated أبل twice and asked its rule, he said 'it's always present tense' and fixed to نحكي (engine نحيي). | high | r3 |
+| FA-7151ba06 | 09:59 | vocab-A | tier 2 | بردان لا كاليفورنيا. | برد. برد. | بردان -> بارد | بردان is a person feeling cold; for the weather it is بارد (chat 'baared'); Amal recast 'برد. برد.' right after. | medium | r1+r2 |
+| FA-14b2836c | 10:43 | vocab-A | tier 0 | سري، سري، I don't know. | بصرح. | سري -> بصرّخ | Did not know 'to yell'; she supplied it. | high | r1+r2 |
+| FA-fff5b067 | 11:36 | grammar | B8 | كل ما عندي درس معك. | كل ما... يكون عندي درس معك. | كل ما عندي -> كل ما يكون عندي | After kul ma, 3indi needs ykoon for support; Amal held 'كل ما...' then supplied 'يكون عندي درس معك', he said 'Oh, you're right'. | high | r1+r2 |
+| FA-5efc2f50 | 11:53 | grammar | B1 | يكون عندي درس معك، يذبحين دايمًا ييجوا. | بيجوا. | ييجوا -> بييجوا | The main-clause present verb needs b-; Amal recast 'بيجوا' (chat byyiju). | high | r1+r2 |
+| FA-67793ba5 | 12:15 | vocab-A | tier 0 | آه. دار محزوز. داس، what was it? Something ما-- ... something محزوز، right? | لا. ... It-- so the literal translation is my face is nice. وجهي حلو عليكم. | محزوز -> وجهي حلو عليكم | He could not recall the expression and guessed 'something ma7zooz (lucky)'; Amal said لا and supplied wejhi 7ilu 3alaikom. | medium | r1+r2 |
+| FA-70a746f9 | 13:59 | vocab-A | tier 0 | Uh, they made me something that anise I forget the name of it. | كنسون. | anise -> يانسون | Did not know the herb name; she supplied it (engine wrote كنسون). | medium | r1+r2 |
+| FA-f1d39f94 | 17:16 | vocab-A | tier 0 | شو، شو بـ آكي، uh, future؟ Il kilima future؟ | مستقبل. | future -> مستقبل | He asked what the word for 'future' is; Amal supplied مستقبل. | high | r1+r2 |
+| FA-d3867f02 | 18:12 | grammar-B | A7 | أنا كان عندي درس أسبوع الماضي. |  | أسبوع الماضي -> الأسبوع الماضي | Noun + el- adjective needs el- on the noun too; her chat has el-usboo3 el-madi, no voiced fix. | medium | r1+r2 |
+| FA-09db21b5 | 18:45 | grammar | B8 | أنا راح يكون راح أكنت. | راح يكون. | راح أكنت -> راح يكون | For 'I will want' it is ra7 ykoon biddi; he produced راح أكنت and Amal recast راح يكون, which he repeated. | high | r3 |
+| FA-cfbf9231 | 18:51 | grammar | B8 | أنا راح يكون أرتاح لما... | I will want. | راح يكون أرتاح -> راح يكون بدي أرتاح | ykoon here only supports biddi; he dropped biddi and put the verb straight after, Amal prompted 'I will want.' and he said 'راح يكون بدي أرتاح'. | medium | r1+r2 |
+| FA-3f90363d | 21:49 | grammar | A9 | الغرفة، | Rooms. | الغرفة -> الغرف | 'The rooms' needs the plural; Amal prompted 'Rooms.' and he said الغرف. | high | r3 |
+| FA-4f114886 | 22:34 | grammar | B8 | بس عادة هما، uh، وسفين. لا، يكون، يكونوا وسفين. | بيكونوش جنتاح. | يكونوا -> بيكونوا | With عادة (usually) it is biykoonu; Amal recast it at once (engine wrote بيكونوش جنتاح for biykoonu wes5een). | medium | r3 |
+| FA-3617a3bb | 24:46 | grammar-B | B8 | محلنا يكون معًا كل جمعة. | ممتاز. | يكون -> بيكون | Habit (kul jum3a) takes bikoon (her chat beykoon); no voiced fix; engine معًا = malaan. | medium | r3 |
+| FA-bcc0367a | 26:43 | grammar | A1 | على أغلب. | Nice. على الأغلب. على الأغلب. | على أغلب -> على الأغلب | The fixed phrase is 3ala el-a8lab; Amal recast with el- twice and he repeated it. | high | r1+r2 |
+| FA-c8189e76 | 27:07 | grammar | B8 | هو كان-- No. Yeah. | لا. | هو كان -> هو بيكون | Switched to kaan for probably + past; she said no, bikoon stays. | medium | r1+r2 |
+| FA-e8da9aed | 29:05 | grammar | B8 | عادةً يكون، | بيكون. | يكون -> بيكون | Habit (usually) takes bikoon; Amal recast بيكون and he said 'بكون. عادةً بكون واطي'. | high | r3 |
+| FA-934cb507 | 31:12 | grammar | B3 | حت- حتى لو نكون عرب. | بين، بينكون. | نكون -> بنكون | After 7atta law the verb keeps b-; Amal recast بنكون and he repeated it (engine عرب = 2raab). | high | r3 |
+| FA-211bf27a | 31:37 | vocab-A | tier 1 | من ماباد. | Each other. من بعض. | من ماباد -> من بعض | He used ma3 ba3ad (together) for 'each other'; Amal recast من بعض and explained ma3 ba3ad is together, each other is ba3ad. | high | r1+r2 |
+| FA-e9424aac | 32:21 | grammar | B11 | ما خلّينا نكون ماباد عشاننا ايام. | خلنا ما نكون. | ما خلّينا نكون -> خلينا ما نكون | 'Let's not' puts ma after 5allina, before the verb; Amal recast 'خلنا ما نكون' and he asked 'What did I say? ما خلّينا؟'. | high | r1+r2 |
+| FA-096e3b03 | 33:08 | grammar | D2 | بعيد لا. | بعيد. ... عن. So to say far from, we say بعيد عن. | بعيد لا -> بعيد عن | Wrong preposition after بعيد; she gave بعيد عن. Low: 'بعيد لا' may be 'far... no' and the fix came 20 s later after the 8eir question. | low | r3 |
+| FA-2177f8a9 | 33:18 | grammar | A21 | فار بين. ... أو فار من. No. فار عن. | That's different between. ... No. ... عن. | فار بين -> غير عن | For 'different from' he said 8eir bein then 8eir min (engine فار); she said 'That's different between' and 'No', he reached 3an and she confirmed عن. | medium | r3 |
+| FA-8f746bfa | 34:11 | grammar | A9 | So بيتنا، | Houses | بيتنا -> بيوتنا | 'Our houses' needs the plural; Amal prompted 'Houses' and he said بيوتنا. | high | r3 |
+| FA-8fcb4f35 | 37:49 | vocab-A | tier 1 | lama il kasil mish... | Whenever. | lama -> kul ma | 'Whenever' is kul ma, not lamma (when); Amal prompted 'Whenever.' twice (he also tried hatta law) until he said kul ma. | high | r1+r2 |
+| FA-f8edc493 | 38:45 | vocab-A | tier 1 | ma, ma yekoon, uh, ma yekoon maablul, | Dry. [تضحك] آه. | maablul -> naashef | He used maablul (wet) for 'dry'; after her 'Not dry' and 'Dry.' he said nassef (naashef). | medium | r3 |
+| FA-b2d3acf6 | 40:56 | grammar-B | B8 | huwe yekoon da'eef lama amflawza | لما هو مفلوس. بس actually the other version is better. هو ضعيف لما يكون مفلوس. | huwe yekoon da'eef -> huwwe bekoon da3eef | A habitual main clause takes bikoon, not ykoon; she voiced no b- fix and steered to her preferred هو ضعيف لما يكون مفلوس. Right is my reading. | low | r3 |
+| FA-cc254dc4 | 40:56 | grammar | A8 | huwe yekoon da'eef lama amflawza | لما هو مفلوس. | amflawza -> mfalwez | -a ending on the adjective for huwwe; Amal recast مفلوس (engine for mfalwez) and he echoed amfalwis. Low: may be the engine. | low | r3 |
+| FA-cf9b445e | 41:34 | vocab-A | tier 0 | Oh my God, what was the plural for brothers? | إخوة. | brothers -> إخوة | Asked for the plural of brother. | high | r1+r2 |
+| FA-68696e1c | 43:58 | grammar | A4 | إذن ها؟ ... إيه ها؟ | How do I say her hands? ... You just have to delete something. ... I'd remove the N. | إذن ها -> إديها | A dual noun drops its -n before a possessive ending (idain -> ideiha); Amal prompted until he said إديها. | high | r1+r2 |
+| FA-8e680b18 | 44:43 | grammar | A4 | ها وليني. | No. Hawalay, Hawalek. I'd remove the N. | ها وليني -> حواليك | Same rule on 'around you': he kept the -n (7awaleini); Amal said No and gave hawalek. | medium | r1+r2 |
+| FA-57eee9c8 | 47:07 | grammar-B | B8 | إديها يكونوا نعمين لما، | Whenever. | يكونوا -> بيكونوا | Habit takes biykoonu (her chat beykoonu); she voiced only 'Whenever'. | medium | r3 |
+| FA-9e10430e | 47:22 | grammar | B3 | تهط-- uh, بتهطي، بتهط-- | Tht, no b. | بتهطي -> تحط | After kul ma the verb drops its b-; Amal said 'Tht, no b.' | high | r1+r2 |
+| FA-9d29cc03 | 48:05 | grammar | B8 | هو يكون، | Bikun. | هو يكون -> هو بيكون | 'Probably' is bikoon with b-; Amal recast Bikun and he repeated it. | high | r3 |
+| FA-baf49155 | 48:08 | grammar-B | B1 | هو بيكون، هو بيكون يسوق، |  | يسوق -> بيسوق | The verb after bikoon keeps b- (chat beysoo2); no voiced fix. | medium | r1+r2 |
+| FA-0ef0472b | 48:31 | grammar | B5 | uh، ما برود-- | Didn't. | ما برود -> ما رد | Past needed; she prompted 'Didn't'. | high | r1+r2 |
+| FA-27c1a5db | 49:46 | grammar-B | B8 | جزdenek يكون، uh، ثقيل، | حلو. | يكون -> بيكون | Habit (kul yoam A7ad) takes bikoon (her chat beykoon); she said حلو, no voiced fix. | medium | r3 |
+| FA-b74bc2bf | 51:34 | grammar | B18 | الجو تكون... | be cool. | الجو تكون -> الجو بيكون | el-jaw is masculine and habitual takes b-; Amal said bikoon (engine 'be cool') and he said 'It's not feminine? ... الجو بيكون'. | high | r1+r2 |
+| FA-484411c9 | 53:55 | grammar | B1 | ما يشتغل. | بيشتغل. | ما يشتغل -> ما بيشتغل | Plain present keeps b- after ma; Amal recast بيشتغل. | high | r1+r2 |
+| FA-695142c3 | 54:12 | vocab-A | tier 2 | أنا أبدا ما بكسور إشي. | What's the verb for مكسور؟ ... بكسر أو بنكسر. ... يعني بدي مكسور. | بكسور -> بكسر | He turned the participle maksoor into a made-up verb بكسور; Amal asked for the verb and he gave بكسر. | medium | r1+r2 |
+| FA-d17dcce2 | 55:01 | vocab-A | tier 1 | رجله | أجرى. | رجله -> إجره | She replaced رجل with her word إجر (engine wrote أجرى). | medium | r1+r2 |
+| FA-17c9189d | 56:07 | grammar | B8 | الـ باب يكون | بيكون. | يكون -> بيكون | 'Probably broken' is bikoon; Amal recast بيكون and he said 'بيكون. الـ باب بيكون مكسور'. | high | r3 |
+| FA-cd50dd6c | 57:06 | vocab-A | tier 2 | الشواحي-- uh، الشواهير-- | شوارع. | الشواهير -> الشوارع | Invented plural of street. | high | r1+r2 |
+| FA-617ea36b | 57:17 | grammar | B8 | معلنين-- or you said are empty، uh، فاضيين. | before فاضيين. | فاضيين -> يكونوا فاضيين | Left out ykoon; she said 'before فاضيين'. | high | r1+r2 |
+| FA-b0624f33 | 57:27 | rejected | B3 | بيكونوا فاضيين. | يكونوا، no be. | بيكونوا -> يكونوا | After lamma the b- drops; Amal said 'يكونوا, no be'. | high | r1+r2 |
+| FA-73e98cfb | 59:32 | grammar | B3 | كل ما إنتي بتسوي، بتسوي، | تسقيها. | بتسوي -> تسوقيها | After kul ma the verb drops b- and takes the object -ha; Amal recast tsoo2iha (engine تسقيها); he added -ha but kept b-. | high | r1+r2 |
+| FA-b3f31cf4 | 1:01:07 | grammar | B3 | حتى لو البيت، uh, يكون، | بيكون. | يكون -> بيكون | After 7atta law the b- stays; Amal recast بيكون. | high | r3 |
+| FA-22447648 | 1:01:37 | grammar | D2 | بعيد من، no بعيد على-- | no. | بعيد على -> بعيد عن | b3eed takes 3an; he tried من then على, Amal said no, he said بعيد عن. | high | r1+r2 |
+| FA-be1c108e | 1:01:49 | grammar | A9 | الـ، uh, ش-شباك. | Windows. | شباك -> شبابيك | 'The windows' needs the plural; Amal prompted 'Windows.' and he said شبابيك. | high | r3 |
+| FA-0ad71de1 | 1:02:01 | grammar-B | B18 | حتى لو البيت تكون متسكر، |  | تكون -> بيكون | البيت is masculine and the b- is missing again; no correction. | medium | r1+r2 |
+| FA-13dc40ac | 1:03:20 | grammar | B3 | لما أنا بشرب قهوة. | لما أنا. | بشرب -> أشرب | After lamma the b- drops; Amal repeated 'لما أنا.' and he said أشرب. | high | r1+r2 |
+| FA-dddc8425 | 1:05:57 | vocab-A | tier 0 | What was-- I know you guys say valet... What's the other word? | We also use شوفور. ... سواق. | driver -> سواق | He asked for 'driver'; Amal supplied شوفير / سواق (sheet: driver / Sawwaa2 / سواق). | high | r1+r2 |
+| FA-d0e23fc1 | 1:06:41 | grammar | A9 | لما كنت ولاد، | ولد. | ولاد -> ولد | 'when I was a kid' is singular walad; he used plural wlaad, Amal recast ولد. | high | r1+r2 |
+| FA-b0373b6e | 1:06:53 | grammar | B6 | أنا ناصح. | أنا I was. | أنا ناصح -> أنا كنت ناصح | Past state needs kunt; Amal prompted 'I was' and he said كنت ناصح. | high | r1+r2 |
