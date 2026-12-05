@@ -4,7 +4,9 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 
 ## Foundations
 
-### [Latest Topic](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.0)
+### [Latest Topic](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.cmmhkny0g9ym)
+
+### [Health and Sickness](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.0)
 
 [Newest Nouns](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.0#heading=h.v4vbisrnv5s1)
 
@@ -159,6 +161,20 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 ## Miscellaneous
 
 ### [Miscellaneous Nouns](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.44cmn819x1pi)
+
+# Latest Topic
+
+| Transliteration | Plural | Arabic | English |
+| :---- | :---- | :---- | :---- |
+| Ana basarre5 |  | أنا بصرّخ | I yell / shout |
+| Ana basarre5 3ala |  | أنا بصرّخ على | I yell at someone |
+| Kul ma |  | كل ما | Whenever / Every time |
+| 7atta law |  | حتى لو | Even if |
+| Saree7 / Saree7a |  | صريح/ة | Frank / Direct / Outspoken |
+| Saraa7a |  | صراحة | Honesty / Frankness |
+| Bisaraa7a |  | بصراحة | Honestly / Frankly |
+| Betshatti |  | بتشتي | It rains |
+| Ana ba7aawel |  | أنا بحاول | I attempt / make an effort / try |
 
 # Newest Nouns 
 
@@ -466,6 +482,8 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Iza | إذا | If |
 | ra7 | رح | Will |
 | Lamma | لما | When (Conditional) |
+| Kul ma | كل ما | Whenever / Every time |
+| 7atta law | حتى لو | Even if |
 | Enno | أنو | That (Connector) |
 | Juwwa | جوا | Inside |
 | Barra | برا | Outside |
@@ -1094,6 +1112,7 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Ana ba6eeb | أنا بطيب | I get better / recover / heal (from illness or injury) |
 | Ana ba7aawel | أنا بحاول | I attempt / make an effort / try  |
 | Betshatti | بتشتي | It rains  |
+| Ana basarre5 | أنا بصرّخ | I yell / shout |
 
 	
 
@@ -2346,6 +2365,9 @@ This small group has a unique conjugation style:
 | Ana bat2assaf la / min | أنا بتأسف لَ / من | I apologize to |
 | Ana basaa3ed fi | أنا بساعد في | I help with (a task or activity) |
 | Ana ba7ess fi / bi- | أنا بحس في / بـ | I feel / sense (something); I feel for / empathize with (someone) |
+| Ana basarre5 3ala | أنا بصرّخ على | I yell at someone |
+| Ana bafham 3ala | أنا بفهم على | I understand what someone is saying / I get what they mean |
+| Ana bafham bi- | أنا بفهم بـ | I know about / I know my way around a subject |
 
 ## Grammar Terminology 
 
