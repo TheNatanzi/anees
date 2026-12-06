@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:13:58-08:00",
+ "updated": "2026-12-05T19:57:48-08:00",
  "method": "    python scripts/build_lessons_page_data.py            -> docs/data/lessons.json + docs/data/lessons/<date>.json\n    python scripts/build_lessons_page_data.py --dump D   -> print a condensed transcript of lesson D (for reading)\n\nEverything is on the LESSON CLOCK = the audio the lesson page plays (docs/lessons/<date>/audio/...).\nWord timings come from the raw engine files, put on that clock by calibrating against the page itself:\nevery page line carries data-t (its first word's time on the page audio) and data-row\n(<source>:row:<index into that source's Scribe words>), so offset = data-t - words[index].start, which is\nconstant per track (checked: spread < 0.02 s).\n\nSources per lesson (C:/dev/anees/data/lessons/<date>/):\n  per-speaker Scribe (scribe_Medi.json / scribe_Amal.json [+ scribe_Amal_seg33.json on 09-15])  09-11 .. 09-23 except 09-18\n  one diarized Scribe (scribe.json), speaker taken from the page line each word falls in         09-18\n  words_labeled.json (already on the lesson clock, speaker labelled)                              08-25, 09-04, 09-05\n  nothing with word timings (page has line start times only)                                       09-10 -> timing metrics null\n  + data/backfill/gapfill/<date>/gapfill_<side>.json: a side whose track was empty, recovered from the mixed Meet\n    recording or the person's own late-transcribed track (scripts/fill_meet_gaps.py); its lines join the turns tagged\n    gap_fill + source (+ from_meet for Meet lines), its words join the timings.\n\nWord scores run the Word Bank page's own JS (scripts/lessons_page_node.cjs) so they count exactly like it.\nGrammar mistakes = the 2026-09-24 hand sweep (data/grammar-sweep-2026-09-24.json), speaking rows in an\napproved bucket (docs/data/grammar-buckets.json) + unfiled rows in NEW-B18 (approved as B18).\nGrammar uses = docs/data/grammar-usage.json (owned by another worker; read at build time).\nLesson types are Claude's reading of each lesson (LESSON_TYPES by hand, else the same-day reader's\ndata/lesson-work/lesson-types/<date>.json - LS-01), marked type_source 'claude-read'.\nNo paid APIs, nothing re-transcribed. Missing data -> null + a note, never a guess.",
  "definitions": {
   "start_local": "When the recording started, local time with offset. From the Meet recording's tracks.json, its folder name, or source.json. Null if none of these exist.",
@@ -5598,7 +5598,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-09-30.json",
-    "marks": 511,
+    "marks": 510,
     "conflicts": 5,
     "resolved": 1,
     "needs_medi": 2,
@@ -19726,6 +19726,631 @@
      "_lesson_s": 4044.0000000000005,
      "first_t": 113.77,
      "last_t": 4038.07,
+     "missing": [],
+     "holes": [],
+     "missing_s": 0,
+     "hole_s": 0,
+     "covered_pct": 100.0
+    }
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "start_local": "2026-12-05T14:06:18-07:00",
+   "start_source": "tracks.json (recording start = page-audio 0:00)",
+   "source": {
+    "attribution": "per-speaker-tracks",
+    "timing": "engine"
+   },
+   "duration_min": 63.2,
+   "type": "new-words",
+   "review_mode": null,
+   "type_why": "Mostly the first pass through her new 'general adjectives' card set (03:12 'New set، وفيه sentences'; 10:07 'هلأ خل نشوف إذا متذكر general adjectives'): he translates her typed sentences (10:07-24:45, 39:44-59:42, 1:00:42-1:02:46, about 37 of 63 min) and she adds new meanings and forms (12:01 'غالي can also mean dear', 23:14 'غلطان', 44:15 'معروف is known'), with bakoon reused for time and condition (53:12 'هادا الصوت بيكون مزعج بالليل'). Mixed in: warm-up and a check of earlier cards 00:30-10:07, and about 15 min of free talk about the Love is Blind reunion 24:49-39:44; his voice dropped 30:49-31:00.",
+   "type_source": "claude-read",
+   "type_read_by": "claude -p (review_lesson.py)",
+   "summary": {
+    "headline": "New general-adjectives set: ghaali = dear, ghalat / ghalta / ghaltaan, ma3roof, mumayyaz, muz3ej, in sentences",
+    "rules": [
+     {
+      "title": "8aali means expensive and also dear: 8aali 3alayy = dear to me",
+      "pattern": "person + 8aali / 8aalye + 3alayy",
+      "bullets": [
+       "8aali = expensive (opposite r5ees, plural r5aas)",
+       "8aali 3ala = dear to someone"
+      ],
+      "examples": [
+       {
+        "t": "12:01",
+        "line": "غالي can also mean dear"
+       },
+       {
+        "t": "12:20",
+        "line": "إنتي غالية علي - you are dear to me"
+       },
+       {
+        "t": "14:08",
+        "line": "أخوي غالي علي بس بجننني - my brother is dear to me but drives me crazy"
+       },
+       {
+        "t": "15:52",
+        "line": "ما بيكونوا رخاص في الشتاء - they are not cheap in winter"
+       }
+      ]
+     },
+     {
+      "title": "8alat = wrong; 8alta = a mistake; 8altaan = in the wrong; bi8lat = makes a mistake",
+      "bullets": [
+       "8alat never takes a feminine ending",
+       "Add ة and it becomes a mistake: 3melet 8alta",
+       "8altaan / 8altaane describes a person",
+       "bi8lat is the verb"
+      ],
+      "examples": [
+       {
+        "t": "21:48",
+        "line": "If you say غلطة it turns into a mistake"
+       },
+       {
+        "t": "22:46",
+        "line": "عملت غلطة - I made a mistake"
+       },
+       {
+        "t": "24:21",
+        "line": "هو غلطان - he is in the wrong"
+       },
+       {
+        "t": "24:36",
+        "line": "هو بيغلط - he makes mistakes"
+       },
+       {
+        "t": "40:24",
+        "line": "هو بيكون بيغلط - he probably makes a mistake"
+       }
+      ]
+     },
+     {
+      "title": "beykoon + adjective when it depends on a time or condition",
+      "pattern": "noun + beykoon + adjective + bil-lail / lamma / fi el-shita",
+      "bullets": [
+       "Tied to a time or a condition: use beykoon",
+       "Right now or a plain fact: no beykoon",
+       "beykoon + verb = probably"
+      ],
+      "examples": [
+       {
+        "t": "15:48",
+        "line": "el-jakaitaat ma beykoonu r5aas fi el-shita - jackets are not cheap in winter"
+       },
+       {
+        "t": "48:01",
+        "line": "لما إحنا نلعب مع بعض بتكون بتسلي - when we play together it is fun"
+       },
+       {
+        "t": "53:12",
+        "line": "هادا الصوت بيكون مزعج بالليل - this sound is annoying at night"
+       },
+       {
+        "t": "40:54",
+        "line": "بيكون بيحكي مع حدا - he is probably talking to someone"
+       }
+      ]
+     },
+     {
+      "title": "el- on both words only for 'the' or a general group: el-byoot el-2daam, but saa7eb mumayyaz",
+      "bullets": [
+       "General plural (most people prefer old houses) takes el- on both",
+       "A / an + adjective: no el-",
+       "The house is big: el-beit kbeer (no el- on the adjective)"
+      ],
+      "examples": [
+       {
+        "t": "19:36",
+        "line": "الـ بيوت الـ dam - the most basic rule"
+       },
+       {
+        "t": "55:33",
+        "line": "البيت الكبير - the big house"
+       },
+       {
+        "t": "55:38",
+        "line": "البيت كبير - the house is big"
+       },
+       {
+        "t": "55:48",
+        "line": "صاحب مميز - a special friend"
+       }
+      ]
+     },
+     {
+      "title": "shaater fi / bi + illi bye3mallo or shu bye3mal (good at what he does)",
+      "bullets": [
+       "shaater takes fi or bi",
+       "what he does = illi bye3mallo or shu bye3mal",
+       "illi can mean what, that, who or which"
+      ],
+      "examples": [
+       {
+        "t": "42:27",
+        "line": "شاطر في we say أو بي"
+       },
+       {
+        "t": "43:14",
+        "line": "اللي بيعمله - what he does"
+       },
+       {
+        "t": "43:24",
+        "line": "اللي can mean what, the thing that, or who"
+       }
+      ]
+     },
+     {
+      "title": "mashhoor = famous, ma3roof = well known; b3eed 3an (not min); el-mufaddal 3indi",
+      "bullets": [
+       "ma3roof comes from ba3ref",
+       "far from = b3eed 3an hoan",
+       "my favorite = el-mufaddal 3indi"
+      ],
+      "examples": [
+       {
+        "t": "44:15",
+        "line": "مشهور is famous. معروف is known يعني well known"
+       },
+       {
+        "t": "45:16",
+        "line": "معروفين - (they are) well known"
+       },
+       {
+        "t": "57:41",
+        "line": "عن هون - from here (b3eed 3an hoan)"
+       },
+       {
+        "t": "59:27",
+        "line": "المفضل عندي - my favorite"
+       }
+      ]
+     }
+    ],
+    "also": [
+     "Warm-up 00:30-10:07: his sore throat and flu, the date and time, what he sees outside, quick check of earlier cards",
+     "Free talk 24:49-39:44 about the Love is Blind reunion (Rabab, Karima, Talal, Ziad, Rita), with new words along the way",
+     "Last check 1:00:42-1:02:46 of the set's words: better, worse, itchy, excited, upsetting, tiring",
+     "He had not done the homework set; she will upload a new set once he gets these right",
+     "Medi stepped away 49:20-49:43 (a flat tire nearby); his voice dropped 30:49-31:00"
+    ]
+   },
+   "words": {
+    "unique": 142,
+    "right": 245,
+    "wrong": 2,
+    "partial": 11,
+    "pct": 97.1,
+    "scored": 258,
+    "audit_wrong": 2,
+    "audit_partial": 5,
+    "not_on_sheet": 1,
+    "rehear_word_conflicts": 0,
+    "unique_rows": 133,
+    "eligible": 258,
+    "excluded": 0,
+    "pending": 1,
+    "eligible_pct": 97.1,
+    "excluded_why": {},
+    "verified_pct": null
+   },
+   "grammar": {
+    "uses": 227,
+    "mistakes": 27,
+    "pct": 88.1,
+    "estimate": false,
+    "scored_mistakes": 27,
+    "unscored_mistakes": 0,
+    "eligible": 26,
+    "excluded": 1,
+    "pending": 5,
+    "denominator": {
+     "valid": false,
+     "reasons": [
+      "4 slips are in rules the counter found 0 uses of in this lesson",
+      "4 rules have more slips than counted uses (A3, B18, C4b, D2)"
+     ],
+     "uses": 208,
+     "slips": 27,
+     "slips_latin": 3,
+     "slips_in_zero_use_rules": 4,
+     "rules_slips_over_uses": [
+      "A3",
+      "B18",
+      "C4b",
+      "D2"
+     ]
+    },
+    "verified_pct": null
+   },
+   "talk": {
+    "medi_s": 1045.6,
+    "amal_s": 833.8,
+    "speak_pct": 55.6,
+    "listen_pct": 44.4,
+    "window": [
+     0.0,
+     3794.3
+    ]
+   },
+   "fillers": {
+    "count": 182,
+    "per_min": 10.44,
+    "top": [
+     [
+      "uh",
+      110
+     ],
+     [
+      "آآ",
+      32
+     ],
+     [
+      "um",
+      30
+     ],
+     [
+      "mm",
+      4
+     ],
+     [
+      "ah",
+      3
+     ],
+     [
+      "ممم",
+      2
+     ]
+    ],
+    "in_turns": 182,
+    "comparable": true
+   },
+   "latency": {
+    "median_s": 1.34,
+    "p75_s": 2.31,
+    "n": 272
+   },
+   "flow": {
+    "wpm": 69.8,
+    "n_turns": 164,
+    "arabic_words": 538
+   },
+   "new_words": [],
+   "taught": [],
+   "taught_words": [
+    {
+     "latin": "imti7aan",
+     "arabic": "امتحان",
+     "english": "exam (she typed it in the card sentence; 22:03 he checked 'Is it امتحان?' and she confirmed)",
+     "t": "06:46"
+    },
+    {
+     "latin": "8aali",
+     "arabic": "غالي",
+     "english": "dear (second meaning of expensive; 8aali 3alayy = dear to me)",
+     "t": "12:01"
+    },
+    {
+     "latin": "ajwibtek",
+     "arabic": "أجوبتك",
+     "english": "your answers (plural of جواب)",
+     "t": "17:13"
+    },
+    {
+     "latin": "3inwaan",
+     "arabic": "عنوان",
+     "english": "address (he was stuck)",
+     "t": "20:37"
+    },
+    {
+     "latin": "8alta",
+     "arabic": "غلطة",
+     "english": "a mistake (غلط + ة)",
+     "t": "21:48"
+    },
+    {
+     "latin": null,
+     "arabic": "غلطان / غلطانة",
+     "english": "in the wrong (adjective for a person)",
+     "t": "23:14"
+    },
+    {
+     "latin": null,
+     "arabic": "مريح",
+     "english": "comfortable to be with / puts people at ease (from مرتاح)",
+     "t": "27:31"
+    },
+    {
+     "latin": null,
+     "arabic": "مش حقيقي",
+     "english": "fake, not real (حقيقي = real; he asked how to say fake)",
+     "t": "29:30",
+     "key": "حقيقي"
+    },
+    {
+     "latin": null,
+     "arabic": "وقحين",
+     "english": "rude (plural; he forgot it)",
+     "t": "32:40"
+    },
+    {
+     "latin": null,
+     "arabic": "حرب",
+     "english": "war",
+     "t": "33:11"
+    },
+    {
+     "latin": null,
+     "arabic": "فضولي",
+     "english": "curious (he said مستفدلي)",
+     "t": "35:42"
+    },
+    {
+     "latin": null,
+     "arabic": "اللهجة",
+     "english": "accent / dialect",
+     "t": "38:53"
+    },
+    {
+     "latin": "sehel",
+     "arabic": "سهل",
+     "english": "easy (سهل أكتر = easier; he was stuck)",
+     "t": "39:29"
+    },
+    {
+     "latin": "illi bye3mallo",
+     "arabic": "اللي بيعمله",
+     "english": "what he does",
+     "t": "43:14"
+    },
+    {
+     "latin": "ma3roofeen",
+     "arabic": "معروف / معروفين",
+     "english": "well known (not famous; from بعرف)",
+     "t": "44:09"
+    },
+    {
+     "latin": null,
+     "arabic": "نقطة",
+     "english": "period / full stop (she explained: 'Period. It's its own sentence')",
+     "t": "47:04"
+    },
+    {
+     "latin": "saa7eb",
+     "arabic": "صاحب",
+     "english": "friend",
+     "t": "54:47"
+    },
+    {
+     "latin": "el-mawqe3",
+     "arabic": "الموقع",
+     "english": "the location (he said المقهى)",
+     "t": "57:13"
+    },
+    {
+     "latin": null,
+     "arabic": "أصلًا",
+     "english": "actually / by the way (أصل = root, origin)",
+     "t": "1:00:13"
+    },
+    {
+     "latin": null,
+     "arabic": "متحمس",
+     "english": "excited (he said متهمس)",
+     "t": "1:01:37"
+    },
+    {
+     "latin": null,
+     "arabic": "بزعل",
+     "english": "upsetting / saddening",
+     "t": "1:02:02"
+    }
+   ],
+   "coverage": "Connection breaks 06:41-07:24 (engine wrote Egyptian/Hebrew noise) and 30:44-31:04. Latin-transliterated stretch 37:56-43:04 and 51:28. 49:43-54:43 his Arabic is mostly '[foreign language]' (lost): Amal fixes there (50:25 'يحكو', 51:53 'لا بسمعه') cannot be quoted, filed only the special-friend el- slip. Engine: 21:22 'الأنواع الثلاث' = el-3inwaan el-8alat (Amal said صح); 14:38/15:25/15:44 'بفاس' = r5aas (cheap), not the name; 58:19 'بعيد عن' likely 8eir 3an (Amal said Yay); 32:34 وقع = وقح; 35:41 مستفدلي = فضولي (Amal صح). Self-fixes skipped: 01:34 إشي جديد, 02:59 ما شفت, 05:10 ما عندي, 26:01 الوحيدة مجنونة, 28:53 ما حبيت, 30:04/31:09 ما فهمت شو صار, 41:52 bikun, 42:05 ma bikun, 59:06 المفضل عندي. No tier-3 rows (notifications, horror, drama not on the sheet; jacket is on it as Jakait but he used Arabic جكتات). / No echo-candidates file for this date. Roughly 38:00-43:00 is Latin-transliterated; roughly 49:40-55:00 has many [foreign language] holes (Medi's Arabic lost, rows there rest on Amal's replies). Chat lines are listed out of time order. echo: Available = byfaddlu (probable, 18:40); الأنواع = العنوان; المقهى = الموقع (57:05-57:22); بفاس = رخاص (15:25-15:52); بالظاهر = بتزهق (47:01); استمعت = استعملت (35:50). شرياني in Amal's lines = شو يعني.",
+   "notes": [
+    "1 moment(s) wait for Medi (counted as before until he picks): 01:16."
+   ],
+   "page": "lessons/2026-12-05.html",
+   "detail": "data/lessons/2026-12-05.json",
+   "rehear": {
+    "status": "pending",
+    "since": "2026-12-06",
+    "label": "Second listen: pending",
+    "tip": "The second AI listen of your microphone (Gemini) has not been run for the transcript of this lesson yet. The transcript is ElevenLabs only."
+   },
+   "counts": {
+    "turns": 1106,
+    "chat_lines": 40,
+    "vocab_errors": 8,
+    "vocab_correct": 251,
+    "grammar_errors": 27,
+    "grammar_not_counted": 0,
+    "vocab_errors_split": {
+     "wrong": 2,
+     "half": 5,
+     "off_list": 1
+    }
+   },
+   "ledger": {
+    "file": "data/lesson-work/ledger/2026-12-05.json",
+    "marks": 520,
+    "conflicts": 3,
+    "resolved": 0,
+    "needs_medi": 1,
+    "mode": "on",
+    "items": [
+     {
+      "id": "C1q-c6f13a1b49",
+      "kind": "C1q",
+      "t": 75.77,
+      "mmss": "01:16",
+      "line": "أسود من Covid.",
+      "question": "Was «أسود» wrong here?",
+      "options": [
+       "wrong",
+       "other",
+       "none"
+      ],
+      "now": "once, as the slip (one utterance, one judgment, WS-39), until Amal answers",
+      "also": [],
+      "a": {
+       "by": "word-bank",
+       "verdict": "right",
+       "word": "أسود",
+       "word_key": "aswad"
+      },
+      "b": {
+       "by": "readers",
+       "verdict": "wrong",
+       "wrong": "أسود",
+       "fix": "أسوأ",
+       "bucket": null,
+       "signal": "recast"
+      },
+      "ask": "amal"
+     }
+    ]
+   },
+   "release": {
+    "status": "not verified",
+    "reasons": [
+     "reader agreement: pass 1 51.5 %; 2 consecutive passes at >= 95 % are needed",
+     "coverage: 18 stretches of Medi's speech written as '[speaking ...]' markers (01:02 in all)",
+     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3792 s) compared with a second model",
+     "checks: 6 scored rows need an audio or human check (1 words, 5 grammar)"
+    ],
+    "agreement": {
+     "status": "withheld",
+     "passes": [
+      {
+       "pass": 1,
+       "r1": 50,
+       "r2": 56,
+       "agreed": 35,
+       "disputed": 33,
+       "agreement_pct": 51.5
+      }
+     ],
+     "between": [],
+     "threshold_pct": 95.0
+    },
+    "asr": {
+     "model_compared_excerpts": 0,
+     "model_compared_s": 0,
+     "lesson_s": 3792.0,
+     "human_listened_s": 0,
+     "reviewed": false
+    }
+   },
+   "coverage_by_person": {
+    "Medi": {
+     "_lesson_s": 3792.0,
+     "first_t": 28.15,
+     "last_t": 3786.28,
+     "missing": [],
+     "holes": [
+      [
+       818.02,
+       824.67,
+       "engine heard speech but wrote a marker, not words"
+      ],
+      [
+       2983.25,
+       2984.25,
+       "engine heard speech but wrote a marker, not words"
+      ],
+      [
+       2997.15,
+       3001.75,
+       "engine heard speech but wrote a marker, not words"
+      ],
+      [
+       3001.75,
+       3002.75,
+       "engine heard speech but wrote a marker, not words"
+      ],
+      [
+       3023.35,
+       3024.35,
+       "engine heard speech but wrote a marker, not words"
+      ],
+      [
+       3058.47,
+       3061.09,
+       "engine heard speech but wrote a marker, not words"
+      ],
+      [
+       3075.99,
+       3087.75,
+       "engine heard speech but wrote a marker, not words"
+      ],
+      [
+       3092.61,
+       3103.81,
+       "engine heard speech but wrote a marker, not words"
+      ],
+      [
+       3103.97,
+       3104.97,
+       "engine heard speech but wrote a marker, not words"
+      ],
+      [
+       3116.69,
+       3120.35,
+       "engine heard speech but wrote a marker, not words"
+      ],
+      [
+       3120.41,
+       3121.41,
+       "engine heard speech but wrote a marker, not words"
+      ],
+      [
+       3144.09,
+       3145.09,
+       "engine heard speech but wrote a marker, not words"
+      ],
+      [
+       3165.35,
+       3166.63,
+       "engine heard speech but wrote a marker, not words"
+      ],
+      [
+       3204.23,
+       3206.61,
+       "engine heard speech but wrote a marker, not words"
+      ],
+      [
+       3243.73,
+       3245.03,
+       "engine heard speech but wrote a marker, not words"
+      ],
+      [
+       3262.31,
+       3263.31,
+       "engine heard speech but wrote a marker, not words"
+      ],
+      [
+       3282.67,
+       3289.17,
+       "engine heard speech but wrote a marker, not words"
+      ],
+      [
+       3292.65,
+       3295.89,
+       "engine heard speech but wrote a marker, not words"
+      ]
+     ],
+     "missing_s": 0,
+     "hole_s": 62.2,
+     "covered_pct": 100.0
+    },
+    "Amal": {
+     "_lesson_s": 3792.0,
+     "first_t": 29.83,
+     "last_t": 3784.43,
      "missing": [],
      "holes": [],
      "missing_s": 0,

@@ -1,9 +1,153 @@
 {
  "rule": "AM-31",
- "updated": "2026-12-05T18:17:11-08:00",
+ "updated": "2026-12-05T19:59:09-08:00",
  "about": "Grammar the tutor added on her Tutor page: her words, Claude's rewrite as a rule with a letter-number, and her answer. Only her 'Yes, add it' adds the rule (scripts/tutor_grammar.py).",
- "waiting_for_tutor": 9,
+ "waiting_for_tutor": 11,
  "items": [
+  {
+   "sid": "heard-20261205-0223",
+   "text": "الكل I mean we treat it as one، يسمع dano.",
+   "example": "",
+   "at": "2026-12-06T03:58:36+00:00",
+   "state": "proposed",
+   "versions": [
+    {
+     "grammar": true,
+     "id": "B26",
+     "family": "B",
+     "name": "el-kul takes singular verb",
+     "one_line": "Even though el-kul means everyone, treat it as one person and use the he-form (singular) of the verb after it.",
+     "formula": "el-kul + ma bye2dar / byesma3 (he-form, singular)",
+     "examples": [
+      {
+       "arabizi": "",
+       "arabic": "الكل ما بيقدر يسمع بـ dano.",
+       "english": "Everyone can't hear with dano.",
+       "hers": true,
+       "date": "2026-12-05",
+       "t": "02:08"
+      },
+      {
+       "arabizi": "",
+       "arabic": "الكل بيـ- بيمرض.",
+       "english": "Everyone gets sick.",
+       "hers": true,
+       "date": "2026-10-27",
+       "t": "57:57"
+      },
+      {
+       "arabizi": "",
+       "arabic": "الكل بيحكي",
+       "english": "Everyone says / talks.",
+       "hers": true,
+       "date": "2026-11-02",
+       "t": "44:34"
+      },
+      {
+       "arabizi": "",
+       "arabic": "الكل بيحكي إنه راح تكون كتير قوية إذا صارت.",
+       "english": "Everyone says it will be very strong if it happens.",
+       "hers": true,
+       "date": "2026-11-02",
+       "t": "44:23"
+      }
+     ],
+     "why": "English speakers hear 'everyone' as plural and reach for the they-form (ma byeqdaru), but she said to treat el-kul as one.",
+     "overlaps": {
+      "id": "B18",
+      "name": "verb matches its subject",
+      "why": "It is a case of the verb matching its subject, but with a subject that sounds plural."
+     },
+     "checked": {
+      "new": true,
+      "covered_by": null,
+      "why": "No existing rule or proposal says that el-kul (everyone) takes the singular he-form verb; P-A11-add only gives el-kull = everyone, not the verb agreement.",
+      "her_examples": 4,
+      "cost_usd": 0.02123
+     },
+     "v": 1,
+     "made_at": "2026-12-06T03:58:36+00:00",
+     "model": "claude-sonnet-5-5",
+     "cost_usd": null,
+     "asked": null,
+     "heard_run": "2026-12-05",
+     "readers": [
+      "a"
+     ]
+    }
+   ],
+   "heard": {
+    "date": "2026-12-05",
+    "t": "02:23",
+    "quote": "الكل I mean we treat it as one، يسمع dano.",
+    "line": "حدا، آآآ الكل I mean we treat it as one، يسمع dano.",
+    "before": "Dan، no. Y-O؟"
+   }
+  },
+  {
+   "sid": "heard-20261205-4258",
+   "text": "اللي بيعمله أو شو بيعمل.",
+   "example": "",
+   "at": "2026-12-06T03:58:36+00:00",
+   "state": "proposed",
+   "versions": [
+    {
+     "grammar": true,
+     "id": "C13",
+     "family": "C",
+     "name": "what he does: illi or shu",
+     "one_line": "To say 'what he does' after a preposition, you have two options: illi + the verb with the -o ending (illi bye3mallo), or shu + the plain verb (shu bye3mal), because 'what' can be said with illi.",
+     "formula": "shaater fi/bi + illi bye3mallo | shu bye3mal",
+     "examples": [
+      {
+       "arabizi": "",
+       "arabic": "اللي بيعمله أو شو بيعمل.",
+       "english": "what he does, or what he does",
+       "hers": true,
+       "date": "2026-12-05",
+       "t": "42:58"
+      },
+      {
+       "arabizi": "",
+       "arabic": "اللي بيعمله.",
+       "english": "what he does",
+       "hers": true,
+       "date": "2026-12-05",
+       "t": "43:14"
+      }
+     ],
+     "why": "English uses one word, 'what', for both, but she explained that Arabic uses illi (which can mean what, the thing that, who or which) or shu, and the illi version carries -o on the verb.",
+     "overlaps": {
+      "id": "C7",
+      "name": "illi",
+      "why": "Both use illi, but here illi stands for 'what' and the verb takes the -o ending."
+     },
+     "checked": {
+      "new": true,
+      "covered_by": null,
+      "why": "C7 only covers illi as 'the one that'; none of the rules or proposals teach the choice between illi + verb-with-ending and shu + plain verb for 'what he does'.",
+      "her_examples": 2,
+      "cost_usd": 0.023338
+     },
+     "v": 1,
+     "made_at": "2026-12-06T03:58:36+00:00",
+     "model": "claude-sonnet-5-5",
+     "cost_usd": null,
+     "asked": null,
+     "heard_run": "2026-12-05",
+     "readers": [
+      "a"
+     ]
+    }
+   ],
+   "heard": {
+    "date": "2026-12-05",
+    "t": "42:58",
+    "quote": "اللي بيعمله أو شو بيعمل.",
+    "line": "اللي بيعمله أو شو بيعمل.",
+    "before": "Shater..."
+   }
+  },
   {
    "sid": "heard-20261204-1828",
    "text": "you can't say كنت عندي. So safe is to, to, to be safe we just use شو؟ كان.",
