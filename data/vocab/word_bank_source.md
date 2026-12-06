@@ -6,12 +6,6 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 
 ### [Latest Topic](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.cmmhkny0g9ym)
 
-### [Health and Sickness](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.0)
-
-[Newest Nouns](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.0#heading=h.v4vbisrnv5s1)
-
-[Health and Illness](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.0#heading=h.mqgq5nxknv8w)
-
 ### [Introductions and Pleasantries](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.e86g5934mt30)
 
 [Introductions](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.e86g5934mt30#heading=h.uh47okd3udo8)
@@ -114,8 +108,6 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 
 ### [Grammar Terminology](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.k8kjzhatceai)
 
-[Grammar terminology (vocabulary table)](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.k8kjzhatceai#heading=h.t1uhcnhld81x)
-
 ## Thematic Vocabulary
 
 ### [People, Family, and Professions](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.xhy20rywibp)
@@ -133,6 +125,8 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 [Fruits](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.8s5vafutbs9v#heading=h.gb0ei0qiwmkc)
 
 [Vegetables](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.8s5vafutbs9v#heading=h.bl3g2cymgv4t)
+
+[Meat & Other Food Items](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.8s5vafutbs9v#heading=h.1qqqaqfpc66l)
 
 ### [Household Items](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.nqu2wnafjzpx)
 
@@ -158,209 +152,179 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 
 ### [Wedding and Marriage](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.cs660krjczr5)
 
+### [Health and Sickness](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.0)
+
 ## Miscellaneous
 
 ### [Miscellaneous Nouns](https://docs.google.com/document/d/1inA6ZeETtqJZHQYiZxtubWytsN5xh8_klQH50yRyrjw/edit?tab=t.44cmn819x1pi)
 
 # Latest Topic
 
-| Transliteration | Plural | Arabic | English |
+| Arabizi | Plural | Arabic | English |
 | :---- | :---- | :---- | :---- |
-| Ana basarre5 |  | أنا بصرّخ | I yell / shout |
-| Ana basarre5 3ala |  | أنا بصرّخ على | I yell at someone |
+| Ana ba9/sarre5 |  | أنا بصرّخ | I yell / shout |
+| Ana ba9/sarre5 3ala |  | أنا بصرّخ على | I yell at someone |
 | Kul ma |  | كل ما | Whenever / Every time |
 | 7atta law |  | حتى لو | Even if |
-| Saree7 / Saree7a |  | صريح/ة | Frank / Direct / Outspoken |
-| Saraa7a |  | صراحة | Honesty / Frankness |
-| Bisaraa7a |  | بصراحة | Honestly / Frankly |
+| 9/saree7 / 9/saree7a |  | صريح/ة | Frank / Direct / Outspoken |
+| 9/saraa7a |  | صراحة | Honesty / Frankness |
+| Bi-9/saraa7a |  | بصراحة | Honestly / Frankly |
 | Betshatti |  | بتشتي | It rains |
 | Ana ba7aawel |  | أنا بحاول | I attempt / make an effort / try |
 
-# Newest Nouns 
-
-## Health and Illness
-
-| Transliteration | Plural | Arabic | English |
-| :---- | :---- | ----- | :---- |
-| Marad | Amraad | مرض / أمراض | Sickness / Illness / Disease |
-| Bamrad |  | بمرض | I get sick |
-| Marid/a |  | مريض/ة | Sick |
-| Enfluanza |  | إنفلونزا | Flu (fever, body aches, etc.) |
-| Mfalwez/e |  | مفلوز/ة | Having the flu (adjective \+ current state) |
-| Bafalwez |  | بفلوز | I get the flu |
-| Rashe7 |  | رشح | A cold / Common cold |
-| Barashe7 |  | برشح | I catch a cold |
-| Mrashe7/a |  | مرشح/ة | Having a cold (adjective \+ current state) |
-| 7araara |  | حرارة | Fever / Temperature |
-| Qa77a / 2a77a |  | قحة | A cough / Coughing (noun) |
-| Baqu77 / ba2u77 |  | بقح | I cough |
-| 3ates |  | عطس | Sneezing (noun) |
-| 3atsa |  | عطسة | A sneeze |
-| Ba3tos |  | بعطس | I sneeze |
-| Dawa (M) | Adwiye/a | دوا / أدوية | Medicine / Medicines |
-| Waja3 | awjaa3 | وجع \- أوجاع | Pain |
-| Ba6eeb |  | بطيب | I get better / recover / heal (from illness or injury) |
-| Baskar |  | بسكر | I get drunk |
-| Sakraan/e/a |  | سكران/ة | Drunk |
-| Mustashfa | Mustashfayaat | مستشفى / مستشفيات | Hospital / Hospitals |
-| 3iyaade/a | 3iyaadaat | عيادة / عيادات | Clinic / Doctor’s office |
-| 9aidaliyye/a | 9aidaliyyaat | صيدلية / صيدليات | Pharmacy |
-| Doktoor/a | Dakaatra | دكتور/ة / دكاترة | Doctor / Doctors |
-| Mummared/a |  | ممرض/ة | Nurse |
-
-# Introductions, greetings , and Pleasantries 
+# Introductions, Greetings and Pleasantries
 
 ## Introductions
 
-| Arabic | Transliteration | English |
+| Arabizi | Arabic | English |
 | :---- | :---- | :---- |
-| و انتِ؟ | u enti? | And you? (Female) |
-| و انت؟ | u enta? | And you? (Male) |
-| منيحة | mneehah | Good (female) |
-| منيح | mneeh | Good (male) |
-| مرحبا | marhaba | Hello |
-| كيفك؟ | keefek? | How are you? (Female) |
-| كيفك؟ | keefak? | How are you? (Male) |
-| قديش عمرك؟ | qaddeish 'omrek? | How old are you? (Female) |
-| قديش عمرك؟ | qaddeish 'omrak? | How old are you? (Male) |
-| أنا ساكنة في... | ana saknah fi... | I live in... (female) |
-| أنا ساكن في... | ana saken fi... | I live in... (male) |
-| أنا بدرس | ana badrus | I study |
-| أنا بدرس... | ana badrus... | I study... |
-| أنا بشتغل | ana bashteghel | I work |
-| أنا بشتغل... | ana bashteghel... | I work... |
-| أنا تمام | ana tamam | I'm OK / Fine |
-| أنا من... | ana men... | I'm from... |
-| أنا عمري تسعة و تلاتين | Ana 'omri tes'ah u talateen | I'm... / My age is 39 |
-| أنا اسمي... | ana esmi... | My name is... |
-| مش منيح/ة | mesh mneeh/ah | Not good |
-| تشرفنا | tsharrafna | Pleasure / nice to meet you |
-| الشرف الي | elsharaf eli | The pleasure is mine |
-| شو بتسوي بحياتك؟ | shu betsawwi behayatek? | What do you do? (Female) |
-| شو بتسوي بحياتك؟ | shu betsawwi behayatak? | What do you do? (Male) |
-| شو بتدرسي؟ | shu btedrusi? | What do you study? (Female) |
-| شو بتدرس؟ | shu btedrus? | What do you study? (Male) |
-| شو اسمك؟ | shu esmek? | What's your name? (Female) |
-| شو اسمك؟ | shu esmak? | What's your name? (Male) |
-| شو | shu | What? |
-| من وين انتِ؟ | men wein enti? | Where are you from? (Female) |
-| من وين إنت؟ | men wein enta? | Where are you from? (Male) |
-| وين ساكنة؟ | wein saknah? | Where do you live? (Female) |
-| وين ساكن؟ | wein saken? | Where do you live? (Male) |
+| U enti? | و انتِ؟ | And you? (Female) |
+| U enta? | و انت؟ | And you? (Male) |
+| Mnee7a | منيحة | Good (female) |
+| Mnee7 | منيح | Good (male) |
+| Mar7aba | مرحبا | Hello |
+| Keefek? | كيفك؟ | How are you? (Female) |
+| Keefak? | كيفك؟ | How are you? (Male) |
+| Qaddaish 'omrek? | قديش عمرك؟ | How old are you? (Female) |
+| Qaddaish 'omrak? | قديش عمرك؟ | How old are you? (Male) |
+| Ana sakne/a fi... | أنا ساكنة في... | I live in... (female) |
+| Ana saken fi... | أنا ساكن في... | I live in... (male) |
+| Ana badrus | أنا بدرس | I study |
+| Ana badrus... | أنا بدرس... | I study... |
+| Ana bashte8el | أنا بشتغل | I work |
+| Ana bashte8el... | أنا بشتغل... | I work... |
+| Ana tamam | أنا تمام | I'm OK / Fine |
+| Ana men... | أنا من... | I'm from... |
+| Ana 3omri tes3a u talateen | أنا عمري تسعة و تلاتين | I'm... / My age is 39 |
+| Ana esmi... | أنا اسمي... | My name is... |
+| Mesh mnee7 / mnee7a | مش منيح/ة | Not good |
+| Tsharrafna | تشرفنا | Pleasure / nice to meet you |
+| Elsharaf eli | الشرف الي | The pleasure is mine |
+| Shu betsawwi behayatek? | شو بتسوي بحياتك؟ | What do you do? (Female) |
+| Shu betsawwi behayatak? | شو بتسوي بحياتك؟ | What do you do? (Male) |
+| Shu btedrusi? | شو بتدرسي؟ | What do you study? (Female) |
+| Shu btedrus? | شو بتدرس؟ | What do you study? (Male) |
+| Shu esmek? | شو اسمك؟ | What's your name? (Female) |
+| Shu esmak? | شو اسمك؟ | What's your name? (Male) |
+| Shu | شو | What? |
+| Men wain enti? | من وين انتِ؟ | Where are you from? (Female) |
+| Men wain enta? | من وين إنت؟ | Where are you from? (Male) |
+| Wain sakne/a? | وين ساكنة؟ | Where do you live? (Female) |
+| Wain saken? | وين ساكن؟ | Where do you live? (Male) |
 
 ## Greetings 
 
-| Arabic | Transliteration | English |
+| Arabizi | Arabic | English |
 | :---- | :---- | :---- |
-| مرحبا | Marhaba | Hello / Hi |
-| مرحبتين | Marhabtein | Hello back |
-| أهلاً و سهلاً | Ahla u sahla | Welcome |
-| سلام | Salam | bye (peace) |
-| مع السلامة | ma' alsalamah | bye response |
-| مساء الخير | masa alkheir | good evening |
-| مساء النور | masa alnoor | good evening response (evening of light) |
-| صباح الخير | Sabah Alkheir | good morning |
-| صباح النور | sabah alnoor | good morning response (morning of light) |
-| تصبح على خير | tesbah 'ala kheir | good night (wake up to good) |
-| تلاقي الخير | telaqi alkheir | good night response |
+| Mar7aba | مرحبا | Hello / Hi |
+| Mar7abtain | مرحبتين | Hello back |
+| Ahla u sahla | أهلاً و سهلاً | Welcome |
+| Salam | سلام | bye (peace) |
+| Ma3 es-salaame/a | مع السلامة | bye response |
+| Masa alkheir | مساء الخير | good evening |
+| Masa alnoor | مساء النور | good evening response (evening of light) |
+| 9/sabaa7 Alkheir | صباح الخير | good morning |
+| 9/sabaa7 alnoor | صباح النور | good morning response (morning of light) |
+| Te9/sba7 'ala kheir | تصبح على خير | good night (wake up to good) |
+| Telaqi alkheir | تلاقي الخير | good night response |
 
 ## Pleasantries & Social expression
 
-| Arabic | Transliteration | English |
+| Arabizi | Arabic | English |
 | :---- | :---- | :---- |
-| صحتين | sahtein | Bon appétit |
-| على قلبك | 'ala albak | Bon appétit response |
-| تفضلي | tfaddali | Here you go / welcome (F) |
-| تفضل | tfaddal | Here you go / welcome (M) |
-| كل عام و انت بخير | kul 'am u enti bkheir | May you be well every year (birthday/holiday) (f) |
-| كل عام و انت بخير | kul 'am u enta bkheir | May you be well every year (birthday/holiday) (m) |
-| مش مشكلة | mesh mushkelah | No problem |
-| لو سمحت | Law samaht | Please (m) |
-| شكراً | Shukran | Thank you |
-| يسلمو | yeslamu | Thanks |
-| عفواً | 'afwan | You're welcome |
-| مبروك | mabruk | congrats |
-| الله يبارك فيك | Allah ybarek fiki | congrats response (f) |
-| الله يبارك فيك | Allah ybarek fik | congrats response (m) |
-| سلامتك | salamtak | get well soon (your safety) |
-| الله يسلمك | Allah ysalmek | get well soon response (f) |
-| الله يسلمك | Allah ysalmak | get well soon response (m) |
-| الله ينعم عليكي | Allah yen'am 'aleiki | na'iman response (f) |
-| الله ينعم عليك | Allah yen'am 'aleik | na'iman response (male) |
-| لو سمحتي | law samahti | please (F) |
-| صحة | saha | said after one coughs or sneezes (health) |
-| نعيماً | na'iman | said after shower/haircut/fresh look |
-| يعطيكي العافية | ya'tiki al'afyah | said when someone is working, doing effort or casual hello/bye (f)) |
-| يعطيك العافية | ya'tik al'afyah | said when someone is working, doing effort or casual hello/bye (m) |
-| آسف | aasef | sorry |
-| الله يعافيك | Allah y'afik | ya'tik al'afyah response |
-| الله يعافيكي | Allah Y'afiki | ya'tiki al'afyah response |
+| 9a7tain / sa7tain | صحتين | Bon appétit |
+| 'ala albak | على قلبك | Bon appétit response |
+| Tfaddali | تفضلي | Here you go / welcome (F) |
+| Tfaddal | تفضل | Here you go / welcome (M) |
+| Kul 'am u enti bkheir | كل عام و انت بخير | May you be well every year (birthday/holiday) (f) |
+| Kul 'am u enta bkheir | كل عام و انت بخير | May you be well every year (birthday/holiday) (m) |
+| Mesh mushkle/a | مش مشكلة | No problem |
+| Law sama7t | لو سمحت | Please (m) |
+| Shukran | شكراً | Thank you |
+| Yeslamu | يسلمو | Thanks |
+| 3afwan | عفواً | You're welcome |
+| Mabruk | مبروك | congrats |
+| Allah ybarek fiki | الله يبارك فيك | congrats response (f) |
+| Allah ybarek fik | الله يبارك فيك | congrats response (m) |
+| Salamtak | سلامتك | get well soon (your safety) |
+| Allah ysallmek | الله يسلمك | get well soon response (f) |
+| Allah ysallmak | الله يسلمك | get well soon response (m) |
+| Allah yen'am 'aleiki | الله ينعم عليكي | na'iman response (f) |
+| Allah yen'am 'aleik | الله ينعم عليك | na'iman response (male) |
+| Law sama7ti | لو سمحتي | please (F) |
+| 9a77a / sa77a | صحة | said after one coughs or sneezes (health) |
+| Na'iman | نعيماً | said after shower/haircut/fresh look |
+| Ya36eeki el-3aafye/a | يعطيكي العافية | said when someone is working, doing effort or casual hello/bye (f)) |
+| Ya36eek el-3aafye/a | يعطيك العافية | said when someone is working, doing effort or casual hello/bye (m) |
+| Aasef | آسف | sorry |
+| Allah y3aafeek | الله يعافيك | ya'tik al'afyah response |
+| Allah y3aafeeki | الله يعافيكي | ya'tiki al'afyah response |
 
-## Numbers
+# Numbers
 
-| Arabic | Transliteration | English |
+| Arabizi | Arabic | English |
 | :---- | :---- | :---- |
-| واحد | Wa7ad | One |
-| تنين | TeneinV | Two |
-| مية | meyyah | a hundred |
-| مية و إحداعش | meyyah u e7da3sh | a hundred and eleven |
-| تمنية | Tamanyah | eight |
-| تمنمية | tamenmeyyah | eight hundred |
-| تمن آلاف | tamentalaf | eight thousand |
-| تمنتاش | tamanta3sh | eighteen |
-| تمانين | tamanin | eighty |
-| تسعة و تمانين | tes3a u tamanin | eighty-nine |
-| إحداعش | e7da3sh | eleven |
-| خمستاعش | 5ames6a3sh | fifteen |
-| خمسين | 5amsin | fifty |
-| سبعة و خمسين | sab3a u 5amsin | fifty-seven |
-| خمسة | 5amsah | five |
-| خمسمية | 5amesmeyyah | five hundred |
-| خمس آلاف | 5amestalaf | five thousand |
-| أربعة | Arba3a | four |
-| أربعمية | arba3meyyah | four hundrend |
-| أربع آلاف | arba3talaf | four thousand |
-| أربعتاش | Arba3ta3sh | fourteen |
-| أربعين | arb3in | fourty fourty |
-| أربعة و أربعين | Arba3a u arb3in | fourty-four |
-| تسعة | tes3ah | nine |
-| تسعمية | tese3meyyah | nine hundred |
-| تسع آلاف | tese3talaf | nine tousand |
-| تسعتاش | tese3ta3sh | nineteen |
-| ألف و تسعمية و ستة و تمانين | alf u tese3meyyah u sittah u tamanin | nineteen eighty-six |
-| تسعين | tes3in | ninty |
-| تمنية و تسعين | tamanya u tes3in | ninty eight |
-| ألف | alf | one thousand |
-| سبعة | Sab3ah | seven |
-| سبعمية | sabe3meyyah | seven hundred |
-| سبع آلاف | sabe3talaf | seven thousand |
-| سبعتاش | saba3ta3sh | seventeen |
-| سبعين | sab3in | seventy |
-| خمسة و سبعين | 5amsa u sab3in | seventy-five |
-| ستة | sittah | six |
-| ستمية | sittmeyyah | six hundred |
-| ست آلاف | sittalaf | six thousand |
-| ستاعش | sitta3sh | sixteen |
-| ستين | sittin | sixty |
-| تنين و ستين | tenein u sittin | sixty-two |
-| عشرة | 3ashrah | ten |
-| عشر آلاف | 3ashartalaf | ten thousand |
-| تلاتعش | talatta3sh | thirteen |
-| تلاتين | talatin | thirty |
-| تلات و تلاتين | talat u talatin | thirty-three |
-| تلات | talat | three |
-| تلاتمية | talatmeyyah | three hundred |
-| تلات آلاف | talattalaf | three thousand |
-| تنعش | tna3sh | twelve |
-| عشرين | 3eshreen | twenty |
-| واحد و عشرين | Wa7ad u 3eshreen | twenty-one |
-| ألفين و خمسة و عشرين | alfein u 5amsa u 3eshrin | twenty-twenty-five |
-| ميتين | metein | two hundred |
-| ألفين | alfein | two thousand |
+| Wa7ad | واحد | One |
+| Tnain | تنين | Two |
+| Miyye/a | مية | a hundred |
+| Miyye/a u e7da3sh | مية و إحداعش | a hundred and eleven |
+| Tamanya | تمنية | eight |
+| Tamenmiyye/a | تمنمية | eight hundred |
+| Tamentalaf | تمن آلاف | eight thousand |
+| Tamanta3sh | تمنتاش | eighteen |
+| Tamaaneen | تمانين | eighty |
+| Tes3a u tamaaneen | تسعة و تمانين | eighty-nine |
+| E7da3sh | إحداعش | eleven |
+| 5amesta3sh | خمستاعش | fifteen |
+| 5amsin | خمسين | fifty |
+| Sab3a u 5amsin | سبعة و خمسين | fifty-seven |
+| 5amse/a | خمسة | five |
+| 5amesmiyye/a | خمسمية | five hundred |
+| 5amestalaf | خمس آلاف | five thousand |
+| Arba3a | أربعة | four |
+| Arba3miyye/a | أربعمية | four hundrend |
+| Arba3talaf | أربع آلاف | four thousand |
+| Arba3ta3sh | أربعتاش | fourteen |
+| Arb3in | أربعين | fourty fourty |
+| Arba3a u arb3in | أربعة و أربعين | fourty-four |
+| Tes3a | تسعة | nine |
+| Tese3miyye/a | تسعمية | nine hundred |
+| Tese3talaf | تسع آلاف | nine tousand |
+| Tese3ta3sh | تسعتاش | nineteen |
+| Alf u tese3miyye/a u sitte/a u tamaaneen | ألف و تسعمية و ستة و تمانين | nineteen eighty-six |
+| Tes3in | تسعين | ninty |
+| Tamanya u tes3in | تمنية و تسعين | ninty eight |
+| Alf | ألف | one thousand |
+| Sab3a | سبعة | seven |
+| Sabe3miyye/a | سبعمية | seven hundred |
+| Sabe3talaf | سبع آلاف | seven thousand |
+| Saba3ta3sh | سبعتاش | seventeen |
+| Sab3in | سبعين | seventy |
+| 5amse/a u sab3in | خمسة و سبعين | seventy-five |
+| Sitte/a | ستة | six |
+| Sittmiyye/a | ستمية | six hundred |
+| Sittalaf | ست آلاف | six thousand |
+| Sitta3sh | ستاعش | sixteen |
+| Sittin | ستين | sixty |
+| Tnain u sittin | تنين و ستين | sixty-two |
+| 3ashra | عشرة | ten |
+| 3ashartalaf | عشر آلاف | ten thousand |
+| Talatta3sh | تلاتعش | thirteen |
+| Talatin | تلاتين | thirty |
+| Talat u talatin | تلات و تلاتين | thirty-three |
+| Talat | تلات | three |
+| Talatmiyye/a | تلاتمية | three hundred |
+| Talattalaf | تلات آلاف | three thousand |
+| Tna3sh | تنعش | twelve |
+| 3eshreen | عشرين | twenty |
+| Wa7ad u 3eshreen | واحد و عشرين | twenty-one |
+| Alfein u 5amse/a u 3eshreen | ألفين و خمسة و عشرين | twenty-twenty-five |
+| Metein | ميتين | two hundred |
+| Alfein | ألفين | two thousand |
 
-## Question Tools
+# Question Tools
 
-| Transliteration | Arabic | English |
+| Arabizi | Arabic | English |
 | :---- | :---- | :---- |
 | Shu | شو | What? |
 | Meen | مين | Who? |
@@ -372,17 +336,20 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Kam | كم | How many / How much? |
 | 2addaish | قديش | How much / How long? |
 | Kul 2addaish | كل قديش | How often? |
-| 2addaish sarlak / sarlek | قديش صارلك | How long have you been…? |
+| 2addaish 9/sarlak / 9/sarlek | قديش صارلك | How long have you been…? |
 | Min emta | من إمتى | Since when? |
 | La emta | لإمتى | Until when? |
 | La 2addaish | لقديش | For how long? |
 | Kam marra | كم مرة | How many times? |
 | Kam marra bil-usboo3 / bil-shaher / bil-sane | كم مرة بالأسبوع / بالشهر / بالسنة | How many times a week / month / year? |
 | Shu fi? | شو في | What’s wrong? What’s there? |
+| Lameen | لمين | For whom / Whose |
+| Ma3 meen | مع مين | With whom |
+| Min meen | من مين | From whom |
 
-## Everyday Expressions 
+# Everyday Expressions 
 
-| Transliteration | Arabic | English |
+| Arabizi | Arabic | English |
 | ----- | ----- | ----- |
 | **Maashi** | ماشي | Sounds good / Okay / Alright |
 | **Ma3lesh** | معلش | It’s fine / Don’t worry about it / Never mind |
@@ -390,7 +357,7 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | **Beyhemm** | بيهم | It matters |
 | **Beyhemmni** | بيهمني | It matters to me |
 | **Wala yhemmak** | ولا يهمك | Don’t let it bother you / Don’t worry about it / You got it |
-| **Hay** | هي | Here is… |
+| **Hayy** | هي | Here is… |
 | **Hayyo** | هيو | Here it is |
 | **Hayni** | هيني | Here I am |
 | **Basee6** | بسيط | Simple |
@@ -404,74 +371,75 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | **Shu ra2yak/ek \+ verb (no b-)** | شو رأيك \+ فعل | How about…? / What do you think about…? |
 | **Shu ra2yak ne7dar musalsal?** | شو رأيك نحضر مسلسل؟ | What do you think? / How about we watch a show? |
 | **Shu ra2yak/ek bi-/fi…?** | شو رأيك بـ…؟ / شو رأيك في…؟ | What do you think about…? / What’s your take on…? |
-| **Shu ra2yak bi-el-soora?** | شو رأيك بالصورة؟ | What do you think about the picture? |
+| **Shu ra2yak bi-el-9/soora?** | شو رأيك بالصورة؟ | What do you think about the picture? |
 | **Bra2yak \+ verb (no b-)** | برأيك \+ فعل | Do you think…? / Do you think we should…? |
 | **Bra2yak laazem ne6la3?** | برأيك لازم نطلع؟ | Do you think we should go out? |
 | **Bra2yak ab3atlo resaale?** | برأيك أبعتله رسالة؟ | Do you think I should send him a message? |
 | **Shu maalak/ek?** | شو مالك؟ | What’s wrong with you? |
 | **Zabe6 / Byizbu6** | زبط / بيزبط | To work out / To work as planned / To be possible or permissible |
 | **Belzzab6 / Bezzab6** | بالضبط | Exactly |
-| **Qaṣd / Azd** | قصد | Intention / Meaning |
-| **Shu 2azdak/ek?** | شو قصدك؟ | What do you mean? |
-| **Azdi** | قصدي | I mean / What I mean is… |
-| **Bel2asd** | بالقصد | Intentionally / On purpose |
-| **Mish bel2asd** | مش بالقصد | Unintentionally / By accident |
-| **Mish azdi** | مش قصدي | I didn’t mean it / It wasn’t my intention |
+| **Qa9/sd / 2a9/sd** | قصد | Intention / Meaning |
+| **Shu 2a9/sdak/ek?** | شو قصدك؟ | What do you mean? |
+| **2a9/sdi** | قصدي | I mean / What I mean is… |
+| **Bel2a9/sd** | بالقصد | Intentionally / On purpose |
+| **Mish bel2a9/sd** | مش بالقصد | Unintentionally / By accident |
+| **Mish 2a9/sdi** | مش قصدي | I didn’t mean it / It wasn’t my intention |
 | **Wejhi 7ilu 3alaik/i** | وجهي حلو عليك | I bring good luck to you  |
 | **Akeed**  | أكيد | Deffinitely / surely |
-| **Mit2akked/e/a** | متأكد | Sure / certain |
+| **Mit2akked / Mit2akkde/a** | متأكد | Sure / certain |
 | **Shwai shwai** | شوي شوي | Slowly  |
 | **7asab** | حسب | It depends |
-| **Haiku ishi** | هيك اشي | Something like this / such a thing |
+| **Heik ishi** | هيك اشي | Something like this / such a thing |
 | **Hada hu** | هاد هو | That’s it / that’s the one |
 | **6a3em** | طعم | لTaist / flavore  |
-| **ree7a**  | ريحة | Smell  |
+| **Ree7a**  | ريحة | Smell  |
 | **Bishakel 3aam** | بشكل عام | In general  |
 | **Yaa 7araam**  | يا حرام | Poor you / what a pity  |
-| **mumtaaz** | ممتاز | Excellent / perfect  |
-| **wa-a5eeran** | وأخيراً  | Finally |
-| **dorak**  | دورك | Your turn  |
-| **Keef sert/i** | كيف صرت  | How are you since (something happened) |
+| **Mumtaaz** | ممتاز | Excellent / perfect  |
+| **Wa-a5eeran** | وأخيراً  | Finally |
+| **Dorak**  | دورك | Your turn  |
+| **Keef 9/sert/i** | كيف صرت  | How are you since (something happened) |
 | **Shu el-a5baar** | شو الأخبار | What’s the news / what’s up / how’s it going  |
 | **Shu el-farq bein** | شو الفرق بين | What’s the difference between  |
-| **la7za** | لحظة | One moment wait a moment |
-| **bi-saraa7a** | بصراحة | Honestly |
+| **La7za** | لحظة | One moment wait a moment |
+| **Bi-9/saraa7a** | بصراحة | Honestly |
+| **Tayyib** | طيب | Okay / Alright |
 
-### Arabic sound expressions 
+## Arabic sound expressions 
 
 | Sound | Arabic | English equivalence  |
 | :---- | ----- | :---- |
 | A77 / A77u / a77i | أحح/و/ي | Said when feeling cold  |
 | Ya33 / ya33u / ya33i | يع/و/ي | Eeew / when something is disgusting  |
-| a55 | أخ | When something hurts  |
-| yamma | يما | Said when startled or scared  |
+| A55 | أخ | When something hurts  |
+| Yamma | يما | Said when startled or scared  |
 
-## Sentence Toolbox 
+# Sentence Toolbox 
 
-| Transliteration | Arabic | English |
-| ----- | ----- | ----- |
+| Arabizi | Arabic | English |
+| :---- | ----- | :---- |
 | U / W | و | And |
 | Aw | أو | Or |
-| ah | اه | Yes |
+| Ah | اه | Yes |
 | La / la2 | لا | no |
 | Bass | بس | But / Only / Just |
 | La2anno | لأنو | Because |
 | Ya3ni | يعني | I mean... / like / so |
 | Kamaan | كمان | Also / More / Too |
 | Marra | مرة | One time |
-| martain | مرتين | Twice / two times |
+| Martain | مرتين | Twice / two times |
 | Marraat | مرات | Times / Sometimes |
-| Kaman marra | كمان مرة | One more time |
-| Kaman Shwai | كمان شوي | A bit more / In a little bit |
+| Kamaan marra | كمان مرة | One more time |
+| Kamaan Shwai | كمان شوي | A bit more / In a little bit |
 | Kul | كل | Every / All |
-| kulshi | كلشي | Everything |
+| Kulshi | كلشي | Everything |
 | Kul yoam | كل يوم | Every day |
 | Kul 7ada / waa7ad | كل واحد/حدا | Every / each one |
 | Elkul | الكل | All / everyone |
 | Wla | ولا | No / nor |
-| wala eshi | ولا اشي | Nothing |
-| wala 7ada | ولا حدا | No one |
-| wala yoam | ولا يوم | No day |
+| Wala eshi | ولا اشي | Nothing |
+| Wala 7ada | ولا حدا | No one |
+| Wala yoam | ولا يوم | No day |
 | Wala marra | ولا مرة | Never / not once |
 | Eshi | اشي | Something / a thing |
 | Ay | أي | Any / which |
@@ -480,7 +448,7 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Ay yoam | أي يوم | Any day |
 | Mumken / yemken | م/يمكن | Maybe / Might / May / Possible |
 | Iza | إذا | If |
-| ra7 | رح | Will |
+| Ra7 | رح | Will |
 | Lamma | لما | When (Conditional) |
 | Kul ma | كل ما | Whenever / Every time |
 | 7atta law | حتى لو | Even if |
@@ -492,7 +460,7 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Min | من | From |
 | 3an | عن | About |
 | 3ala | على | On / to / at |
-| la | لَ | For / to |
+| La | لَ | For / to |
 | بِ | Bi | In/inside/at |
 | Shwai | شوي | A little / A bit |
 | Kteer | كتير | A lot / very |
@@ -503,33 +471,35 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | 3ashaan | عشان | Because / For the sake of |
 | Heik | هيك | Like this / this way |
 | 3ashaan heik | عشان هيك | That’s why / therefore / because of this |
-| bidoon  | بدون | Without |
-| taani  | تاني | Other / else |
+| Bidoon  | بدون | Without |
+| Taani  | تاني | Other / else |
 | 8air | غير | Other / different / else |
 | Eshi taani/ 8air eshi | اشي تاني غير اشي | Something else |
-| nafs  | نفس | Same |
-| la7aal | لحال | a lone / on its own |
-| sa7  | صح | True / correct / right |
-| mazboo6/a | مضبوط  | Correct / right  |
-| 8ala6 | غلط | Wrong / incorrect |
+| Nafs  | نفس | Same |
+| La7aal | لحال | a lone / on its own |
+| 9/sa7 | صح | True / correct / right |
+| Mazboo6 / Mazboo6a | مضبوط  | Correct / right  |
+| 8ala6/t | غلط | Wrong / incorrect |
 | Ba3ad | بعض | Each other |
 | Ma3 ba3ad | مع بعض | Together |
 | Ma ma3i/o… | ما معي/و… | There’s no … with me/him |
-| zayy | زي  | Like |
-| a8lab  | أغلب | Most |
+| Zayy | زي  | Like |
+| A8lab  | أغلب | Most |
 | 7awaali | حوالي | Around / approximately |
 | 7awaalain | حوالين | Around / surrounding  |
 | Aktar … | أكثر … | The most |
 | Haada hu | هذا هو | That’s it  |
-| bilmiyye/a | بالمية | Percentage  |
+| Bilmiyye/a | بالمية | Percentage  |
 | 3ala8lab | عالأغلب | Most likely  |
-|  |  |  |
 | Haada | هادا | This (M) |
 | Haadi | هادي | This (F) |
+| Iyyah | إياه | It / Him (object pronoun) |
+| Bi-el3aks | بالعكس | On the contrary / Quite the opposite |
+| Eh | إيه | Yes |
 
-## Function (tool) words
+# Function (tool) words
 
-| Transliteration | Arabic | English |
+| Arabizi | Arabic | English |
 | ----- | ----- | ----- |
 | Awal | أول | First / beginning |
 | Awal \+ noun | أول \+ اسم | First / the first… |
@@ -538,60 +508,62 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Oola | أولى | First (feminine) |
 | Awal \+ pronoun-ending noun | The beginning of my… |  |
 | Awal \+ noun \+ ili Pronoun-ending noun \+ el-awal/oola | My first… |  |
-| Aa5er | آخر | Last / end |
+| 2aa5er | آخر | Last / end |
 | Aa5er \+ noun | آخر \+ اسم | Last / the last… |
 | Aa5er \+ el \+ noun | آخر \+ الـ \+ اسم | The end of… |
-| A5eer/e/a | أخير/ة | Last (adjective) |
+| A5eer / A5eere/a | أخير/ة | Last (adjective) |
 | El \+ noun \+ el \+ a5eer/e/a | الـ \+ اسم \+ الـ \+ أخير/ة | The last… |
 | Aa5er \+ pronoun \-ending noun | The end of my… |  |
 | Aa5er \+ noun \+ ili Pronoun-ending noun \+ el-a5eer/a | My last… |  |
 | Taani \+ noun | ثاني \+ اسم | Second / the second… |
-| El \+ noun \+ el \+ tani/e | الـ \+ اسم \+ الـ \+ ثاني/ة | The second / the other … |
-| Noun \+ tani/e | اسم \+ ثاني/ة | Another… / else |
-| 8eir \+ noun | غير \+ اسم | A different… |
-| El \+ noun \+ el \+ 8eir | الـ \+ اسم \+ الـ \+ غير | The different… |
+| El \+ noun \+ el \+ taani/e | الـ \+ اسم \+ الـ \+ ثاني/ة | The second / the other … |
+| Noun \+ taani/e | اسم \+ ثاني/ة | Another… / else |
+| 8air \+ noun | غير \+ اسم | A different… |
+| El \+ noun \+ el \+ 8air | الـ \+ اسم \+ الـ \+ غير | The different… |
 | Nafs \+ el \+ noun | نفس \+ الـ \+ اسم | The same… |
 | Nafs el-ishi | نفس الإشي | The same |
 | Kul \+ noun | كل \+ اسم | Every… |
 | Kul \+ el \+ noun | كل \+ الـ \+ اسم | All / the whole… |
-| El-kul | الكل | Everybody / all |
+| Elkul | الكل | Everybody / all |
 | Farq i5tilaaf | فرق اختلاف  | Difference |
 | Shu el-farq | شو الفرق | What’s the difference  |
 | A8lab \+ el \+ noun | Most… / most of… |  |
+| 3aks | عكس | Opposite / Reverse |
 
-## Quantity / Degree Words
+# Quantity / Degree Words
 
-| Transliteration | Arabic | English |
+| Arabizi | Arabic | English |
 | :---- | ----- | :---- |
 | Aktar | أكتر | More |
 | Aktar shee | أكتر شيء | The most |
 | Kteer | كتير | A lot / Very / Much |
-| Kaman | كمان | Some more / Also / Another / Too |
+| Kamaan | كمان | Some more / Also / Another / Too |
 | Shwai | شوي | A little / A bit |
 | Qaleel / 2aleel | قليل | A little / Few |
 | A2al | أقل | Less |
 | A2al shee | أقل شيء | The least |
-| Bas | بس | Only / Just / Enough |
-| 5alas | خلص | Enough / Finished |
+| Bass | بس | Only / Just / Enough |
+| 5ala9/s | خلص | Enough / Finished |
 | Kul shee | كل شيء | Everything |
 | Wala shee | ولا شيء | Nothing |
 | Taqreeban / Ta2reeban | تقريباً | Almost / Approximately |
 | 7awaali | حوالي | Around / About |
 | Kam | كم | How many / How much |
 | Kul | كل | All / Every |
-| Nus | نص | Half |
+| No9/ss | نص | Half |
 | Rube3 | ربع | Quarter |
 | Shwai shwai | شوي شوي | Bit by bit / Slowly |
-| a8lab | أغلب | Most  |
-| Noss | نص | half |
+| A8lab | أغلب | Most  |
+| No9/ss | نص | half |
 | Tult | تلت | Third |
-| illa | إلا | Except |
+| Illa | إلا | Except |
+| Kulliyyan | كلياً | Completely / Fully |
 
-## Adjectives
+# Adjectives
 
-### Food and Taste
+## Food and Taste
 
-| Transliteration | Arabic | English |
+| Arabizi | Arabic | English |
 | :---- | :---- | :---- |
 | Baared / Baarde/a | بارد/ة | Cold (food / drink) |
 | Murr / Murra | مرّ/مرّة | Bitter |
@@ -600,21 +572,21 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | 6aaza | طازة | Fresh (M/F) |
 | 7aamed / 7aamde/a | حامض/ة | Sour |
 | Maale7 / Maal7a | مالح/ة | Salty |
-| Su5un / Sukhun / Su5na | سخن/ة | Hot (food / drink) |
+| Su5un / Su5na | سخن/ة | Hot (food / drink) |
 | 7ilu / 7ilwe/a | حلو/ة | Sweet (taste) |
 | Mesh zaaki / zaakye/a | مش زاكي/زاكية | Not tasty / Doesn't taste good |
 
-### Physical and Descriptive Adjectives
+## Physical and Descriptive Adjectives
 
-| Transliteration | Arabic | English |
-| ----- | :---- | :---- |
+| Arabizi | Arabic | English |
+| :---- | :---- | :---- |
 | Ba3eed / Ba3eede/a / B3aad | بعيد/ة / بعاد | Far |
 | Saree3 / Saree3a | سريع/ة | Fast |
 | 2areeb / 2areebe/a / 2raab | قريب/ة / قراب | Near / Close |
 | 2awi / 2awiyye/a | قوي/ة | Strong |
-| Naase7 / Naas7a | ناصح/ة | Fat / Overweight |
+| Naa9/se7 / Naa9/s7a | ناصح/ة | Fat / Overweight |
 | 7ilu / 7ilwe/a | حلو/ة | Pretty / Beautiful / Nice / Sweet |
-| Z8eer / Z8eere/a / Z8aar | صغير/ة / صغار | Small / Young |
+| 9/s8eer / Z8eer / 9/s8eere/a / Z8eere/a / 9/s8aar / Z8aar | صغير/ة / صغار | Small / Young |
 | Batee2 / Batee2a | بطيء/بطيئة | Slow |
 | Bishe3 / Bish3a | بشع/ة | Ugly / Hideous |
 | D3eef / D3eefe/a / D3aaf | ضعيف/ة / ضعاف | Weak / Thin / Skinny |
@@ -622,7 +594,7 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Kbeer / Kbeere/a / Kbaar | كبير/ة / كبار | Big / Large / Older |
 | Ndeef / Ndeefe/a / Ndaaf | نضيف/ة / نضاف | Clean |
 | Taweel / Taweele/a / Twaal | طويل/ة / طوال | Tall / Long |
-| Qaseer / 2aseer / 2aseere/a / 2saar | قصير/ة / قصار | Short |
+| Qa9/seer / 2a9/seer / 2a9/seere/a / 29/saar | قصير/ة / قصار | Short |
 | 3aali / 3aalye/a | عالي/ة | High / Loud (e.g. صوت عالي \= loud voice / sound) |
 | Waa6i / Waa6ye/a | واطي/ة | Low / Quiet (e.g. صوت واطي \= low voice / sound) |
 | Qaasi / 2aasi / 2aasye/a | قاسي/ة | Hard / Harsh |
@@ -641,15 +613,15 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Madwi / Madwiyye/a | مضوي/ة | On / Lit up |
 | Ma6fi / Ma6fiyye/a | مطفي/ة | Off / Turned off |
 
-### Feelings and Personal States
+## Feelings and Personal States
 
-| Transliteration | Arabic | English |
-| :---- | ----- | ----- |
+| Arabizi | Arabic | English |
+| :---- | ----- | :---- |
 | Mabsoo6 / Mabsoo6a | مبسوط/ة | Happy / Pleased |
 | Za3laan / Za3laane/a | زعلان/ة | Sad / Upset |
 | Ta3baan / Ta3baane/a | تعبان/ة | Tired |
 | Mitdaayeq / Mitdaay2a | متضايق/ة | Upset / Bothered |
-| M3asseb / M3asbe/a | معصب/ة | Angry / Mad |
+| M3a9/sseb / M3a9/sbe/a | معصب/ة | Angry / Mad |
 | 5aayef / 5aayfe/a | خايف/ة | Scared |
 | Mertaa7 / Mirtaa7 / Mertaa7a | مرتاح/ة | Comfortable / Relaxed / At ease |
 | Qalqaan / 2al2aan / 2al2aane/a | قلقان/ة | Worried |
@@ -682,12 +654,12 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Mitshajje3 / Mitshajje3a | متشجع/ة | Encouraged / Motivated |
 | Meste7i / Mest7iyye/a | مستحي/ة | Shy / Feeling embarrassed |
 | Kaslaan / Kaslaane/a | كسلان/ة | Lazy / Feeling too lazy to do something |
-| Se77i / Se77iyye/a | صحي/ة | Healthy / Healthful |
+| 9/se77i / 9/se77iyye/a | صحي/ة | Healthy / Healthful |
 
-### Personality and Character Traits
+## Personality and Character Traits
 
-| Transliteration | Arabic | English |
-| :---- | ----- | ----- |
+| Arabizi | Arabic | English |
+| :---- | ----- | :---- |
 | Lateef / Lateefe/a | لطيف/ة | Nice / Pleasant / Kind |
 | M2addab / M2addabe/a | مؤدب/ة | Polite / Well-mannered |
 | Weqe7 / We2e7a | وقح/ة | Rude |
@@ -714,59 +686,62 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Majnoon / Majnoone/a / Majaneen | مجنون/ة / مجانين | Crazy (مجنون في \= crazy about) |
 | Shaa6er / Shaa6ra | شاطر/ة | Skilled / Clever / Good at something |
 | Kazzaab / Kazzaabe/a | كذاب/ة | Liar / Dishonest |
-| Saree7 / Saree7a | صريح/ة | Frank / Direct / Outspoken |
+| 9/saree7 / 9/saree7a | صريح/ة | Frank / Direct / Outspoken |
 | Ma7zooz / Ma7zooza | محظوظ/ة | Lucky |
 
-### General Adjectives
+## General Adjectives
 
-| Transliteration | Arabic | English |
-| ----- | ----- | :---- |
+| Arabizi | Arabic | English |
+| :---- | ----- | :---- |
 | 8aali / 8aalye/a | غالي/ة | Expensive |
 | 8areeb / 8areebe/a | غريب/ة | Weird / Strange |
 | Jdeed / Jdeede/a / Jdaad | جديد/ة / جداد | New |
 | 3aadi / 3aadiyye/a | عادي/ة | Normal / Okay |
 | 2adeem / 2adeeme/a / 2daam | قديم/ة / قدام | Old (object) |
 | Sahel / Sahle/a | سهل/ة | Easy |
-| Sa3b / Sa3be/a | صعب/ة | Difficult |
+| 9/sa3b / 9/sa3be/a | صعب/ة | Difficult |
 | Sayyi2 / Sayyi2a | سيئ/ة | Bad |
-| beyzahheq/2 | بيزهق | Boring (verb: makes you bored) |
+| Beyzahheq/2 | بيزهق | Boring (verb: makes you bored) |
 | Mumell / Mumelle/a | ممل/ة | Boring |
-| beysalli | بيسلي | Entertaining / Fun (verb: entertains) |
-| beyjannen | بيجنن | Amazing / Drives you crazy (verb) |
+| Beysalli | بيسلي | Entertaining / Fun (verb: entertains) |
+| Beyjannen | بيجنن | Amazing / Drives you crazy (verb) |
 | 8al6aan / 8al6aane/a | غلطان/ة | Mistaken / In the wrong |
 | Muhem / Muhemme/a | مهم/ة | Important |
 | Mumayyaz / Mumayyaze/a | مميز/ة | Special / Distinctive |
-| Sa7 | صح | Right / Correct / True |
+| 9/sa7 | صح | Right / Correct / True |
 | Mazboo6 / Mazboo6a | مزبوط/ة | Correct / Accurate / Right |
 | 8ala6/t | غلط | Wrong / Incorrect |
-| a7san | أحسن | Better |
+| A7san | أحسن | Better |
 | Aswa2 | أسوأ | Worse |
 | Mu5talef / Mu5talfe/a (3an) | مختلف/ة | Different (from) |
 | Kaamel / Kaamle/a | كامل/ة | Whole / Complete / Entire |
 | Muz3ej / Muz3je/a | مزعج/ة | Annoying / Bothersome |
 | Bey7uk | بيحك | Itchy (verb: itches) |
 | Mut3eb / Mut3be/a | متعب/ة | Tiring / Exhausting |
-| bey5awwef | بيخوف | Scary (verb: makes you scared) |
-| bey7ammes | بيحمس | Exciting (verb: makes you excited) |
-| beyza33el | بيزعل | Upsetting / Saddening (verb: makes you sad or upset) |
-| beydaaye2 | بيدايق | Annoying / Upsetting (verb: bothers or upsets) |
+| Bey5awwef | بيخوف | Scary (verb: makes you scared) |
+| Bey7ammes | بيحمس | Exciting (verb: makes you excited) |
+| Beyza33el | بيزعل | Upsetting / Saddening (verb: makes you sad or upset) |
+| Beydaaye2 | بيدايق | Annoying / Upsetting (verb: bothers or upsets) |
 | Ma3roof / Ma3roofa | معروف/ة | Known / Well-known |
 | Mashhoor / Mashhoore/a | مشهور/ة | Famous / Well-known |
 | Waade7 / Waad7a | واضح/ة | Clear / Obvious |
 | Mufaddal / Mufaddale/a | مفضل/ة | Favorite |
 | Mnee7 / Mnee7a / Mnaa7 | منيح/ة / مناح | Good / Fine |
-| R5ees / R5eese/a / R5aas | رخيص/ة / رخاص | Cheap / Inexpensive |
+| R5ee9/s / R5ee9/se/a / R5aa9/s | رخيص/ة / رخاص | Cheap / Inexpensive |
+| Beyta33eb | بيتعب | Tiring / Exhausting (verb: makes you tired) |
+| Beywajje3 | بيوجع | Painful / Hurts (verb: causes pain) |
+| Wa7eed / Wa7eede/a / Wa7eedeen | وحيد / وحيدين | Only / Lonely |
 
-### Colors
+## Colors
 
-| Transliteration | Arabic | English |
-| ----: | ----: | ----: |
+| Arabizi | Arabic | English |
+| ----- | ----: | ----- |
 | Loan / Alwaan | لون / ألوان | Color / Colors |
 | A5dar / 5adra / 5odor | أخضر / خضرا / خضر | Green (M/F) |
 | A7mar / 7amra / 7omor | أحمر / حمرا / حمر | Red (M/F) |
 | Aswad / Sowda / Sood | أسود / سودة / سود | Black (M/F) |
 | Abyad / Baida / BeeD | أبيض / بيضا / بيض | White (M/F) |
-| A9far / 9afra / 9ofor | أصفر / صفرا / صفر | Yellow (M/F) |
+| A9/sfar / 9/safra / 9/sofor | أصفر / صفرا / صفر | Yellow (M/F) |
 | Azraq/2 / Zarq/2a / Zoro2 | أزرق / زرقا / زرق | Blue (M/F) |
 | Zahri / Zahriyye/a | زهري / زهرية | Pink (M/F) |
 | Lailaki / Lailakiyye/a | ليلكي / ليلكية | Purple (M/F) |
@@ -778,59 +753,62 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Faate7 / Faat7a | فاتح / فاتحة | Light (shade) |
 | 8aameq / 8aam2a | غامق / غامقة | Dark (shade) |
 
+# Time and Calendar
+
 ## Adverbs of Time
 
-| Transliteration | Arabic | English |
+| Arabizi | Arabic | English |
 | :---- | ----- | :---- |
 | Halla | هلا | Now |
-| qabel / 2abel | قبل | Before |
+| Qabel / 2abel | قبل | Before |
 | Ba3ed | بعد | After |
 | 2abel shwai | قبل شوي | A bit ago / Before a bit |
-| ba3ed shwai | بعد شوي | In a bit / After a bit |
+| Ba3ed shwai | بعد شوي | In a bit / After a bit |
 | Kamaan Shwai | كمان شوي | In a little while / A bit more |
-| waqet / wa2et | وقت | Time |
-| la-wa2et taweel | لوقت طويل | For a long time |
-| fatra | فترة | A while / period of time |
-| mudde/a | مدة | A period of time / time length  |
+| Waqet / wa2et | وقت | Time |
+| La-wa2et taweel | لوقت طويل | For a long time |
+| Fatra | فترة | A while / period of time |
+| Mudde/a | مدة | A period of time / time length  |
 | 2addaish muddet | قديش مدة | How long is …? / What is the duration of …? |
-| la-wa2et 2aseer | لوقت قصير | For a short time |
+| La-wa2et 2a9/seer | لوقت قصير | For a short time |
 | Ba3dain | بعدين | Later / then |
 | Min zamaan | من زمان | A long time ago |
 | Daayman | دايماً | Always |
-| Marrat | مرات | Sometimes |
+| Marraat | مرات | Sometimes |
 | Abadan | أبداً | Never |
 | Ana abadan ma baru7 | أنا أبدا ما بروح | I never go |
-| qareeban / 2areeban | قريباً | Soon |
-| taqreeban / ta2reeban | تقريباً | Almost |
+| Qareeban / 2areeban | قريباً | Soon |
+| Taqreeban / ta2reeban | تقريباً | Almost |
 | Badri / Bakkeer | بدري / بكير | Early |
 | Met2a55ar | متأخر | Late |
 | Bat2a55ar | بتأخر | I'm late / I'll be late |
 | El-youm | اليوم | Today |
 | Mbaare7 | مبارح | Yesterday |
 | Bukra | بكرا | Tomorrow |
+| Lissa | لسه | Still / Not yet |
 
 ## Times of Day
 
-| Transliteration | Arabic | English |
+| Arabizi | Arabic | English |
 | :---- | :---- | :---- |
-| ellaile | الليلة | Tonight |
-| el-fajer | الفجر | Dawn |
-| el-sube7 / el-subu7 | الصبح | Morning |
-| el-duhur | الضهر | Noon |
-| el-3aser / Ba3ed el-duhur | العصر/بعد الضهر | Afternoon |
-| el-ma8reb | المغرب | Sunset / evening |
-| el-masa | المسا | Evening |
-| billail | بالليل | At night |
-| nus el-lail | نص الليل | Midnight |
+| Ellaile | الليلة | Tonight |
+| El-fajer | الفجر | Dawn |
+| El-9/sube7 / el-9/subu7 | الصبح | Morning |
+| El-duhur | الضهر | Noon |
+| El-3a9/ser / Ba3ed el-duhur | العصر/بعد الضهر | Afternoon |
+| El-ma8reb | المغرب | Sunset / evening |
+| El-masa | المسا | Evening |
+| Billail | بالليل | At night |
+| No9/ss el-lail | نص الليل | Midnight |
 
 ## Clock 
 
-| Transliteration | Arabic | English |
+| Arabizi | Arabic | English |
 | :---- | ----- | :---- |
 | 2addaish El-saa3a? | قديش الساعة؟ | What's the time? |
 | Ay saa3a? | أي ساعة؟ | At what time? |
 | 7awaali | حوالي | Around / approximately |
-| Wa7de | وحدة | One (F) |
+| Wa7de/a | وحدة | One (F) |
 | Tentain | تنتين | Two (F) |
 | Elsaa3a wa7de | الساعة وحدة | The time is 1:00 |
 | Elsaa3a tentain | الساعة تنتين | The time is 2:00 |
@@ -838,12 +816,12 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | 3ala elsaa3a tentain | على الساعة تنتين | At 2:00 |
 | Elsa3a tentain u d2ee2a | الساعة تنتين ودقيقة | It's 2:01 |
 | Elsaa3a wa7de u d2ee2tain | الساعة وحدة ودقيقتين | It's 1:02 |
-| elsa3a talaate u talate | الساعة ثلاثة وثلاثة | It's 3:03 |
+| Elsa3a talaate u talate | الساعة ثلاثة وثلاثة | It's 3:03 |
 | Rube3 | ربع | Quarter |
-| Noss | نص | Half |
+| No9/ss | نص | Half |
 | Ella rube3 | إلا ربع | Quarter to |
 | Elsaa3a arba3a u rube3 | الساعة أربعة وربع | It's 4:15 (Quarter past four) |
-| Elsaa3a 5amse u noss | الساعة خمسة ونص | It's 5:30 (Half past five) |
+| Elsaa3a 5amse u no9/ss | الساعة خمسة ونص | It's 5:30 (Half past five) |
 | Elsaa3a tes3a ella rube3 | الساعة تسعة إلا ربع | It's 8:45 (Quarter to nine) |
 | Tult | ثلث | Third |
 | Elsaa3a talaate u tult | الساعة 3لا3ة وثلث  | It’s 3:20 |
@@ -851,27 +829,27 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 
 ## Units of Time
 
-| Transliteration (Singular / Dual / Plural) | Arabic | English |
+| Arabizi (Singular / Dual / Plural) | Arabic | English |
 | :---- | :---- | :---- |
 | Saanie / Saanitain / Sawaani | ثانية (ثانيتين/ثواني) | Second (2 secs/Seconds) |
 | 3asher sawaani | عشر ثواني | Ten seconds |
 | Daqeeqa / D2ee2tain / Da2aaye2 | دقيقة (دقيقتين/دقايق) | Minute (2 mins/Minutes) |
-| talat da2aaye2 | تلت دقايق | Three minutes |
+| Talat da2aaye2 | تلت دقايق | Three minutes |
 | Arba3 da2aaye2 | أربع دقايق | Four minutes |
 | Sabe3 da2aaye2 | سبع دقايق | Seven minutes |
 | Tamen da2aaye2 | تمن دقايق | Eight minutes |
 | Saa3a / Saa3tain / Sa3aat | ساعة (ساعتين/ساعات) | Hour (2 hours/Hours) |
 | 5ames saa3aat | خمس ساعات | Five hours |
-| sit saa3aat | ست ساعات | Six hours |
+| Sit saa3aat | ست ساعات | Six hours |
 | Tese3 sa3aat | تسع ساعات | Nine hours |
 | Yoam / Yoamain / Ayyaaam | يوم (يومين/أيام) | Day (2 days/Days) |
 | Usboo3 / Usboo3ain / Asaabee3 | أسبوع (أسبوعين/أسابيع) | Week (2 weeks/Weeks) |
-| shahar / Sharain / Ashhur | شهر (شهرين/أشهر) | Month (2 months/Months) |
+| Shahar / Sharain / Ashhur | شهر (شهرين/أشهر) | Month (2 months/Months) |
 | Sane / Santain / Sneen | سنة (سنتين/سنين) | Year (2 years/Years) |
 
 ## Calendar 
 
-| Transliteration | Arabic | English |
+| Arabizi | Arabic | English |
 | :---- | :---- | :---- |
 | Yoam el-etnain | يوم الاثنين | Monday |
 | Yoam el-tulata | يوم الثلاثاء | Tuesday |
@@ -880,22 +858,22 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Yoam el-jum3a | يوم الجمعة | Friday |
 | Yoam el-sabt | يوم السبت | Saturday |
 | Yoam el-a7ad | يوم الأحد | Sunday |
-| fa9il / fasil | فصل | Season |
-| El-shita (M) | شتا | Winter |
+| Fa9/sel / Fa9/sil | فصل | Season |
+| El-shita (m) | شتا | Winter |
 | El-rabee3 | الربيع | Spring |
-| El-9aif / El-saif | الصيف | Summer |
+| El-9/saif / El-saif | الصيف | Summer |
 | El-5areef | الخريف | Autumn |
 | El-jaay | الجاي | Next / the coming (M) |
-| El-jaaya/e | الجاية | Next (F) |
+| El-jaaye/a | الجاية | Next (F) |
 | El-jayyeen | الجايين | Next (Dual/Plural) |
 | El-jaayyaat | الجايات | Next (Plural F) |
 | Kam | كم | How much / many |
 | Mumken / yemken | ممكن / يمكن | Maybe / Might / May |
 | 3aadatan / Bil3aade | عادةً / بالعادة | Usually |
 
-##  & Directions
+# Location and Directions
 
-| Transliteration | Arabic | English |
+| Arabizi | Arabic | English |
 | :---- | ----- | :---- |
 | Hoan | هون | Here |
 | Honaak | هناك | There |
@@ -917,7 +895,7 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Ta7t | تحت | Under |
 | Ta7t | تحت | Bottom |
 | Ta7t | تحت | Below |
-| Bilnoss / Wasa6 | بالنص / وسط | In the middle of |
+| Bilno9/ss / Wasa6 | بالنص / وسط | In the middle of |
 | Du8ri | دغري | Straight |
 | Qbaal / 2baal | قبال | Across |
 | Awal | أول | First / The beginning of |
@@ -928,191 +906,194 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | 2aa5er el-sane | آخر السنة | At the end of the year |
 | Eshaara | إشارة | Sign / Traffic light |
 | Azme | أزمة | Traffic |
-| Ra9eef | رصيف | Sidewalk |
+| Ra9/seef | رصيف | Sidewalk |
 | Mawqe3 | موقع | Location |
 | 3enwaan | عنوان | Address |
 | Hayy | هي | Here’s |
-| 7awalain | حوالين | Around / surrounding |
+| 7awaalain | حوالين | Around / surrounding |
+| Janoob | جنوب | South |
 
-## Verbs List
+# Verbs List
 
-| Arabic | Transliteration | English |
-| ----- | ----- | :---- |
-| أنا بطبخ | Ana Batbu5 | I cook |
-| أنا بسوي | Ana basawwi | I do |
-| أنا برسم | Ana barsem | I draw |
-| أنا بشرب | Ana Bashrab | I drink |
-| أنا باكل | Ana bakul | I eat |
-| أنا عندي | Ana 3endi | I have |
-| أنا بعرف | Ana ba3raf | I know |
-| أنا بحب | Ana ba7eb | I like |
-| أنا بقرأ | Ana baqra2 | I read |
-| أنا بحكي | Ana ba7ki | I speak |
-| أنا بدرس | Ana badrus | I study |
-| أنا بفكر | Ana bafakker | I think |
-| أنا بمشي | Ana bamshi | I walk |
-| أنا بدي | Ana beddi | I want |
-| أنا بشتغل | Ana bashte8el | I work |
-| أنا بكتب | Ana baktub | I write |
-| أنا بجلي | Ana Bajli  | I wash dishes  |
-| أنا بقلي  | Ana Ba2li | I fry |
-| أنا بحط  | Ana ba7ut | I put |
-| أنا بعطي | Ana ba3ti | I give |
-| أنا بروح | Ana baru7 | I go |
-| أنا باخد | Ana ba5ud | I take |
-| أنا بنام | Ana banaam | I sleep |
-| أنا بتحمم | Ana bat7ammam | I shower |
-| أنا بغسل | Ana ba8assel | I wash |
-| أنا بعمل | Ana ba3mal | I do/make |
-| أنا بصحى | Ana bas7a | I wake up |
-| أنا بقعد | Ana baq3ud / ba23ud | I sit |
-| أنا بسمع | Ana basma3 | I listen |
-| أنا بشوف | Ana bashuf | I see |
-| أنا باجي | Ana baaji | I come |
-| أنا بحس | Ana ba7ess | I feel |
-| أنا بقدر | Ana baqdar / ba2dar | I can |
-| أنا بسخدم / بسعمل | Ana basta5dem / basta3mel | I use |
-| أنا بتعلم | Ana bat3allam | I learn |
-| أنا بحتاج  | Ana ba7taaj | I need |
-| أنا بسوق | Ana bassoq / basoo2 | I drive |
-| أنا ببيع | Ana babee3 | I sell |
-| أنا بشتري | Ana bashteri | I buy |
-| أنا بسأل | Ana bas2al | Ask (question) |
-| أنا بستنى | Ana bastanna | I wait |
-| أنا بلعب | Ana bal3ab | I play |
-| لازم | Laazem | Have to / should |
-| أنا بفهم | Ana bafham | I understand |
-| أنا بشم | Ana bashemm | I smell |
-| أنا بتذكر | Ana batzakkar | I remember |
-| أنا بجيب | Ana bajeeb  | I bring  |
-| أنا بساعد | Ana basaa3ed | I help |
-| أنا بلاقي | Ana balaaqi / balaa2i | I find |
-| أنا ببدا | Ana babda | I start |
-| أنا ببلش | Ana baballesh | I start |
-| أنا بوقف | Ana bawaqqef / bawa22ef | I stop |
-| أنا بخلص | Ana ba5alles | I finish / I be done |
-| أنا بوجع | Ana bawajje3 | I hurt |
-| أنا بقص  | Ana Baquss / ba2uss | I cut |
-| أنا بفتح | Ana bafta7 | I open |
-| أنا بسكر | Ana basakker | I close |
-| أنا بضحك | Ana bad7ak | I smile / laugh |
-| أنا بحرك | Ana ba7arrek | I move |
-| أنا بلف | Ana baleff | I turn |
-| أنا بحمل | Ana ba7mel | I carry |
-| أنا بمسك | Ana bamsek | I hold |
-| أنا برتاح | Ana bartaa7 | I relax |
-| أنا بحضر  | Ana ba7dar | I watch |
-| أنا بنسى | Ana bansa | I forget |
-| أنا بتدرب | Ana batdarrab | I practice |
-| أنا بكون | Ana bakoon | I be |
-| أنا بصير | Ana ba9eer / baseer | I become |
-| أنا بلبس | Ana balbes | I wear / put on |
-| أنا بشلح | Ana bashla7 | I undress  |
-| أنا بغير | Ana ba8ayyer | I change  |
-| أنا بطلع | Ana ba6la3 | I go out / up |
-| أنا بضحِّك | Ana Bada77ek | I’m funny / make someone laugh |
-| أنا بزهق | Ana bazahheq/2 | I make someone bored / boring |
-| أنا بسلّي | Ana basalli | I’m make someone entertained / fun |
-| أنا بجنن | Ana bajannen | I make someone crazy / Amazing |
-| أنا بخلّي | Ana ba5alli | I let |
-| أنا بطَّلَّع (على) | Ana bat6alla3 (3ala) | I look (at) |
-| أنا بشرح | Ana bashra7 (la) | I explain (to) |
-| أنا بعزم | Ana ba3zem (3ala) | I invite (to) |
-| أنا بظن | Ana bathonn / bazonn  | I suppose/assume/believe |
-| أنا بطلب  | Ana ba6lub (min) | I order/request/ask for |
-| أنا بنضف | Ana banaddef | I clean |
-| أنا برتب | Ana baratteb | I tidy/organize/arrange |
-| أنا بحك | Ana ba7ukk | I scratch |
-| هو بيحك | Huwwe bey7uk | It itches / scratches |
-| أنا بكره | Ana bakrahh | I hate |
-| أنا بجاوب | Ana bajaaweb | I answer (a question) |
-| أنا برد | Ana barudd (3ala) | I respond/answer |
-| أنا بصير | Ana ba9eer | I turn into |
-| بيصير | Bey9eer | Happens |
-| بيصير | Bey9eer | Acceptable/it’s ok//permission |
-| أنا بضل | Ana badall | I stay |
-| أنا بضل | Ana badal | I keep on |
-| بيضل | Beydall | Remains  |
-| أنا بتمرن | Ana batmarran  | I exercise  |
-| أنا بستعجل | Ana basta3jel | I hurry  |
-| أنا بتصل أنا برن  | Ana barenn (3ala)/la- Ana battisel(3ala/la-) | I call |
-| أنا ببعت  | Ana bab3at (la-) | I send |
-| أنا بقاتل | Ana baq/2aatel | I fight |
-| أنا بجهز | Ana bajahhez  | I prepare  |
-| أنا بقضي وقت | Ana ba2addi wa2et | I spend time |
-| أنا بخطط | Ana ba5a66et | I plan |
-| أنا بلتقي | Ana balte2/qi | I meet |
-| أنا بشكي | Ana bashki (min) | I complain |
-| أنا بختار | Ana ba5taar | I choose |
-| أنا بقلق | Ana ba2la2 / baqlaq | I worry |
-| أنا بقول | Ana ba2/qul | I say / tell |
-| أنا بدفع | Ana badfa3 | I push |
-| أنا بدفع | Ana badfa3 (la-) | I pay |
-| أنا بغني | Ana ba8anni | I sing |
-| أنا بركض | Ana barkod | I run |
-| أنا بكزب | Ana bakazzeb | I lie |
-| أنا بضوي | Ana badwi | I turn on |
-| أنا بطفي | Ana ba6fi | I turn off |
-| أنا بسكت | Ana baskut | I be quiet  |
-| أنا بفضل | Ana bafaddel | I prefer |
-| بغش | Ba8osh | I cheat  |
-| أنا بعلم | Ana ba3allem | I teach |
-| أنا بفرجي | Ana bafarji | I show |
-| أنا بنتبه | Ana bantebeh | I pay attention |
-| أنا بدير بالي | Ana badir baali | I take care of  |
-| أنا بجهز حالي | Ana bajahhez 7aali | I get ready  |
-| أنا بترجم | Ana batarjem | I translate  |
-| Ana bat8ayyar | أنا بتغير | I get changed |
-| Ana basaafer | أنا بسافر | I travel |
-| Ana bawsal | أنا بوصل  | I arrive |
-| Ana ba7jez | أنا بحجز | I book |
-| Ana ba6eer | أنا بطير | I fly |
-| Ana bazoor | أنا بزور | I visit |
-| Ana banbese6 | أنا بنبسط | I get happy |
-| Ana babse6 | أنا ببسط | I cause happiness |
-| Ana bashtaa2 | أنا بشتاق | I miss |
-| Ana basawwer | أنا بصور | I take a photo (photograph) |
-| Ana barawwe7 | أنا بروح | I go home |
-| Ana basba7  | أنا بسبح | I swim  |
-| Ana bazbut  | أنا بزبط | I work out |
-| Byezbut  | بيزبط | It works out / is permissible  |
-| Ana bahemm | أنا بهم | I matter  |
-| Ana ba5aaf | أنا بخاف | I get scared |
-| Ana ba5awwef | أنا بخوف | I scare (someone) |
-| Ana bazakker | أنا بذكر | I remind |
-| Ana bajhaz | أنا بجهز | I get ready  |
-| Ana batwajja3 | أنا بتوجع | I get hurt |
-| Ana bat7ammas  | أنا بتحمس | I get excited |
-| Ana ba7ammes | أنا بحمس | I excite (someone) |
-| Ana bat3ab | أنا بتعب | I get tired |
-| Ana bata33eb | أنا بتعب | I cause tiredness / tire |
-| Ana baz3ej | أنا بزعج | I annoy |
-| Ana banze3ej | أنا بنزعج  | I get annoyed |
-| Ana baz3al | أنا بزعل | I get sad/upset |
-| Ana baza33el | أنا بزعل | I upset someone  |
-| Ana ba3asseb | أنا بعصب | I get angry / cause angriness  |
-| Ana bat7arrak | أنا بتحرك | I (get moved) move |
-| Ana badaaye2 | أنا بدايق | I upset someone |
-| Ana batdaaya2 | أنا بتدايق | I get upset |
-| Ana bazeed | أنا بزيد | I add |
-| Ana ba2eem | أنا بقيم | I remove / take away |
-| Ana baraaje3 | أنا براجع  | I review |
-| Ana ba7faz | أنا بحفظ | I memorize |
-| Ana ba5rab  | أنا بخرب | I get ruined / messed up |
-| Ana ba5arreb | أنا بخرِّب | I ruin / break / mess something up |
-| Ana bakser  | أنا بكسر | I break something(physically) |
-| Ana bankeser | أنا بنكسر | I get broken  |
-| Ana batjawwaz | أنا بتجوز | I get married  |
-| Ana Baskar | أنا بسكر | I get drunk |
-| Ana bamrad | أنا بمرض | I get sick |
-| Ana bafalwez | أنا بفلوز | I get the flu |
-| Ana barashe7 | أنا برشح | I catch a cold |
-| Ana baqu77 / ba2u77 | أنا بقح | I cough |
-| Ana ba3tos | أنا بعطس | I sneeze |
-| Ana ba6eeb | أنا بطيب | I get better / recover / heal (from illness or injury) |
-| Ana ba7aawel | أنا بحاول | I attempt / make an effort / try  |
-| Betshatti | بتشتي | It rains  |
-| Ana basarre5 | أنا بصرّخ | I yell / shout |
+| Arabizi | Arabic | English |
+| :---- | ----- | :---- |
+| Ana batbu5 | أنا بطبخ | I cook |
+| Ana basawwi | أنا بسوي | I do |
+| Ana barsem | أنا برسم | I draw |
+| Ana bashrab | أنا بشرب | I drink |
+| Ana bakul | أنا باكل | I eat |
+| Ana 3endi | أنا عندي | I have |
+| Ana ba3raf | أنا بعرف | I know |
+| Ana ba7eb | أنا بحب | I like |
+| Ana baqra2 | أنا بقرأ | I read |
+| Ana ba7ki | أنا بحكي | I speak |
+| Ana badrus | أنا بدرس | I study |
+| Ana bafakker | أنا بفكر | I think |
+| Ana bamshi | أنا بمشي | I walk |
+| Ana beddi | أنا بدي | I want |
+| Ana bashte8el | أنا بشتغل | I work |
+| Ana baktub | أنا بكتب | I write |
+| Ana bajli | أنا بجلي | I wash dishes  |
+| Ana ba2li | أنا بقلي  | I fry |
+| Ana ba7ut | أنا بحط  | I put |
+| Ana ba3ti | أنا بعطي | I give |
+| Ana baru7 | أنا بروح | I go |
+| Ana ba5ud | أنا باخد | I take |
+| Ana banaam | أنا بنام | I sleep |
+| Ana bat7ammam | أنا بتحمم | I shower |
+| Ana ba8assel | أنا بغسل | I wash |
+| Ana ba3mal | أنا بعمل | I do/make |
+| Ana ba9/s7a | أنا بصحى | I wake up |
+| Ana baq3ud / ba23ud | أنا بقعد | I sit |
+| Ana basma3 | أنا بسمع | I listen |
+| Ana bashuf | أنا بشوف | I see |
+| Ana baaji | أنا باجي | I come |
+| Ana ba7ess | أنا بحس | I feel |
+| Ana baqdar / ba2dar | أنا بقدر | I can |
+| Ana basta5dem / basta3mel | أنا بسخدم / بسعمل | I use |
+| Ana bat3allam | أنا بتعلم | I learn |
+| Ana ba7taaj | أنا بحتاج  | I need |
+| Ana basooq / basoo2 | أنا بسوق | I drive |
+| Ana babee3 | أنا ببيع | I sell |
+| Ana bashteri | أنا بشتري | I buy |
+| Ana bas2al | أنا بسأل | Ask (question) |
+| Ana bastanna | أنا بستنى | I wait |
+| Ana bal3ab | أنا بلعب | I play |
+| Laazem | لازم | Have to / should |
+| Ana bafham | أنا بفهم | I understand |
+| Ana bashemm | أنا بشم | I smell |
+| Ana batzakkar | أنا بتذكر | I remember |
+| Ana bajeeb  | أنا بجيب | I bring  |
+| Ana basaa3ed | أنا بساعد | I help |
+| Ana balaaqi / balaa2i | أنا بلاقي | I find |
+| Ana babda | أنا ببدا | I start |
+| Ana baballesh | أنا ببلش | I start |
+| Ana bawaqqef / bawa22ef | أنا بوقف | I stop |
+| Ana ba5alle9/s | أنا بخلص | I finish / I be done |
+| Ana bawajje3 | أنا بوجع | I hurt |
+| Ana baqu9/ss / ba2u9/ss | أنا بقص  | I cut |
+| Ana bafta7 | أنا بفتح | I open |
+| Ana basakker | أنا بسكر | I close |
+| Ana bad7ak | أنا بضحك | I smile / laugh |
+| Ana ba7arrek | أنا بحرك | I move |
+| Ana baleff | أنا بلف | I turn |
+| Ana ba7mel | أنا بحمل | I carry |
+| Ana bamsek | أنا بمسك | I hold |
+| Ana bartaa7 | أنا برتاح | I relax |
+| Ana ba7dar | أنا بحضر  | I watch |
+| Ana bansa | أنا بنسى | I forget |
+| Ana batdarrab | أنا بتدرب | I practice |
+| Ana bakoon | أنا بكون | I be |
+| Ana ba9/seer | أنا بصير | I become |
+| Ana balbes | أنا بلبس | I wear / put on |
+| Ana bashla7 | أنا بشلح | I undress  |
+| Ana ba8ayyer | أنا بغير | I change  |
+| Ana ba6la3 | أنا بطلع | I go out / up |
+| Ana bada77ek | أنا بضحِّك | I’m funny / make someone laugh |
+| Ana bazahheq/2 | أنا بزهق | I make someone bored / boring |
+| Ana basalli | أنا بسلّي | I’m make someone entertained / fun |
+| Ana bajannen | أنا بجنن | I make someone crazy / Amazing |
+| Ana ba5alli | أنا بخلّي | I let |
+| Ana bat6alla3 (3ala) | أنا بطَّلَّع (على) | I look (at) |
+| Ana bashra7 (la) | أنا بشرح | I explain (to) |
+| Ana ba3zem (3ala) | أنا بعزم | I invite (to) |
+| Ana bathonn / bazonn  | أنا بظن | I suppose/assume/believe |
+| Ana ba6lub (min) | أنا بطلب  | I order/request/ask for |
+| Ana banaddef | أنا بنضف | I clean |
+| Ana baratteb | أنا برتب | I tidy/organize/arrange |
+| Ana ba7ukk | أنا بحك | I scratch |
+| Huwwe bey7uk | هو بيحك | It itches / scratches |
+| Ana bakrah | أنا بكره | I hate |
+| Ana bajaaweb | أنا بجاوب | I answer (a question) |
+| Ana barudd (3ala) | أنا برد | I respond/answer |
+| Ana ba9/seer | أنا بصير | I turn into |
+| Bey9/seer | بيصير | Happens |
+| Bey9/seer | بيصير | Acceptable/it’s ok//permission |
+| Ana badall | أنا بضل | I stay |
+| Ana badall | أنا بضل | I keep on |
+| Beydall | بيضل | Remains  |
+| Ana batmarran  | أنا بتمرن | I exercise  |
+| Ana basta3jel | أنا بستعجل | I hurry  |
+| Ana batta9/sel (3ala / la-) Ana barenn (3ala / la-) | أنا بتصل أنا برن  | I call |
+| Ana bab3at (la-) | أنا ببعت  | I send |
+| Ana baq/2aatel | أنا بقاتل | I fight |
+| Ana bajahhez  | أنا بجهز | I prepare  |
+| Ana ba2addi wa2et | أنا بقضي وقت | I spend time |
+| Ana ba5a66et | أنا بخطط | I plan |
+| Ana balte2/qi | أنا بلتقي | I meet |
+| Ana bashki (min) | أنا بشكي | I complain |
+| Ana ba5taar | أنا بختار | I choose |
+| Ana ba2la2 / baqlaq | أنا بقلق | I worry |
+| Ana ba2/qul | أنا بقول | I say / tell |
+| Ana badfa3 | أنا بدفع | I push |
+| Ana badfa3 (la-) | أنا بدفع | I pay |
+| Ana ba8anni | أنا بغني | I sing |
+| Ana barkod | أنا بركض | I run |
+| Ana bakazzeb | أنا بكزب | I lie |
+| Ana badwi | أنا بضوي | I turn on |
+| Ana ba6fi | أنا بطفي | I turn off |
+| Ana baskut | أنا بسكت | I be quiet  |
+| Ana bafaddel | أنا بفضل | I prefer |
+| Ba8osh | بغش | I cheat  |
+| Ana ba3allem | أنا بعلم | I teach |
+| Ana bafarji | أنا بفرجي | I show |
+| Ana bantebeh | أنا بنتبه | I pay attention |
+| Ana badir baali | أنا بدير بالي | I take care of  |
+| Ana bajahhez 7aali | أنا بجهز حالي | I get ready  |
+| Ana batarjem | أنا بترجم | I translate  |
+| أنا بتغير | Ana bat8ayyar | I get changed |
+| أنا بسافر | Ana basaafer | I travel |
+| أنا بوصل  | Ana baw9/sal | I arrive |
+| أنا بحجز | Ana ba7jez | I book |
+| أنا بطير | Ana ba6eer | I fly |
+| أنا بزور | Ana bazoor | I visit |
+| أنا بنبسط | Ana banbese6 | I get happy |
+| أنا ببسط | Ana babse6 | I cause happiness |
+| أنا بشتاق | Ana bashtaa2 | I miss |
+| أنا بصور | Ana ba9/sawwer | I take a photo (photograph) |
+| أنا بروح | Ana barawwe7 | I go home |
+| أنا بسبح | Ana basba7  | I swim  |
+| أنا بزبط | Ana bazbu6 | I work out |
+| بيزبط | Beyezbu6 | It works out / is permissible  |
+| أنا بهم | Ana bahemm | I matter  |
+| أنا بخاف | Ana ba5aaf | I get scared |
+| أنا بخوف | Ana ba5awwef | I scare (someone) |
+| أنا بذكر | Ana bazakker | I remind |
+| أنا بجهز | Ana bajhaz | I get ready  |
+| أنا بتوجع | Ana batwajja3 | I get hurt |
+| أنا بتحمس | Ana bat7ammas  | I get excited |
+| أنا بحمس | Ana ba7ammes | I excite (someone) |
+| أنا بتعب | Ana bat3ab | I get tired |
+| أنا بتعب | Ana bata33eb | I cause tiredness / tire |
+| أنا بزعج | Ana baz3ej | I annoy |
+| أنا بنزعج  | Ana banze3ej | I get annoyed |
+| أنا بزعل | Ana baz3al | I get sad/upset |
+| أنا بزعل | Ana baza33el | I upset someone  |
+| أنا بعصب | Ana ba3a9/sseb | I get angry / cause angriness  |
+| أنا بتحرك | Ana bat7arrak | I (get moved) move |
+| أنا بدايق | Ana badaaye2 | I upset someone |
+| أنا بتدايق | Ana batdaaya2 | I get upset |
+| أنا بزيد | Ana bazeed | I add |
+| أنا بقيم | Ana ba2eem | I remove / take away |
+| أنا براجع  | Ana baraaje3 | I review |
+| أنا بحفظ | Ana ba7faz | I memorize |
+| أنا بخرب | Ana ba5rab  | I get ruined / messed up |
+| أنا بخرِّب | Ana ba5arreb | I ruin / break / mess something up |
+| أنا بكسر | Ana bakser  | I break something(physically) |
+| أنا بنكسر | Ana bankeser | I get broken  |
+| أنا بتجوز | Ana batjawwaz | I get married  |
+| أنا بسكر | Ana baskar | I get drunk |
+| أنا بمرض | Ana bamrad | I get sick |
+| أنا بفلوز | Ana bafalwez | I get the flu |
+| أنا برشح | Ana barashe7 | I catch a cold |
+| أنا بقح | Ana baqu77 / ba2u77 | I cough |
+| أنا بعطس | Ana ba3tos | I sneeze |
+| أنا بطيب | Ana ba6eeb | I get better / recover / heal (from illness or injury) |
+| أنا بحاول | Ana ba7aawel | I attempt / make an effort / try  |
+| بتشتي | Betshatti | It rains  |
+| أنا بصرّخ | Ana ba9/sarre5 | I yell / shout |
+| Ana ba7rej | أنا بحرج | I embarrass |
+| Ana ban7erej | أنا بنحرج | I get embarrassed |
 
 	
 
@@ -1176,375 +1157,375 @@ This category is divided into 2 groups:
 This group flips the short vowels within the verb into “a”   
 The following verbs follow this group: 
 
-| Transliteration | Arabic | English |
+| Arabizi | Arabic | English |
 | :---- | :---- | :---- |
 | Ana akalet | أنا أكلت | I ate |
-| inta akalet | إنت أكلت | You (m) ate |
-| inti akalti | إنتي أكلتي | You (f) ate |
-| intu akaltu | إنتو أكلتو | You (pl) ate |
-| i7na akalna | إحنا أكلنا | We ate |
-| huwwe akal | هو أكل | He ate |
-| heyye aklat | هي أكلت | She ate |
-| humme akalu | هم أكلوا | They ate |
+| Inta akalet | إنت أكلت | You (m) ate |
+| Inti akalti | إنتي أكلتي | You (f) ate |
+| Intu akaltu | إنتو أكلتو | You (pl) ate |
+| I7na akalna | إحنا أكلنا | We ate |
+| Huwwe akal | هو أكل | He ate |
+| Heyye aklat | هي أكلت | She ate |
+| Humme akalu | هم أكلوا | They ate |
 | Ana a5adet | أنا أخذت | I took |
-| inta a5adet | إنت أخذت | You (m) took |
-| inti a5adti | إنتي أخذتي | You (f) took |
-| intu a5adtu | إنتو أخذتو | You (pl) took |
-| i7na a5adna | إحنا أخذنا | We took |
-| huwwe a5ad | هو أخذ | He took |
-| heyye a5dat | هي أخذت | She took |
-| humme a5adu | هم أخذوا | They took |
+| Inta a5adet | إنت أخذت | You (m) took |
+| Inti a5adti | إنتي أخذتي | You (f) took |
+| Intu a5adtu | إنتو أخذتو | You (pl) took |
+| I7na a5adna | إحنا أخذنا | We took |
+| Huwwe a5ad | هو أخذ | He took |
+| Heyye a5dat | هي أخذت | She took |
+| Humme a5adu | هم أخذوا | They took |
 | Ana shta8alet | أنا اشتغلت | I worked |
-| inta shta8alet | إنت اشتغلت | You (m) worked |
-| inti shta8alti | إنتي اشتغلتي | You (f) worked |
-| intu shta8altu | إنتو اشتغلتو | You (pl) worked |
-| i7na shta8alna | إحنا اشتغلنا | We worked |
-| huwwe shta8al | هو اشتغل | He worked |
-| heyye shta8lat | هي اشتغلت | She worked |
-| humme shta8alu | هم اشتغلوا | They worked |
+| Inta shta8alet | إنت اشتغلت | You (m) worked |
+| Inti shta8alti | إنتي اشتغلتي | You (f) worked |
+| Intu shta8altu | إنتو اشتغلتو | You (pl) worked |
+| I7na shta8alna | إحنا اشتغلنا | We worked |
+| Huwwe shta8al | هو اشتغل | He worked |
+| Heyye shta8lat | هي اشتغلت | She worked |
+| Humme shta8alu | هم اشتغلوا | They worked |
 | Ana 2a3adet | أنا قعدت | I sat |
-| inta 2a3adet | إنت قعدت | You (m) sat |
-| inti 2a3adti | إنتي قعدتي | You (f) sat |
-| intu 2a3adtu | إنتو قعدتو | You (pl) sat |
-| i7na 2a3adna | إحنا قعدنا | We sat |
-| huwwe 2a3ad | هو قعد | He sat |
-| heyye 2a3dat | هي قعدت | She sat |
-| humme 2a3adu | هم قعدوا | They cared |
+| Inta 2a3adet | إنت قعدت | You (m) sat |
+| Inti 2a3adti | إنتي قعدتي | You (f) sat |
+| Intu 2a3adtu | إنتو قعدتو | You (pl) sat |
+| I7na 2a3adna | إحنا قعدنا | We sat |
+| Huwwe 2a3ad | هو قعد | He sat |
+| Heyye 2a3dat | هي قعدت | She sat |
+| Humme 2a3adu | هم قعدوا | They cared |
 | Ana qara2et | أنا قرأت | I read |
-| inta qara2et | إنت قرأت | You (m) read |
-| inti qara2ti | إنتي قرأتي | You (f) read |
-| intu qara2tu | إنتو قرأتو | You (pl) read |
-| i7na qara2na | إحنا قرأنا | We read |
-| huwwe qara2 | هو قرأ | He read |
-| heyye qar2at | هي قرأت | She read |
-| humme qara2u | هم قرأوا | They read |
+| Inta qara2et | إنت قرأت | You (m) read |
+| Inti qara2ti | إنتي قرأتي | You (f) read |
+| Intu qara2tu | إنتو قرأتو | You (pl) read |
+| I7na qara2na | إحنا قرأنا | We read |
+| Huwwe qara2 | هو قرأ | He read |
+| Heyye qar2at | هي قرأت | She read |
+| Humme qara2u | هم قرأوا | They read |
 | Ana daraset | أنا درست | I studied |
-| inta daraset | إنت درست | You (m) studied |
-| inti darasti | إنتي درستي | You (f) studied |
-| intu darastu | إنتو درستو | You (pl) Studied |
-| i7na darasna | إحنا درسنا | We studied |
-| huwwe daras | هو درس | He studied |
-| heyye darsat | هي درست | She studied |
-| humme darasu | هم درسوا | They studied |
+| Inta daraset | إنت درست | You (m) studied |
+| Inti darasti | إنتي درستي | You (f) studied |
+| Intu darastu | إنتو درستو | You (pl) Studied |
+| I7na darasna | إحنا درسنا | We studied |
+| Huwwe daras | هو درس | He studied |
+| Heyye darsat | هي درست | She studied |
+| Humme darasu | هم درسوا | They studied |
 | Ana katabet | أنا كتبت | I wrote |
-| inta katabet | إنت كتبت | You (m) wrote |
-| inti katabti | إنتي كتبتي | You (f) wrote |
-| intu katabtu | إنتو كتبتو | You (pl) wrote |
-| i7na katabna | إحنا كتبنا | We wrote |
-| huwwe katab | هو كتب | He wrote |
-| heyye katbat | هي كتبت | She wrote |
-| humme katabu | هم كتبوا | They wrote |
-| inta taba5et | إنت طبخت | You (m) cooked |
-| inti taba5ti | إنتي طبختي | You (f) cooked |
-| intu taba5tu | إنتو طبختو | You (pl) cooked |
-| i7na taba5na | إحنا طبخنا | We cooked |
-| huwwe taba5 | هو طبخ | He cooked |
-| heyye tab5at | هي طبخت | She cooked |
-| humme taba5u | هم طبخوا | They cooked |
+| Inta katabet | إنت كتبت | You (m) wrote |
+| Inti katabti | إنتي كتبتي | You (f) wrote |
+| Intu katabtu | إنتو كتبتو | You (pl) wrote |
+| I7na katabna | إحنا كتبنا | We wrote |
+| Huwwe katab | هو كتب | He wrote |
+| Heyye katbat | هي كتبت | She wrote |
+| Humme katabu | هم كتبوا | They wrote |
+| Inta taba5et | إنت طبخت | You (m) cooked |
+| Inti taba5ti | إنتي طبختي | You (f) cooked |
+| Intu taba5tu | إنتو طبختو | You (pl) cooked |
+| I7na taba5na | إحنا طبخنا | We cooked |
+| Huwwe taba5 | هو طبخ | He cooked |
+| Heyye tab5at | هي طبخت | She cooked |
+| Humme taba5u | هم طبخوا | They cooked |
 | Ana sta3malet | أنا استعملت | I used |
-| inta sta3malet | إنت استعملت | You (m) used |
-| inti sta3malti | إنتي استعملتي | You (f) used |
-| intu sta3maltu | إنتو استعملتو | You (pl) used |
-| i7na sta3malna | إحنا استعملنا | We used |
-| huwwe sta3mal | هو استعمل | He used |
-| heyye sta3malat | هي استعملت | She used |
-| humme sta3malu | هم استعملوا | They used |
+| Inta sta3malet | إنت استعملت | You (m) used |
+| Inti sta3malti | إنتي استعملتي | You (f) used |
+| Intu sta3maltu | إنتو استعملتو | You (pl) used |
+| I7na sta3malna | إحنا استعملنا | We used |
+| Huwwe sta3mal | هو استعمل | He used |
+| Heyye sta3malat | هي استعملت | She used |
+| Humme sta3malu | هم استعملوا | They used |
 | Ana ballashet | أنا بلشت | I started |
-| inta ballashet | إنت بلشت | You (m) started |
-| inti ballashti | إنتي بلشتي | You (f) started |
-| intu ballashtu | إنتو بلشتو | You (pl) started |
-| i7na ballashna | إحنا بلشنا | We started |
-| huwwe ballash | هو بلش | He started |
-| heyye ballashat | هي بلشت | She started |
-| humme ballashu | هم بلشوا | They started |
-| Ana 5allaset | أنا خلصت | I finished |
-| inta 5allaset | إنت خلصت | You (m) finished |
-| inti 5allasti | إنتي خلصتي | You (f) finished |
-| intu 5allastu | إنتو خلصتو | You (pl) finished |
-| i7na 5allasna | إحنا خلصنا | We finished |
-| huwwe 5allas | هو خلص | He finished |
-| heyye 5allasat | هي خلصت | She finished |
-| humme 5allasu | هم خلصوا | They finished |
+| Inta ballashet | إنت بلشت | You (m) started |
+| Inti ballashti | إنتي بلشتي | You (f) started |
+| Intu ballashtu | إنتو بلشتو | You (pl) started |
+| I7na ballashna | إحنا بلشنا | We started |
+| Huwwe ballash | هو بلش | He started |
+| Heyye ballashat | هي بلشت | She started |
+| Humme ballashu | هم بلشوا | They started |
+| Ana 5alla9/set | أنا خلصت | I finished |
+| Inta 5alla9/set | إنت خلصت | You (m) finished |
+| Inti 5alla9/sti | إنتي خلصتي | You (f) finished |
+| Intu 5alla9/stu | إنتو خلصتو | You (pl) finished |
+| I7na 5alla9/sna | إحنا خلصنا | We finished |
+| Huwwe 5alla9/s | هو خلص | He finished |
+| Heyye 5alla9/sat | هي خلصت | She finished |
+| Humme 5alla9/su | هم خلصوا | They finished |
 | Ana wa22afet | أنا وقفت | I stopped |
-| inta wa22afet | إنت وقفت | You (m) stopped |
-| inti wa22afti | إنتي وقفتي | You (f) stopped |
-| intu wa22aftu | إنتو وقفتو | You (pl) stopped |
-| i7na wa22afna | إحنا وقفنا | We stopped |
-| huwwe wa22af | هو وقف | He stopped |
-| heyye wa22afat | هي وقفت | She stopped |
-| humme wa22afu | هم وقفوا | They stopped |
+| Inta wa22afet | إنت وقفت | You (m) stopped |
+| Inti wa22afti | إنتي وقفتي | You (f) stopped |
+| Intu wa22aftu | إنتو وقفتو | You (pl) stopped |
+| I7na wa22afna | إحنا وقفنا | We stopped |
+| Huwwe wa22af | هو وقف | He stopped |
+| Heyye wa22afat | هي وقفت | She stopped |
+| Humme wa22afu | هم وقفوا | They stopped |
 | Ana fata7et | أنا فتحت | I opened |
-| inta fata7et | إنت فتحت | You (m) opened |
-| inti fata7ti | إنتي فتحتي | You (f) opened |
-| intu fata7tu | إنتو فتحتو | You (pl) opened |
-| i7na fata7na | إحنا فتحنا | We opened |
-| huwwe fata7 | هو فتح | He opened |
-| heyye fat7at | هي فتحت | She opened |
-| humme fata7u | هم فتحوا | They opened |
+| Inta fata7et | إنت فتحت | You (m) opened |
+| Inti fata7ti | إنتي فتحتي | You (f) opened |
+| Intu fata7tu | إنتو فتحتو | You (pl) opened |
+| I7na fata7na | إحنا فتحنا | We opened |
+| Huwwe fata7 | هو فتح | He opened |
+| Heyye fat7at | هي فتحت | She opened |
+| Humme fata7u | هم فتحوا | They opened |
 | Ana sakkeret | أنا سكرت | I closed |
-| inta sakkeret | إنت سكرت | You (m) closed |
-| inti sakkerti | إنتي سكرتي | You (f) closed |
-| intu sakkertu | إنتو سكرتو | You (pl) closed |
-| i7na sakkerna | إحنا سكرنا | We closed |
-| huwwe sakkar | هو سكر | He closed |
-| heyye sakkarat | هي سكرت | She closed |
-| humme sakkaru | هم سكروا | They closed |
+| Inta sakkeret | إنت سكرت | You (m) closed |
+| Inti sakkerti | إنتي سكرتي | You (f) closed |
+| Intu sakkertu | إنتو سكرتو | You (pl) closed |
+| I7na sakkerna | إحنا سكرنا | We closed |
+| Huwwe sakkar | هو سكر | He closed |
+| Heyye sakkarat | هي سكرت | She closed |
+| Humme sakkaru | هم سكروا | They closed |
 | Ana dafa3et | أنا دفعت | I paid/pushed |
-| inta dafa3et | إنت دفعت | You (m) paid/pushed |
-| inti dafa3ti | إنتي دفعتي | You (f) paid/pushed |
-| intu dafa3tu | إنتو دفعتو | You (pl) paid / pushed |
-| i7na dafa3na | إحنا دفعنا | We paid/pushed |
-| huwwe dafa3 | هو دفع | He paid/pushed |
-| heyye daf3at | هي دفعت | She paid/pushed |
-| humme dafa3u | هم دفعوا | They paid/pushed |
+| Inta dafa3et | إنت دفعت | You (m) paid/pushed |
+| Inti dafa3ti | إنتي دفعتي | You (f) paid/pushed |
+| Intu dafa3tu | إنتو دفعتو | You (pl) paid / pushed |
+| I7na dafa3na | إحنا دفعنا | We paid/pushed |
+| Huwwe dafa3 | هو دفع | He paid/pushed |
+| Heyye daf3at | هي دفعت | She paid/pushed |
+| Humme dafa3u | هم دفعوا | They paid/pushed |
 | Ana ba3atet | أنا بعتت | I sent |
-| inta ba3atet | إنت بعتت | You (m) sent |
-| inti ba3atti | إنتي بعتّي | You (f) sent |
-| intu ba3attu | إنتو بعتّو | You (pl) sent |
-| i7na ba3atna | إحنا بعتنا | We sent |
-| huwwe ba3at | هو بعت | He sent |
-| heyye ba3tat | هي بعتت | She sent |
-| humme ba3atu | هم بعتوا | They sent |
+| Inta ba3atet | إنت بعتت | You (m) sent |
+| Inti ba3atti | إنتي بعتّي | You (f) sent |
+| Intu ba3attu | إنتو بعتّو | You (pl) sent |
+| I7na ba3atna | إحنا بعتنا | We sent |
+| Huwwe ba3at | هو بعت | He sent |
+| Heyye ba3tat | هي بعتت | She sent |
+| Humme ba3atu | هم بعتوا | They sent |
 | Ana sa2alet | أنا سألت | I asked |
-| inta sa2alet | إنت سألت | You (m) asked |
-| inti sa2alti | إنتي سألتي | You (f) asked |
-| intu sa2altu | إنتو سألتو | You (pl) asked |
-| i7na sa2alna | إحنا سألنا | We asked |
-| huwwe sa2al | هو سأل | He asked |
-| heyye sa2lat | هي سألت | She asked |
-| humme sa2alu | هم سألوا | They asked |
+| Inta sa2alet | إنت سألت | You (m) asked |
+| Inti sa2alti | إنتي سألتي | You (f) asked |
+| Intu sa2altu | إنتو سألتو | You (pl) asked |
+| I7na sa2alna | إحنا سألنا | We asked |
+| Huwwe sa2al | هو سأل | He asked |
+| Heyye sa2lat | هي سألت | She asked |
+| Humme sa2alu | هم سألوا | They asked |
 | Ana tzakkaret | أنا تذكرت | I remembered |
-| inta tzakkaret | إنت تذكرت | You (m) remembered |
-| inti tzakkarti | إنتي تذكرتي | You (f) remembered |
-| intu tzakkartu | إنتو تذكرتو | You (pl) remembered |
-| i7na tzakkarna | إحنا تذكرنا | We remembered |
-| huwwe tzakkar | هو تذكر | He remembered |
-| heyye tzakkarat | هي تذكرت | She remembered |
-| humme tzakkaru | هم تذكروا | They remembered |
+| Inta tzakkaret | إنت تذكرت | You (m) remembered |
+| Inti tzakkarti | إنتي تذكرتي | You (f) remembered |
+| Intu tzakkartu | إنتو تذكرتو | You (pl) remembered |
+| I7na tzakkarna | إحنا تذكرنا | We remembered |
+| Huwwe tzakkar | هو تذكر | He remembered |
+| Heyye tzakkarat | هي تذكرت | She remembered |
+| Humme tzakkaru | هم تذكروا | They remembered |
 | Ana ntabahet | أنا انتبهت | I paid attention |
-| inta ntabahet | إنت انتبهت | You (m) paid attention |
-| inti ntabahti | إنتي انتبهتي | You (f) paid attention |
-| intu ntabahtu | إنتو انتبهتو | You (pl) paid attention |
-| i7na ntabahna | إحنا انتبهنا | We paid attention |
-| huwwe ntebah | هو انتبه | He paid attention |
-| heyye ntabhat | هي انتبهت | She paid attention |
-| humme ntabahu | هم انتبهوا | They paid attention |
+| Inta ntabahet | إنت انتبهت | You (m) paid attention |
+| Inti ntabahti | إنتي انتبهتي | You (f) paid attention |
+| Intu ntabahtu | إنتو انتبهتو | You (pl) paid attention |
+| I7na ntabahna | إحنا انتبهنا | We paid attention |
+| Huwwe ntebah | هو انتبه | He paid attention |
+| Heyye ntabhat | هي انتبهت | She paid attention |
+| Humme ntabahu | هم انتبهوا | They paid attention |
 | Ana shala7et | أنا شلحت | I undressed |
-| inta shala7et | إنت شلحت | You (m) undressed |
-| inti shala7ti | إنتي شلحتي | You (f) undressed |
-| intu shala7tu | إنتو شلحتو | You (pl) undressed |
-| i7na shala7na | إحنا شلحنا | We undressed |
-| huwwe shala7 | هو شلح | He undressed |
-| heyye shal7at | هي شلحت | She undressed |
-| humme shala7u | هم شلحوا | They undressed |
+| Inta shala7et | إنت شلحت | You (m) undressed |
+| Inti shala7ti | إنتي شلحتي | You (f) undressed |
+| Intu shala7tu | إنتو شلحتو | You (pl) undressed |
+| I7na shala7na | إحنا شلحنا | We undressed |
+| Huwwe shala7 | هو شلح | He undressed |
+| Heyye shal7at | هي شلحت | She undressed |
+| Humme shala7u | هم شلحوا | They undressed |
 | Ana shara7et | أنا شرحت | I explained |
-| inta shara7et | إنت شرحت | You (m) explained |
-| inti shara7ti | إنتي شرحتي | You (f) explained |
-| intu shara7tu | إنتو شرحتو | You (pl) explained |
-| i7na shara7na | إحنا شرحنا | We explained |
-| huwwe shara7 | هو شرح | He explained |
-| heyye shar7at | هي شرحت | She explained |
-| humme shara7u | هم شرحوا | They explained |
+| Inta shara7et | إنت شرحت | You (m) explained |
+| Inti shara7ti | إنتي شرحتي | You (f) explained |
+| Intu shara7tu | إنتو شرحتو | You (pl) explained |
+| I7na shara7na | إحنا شرحنا | We explained |
+| Huwwe shara7 | هو شرح | He explained |
+| Heyye shar7at | هي شرحت | She explained |
+| Humme shara7u | هم شرحوا | They explained |
 | Ana 3azamet | أنا عزمت | I invited |
-| inta 3azamet | إنت عزمت | You (m) invited |
-| inti 3azamti | إنتي عزمتي | You (f) invited |
-| intu 3azamtu | إنتو عزمتو | You (pl) invited |
-| i7na 3azamna | إحنا عزمنا | We invited |
-| huwwe 3azam | هو عزم | He invited |
-| heyye 3azmat | هي عزمت | She invited |
-| humme 3azamu | هم عزموا | They invited |
+| Inta 3azamet | إنت عزمت | You (m) invited |
+| Inti 3azamti | إنتي عزمتي | You (f) invited |
+| Intu 3azamtu | إنتو عزمتو | You (pl) invited |
+| I7na 3azamna | إحنا عزمنا | We invited |
+| Huwwe 3azam | هو عزم | He invited |
+| Heyye 3azmat | هي عزمت | She invited |
+| Humme 3azamu | هم عزموا | They invited |
 | Ana 6alabet | أنا طلبت | I ordered |
-| inta 6alabet | إنت طلبت | You (m) ordered |
-| inti 6alabti | إنتي طلبتي | You (f) ordered |
-| intu 6alabtu | إنتو طلبتو | You (pl) ordered |
-| i7na 6alabna | إحنا طلبنا | We ordered |
-| huwwe 6alab | هو طلب | He ordered |
-| heyye 6albat | هي طلبت | She ordered |
-| humme 6alabu | هم طلبوا | They ordered |
+| Inta 6alabet | إنت طلبت | You (m) ordered |
+| Inti 6alabti | إنتي طلبتي | You (f) ordered |
+| Intu 6alabtu | إنتو طلبتو | You (pl) ordered |
+| I7na 6alabna | إحنا طلبنا | We ordered |
+| Huwwe 6alab | هو طلب | He ordered |
+| Heyye 6albat | هي طلبت | She ordered |
+| Humme 6alabu | هم طلبوا | They ordered |
 | Ana 7amalet | أنا حملت | I carried |
-| inta 7amalet | إنت حملت | You (m) carried |
-| inti 7amalti | إنتي حملتي | You (f) carried |
-| intu 7amaltu | إنتو حملتو | You (pl) carried |
-| i7na 7amarna | إحنا حملنا | We carried |
-| huwwe 7amal | هو حمل | He carried |
-| heyye 7amlat | هي حملت | She carried |
-| humme 7amalu | هم حملوا | They carried |
+| Inta 7amalet | إنت حملت | You (m) carried |
+| Inti 7amalti | إنتي حملتي | You (f) carried |
+| Intu 7amaltu | إنتو حملتو | You (pl) carried |
+| I7na 7amarna | إحنا حملنا | We carried |
+| Huwwe 7amal | هو حمل | He carried |
+| Heyye 7amlat | هي حملت | She carried |
+| Humme 7amalu | هم حملوا | They carried |
 | Ana masaket | أنا مسكت | I held |
-| inta masaket | إنت مسكت | You (m) held |
-| inti masakti | إنتي مسكتي | You (f) held |
-| intu masaktu | إنتو مسكتو | You (pl) held |
-| i7na masakna | إحنا مسكنا | We held |
-| huwwe masak | هو مسك | He held |
-| heyye maskat | هي مسكت | She held |
-| humme masaku | هم مسكوا | They held |
+| Inta masaket | إنت مسكت | You (m) held |
+| Inti masakti | إنتي مسكتي | You (f) held |
+| Intu masaktu | إنتو مسكتو | You (pl) held |
+| I7na masakna | إحنا مسكنا | We held |
+| Huwwe masak | هو مسك | He held |
+| Heyye maskat | هي مسكت | She held |
+| Humme masaku | هم مسكوا | They held |
 | Ana 8assalet | أنا غسلت | I washed |
-| inta 8assalet | إنت غسلت | You (m) washed |
-| inti 8assalti | إنتي غسلتي | You (f) washed |
-| intu 8assaltu | إنتو غسلتو | You (pl) washed |
-| i7na 8assalna | إحنا غسلنا | We washed |
-| huwwe 8assal | هو غسل | He washed |
-| heyye 8assalat | هي غسلت | She washed |
-| humme 8assalu | هم غسلوا | They washed |
+| Inta 8assalet | إنت غسلت | You (m) washed |
+| Inti 8assalti | إنتي غسلتي | You (f) washed |
+| Intu 8assaltu | إنتو غسلتو | You (pl) washed |
+| I7na 8assalna | إحنا غسلنا | We washed |
+| Huwwe 8assal | هو غسل | He washed |
+| Heyye 8assalat | هي غسلت | She washed |
+| Humme 8assalu | هم غسلوا | They washed |
 | Ana rasamet | أنا رسمت | I drew |
-| inta rasamet | إنت رسمت | You (m) drew |
-| inti rasamti | إنتي رسمتي | You (f) drew |
-| intu rasamtu | إنتو رسمتو | You (pl) drew |
-| i7na rasamna | إحنا رسمنا | We drew |
-| huwwe rasam | هو رسم | He drew |
-| heyye rasmat | هي رسمت | She drew |
-| humme rasamu | هم رسموا | They drew |
+| Inta rasamet | إنت رسمت | You (m) drew |
+| Inti rasamti | إنتي رسمتي | You (f) drew |
+| Intu rasamtu | إنتو رسمتو | You (pl) drew |
+| I7na rasamna | إحنا رسمنا | We drew |
+| Huwwe rasam | هو رسم | He drew |
+| Heyye rasmat | هي رسمت | She drew |
+| Humme rasamu | هم رسموا | They drew |
 | Ana rakadet | أنا ركضت | I ran |
-| inta rakadet | إنت ركضت | You (m) ran |
-| inti rakadti | إنتي ركضتي | You (f) ran |
-| intu rakadtu | إنتو ركضتو | You (pl) ran |
-| i7na rakadna | إحنا ركضنا | We ran |
-| huwwe rakad | هو ركض | He ran |
-| heyye rakdat | هي ركضت | She ran |
-| humme rakadu | هم ركضوا | They ran |
+| Inta rakadet | إنت ركضت | You (m) ran |
+| Inti rakadti | إنتي ركضتي | You (f) ran |
+| Intu rakadtu | إنتو ركضتو | You (pl) ran |
+| I7na rakadna | إحنا ركضنا | We ran |
+| Huwwe rakad | هو ركض | He ran |
+| Heyye rakdat | هي ركضت | She ran |
+| Humme rakadu | هم ركضوا | They ran |
 | Ana sakatet | أنا سكتت | I became quiet |
-| inta sakatet | إنت سكتت | You (m) became quiet |
-| inti sakatti | إنتي سكتّي | You (f) became quiet |
-| intu sakattu | إنتو سكتّو | You (pl) became quiet |
-| i7na sakatna | إحنا سكتنا | We became quiet |
-| huwwe sakat | هو سكت | He became quiet |
-| heyye saktat | هي سكتت | She became quiet |
-| humme sakatu | هم سكتوا | They became quiet |
+| Inta sakatet | إنت سكتت | You (m) became quiet |
+| Inti sakatti | إنتي سكتّي | You (f) became quiet |
+| Intu sakattu | إنتو سكتّو | You (pl) became quiet |
+| I7na sakatna | إحنا سكتنا | We became quiet |
+| Huwwe sakat | هو سكت | He became quiet |
+| Heyye saktat | هي سكتت | She became quiet |
+| Humme sakatu | هم سكتوا | They became quiet |
 | Ana jahhazet | أنا جهزت | I prepared |
-| inta jahhazet | إنت جهزت | You (m) prepared |
-| inti jahhazti | إنتي جهزتي | You (f) prepared |
-| intu jahhaztu | إنتو جهزتو | You (pl) prepared |
-| i7na jahhazna | إحنا جهزنا | We prepared |
-| huwwe jahhaz | هو جهز | He prepared |
-| heyye jahhazat | هي جهزت | She prepared |
-| humme jahhazu | هم جهزوا | They prepared |
+| Inta jahhazet | إنت جهزت | You (m) prepared |
+| Inti jahhazti | إنتي جهزتي | You (f) prepared |
+| Intu jahhaztu | إنتو جهزتو | You (pl) prepared |
+| I7na jahhazna | إحنا جهزنا | We prepared |
+| Huwwe jahhaz | هو جهز | He prepared |
+| Heyye jahhazat | هي جهزت | She prepared |
+| Humme jahhazu | هم جهزوا | They prepared |
 | Ana naddafet | أنا نظفت | I cleaned |
-| inta naddafet | إنت نظفت | You (m) cleaned |
-| inti naddafti | إنتي نظفتي | You (f) cleaned |
-| intu naddaftu | إنتو نظفتو | You (pl) cleaned |
-| i7na naddafna | إحنا نظفنا | We cleaned |
-| huwwe naddaf | هو نظف | He cleaned |
-| heyye naddafat | هي نظفت | She cleaned |
-| humme naddafu | هم نظفوا | They cleaned |
+| Inta naddafet | إنت نظفت | You (m) cleaned |
+| Inti naddafti | إنتي نظفتي | You (f) cleaned |
+| Intu naddaftu | إنتو نظفتو | You (pl) cleaned |
+| I7na naddafna | إحنا نظفنا | We cleaned |
+| Huwwe naddaf | هو نظف | He cleaned |
+| Heyye naddafat | هي نظفت | She cleaned |
+| Humme naddafu | هم نظفوا | They cleaned |
 | Ana rattabet | أنا رتبت | I organized |
-| inta rattabet | إنت رتبت | You (m) organized |
-| inti rattabti | إنتي رتبتي | You (f) organized |
-| intu rattabtu | إنتو رتبتو | You (pl) organized |
-| i7na rattabna | إحنا رتبنا | We organized |
-| huwwe rattab | هو رتب | He organized |
-| heyye rattabat | هي رتبت | She organized |
-| humme rattabu | هم رتبوا | They organized |
+| Inta rattabet | إنت رتبت | You (m) organized |
+| Inti rattabti | إنتي رتبتي | You (f) organized |
+| Intu rattabtu | إنتو رتبتو | You (pl) organized |
+| I7na rattabna | إحنا رتبنا | We organized |
+| Huwwe rattab | هو رتب | He organized |
+| Heyye rattabat | هي رتبت | She organized |
+| Humme rattabu | هم رتبوا | They organized |
 | Ana 8ayyaret | أنا غيرت | I changed |
-| inta 8ayyaret | إنت غيرت | You (m) changed |
-| inti 8ayyarti | إنتي غيرتي | You (f) changed |
-| intu 8ayyartu | إنتو غيرتو | You (pl) changed |
-| i7na 8ayyarna | إحنا غيرنا | We changed |
-| huwwe 8ayyar | هو غير | He changed |
-| heyye 8ayyarat | هي غيرت | She changed |
-| humme 8ayyaru | هم غيروا | They changed |
+| Inta 8ayyaret | إنت غيرت | You (m) changed |
+| Inti 8ayyarti | إنتي غيرتي | You (f) changed |
+| Intu 8ayyartu | إنتو غيرتو | You (pl) changed |
+| I7na 8ayyarna | إحنا غيرنا | We changed |
+| Huwwe 8ayyar | هو غير | He changed |
+| Heyye 8ayyarat | هي غيرت | She changed |
+| Humme 8ayyaru | هم غيروا | They changed |
 | Ana tdarrabet | أنا تدربت | I practiced |
-| inta tdarrabet | إنت تدربت | You (m) practiced |
-| inti tdarrabti | إنتي تدربتي | You (f) practiced |
-| intu tdarrabtu | إنتو تدربتو | You (pl) practiced |
-| i7na tdarrabna | إحنا تدربنا | We practiced |
-| huwwe tdarrab | هو تدرب | He practiced |
-| heyye tdarrabat | هي تدربت | She practiced |
-| humme tdarrabu | هم تدربوا | They practiced |
+| Inta tdarrabet | إنت تدربت | You (m) practiced |
+| Inti tdarrabti | إنتي تدربتي | You (f) practiced |
+| Intu tdarrabtu | إنتو تدربتو | You (pl) practiced |
+| I7na tdarrabna | إحنا تدربنا | We practiced |
+| Huwwe tdarrab | هو تدرب | He practiced |
+| Heyye tdarrabat | هي تدربت | She practiced |
+| Humme tdarrabu | هم تدربوا | They practiced |
 | Ana tmarranet | أنا تمرنت | I exercised |
-| inta tmarranet | إنت تمرنت | You (m) exercised |
-| inti tmarranti | إنتي تمرنتي | You (f) exercised |
-| intu tmarrantu | إنتو تمرنتو | You (pl) exercised |
-| i7na tmarranna | إحنا تمرنا | We exercised |
-| huwwe tmarran | هو تمرن | He exercised |
-| heyye tmarranat | هي تمرنت | She exercised |
-| humme tmarranu | هم تمرنوا | They exercised |
+| Inta tmarranet | إنت تمرنت | You (m) exercised |
+| Inti tmarranti | إنتي تمرنتي | You (f) exercised |
+| Intu tmarrantu | إنتو تمرنتو | You (pl) exercised |
+| I7na tmarranna | إحنا تمرنا | We exercised |
+| Huwwe tmarran | هو تمرن | He exercised |
+| Heyye tmarranat | هي تمرنت | She exercised |
+| Humme tmarranu | هم تمرنوا | They exercised |
 | Ana 5a66atet | أنا خططت | I planned |
-| inta 5a66etet | إنت خططت | You (m) planned |
-| inti 5a66atti | إنتي خططتي | You (f) planned |
-| intu 5a66attu | إنتو خططتو | You (pl) planned |
-| i7na 5a66atna | إحنا خططنا | We planned |
-| huwwe 5a66at | هو خطط | He planned |
-| heyye 5a66atat | هي خططت | She planned |
-| humme 5a66atu | هم خططوا | They planned |
+| Inta 5a66etet | إنت خططت | You (m) planned |
+| Inti 5a66atti | إنتي خططتي | You (f) planned |
+| Intu 5a66attu | إنتو خططتو | You (pl) planned |
+| I7na 5a66atna | إحنا خططنا | We planned |
+| Huwwe 5a66at | هو خطط | He planned |
+| Heyye 5a66atat | هي خططت | She planned |
+| Humme 5a66atu | هم خططوا | They planned |
 | Ana faddalet | أنا فضلت | I preferred |
-| inta faddalet | إنت فضلت | You (m) preferred |
-| inti faddalti | إنتي فضلتي | You (f) preferred |
-| intu faddaltu | إنتو فضلتو | You (pl) preferred |
-| i7na faddalna | إحنا فضلنا | We preferred |
-| huwwe faddal | هو فضل | He preferred |
-| heyye faddalat | هي فضلت | She preferred |
-| humme faddalu | هم فضلوا | They preferred |
+| Inta faddalet | إنت فضلت | You (m) preferred |
+| Inti faddalti | إنتي فضلتي | You (f) preferred |
+| Intu faddaltu | إنتو فضلتو | You (pl) preferred |
+| I7na faddalna | إحنا فضلنا | We preferred |
+| Huwwe faddal | هو فضل | He preferred |
+| Heyye faddalat | هي فضلت | She preferred |
+| Humme faddalu | هم فضلوا | They preferred |
 | Ana kazzabet | أنا كذبت | I lied |
-| inta kazzabet | إنت كذبت | You (m) lied |
-| inti kazzabti | إنتي كذبتي | You (f) lied |
-| intu kazzabtu | إنتو كذبتو | You (pl) lied |
-| i7na kazzabna | إحنا كذبنا | We lied |
-| huwwe kazzab | هو كذب | He lied |
-| heyye kazzabat | هي كذبت | She lied |
-| humme kazzabu | هم كذبوا | They lied |
+| Inta kazzabet | إنت كذبت | You (m) lied |
+| Inti kazzabti | إنتي كذبتي | You (f) lied |
+| Intu kazzabtu | إنتو كذبتو | You (pl) lied |
+| I7na kazzabna | إحنا كذبنا | We lied |
+| Huwwe kazzab | هو كذب | He lied |
+| Heyye kazzabat | هي كذبت | She lied |
+| Humme kazzabu | هم كذبوا | They lied |
 | Ana 3allamet | أنا علمت | I taught |
-| inta 3allamet | إنت علمت | You (m) taught |
-| inti 3allamti | إنتي علمتي | You (f) taught |
-| intu 3allamtu | إنتو علمتو | You (pl) taught |
-| i7na 3allamna | إحنا علمنا | We taught |
-| huwwe 3allam | هو علم | He taught |
-| heyye 3allamat | هي علمت | She taught |
-| humme 3allamu | هم علموا | They taught |
+| Inta 3allamet | إنت علمت | You (m) taught |
+| Inti 3allamti | إنتي علمتي | You (f) taught |
+| Intu 3allamtu | إنتو علمتو | You (pl) taught |
+| I7na 3allamna | إحنا علمنا | We taught |
+| Huwwe 3allam | هو علم | He taught |
+| Heyye 3allamat | هي علمت | She taught |
+| Humme 3allamu | هم علموا | They taught |
 | Ana tarjamet | أنا ترجمت | I translated |
-| inta tarjamet | إنت ترجمت | You (m) translated |
-| inti tarjamti | إنتي ترجمتي | You (f) translated |
-| intu tarjamtu | إنتو ترجمتو | You (pl) translated |
-| i7na tarjamna | إحنا ترجمنا | We translated |
-| huwwe tarjam | هو ترجم | He translated |
-| heyye tarjamat | هي ترجمت | She translated |
-| humme tarjamu | هم ترجموا | They translated |
+| Inta tarjamet | إنت ترجمت | You (m) translated |
+| Inti tarjamti | إنتي ترجمتي | You (f) translated |
+| Intu tarjamtu | إنتو ترجمتو | You (pl) translated |
+| I7na tarjamna | إحنا ترجمنا | We translated |
+| Huwwe tarjam | هو ترجم | He translated |
+| Heyye tarjamat | هي ترجمت | She translated |
+| Humme tarjamu | هم ترجموا | They translated |
 | Ana wajja3et | أنا وجعت | I hurt |
-| inta wajja3et | إنت وجعت | You (m) hurt |
-| inti wajja3ti | إنتي وجعتي | You (f) hurt |
-| intu wajja3tu | إنتو وجعتو | You (pl) hurt |
-| i7na wajja3na | إحنا وجعنا | We hurt |
-| huwwe wajja3 | هو وجع | He hurt |
-| heyye wajja3at | هي وجعت | She hurt |
-| humme wajja3u | هم وجعوا | They hurt |
+| Inta wajja3et | إنت وجعت | You (m) hurt |
+| Inti wajja3ti | إنتي وجعتي | You (f) hurt |
+| Intu wajja3tu | إنتو وجعتو | You (pl) hurt |
+| I7na wajja3na | إحنا وجعنا | We hurt |
+| Huwwe wajja3 | هو وجع | He hurt |
+| Heyye wajja3at | هي وجعت | She hurt |
+| Humme wajja3u | هم وجعوا | They hurt |
 | Ana 7arraket | أنا حركت | I moved |
-| inta 7arraket | إنت حركت | You (m) moved |
-| inti 7arrakti | إنتي حركتي | You (f) moved |
-| intu 7arraktu | إنتو حركتو | You (pl) moved |
-| i7na 7arrakna | إحنا حركنا | We moved |
-| huwwe 7arrak | هو حرك | He moved |
-| heyye 7arrakat | هي حركت | She moved |
-| humme 7arraku | هم حركوا | They moved |
-| Ana da77aket6 | أنا ضحكت | I made someone laugh |
-| inta da77aket | إنت ضحكت | You (m) made someone laugh |
-| inti da77akti | إنتي ضحكتي | You (f) made someone laugh |
-| intu da77aktu | إنتو ضحكتو | You (pl) made someone laugh |
-| i7na da77akna | إحنا ضحكنا | We made someone laugh |
-| huwwe da77ak | هو ضحك | He made someone laugh |
-| heyye da77akat | هي ضحكت | She made someone laugh |
-| humme da77aku | هم ضحكوا | They made someone laugh |
+| Inta 7arraket | إنت حركت | You (m) moved |
+| Inti 7arrakti | إنتي حركتي | You (f) moved |
+| Intu 7arraktu | إنتو حركتو | You (pl) moved |
+| I7na 7arrakna | إحنا حركنا | We moved |
+| Huwwe 7arrak | هو حرك | He moved |
+| Heyye 7arrakat | هي حركت | She moved |
+| Humme 7arraku | هم حركوا | They moved |
+| Ana da77aket | أنا ضحكت | I made someone laugh |
+| Inta da77aket | إنت ضحكت | You (m) made someone laugh |
+| Inti da77akti | إنتي ضحكتي | You (f) made someone laugh |
+| Intu da77aktu | إنتو ضحكتو | You (pl) made someone laugh |
+| I7na da77akna | إحنا ضحكنا | We made someone laugh |
+| Huwwe da77ak | هو ضحك | He made someone laugh |
+| Heyye da77akat | هي ضحكت | She made someone laugh |
+| Humme da77aku | هم ضحكوا | They made someone laugh |
 | Ana zahha2et | أنا زهقت | I made someone bored |
-| inta zahha2et | إنت زهقت | You (m) made someone bored |
-| inti zahha2ti | إنتي زهقتي | You (f) made someone bored |
-| intu zahha2tu | إنتو زهقتو | You (pl) made someone bored |
-| i7na zahha2na | إحنا زهقنا | We made someone bored |
-| huwwe zahha2 | هو زهق | He made someone bored |
-| heyye zahha2at | هي زهقت | She made someone bored |
-| humme zahha2u | هم زهقوا | They made someone bored |
+| Inta zahha2et | إنت زهقت | You (m) made someone bored |
+| Inti zahha2ti | إنتي زهقتي | You (f) made someone bored |
+| Intu zahha2tu | إنتو زهقتو | You (pl) made someone bored |
+| I7na zahha2na | إحنا زهقنا | We made someone bored |
+| Huwwe zahha2 | هو زهق | He made someone bored |
+| Heyye zahha2at | هي زهقت | She made someone bored |
+| Humme zahha2u | هم زهقوا | They made someone bored |
 | Ana jannanet | أنا جننت | I made someone crazy |
-| inta jannanet | إنت جننت | You (m) made someone crazy |
-| inti jannanti | إنتي جننتي | You (f) made someone crazy |
-| intu jannantu | إنتو جننتو | You (pl) made someone crazy |
-| i7na jannanna | إحنا جننا | We made someone crazy |
-| huwwe jennen | هو جنن | He made someone crazy |
-| heyye jannanet | هي جننت | She made someone crazy |
-| humme jannanu | هم جننوا | They made someone crazy |
+| Inta jannanet | إنت جننت | You (m) made someone crazy |
+| Inti jannanti | إنتي جننتي | You (f) made someone crazy |
+| Intu jannantu | إنتو جننتو | You (pl) made someone crazy |
+| I7na jannanna | إحنا جننا | We made someone crazy |
+| Huwwe jennen | هو جنن | He made someone crazy |
+| Heyye jannanet | هي جننت | She made someone crazy |
+| Humme jannanu | هم جننوا | They made someone crazy |
 | Ana sta3jalet | أنا استعجلت | I hurried |
-| inta sta3jalet | إنت استعجلت | You (m) hurried |
-| inti sta3jalti | إنتي استعجلتي | You (f) hurried |
-| intu sta3jaltu | إنتو استعجلتو | You (pl) hurried |
-| i7na sta3jalna | إحنا استعجلنا | We hurried |
-| huwwe sta3jal | هو استعجل | He hurried |
-| heyye sta3jalat | هي استعجلت | She hurried |
-| humme sta3jalu | هم استعجلوا | They hurried |
+| Inta sta3jalet | إنت استعجلت | You (m) hurried |
+| Inti sta3jalti | إنتي استعجلتي | You (f) hurried |
+| Intu sta3jaltu | إنتو استعجلتو | You (pl) hurried |
+| I7na sta3jalna | إحنا استعجلنا | We hurried |
+| Huwwe sta3jal | هو استعجل | He hurried |
+| Heyye sta3jalat | هي استعجلت | She hurried |
+| Humme sta3jalu | هم استعجلوا | They hurried |
 | Ana t3allamet | أنا تعلمت | I learned |
 | Inta t3allamet | أنت تعلمت | You (M) learned |
 | Inti t3allamti | أنتِ تعلمتي | You (F) learned |
@@ -1565,112 +1546,112 @@ Notes:
 
 Verbs that follow this group are below: 
 
-| Transliteration | Arabic | English |
+| Arabizi | Arabic | English |
 | ----- | ----- | ----- |
 | Ana 3melet | أنا عملت | I did/made |
-| inta 3melet | إنت عملت | You (m) did/made |
-| inti 3melti | إنتي عملتي | You (f) did/made |
-| intu 3meltu | إنتو عملتو | You (pl) did/make |
-| i7na 3melna | إحنا عملنا | We did/made |
-| huwwe 3emel | هو عمل | He did/made |
-| heyye 3emlat | هي عملت | She did/made |
-| humme 3emlu | هم عملوا | They did/made |
+| Inta 3melet | إنت عملت | You (m) did/made |
+| Inti 3melti | إنتي عملتي | You (f) did/made |
+| Intu 3meltu | إنتو عملتو | You (pl) did/make |
+| I7na 3melna | إحنا عملنا | We did/made |
+| Huwwe 3emel | هو عمل | He did/made |
+| Heyye 3emlat | هي عملت | She did/made |
+| Humme 3emlu | هم عملوا | They did/made |
 | Ana 3refet | أنا عرفت | I knew |
-| inta 3refet | إنت عرفت | You (m) knew |
-| inti 3refti | إنتي عرفتي | You (f) knew |
-| intu 3reftu | إنتو عرفتو | You (pl) knew |
-| i7na 3refna | إحنا عرفنا | We knew |
-| huwwe 3iref | هو عرف | He knew |
-| heyye 3irfat | هي عرفت | She knew |
-| humme 3irfu | هم عرفوا | They knew |
+| Inta 3refet | إنت عرفت | You (m) knew |
+| Inti 3refti | إنتي عرفتي | You (f) knew |
+| Intu 3reftu | إنتو عرفتو | You (pl) knew |
+| I7na 3refna | إحنا عرفنا | We knew |
+| Huwwe 3iref | هو عرف | He knew |
+| Heyye 3irfat | هي عرفت | She knew |
+| Humme 3irfu | هم عرفوا | They knew |
 | Ana shrebet | أنا شربت | I drank |
-| inta shrebet | إنت شربت | You (m) drank |
-| inti shrebti | إنتي شربتي | You (f) drank |
-| intu shrebtu | إنتو شربتو | You (pl) drank |
-| i7na shrebna | إحنا شربنا | We drank |
-| huwwe shereb | هو شرب | He drank |
-| heyye sherbat | هي شربت | She drank |
-| humme shirbu | هم شربوا | They drank |
+| Inta shrebet | إنت شربت | You (m) drank |
+| Inti shrebti | إنتي شربتي | You (f) drank |
+| Intu shrebtu | إنتو شربتو | You (pl) drank |
+| I7na shrebna | إحنا شربنا | We drank |
+| Huwwe shereb | هو شرب | He drank |
+| Heyye sherbat | هي شربت | She drank |
+| Humme shirbu | هم شربوا | They drank |
 | Ana sme3et | أنا سمعت | I listened |
-| inta sme3et | إنت سمعت | You (m) listened |
-| inti sme3ti | إنتي سمعتي | You (f) listened |
-| intu sme3tu | إنتو سمعتو | You (pl) listened |
-| i7na sme3na | إحنا سمعنا | We listened |
-| huwwe seme3 | هو سمع | He listened |
-| heyye sem3at | هي سمعت | She listened |
-| humme sem3u | هم سمعوا | They listened |
+| Inta sme3et | إنت سمعت | You (m) listened |
+| Inti sme3ti | إنتي سمعتي | You (f) listened |
+| Intu sme3tu | إنتو سمعتو | You (pl) listened |
+| I7na sme3na | إحنا سمعنا | We listened |
+| Huwwe seme3 | هو سمع | He listened |
+| Heyye sem3at | هي سمعت | She listened |
+| Humme sem3u | هم سمعوا | They listened |
 | Ana fhemet | أنا فهمت | I understood |
-| inta fhemet | إنت فهمت | You (m) understood |
-| inti fhemti | إنتي فهمتي | You (f) understood |
-| intu fhemtu | إنتو فهمتو | You (pl) understood |
-| i7na fhemna | إحنا فهمنا | We understood |
-| huwwe fehem | هو فهم | He understood |
-| heyye fehmat | هي فهمت | She understood |
-| humme fehmu | هم فهموا | They understood |
+| Inta fhemet | إنت فهمت | You (m) understood |
+| Inti fhemti | إنتي فهمتي | You (f) understood |
+| Intu fhemtu | إنتو فهمتو | You (pl) understood |
+| I7na fhemna | إحنا فهمنا | We understood |
+| Huwwe fehem | هو فهم | He understood |
+| Heyye fehmat | هي فهمت | She understood |
+| Humme fehmu | هم فهموا | They understood |
 | Ana 2deret | أنا قدرت | I could / was able to |
-| inta 2deret | إنت قدرت | You (m) could / was able to |
-| inti 2derti | إنتي قدرتي | You (f) could / was able to |
-| intu 2dertu | إنتو قدرتو | You (pl) could / was able to |
-| i7na 2derna | إحنا قدرنا | We could / was able to |
-| huwwe 2eder | هو قدر | He could / was able to |
-| heyye 2adrat | هي قدرت | She could / was able to |
-| humme 2adru | هم قدروا | They could / was able to |
+| Inta 2deret | إنت قدرت | You (m) could / was able to |
+| Inti 2derti | إنتي قدرتي | You (f) could / was able to |
+| Intu 2dertu | إنتو قدرتو | You (pl) could / was able to |
+| I7na 2derna | إحنا قدرنا | We could / was able to |
+| Huwwe 2eder | هو قدر | He could / was able to |
+| Heyye 2adrat | هي قدرت | She could / was able to |
+| Humme 2adru | هم قدروا | They could / was able to |
 | Ana l3ebet | أنا لعبت | I played |
-| inta l3ebet | إنت لعبت | You (m) played |
-| inti l3ebti | إنتي لعبتي | You (f) played |
-| intu l3ebtu | إنتو لعبتو | You (pl) played |
-| i7na l3ebna | إحنا لعبنا | We played |
-| huwwe le3eb | هو لعب | He played |
-| heyye le3bat | هي لعبت | She played |
-| humme le3bu | هم لعبوا | They played |
+| Inta l3ebet | إنت لعبت | You (m) played |
+| Inti l3ebti | إنتي لعبتي | You (f) played |
+| Intu l3ebtu | إنتو لعبتو | You (pl) played |
+| I7na l3ebna | إحنا لعبنا | We played |
+| Huwwe le3eb | هو لعب | He played |
+| Heyye le3bat | هي لعبت | She played |
+| Humme le3bu | هم لعبوا | They played |
 | Ana lbeset | أنا لبست | I wore |
-| inta lbeset | إنت لبست | You (m) wore |
-| inti lbesti | إنتي لبستي | You (f) wore |
-| intu lbestu | إنتو لبستو | You (pl) wore |
-| i7na lbesna | إحنا لبسنا | We wore |
-| huwwe lebes | هو لبس | He wore |
-| heyye lebsat | هي لبست | She wore |
-| humme lebsu | هم لبسوا | They wore |
+| Inta lbeset | إنت لبست | You (m) wore |
+| Inti lbesti | إنتي لبستي | You (f) wore |
+| Intu lbestu | إنتو لبستو | You (pl) wore |
+| I7na lbesna | إحنا لبسنا | We wore |
+| Huwwe lebes | هو لبس | He wore |
+| Heyye lebsat | هي لبست | She wore |
+| Humme lebsu | هم لبسوا | They wore |
 | Ana 6le3et | أنا طلعت | I went out/up |
-| inta 6le3et | إنت طلعت | You (m) went out/up |
-| inti 6le3ti | إنتي طلعتي | You (f) went out/up |
-| intu 6le3tu | إنتو طلعتو | You (pl) went out/up |
-| i7na 6le3na | إحنا طلعنا | We went out/up |
-| huwwe 6ele3 | هو طلع | He went out/up |
-| heyye 6el3at | هي طلعت | She went out/up |
-| humme 6el3u | هم طلعوا | They went out/up |
+| Inta 6le3et | إنت طلعت | You (m) went out/up |
+| Inti 6le3ti | إنتي طلعتي | You (f) went out/up |
+| Intu 6le3tu | إنتو طلعتو | You (pl) went out/up |
+| I7na 6le3na | إحنا طلعنا | We went out/up |
+| Huwwe 6ele3 | هو طلع | He went out/up |
+| Heyye 6el3at | هي طلعت | She went out/up |
+| Humme 6el3u | هم طلعوا | They went out/up |
 | Ana 7deret | أنا حضرت | I watched |
-| inta 7deret | إنت حضرت | You (m) watched |
-| inti 7derti | إنتي حضرتي | You (f) watched |
-| intu 7dertu | إنتو حضرتو | You (pl) watched |
-| i7na 7derna | إحنا حضرنا | We watched |
-| huwwe 7eder | هو حضر | He watched |
-| heyye 7edrat | هي حضرت | She watched |
-| humme 7edru | هم حضروا | They watched |
+| Inta 7deret | إنت حضرت | You (m) watched |
+| Inti 7derti | إنتي حضرتي | You (f) watched |
+| Intu 7dertu | إنتو حضرتو | You (pl) watched |
+| I7na 7derna | إحنا حضرنا | We watched |
+| Huwwe 7eder | هو حضر | He watched |
+| Heyye 7edrat | هي حضرت | She watched |
+| Humme 7edru | هم حضروا | They watched |
 | Ana d7eket | أنا ضحكت | I laughed/smiled |
-| inta d7eket | إنت ضحكت | You (m) laughed/smiled |
-| inti d7ekti | إنتي ضحكتي | You (f) laughed/smiled |
-| intu d7ektu | إنتو ضحكتو | You (pl) laughed/smiled |
-| i7na d7ekna | إحنا ضحكنا | We laughed/smiled |
-| huwwe de7ek | هو ضحك | He laughed/smiled |
-| heyye de7kat | هي ضحكت | She laughed/smiled |
-| humme de7ku | هم ضحكوا | They laughed/smiled |
+| Inta d7eket | إنت ضحكت | You (m) laughed/smiled |
+| Inti d7ekti | إنتي ضحكتي | You (f) laughed/smiled |
+| Intu d7ektu | إنتو ضحكتو | You (pl) laughed/smiled |
+| I7na d7ekna | إحنا ضحكنا | We laughed/smiled |
+| Huwwe de7ek | هو ضحك | He laughed/smiled |
+| Heyye de7kat | هي ضحكت | She laughed/smiled |
+| Humme de7ku | هم ضحكوا | They laughed/smiled |
 | Ana 2le2et | أنا قلقت | I worried |
-| inta 2le2et | إنت قلقت | You (m) worried |
-| inti 2le2ti | إنتي قلقتي | You (f) worried |
-| intu 2le2tu | إنتو قلقتو | You (pl) worried |
-| i7na 2le2na | إحنا قلقنا | We worried |
-| huwwe 2ele2 | هو قلق | He worried |
-| heyye 2le2et | هي قلقت | She worried |
-| humme 2ele2u | هم قلقوا | They worried |
+| Inta 2le2et | إنت قلقت | You (m) worried |
+| Inti 2le2ti | إنتي قلقتي | You (f) worried |
+| Intu 2le2tu | إنتو قلقتو | You (pl) worried |
+| I7na 2le2na | إحنا قلقنا | We worried |
+| Huwwe 2ele2 | هو قلق | He worried |
+| Heyye 2le2et | هي قلقت | She worried |
+| Humme 2ele2u | هم قلقوا | They worried |
 | Ana krehet | أنا كرهت | I hated |
-| inta krehet | إنت كرهت | You (m) hated |
-| inti krehti | إنتي كرهتي | You (f) hated |
-| intu krehtu | إنتو كرهتو | You (pl) hated |
-| i7na krehna | إحنا كرهنا | We hated |
-| huwwe kereh | هو كره | He hated |
-| heyye kerhat | هي كرهت | She hated |
-| humme kerhu | هم كرهوا | They hated |
+| Inta krehet | إنت كرهت | You (m) hated |
+| Inti krehti | إنتي كرهتي | You (f) hated |
+| Intu krehtu | إنتو كرهتو | You (pl) hated |
+| I7na krehna | إحنا كرهنا | We hated |
+| Huwwe kereh | هو كره | He hated |
+| Heyye kerhat | هي كرهت | She hated |
+| Humme kerhu | هم كرهوا | They hated |
 
 ## 2\. Middle Long Vowel Verbs Category {#2.-middle-long-vowel-verbs-category}
 
@@ -1698,126 +1679,128 @@ We can divide this category into 3 groups:
 
 #### “Oo” Middle Long Vowel Verbs {#“oo”-middle-long-vowel-verbs}
 
-| Transliteration | Arabic | English |
+| Arabizi | Arabic | English |
 | ----- | ----- | ----- |
-| kunet | كنت | I was |
-| inta kunet | إنت كنت | You (m) were |
-| inti kunti | إنتي كنتي | You (f) were |
-| intu kuntu | إنتو كنتو | You (pl) were |
-| i7na kunna | إحنا كنا | We were |
-| huwwe kaan | هو كان | He was |
-| heyye kaanat | هي كانت | She was |
-| humme kaanu | هم كانوا | They were |
-| kaan 3indi | كان عندي | I had |
-| kaan 3indak | كان عندك | You (m) had |
-| kaan 3indek | كان عندك | You (f) had |
-| kaan 3indkom | كان عندكم | You (pl) had |
-| kaan 3inna | كان عندنا | We had |
-| kaan 3indo | كان عنده | He had |
-| kaan 3indha | كان عندها | She had |
-| kaan 3indhom | كان عندهم | They had |
-| kaan / kunet biddi | كان / كنت بدي | I wanted |
-| kaan / kunti biddak | كان / كنتي بدك | You (m) wanted |
-| kaan / kunti biddek | كان / كنتي بدك | You (f) wanted |
-| kaan / kuntu biddkom | كان / كنتو بدكم | You (pl) wanted |
-| kaan / kunna biddna | كان / كنا بدنا | We wanted |
-| huwwe kaan biddo | هو كان بده | He wanted |
-| heyye kaanat biddha | هي كانت بدها | She wanted |
-| humme kaanu biddhom | هم كانوا بدهم | They wanted |
-| raa7 | راح | He went |
-| ru7et | رحت | I went |
-| inta ru7et | إنت رحت | You (m) went |
-| inti ru7ti | إنتي رحتي | You (f) went |
-| intu ru7tu | إنتو رحتو | You (pl) went |
-| i7na ru7na | إحنا رحنا | We went |
-| shufet | شفت | I saw |
-| inta shufet | إنت شفت | You (m) saw |
-| inti shufti | إنتي شفتي | You (f) saw |
-| intu shuftu | إنتو شفتو | You (pl) saw |
-| i7na shufna | إحنا شفنا | We saw |
-| huwwe shaaf | هو شاف | He saw |
-| heyye shaafat | هي شافت | She saw |
-| humme shaafu | هم شافوا | They saw |
-| su2et | سقت | I drove |
-| inta su2et | إنت سقت | You (m) drove |
-| inti su2ti | إنتي سقتي | You (f) drove |
-| intu su2tu | إنتو سقتو | You (pl) drove |
-| i7na su2na | إحنا سقنا | We drove |
-| huwwe saa2 | هو ساق | He drove |
-| heyye saa2at | هي ساقت | She drove |
-| humme saa2u | هم ساقوا | They drove |
+| Kunet | كنت | I was |
+| Inta kunet | إنت كنت | You (m) were |
+| Inti kunti | إنتي كنتي | You (f) were |
+| Intu kuntu | إنتو كنتو | You (pl) were |
+| I7na kunna | إحنا كنا | We were |
+| Huwwe kaan | هو كان | He was |
+| Heyye kaanat | هي كانت | She was |
+| Humme kaanu | هم كانوا | They were |
+| Kaan 3indi | كان عندي | I had |
+| Kaan 3indak | كان عندك | You (m) had |
+| Kaan 3indek | كان عندك | You (f) had |
+| Kaan 3indkom | كان عندكم | You (pl) had |
+| Kaan 3inna | كان عندنا | We had |
+| Kaan 3indo | كان عنده | He had |
+| Kaan 3indha | كان عندها | She had |
+| Kaan 3indhom | كان عندهم | They had |
+| Kaan / kunet biddi | كان / كنت بدي | I wanted |
+| Kaan / kunti biddak | كان / كنتي بدك | You (m) wanted |
+| Kaan / kunti biddek | كان / كنتي بدك | You (f) wanted |
+| Kaan / kuntu biddkom | كان / كنتو بدكم | You (pl) wanted |
+| Kaan / kunna biddna | كان / كنا بدنا | We wanted |
+| Huwwe kaan biddo | هو كان بده | He wanted |
+| Heyye kaanat biddha | هي كانت بدها | She wanted |
+| Humme kaanu biddhom | هم كانوا بدهم | They wanted |
+| Raa7 | راح | He went |
+| Ru7et | رحت | I went |
+| Inta ru7et | إنت رحت | You (m) went |
+| Inti ru7ti | إنتي رحتي | You (f) went |
+| Intu ru7tu | إنتو رحتو | You (pl) went |
+| I7na ru7na | إحنا رحنا | We went |
+| Shufet | شفت | I saw |
+| Inta shufet | إنت شفت | You (m) saw |
+| Inti shufti | إنتي شفتي | You (f) saw |
+| Intu shuftu | إنتو شفتو | You (pl) saw |
+| I7na shufna | إحنا شفنا | We saw |
+| Huwwe shaaf | هو شاف | He saw |
+| Heyye shaafat | هي شافت | She saw |
+| Humme shaafu | هم شافوا | They saw |
+| Su2et | سقت | I drove |
+| Inta su2et | إنت سقت | You (m) drove |
+| Inti su2ti | إنتي سقتي | You (f) drove |
+| Intu su2tu | إنتو سقتو | You (pl) drove |
+| I7na su2na | إحنا سقنا | We drove |
+| Huwwe saa2 | هو ساق | He drove |
+| Heyye saa2at | هي ساقت | She drove |
+| Humme saa2u | هم ساقوا | They drove |
 | Ana 2ulet | أنا قلت  | I said |
-| inta 2ulet | إنت قلت | You (m) said |
-| inti 2ulti | إنتي قلتي | You (f) said |
-| intu 2ultu | إنتو قلتو | You (pl) said |
-| i7na 2olna | إحنا قلنا | We said |
-| huwwe 2aal | هو قال | He said |
-| heyye 2aalat | هي قالت | She said |
-| humme 2aalu | هم قالوا | They said |
+| Inta 2ulet | إنت قلت | You (m) said |
+| Inti 2ulti | إنتي قلتي | You (f) said |
+| Intu 2ultu | إنتو قلتو | You (pl) said |
+| I7na 2olna | إحنا قلنا | We said |
+| Huwwe 2aal | هو قال | He said |
+| Heyye 2aalat | هي قالت | She said |
+| Humme 2aalu | هم قالوا | They said |
 
 #### "Ee” Middle Long Vowel {#"ee”-middle-long-vowel}
 
-| Ana seret | أنا صرت | I became |
+| Arabizi | Arabic | English |
 | :---- | ----- | :---- |
-| inta seret | إنت صرت | You (m) became |
-| inti serti | إنتي صرتي | You (f) became |
-| intu sertu | إنتو صرتو | You (pl) became |
-| i7na srna | إحنا صرنا | We became |
-| huwwe saar | هو صار | He became |
-| heyye saarat | هي صارت | She became |
-| humme saaru | هم صاروا | They became |
-| jebet | جبت | I brought |
-| inta jebet | إنت جبت | You (m) brought |
-| inti jebti | إنتي جبتي | You (f) brought |
-| intu jebtu | إنتو جبتو | You (pl) brought |
-| i7na jebna | إحنا جبنا | We brought |
-| huwwe jaab | هو جاب | He brought |
-| heyye jaabat | هي جابت | She brought |
-| humme jaabu | هم جابوا | They brought |
-| be3et | بعت | I sold |
-| inta be3et | إنت بعت | You (m) sold |
-| inti be3ti | إنتي بعتي | You (f) sold |
-| intu be3tu | إنتو بعتو | You (pl) sold |
-| i7na be3na | إحنا بعنا | We sold |
-| huwwe baa3 | هو باع | He sold |
-| heyye baa3at | هي باعت | She sold |
-| humme baa3u | هم باعوا | They sold |
+| Ana 9/seret | أنا صرت | I became |
+| Inta 9/seret | إنت صرت | You (m) became |
+| Inti 9/serti | إنتي صرتي | You (f) became |
+| Intu 9/sertu | إنتو صرتو | You (pl) became |
+| I7na 9/srna | إحنا صرنا | We became |
+| Huwwe 9/saar | هو صار | He became |
+| Heyye 9/saarat | هي صارت | She became |
+| Humme 9/saaru | هم صاروا | They became |
+| Jebet | جبت | I brought |
+| Inta jebet | إنت جبت | You (m) brought |
+| Inti jebti | إنتي جبتي | You (f) brought |
+| Intu jebtu | إنتو جبتو | You (pl) brought |
+| I7na jebna | إحنا جبنا | We brought |
+| Huwwe jaab | هو جاب | He brought |
+| Heyye jaabat | هي جابت | She brought |
+| Humme jaabu | هم جابوا | They brought |
+| Be3et | بعت | I sold |
+| Inta be3et | إنت بعت | You (m) sold |
+| Inti be3ti | إنتي بعتي | You (f) sold |
+| Intu be3tu | إنتو بعتو | You (pl) sold |
+| I7na be3na | إحنا بعنا | We sold |
+| Huwwe baa3 | هو باع | He sold |
+| Heyye baa3at | هي باعت | She sold |
+| Humme baa3u | هم باعوا | They sold |
 
 #### “Aa” Middle Long Vowel Verbs {#“aa”-middle-long-vowel-verbs}
 
-| Ana nemet | أنا نمت  | I slept |
+| Arabizi | Arabic | English |
 | :---- | ----- | :---- |
-| inta nemet | إنت نمت | You (m) slept |
-| inti nemti | إنتي نمتي | You (f) slept |
-| intu nemtu | إنتو نمتو | You (pl) slept |
-| i7na nemna | إحنا نمنا | We slept |
-| huwwe naam | هو نام | He slept |
-| heyye naamat | هي نامت | She slept |
-| humme naamu | هم ناموا | They slept |
+| Ana nemet | أنا نمت  | I slept |
+| Inta nemet | إنت نمت | You (m) slept |
+| Inti nemti | إنتي نمتي | You (f) slept |
+| Intu nemtu | إنتو نمتو | You (pl) slept |
+| I7na nemna | إحنا نمنا | We slept |
+| Huwwe naam | هو نام | He slept |
+| Heyye naamat | هي نامت | She slept |
+| Humme naamu | هم ناموا | They slept |
 | 7tajet | احتجت | I needed |
-| inta 7tajet | إنت احتجت | You (m) needed |
-| inti 7tajti | إنتي احتجتي | You (f) needed |
-| intu 7tajtu | إنتو احتجتو | You (pl) needed |
-| i7na 7tajna | إحنا احتجنا | We needed |
-| huwwe 7taaj | هو احتاج | He needed |
-| heyye 7taajat | هي احتاجت | She needed |
-| humme 7taaju | هم احتاجوا | They needed |
-| rta7et | ارتحت | I relaxed |
-| inta rta7et | إنت ارتحت | You (m) relaxed |
-| inti rta7ti | إنتي ارتحتي | You (f) relaxed |
-| intu rta7tu | إنتو ارتحتو | You (pl) relaxed |
-| i7na rta7na | إحنا ارتحنا | We relaxed |
-| huwwe rtaa7 | هو ارتاح | He relaxed |
-| heyye rtaa7at | هي ارتاحت | She relaxed |
-| humme rtaa7u | هم ارتاحوا | They relaxed |
+| Inta 7tajet | إنت احتجت | You (m) needed |
+| Inti 7tajti | إنتي احتجتي | You (f) needed |
+| Intu 7tajtu | إنتو احتجتو | You (pl) needed |
+| I7na 7tajna | إحنا احتجنا | We needed |
+| Huwwe 7taaj | هو احتاج | He needed |
+| Heyye 7taajat | هي احتاجت | She needed |
+| Humme 7taaju | هم احتاجوا | They needed |
+| Rta7et | ارتحت | I relaxed |
+| Inta rta7et | إنت ارتحت | You (m) relaxed |
+| Inti rta7ti | إنتي ارتحتي | You (f) relaxed |
+| Intu rta7tu | إنتو ارتحتو | You (pl) relaxed |
+| I7na rta7na | إحنا ارتحنا | We relaxed |
+| Huwwe rtaa7 | هو ارتاح | He relaxed |
+| Heyye rtaa7at | هي ارتاحت | She relaxed |
+| Humme rtaa7u | هم ارتاحوا | They relaxed |
 | 2atalet | قاتلت | I fought |
-| inta 2atalet | إنت قاتلت | You (m) fought |
-| inti 2atalti | إنتي قاتلتي | You (f) fought |
-| intu 2ataltu | إنتو قاتلتو | You (pl) fought |
-| i7na 2atalna | إحنا قاتلنا | We fought |
-| huwwe 2aatal | هو قاتل | He fought |
-| heyye 2aatalat | هي قاتلت | She fought |
-| humme 2aatalu | هم قاتلوا | They fought |
+| Inta 2atalet | إنت قاتلت | You (m) fought |
+| Inti 2atalti | إنتي قاتلتي | You (f) fought |
+| Intu 2ataltu | إنتو قاتلتو | You (pl) fought |
+| I7na 2atalna | إحنا قاتلنا | We fought |
+| Huwwe 2aatal | هو قاتل | He fought |
+| Heyye 2aatalat | هي قاتلت | She fought |
+| Humme 2aatalu | هم قاتلوا | They fought |
 
 ## 3\. End Vowel and Short Verbs {#3.-end-vowel-and-short-verbs}
 
@@ -1840,237 +1823,237 @@ This category can be divided into 3 groups:
 
 #### End Vowel Verbs {#end-vowel-verbs}
 
-| Transliteration | Arabic | English |
+| Arabizi | Arabic | English |
 | ----- | ----- | ----- |
 | Ana mashait | أنا مشيت | I walked |
-| inta mashait | إنت مشيت | You (m) walked |
-| inti mashaiti | إنتي مشيتي | You (f) walked |
-| intu mashaitu | إنتو مشيتو | You (pl) walked |
-| i7na mashaina | إحنا مشينا | We walked |
-| huwwe masha | هو مشى | He walked |
-| heyye mashat | هي مشت | She walked |
-| humme mashu | هم مشوا | They walked |
+| Inta mashait | إنت مشيت | You (m) walked |
+| Inti mashaiti | إنتي مشيتي | You (f) walked |
+| Intu mashaitu | إنتو مشيتو | You (pl) walked |
+| I7na mashaina | إحنا مشينا | We walked |
+| Huwwe masha | هو مشى | He walked |
+| Heyye mashat | هي مشت | She walked |
+| Humme mashu | هم مشوا | They walked |
 | Ana 7akait | أنا حكيت | I talked |
-| inta 7akait | إنت حكيت | You (m) talked |
-| inti 7akaiti | إنتي حكيتي | You (f) talked |
-| intu 7akaitu | إنتو حكيتو | You (pl) talked |
-| i7na 7akaina | إحنا حكينا | We talked |
-| huwwe 7aka | هو حكى | He talked |
-| heyye 7akat | هي حكت | She talked |
-| humme 7aku | هم حكوا | They talked |
+| Inta 7akait | إنت حكيت | You (m) talked |
+| Inti 7akaiti | إنتي حكيتي | You (f) talked |
+| Intu 7akaitu | إنتو حكيتو | You (pl) talked |
+| I7na 7akaina | إحنا حكينا | We talked |
+| Huwwe 7aka | هو حكى | He talked |
+| Heyye 7akat | هي حكت | She talked |
+| Humme 7aku | هم حكوا | They talked |
 | Ana badait | أنا بديت | I began |
-| inta badait | إنت بديت | You (m) began |
-| inti badaiti | إنتي بديتي | You (f) began |
-| intu badaitu | إنتو بديتو | You (pl) began |
-| i7na badaina | إحنا بدينا | We began |
-| huwwe bada | هو بدأ | He began |
-| heyye badat | هي بدأت | She began |
-| humme badu | هم بدأوا | They began |
+| Inta badait | إنت بديت | You (m) began |
+| Inti badaiti | إنتي بديتي | You (f) began |
+| Intu badaitu | إنتو بديتو | You (pl) began |
+| I7na badaina | إحنا بدينا | We began |
+| Huwwe bada | هو بدأ | He began |
+| Heyye badat | هي بدأت | She began |
+| Humme badu | هم بدأوا | They began |
 | Ana 3atait | أنا عطيت | I gave |
-| inta 3atait | إنت عطيت | You (m) gave |
-| inti 3ataiti | إنتي عطيتي | You (f) gave |
-| intu 3ataitu | إنتو عطيتو | You (pl) gave |
-| i7na 3ataina | إحنا عطينا | We gave |
-| huwwe 3ata | هو عطى | He gave |
-| heyye 3atat | هي عطت | She gave |
-| humme 3atu | هم عطوا | They gave |
+| Inta 3atait | إنت عطيت | You (m) gave |
+| Inti 3ataiti | إنتي عطيتي | You (f) gave |
+| Intu 3ataitu | إنتو عطيتو | You (pl) gave |
+| I7na 3ataina | إحنا عطينا | We gave |
+| Huwwe 3ata | هو عطى | He gave |
+| Heyye 3atat | هي عطت | She gave |
+| Humme 3atu | هم عطوا | They gave |
 | Ana 5allait | أنا خليت | I left/let |
-| inta 5allait | إنت خليت | You (m) left/let |
-| inti 5allaiti | إنتي خليتي | You (f) left/let |
-| intu 5allaitu | إنتو خليتو | You (pl) left/let |
-| i7na 5allaina | إحنا خلينا | We left/let |
-| huwwe 5alla | هو خلى | He left/let |
-| heyye 5allat | هي خلت | She left/let |
-| humme 5allu | هم خلوا | They left/let |
+| Inta 5allait | إنت خليت | You (m) left/let |
+| Inti 5allaiti | إنتي خليتي | You (f) left/let |
+| Intu 5allaitu | إنتو خليتو | You (pl) left/let |
+| I7na 5allaina | إحنا خلينا | We left/let |
+| Huwwe 5alla | هو خلى | He left/let |
+| Heyye 5allat | هي خلت | She left/let |
+| Humme 5allu | هم خلوا | They left/let |
 | Ana jalait | أنا جليت | I washed dishes |
-| inta jalait | إنت جليت | You (m) washed dishes |
-| inti jalaiti | إنتي جليتي | You (f) washed dishes |
-| intu jalaitu | إنتو جليتو | You (pl) washed dishes |
-| i7na jalaina | إحنا جلينا | We washed dishes |
-| huwwe jala | هو جلى | He washed dishes |
-| heyye jalat | هي جلت | She washed dishes |
-| humme jalu | هم جلوا | They washed dishes |
+| Inta jalait | إنت جليت | You (m) washed dishes |
+| Inti jalaiti | إنتي جليتي | You (f) washed dishes |
+| Intu jalaitu | إنتو جليتو | You (pl) washed dishes |
+| I7na jalaina | إحنا جلينا | We washed dishes |
+| Huwwe jala | هو جلى | He washed dishes |
+| Heyye jalat | هي جلت | She washed dishes |
+| Humme jalu | هم جلوا | They washed dishes |
 | Ana 2lait | أنا قليت | I fried |
-| inta 2lait | إنت قليت | You (m) fried |
-| inti 2laiti | إنتي قليتي | You (f) fried |
-| intu 2laitu | إنتو قليتو | You (pl) fried |
-| i7na 2laina | إحنا قلينا | We fried |
-| huwwe 2ala | هو قلى | He fried |
-| heyye 2alat | هي قَلَت | She fried |
-| humme 2alu | هم قلوا | They fried |
+| Inta 2lait | إنت قليت | You (m) fried |
+| Inti 2laiti | إنتي قليتي | You (f) fried |
+| Intu 2laitu | إنتو قليتو | You (pl) fried |
+| I7na 2laina | إحنا قلينا | We fried |
+| Huwwe 2ala | هو قلى | He fried |
+| Heyye 2alat | هي قَلَت | She fried |
+| Humme 2alu | هم قلوا | They fried |
 | Ana shakait | أنا شكيت | I complained |
-| inta shakait | إنت شكيت | You (m) complained |
-| inti shakaiti | إنتي شكيتي | You (f) complained |
-| intu shakaitu | إنتو شكيتو | You (pl) complained |
-| i7na shakaina | إحنا شكينا | We complained |
-| huwwe shaka | هو شكى | He complained |
-| heyye shakat | هي شكت | She complained |
-| humme shaku | هم شكوا | They complained |
+| Inta shakait | إنت شكيت | You (m) complained |
+| Inti shakaiti | إنتي شكيتي | You (f) complained |
+| Intu shakaitu | إنتو شكيتو | You (pl) complained |
+| I7na shakaina | إحنا شكينا | We complained |
+| Huwwe shaka | هو شكى | He complained |
+| Heyye shakat | هي شكت | She complained |
+| Humme shaku | هم شكوا | They complained |
 | Ana stannait | أنا استنيت | I waited |
-| inta stannait | إنت استنيت | You (m) waited |
-| inti stannaiti | إنتي استنيتي | You (f) waited |
-| intu stannaitu | إنتو استنيتو | You (pl) waited |
-| i7na stannaina | إحنا استنينا | We waited |
-| huwwe stanna | هو استنى | He waited |
-| heyye stannat | هي استنت | She waited |
-| humme stannu | هم استنوا | They waited |
+| Inta stannait | إنت استنيت | You (m) waited |
+| Inti stannaiti | إنتي استنيتي | You (f) waited |
+| Intu stannaitu | إنتو استنيتو | You (pl) waited |
+| I7na stannaina | إحنا استنينا | We waited |
+| Huwwe stanna | هو استنى | He waited |
+| Heyye stannat | هي استنت | She waited |
+| Humme stannu | هم استنوا | They waited |
 | Ana lta2ayt | أنا التقيت | I met up |
-| inta lta2ayt | إنت التقيت | You (m) met up |
-| inti lta2ayti | إنتي التقيتي | You (f) met up |
-| intu lta2aytu | إنتو التقيتو | You (pl) met up |
-| i7na lta2ayna | إحنا التقينا | We met up |
-| huwwe lta2a | هو التقى | He met up |
-| heyye lta2at | هي التقت | She met up |
-| humme lta2u | هم التقوا | They met up |
+| Inta lta2ayt | إنت التقيت | You (m) met up |
+| Inti lta2ayti | إنتي التقيتي | You (f) met up |
+| Intu lta2aytu | إنتو التقيتو | You (pl) met up |
+| I7na lta2ayna | إحنا التقينا | We met up |
+| Huwwe lta2a | هو التقى | He met up |
+| Heyye lta2at | هي التقت | She met up |
+| Humme lta2u | هم التقوا | They met up |
 | Ana 2addait | أنا قضيت | I spent (time) |
-| inta 2addait | أنت قضيت | You (m) spent (time) |
-| inti 2addaiti | أنتي قضيتي | You (f) spent (time) |
-| intu 2addaitu | أنتو قضيتو | You (pl) spent (time) |
-| i7na 2addaina | إحنا قضينا | We spent (time) |
-| huwwe 2adda | هو قضى | He spent (time) |
-| heyye 2addat | هي قضت | She spent (time) |
-| humme 2addu | هم قضوا | They spent (time) |
+| Inta 2addait | أنت قضيت | You (m) spent (time) |
+| Inti 2addaiti | أنتي قضيتي | You (f) spent (time) |
+| Intu 2addaitu | أنتو قضيتو | You (pl) spent (time) |
+| I7na 2addaina | إحنا قضينا | We spent (time) |
+| Huwwe 2adda | هو قضى | He spent (time) |
+| Heyye 2addat | هي قضت | She spent (time) |
+| Humme 2addu | هم قضوا | They spent (time) |
 | Ana 8annait | أنا غنيت | I sang |
-| inta 8annait | إنت غنيت | You (m) sang |
-| inti 8annaiti | إنتي غنيتي | You (f) sang |
-| intu 8annaitu | إنتو غنيتو | You (pl) sang |
-| i7na 8annaina | إحنا غنينا | We sang |
-| huwwe 8anna | هو غنى | He sang |
-| heyye 8annat | هي غنت | She sang |
-| humme 8annu | هم غنوا | They sang |
+| Inta 8annait | إنت غنيت | You (m) sang |
+| Inti 8annaiti | إنتي غنيتي | You (f) sang |
+| Intu 8annaitu | إنتو غنيتو | You (pl) sang |
+| I7na 8annaina | إحنا غنينا | We sang |
+| Huwwe 8anna | هو غنى | He sang |
+| Heyye 8annat | هي غنت | She sang |
+| Humme 8annu | هم غنوا | They sang |
 | Ana dawait | أنا ضويت | I turned on |
-| inta dawait | إنت ضويت | You (m) turned on |
-| inti dawaiti | إنتي ضويتي | You (f) turned on |
-| intu dawaitu | إنتو ضويتو | You (pl) turned on |
-| i7na dawaina | إحنا ضوينا | We turned on |
-| huwwe dwa | هو ضوى | He turned on |
-| heyye dwat | هي ضوت | She turned on |
-| humme dwu | هم ضووا | They turned on |
+| Inta dawait | إنت ضويت | You (m) turned on |
+| Inti dawaiti | إنتي ضويتي | You (f) turned on |
+| Intu dawaitu | إنتو ضويتو | You (pl) turned on |
+| I7na dawaina | إحنا ضوينا | We turned on |
+| Huwwe dwa | هو ضوى | He turned on |
+| Heyye dwat | هي ضوت | She turned on |
+| Humme dwu | هم ضووا | They turned on |
 | Ana 6afait | أنا طفيت | I turned off |
-| inta 6afait | إنت طفيت | You (m) turned off |
-| inti 6afaiti | إنتي طفيتي | You (f) turned off |
-| intu 6afaitu | إنتو طفيتو | You (pl) turned off |
-| i7na 6afaina | إحنا طفينا | We turned off |
-| huwwe 6afa | هو طفى | He turned off |
-| heyye 6afat | هي طفت | She turned off |
-| humme 6afu | هم طفوا | They turned off |
+| Inta 6afait | إنت طفيت | You (m) turned off |
+| Inti 6afaiti | إنتي طفيتي | You (f) turned off |
+| Intu 6afaitu | إنتو طفيتو | You (pl) turned off |
+| I7na 6afaina | إحنا طفينا | We turned off |
+| Huwwe 6afa | هو طفى | He turned off |
+| Heyye 6afat | هي طفت | She turned off |
+| Humme 6afu | هم طفوا | They turned off |
 | Ana farjait | أنا فرجيت | I showed |
-| inta farjait | إنت فرجيت | You (m) showed |
-| inti farjaiti | إنتي فرجيتي | You (f) showed |
-| intu farjaitu | إنتو فرجيتو | You (pl) showed |
-| i7na farjaina | إحنا فرجينا | We showed |
-| huwwe farja | هو فرجى | He showed |
-| heyye farjat | هي فرجت | She showed |
-| humme farju | هم فرجوا | They showed |
+| Inta farjait | إنت فرجيت | You (m) showed |
+| Inti farjaiti | إنتي فرجيتي | You (f) showed |
+| Intu farjaitu | إنتو فرجيتو | You (pl) showed |
+| I7na farjaina | إحنا فرجينا | We showed |
+| Huwwe farja | هو فرجى | He showed |
+| Heyye farjat | هي فرجت | She showed |
+| Humme farju | هم فرجوا | They showed |
 | Ana shtarait | أنا اشتريت | I bought |
-| inta shtarait | إنت اشتريت | You (m) bought |
-| inti shtaraiti | إنتي اشتريتي | You (f) bought |
-| intu shtaraitu | إنتو اشتريتو | You (pl) bought |
-| i7na shtaraina | إحنا اشترينا | We bought |
-| huwwe shtara | هو اشترى | He bought |
-| heyye shtarat | هي اشترت | She bought |
-| humme shtaru | هم اشتروا | They bought |
+| Inta shtarait | إنت اشتريت | You (m) bought |
+| Inti shtaraiti | إنتي اشتريتي | You (f) bought |
+| Intu shtaraitu | إنتو اشتريتو | You (pl) bought |
+| I7na shtaraina | إحنا اشترينا | We bought |
+| Huwwe shtara | هو اشترى | He bought |
+| Heyye shtarat | هي اشترت | She bought |
+| Humme shtaru | هم اشتروا | They bought |
 | Ana la2ait | أنا لقيت | I found |
-| inta la2ait | إنت لقيت | You (m) found |
-| inti la2aiti | إنتي لقيتي | You (f) found |
-| intu la2aitu | إنتو لقيتو | You (pl) found |
-| i7na la2aina | إحنا لقينا | We found |
-| huwwe la2a | هو لقى | He found |
-| heyye la2at | هي لقت | She found |
-| humme la2u | هم لقوا | They found |
+| Inta la2ait | إنت لقيت | You (m) found |
+| Inti la2aiti | إنتي لقيتي | You (f) found |
+| Intu la2aitu | إنتو لقيتو | You (pl) found |
+| I7na la2aina | إحنا لقينا | We found |
+| Huwwe la2a | هو لقى | He found |
+| Heyye la2at | هي لقت | She found |
+| Humme la2u | هم لقوا | They found |
 
 #### Short Verbs {#short-verbs}
 
-| Transliteration | Arabic | English |
+| Arabizi | Arabic | English |
 | ----- | ----- | ----- |
 | Ana 7abbait | أنا حبيت | I liked |
-| inta 7abbait | إنت حبيت | You (m) liked |
-| inti 7abbaiti | إنتي حبيتي | You (f) liked |
-| intu 7abbaitu | إنتو حبيتو | You (pl) liked |
-| i7na 7abbaina | إحنا حبينا | We liked |
-| huwwe 7abb | هو حب | He liked |
-| heyye 7abbat | هي حبت | She liked |
-| humme 7abbu | هم حبوا | They liked |
+| Inta 7abbait | إنت حبيت | You (m) liked |
+| Inti 7abbaiti | إنتي حبيتي | You (f) liked |
+| Intu 7abbaitu | إنتو حبيتو | You (pl) liked |
+| I7na 7abbaina | إحنا حبينا | We liked |
+| Huwwe 7abb | هو حب | He liked |
+| Heyye 7abbat | هي حبت | She liked |
+| Humme 7abbu | هم حبوا | They liked |
 | Ana rannait | أنا رنيت | I rang/called |
-| inta rannait | إنت رنيت | You (m) rang/called |
-| inti rannaiti | إنتي رنيتي | You (f) rang/called |
-| intu rannaitu | إنتو رنيتو | You (pl) rang/called |
-| i7na rannaina | إحنا رنينا | We rang/called |
-| huwwe rann | هو رن | He rang/called |
-| heyye rannat | هي رنت | She rang/called |
-| humme rannu | هم رنوا | They rang/called |
+| Inta rannait | إنت رنيت | You (m) rang/called |
+| Inti rannaiti | إنتي رنيتي | You (f) rang/called |
+| Intu rannaitu | إنتو رنيتو | You (pl) rang/called |
+| I7na rannaina | إحنا رنينا | We rang/called |
+| Huwwe rann | هو رن | He rang/called |
+| Heyye rannat | هي رنت | She rang/called |
+| Humme rannu | هم رنوا | They rang/called |
 | Ana raddait | أنا رديت | I answered/responded |
-| inta raddait | إنت رديت | You (m) answered/responded |
-| inti raddaiti | إنتي رديتي | You (f) answered/responded |
-| intu raddaitu | إنتو رديتو | You (pl) answered/responded |
-| i7na raddaina | إحنا ردينا | We answered/responded |
-| huwwe radd | هو رد | He answered/responded |
-| heyye raddat | هي ردت | She answered/responded |
-| humme raddu | هم ردوا | They answered/responded |
+| Inta raddait | إنت رديت | You (m) answered/responded |
+| Inti raddaiti | إنتي رديتي | You (f) answered/responded |
+| Intu raddaitu | إنتو رديتو | You (pl) answered/responded |
+| I7na raddaina | إحنا ردينا | We answered/responded |
+| Huwwe radd | هو رد | He answered/responded |
+| Heyye raddat | هي ردت | She answered/responded |
+| Humme raddu | هم ردوا | They answered/responded |
 | Ana dallait | أنا ضليت | I stayed/kept |
-| inta dallait | إنت ضليت | You (m) stayed/kept |
-| inti dallaiti | إنتي ضليتي | You (f) stayed/kept |
-| intu dallaitu | إنتو ضليتو | You (pl) stayed/kept |
-| i7na dallaina | إحنا ضلينا | We stayed/kept |
-| huwwe dall | هو ضل | He stayed/kept |
-| heyye dallat | هي ضلت | She stayed/kept |
-| humme dallu | هم ضلوا | They stayed/kept |
+| Inta dallait | إنت ضليت | You (m) stayed/kept |
+| Inti dallaiti | إنتي ضليتي | You (f) stayed/kept |
+| Intu dallaitu | إنتو ضليتو | You (pl) stayed/kept |
+| I7na dallaina | إحنا ضلينا | We stayed/kept |
+| Huwwe dall | هو ضل | He stayed/kept |
+| Heyye dallat | هي ضلت | She stayed/kept |
+| Humme dallu | هم ضلوا | They stayed/kept |
 | Ana zannait | أنا ظنيت | I thought/assumed |
-| inta zannait | إنت ظنيت | You (m) thought/assumed |
-| inti zannaiti | إنتي ظنيتي | You (f) thought/assumed |
-| intu zannaitu | إنتو ظنيتو | You (pl) thought/assumed |
-| i7na zannaina | إحنا ظنينا | We thought/assumed |
-| huwwe zann | هو ظن | He thought/assumed |
-| heyye zannat | هي ظنت | She thought/assumed |
-| humme zannu | هم ظنوا | They thought/assumed |
+| Inta zannait | إنت ظنيت | You (m) thought/assumed |
+| Inti zannaiti | إنتي ظنيتي | You (f) thought/assumed |
+| Intu zannaitu | إنتو ظنيتو | You (pl) thought/assumed |
+| I7na zannaina | إحنا ظنينا | We thought/assumed |
+| Huwwe zann | هو ظن | He thought/assumed |
+| Heyye zannat | هي ظنت | She thought/assumed |
+| Humme zannu | هم ظنوا | They thought/assumed |
 | Ana 7attait | أنا حطيت | I put |
-| inta 7attait | إنت حطيت | You (m) put |
-| inti 7attaiti | إنتي حطيتي | You (f) put |
-| intu 7attaitu | إنتو حطيتو | You (pl) put |
-| i7na 7attaina | إحنا حطينا | We put |
-| huwwe 7att | هو حط | He put |
-| heyye 7attat | هي حطت | She put |
-| humme 7attu | هم حطوا | They put |
+| Inta 7attait | إنت حطيت | You (m) put |
+| Inti 7attaiti | إنتي حطيتي | You (f) put |
+| Intu 7attaitu | إنتو حطيتو | You (pl) put |
+| I7na 7attaina | إحنا حطينا | We put |
+| Huwwe 7att | هو حط | He put |
+| Heyye 7attat | هي حطت | She put |
+| Humme 7attu | هم حطوا | They put |
 | Ana 7assait | أنا حسيت | I felt |
-| inta 7assait | إنت حسيت | You (m) felt |
-| inti 7assaiti | إنتي حسيتي | You (f) felt |
-| intu 7assaitu | إنتو حسيتو | You (pl) felt |
-| i7na 7assaina | إحنا حسينا | We felt |
-| huwwe 7ass | هو حس | He felt |
-| heyye 7assat | هي حست | She felt |
-| humme 7assu | هم حسوا | They felt |
+| Inta 7assait | إنت حسيت | You (m) felt |
+| Inti 7assaiti | إنتي حسيتي | You (f) felt |
+| Intu 7assaitu | إنتو حسيتو | You (pl) felt |
+| I7na 7assaina | إحنا حسينا | We felt |
+| Huwwe 7ass | هو حس | He felt |
+| Heyye 7assat | هي حست | She felt |
+| Humme 7assu | هم حسوا | They felt |
 | Ana shammait | أنا شميت | I smelled |
-| inta shammait | إنت شميت | You (m) smelled |
-| inti shammaiti | إنتي شميتي | You (f) smelled |
-| intu shammaitu | إنتو شميتو | You (pl) smelled |
-| i7na shammaina | إحنا شمينا | We smelled |
-| huwwe shamm | هو شم | He smelled |
-| heyye shammat | هي شمت | She smelled |
-| humme shammu | هم شموا | They smelled |
-| Ana 2assait | أنا قصيت | I cut |
-| inta 2assait | إنت قصيت | You (m) cut |
-| inti 2assaiti | إنتي قصيتي | You (f) cut |
-| intu 2assaitu | إنتو قصيتو | You (pl) cut |
-| i7na 2assaina | إحنا قصينا | We cut |
-| huwwe 2ass | هو قص | He cut |
-| heyye 2assat | هي قصت | She cut |
-| humme 2assu | هم قصوا | They cut |
+| Inta shammait | إنت شميت | You (m) smelled |
+| Inti shammaiti | إنتي شميتي | You (f) smelled |
+| Intu shammaitu | إنتو شميتو | You (pl) smelled |
+| I7na shammaina | إحنا شمينا | We smelled |
+| Huwwe shamm | هو شم | He smelled |
+| Heyye shammat | هي شمت | She smelled |
+| Humme shammu | هم شموا | They smelled |
+| Ana 2a9/ssait | أنا قصيت | I cut |
+| Inta 2a9/ssait | إنت قصيت | You (m) cut |
+| Inti 2a9/ssaiti | إنتي قصيتي | You (f) cut |
+| Intu 2a9/ssaitu | إنتو قصيتو | You (pl) cut |
+| I7na 2a9/ssaina | إحنا قصينا | We cut |
+| Huwwe 2a9/ss | هو قص | He cut |
+| Heyye 2a9/ssat | هي قصت | She cut |
+| Humme 2a9/ssu | هم قصوا | They cut |
 | Ana 7akkait | أنا حكيت | I scratched |
-| inta 7akkait | إنت حكيت | You (m) scratched |
-| inti 7akkaiti | إنتي حكيتي | You (f) scratched |
-| intu 7akkaitu | إنتو حكيتو | You (pl) scratched |
-| i7na 7akkaina | إحنا حكينا | We scratched |
-| huwwe 7akk | هو حك | He scratched |
-| heyye 7akkat | هي حكت | She scratched |
-| humme 7akku | هم حكوا | They scratched |
+| Inta 7akkait | إنت حكيت | You (m) scratched |
+| Inti 7akkaiti | إنتي حكيتي | You (f) scratched |
+| Intu 7akkaitu | إنتو حكيتو | You (pl) scratched |
+| I7na 7akkaina | إحنا حكينا | We scratched |
+| Huwwe 7akk | هو حك | He scratched |
+| Heyye 7akkat | هي حكت | She scratched |
+| Humme 7akku | هم حكوا | They scratched |
 | Ana 8ashshait | أنا غشيت | I cheated |
-| inta 8ashshait | إنت غشيت | You (m) cheated |
-| inti 8ashshaiti | إنتي غشيتي | You (f) cheated |
-| intu 8ashshaitu | إنتو غشيتو | You (pl) cheated |
-| i7na 8ashshaina | إحنا غشينا | We cheated |
-| huwwe 8ashsh | هو غش | He cheated |
-| heyye 8ashshat | هي غشت | She cheated |
-| humme 8ashshu | هم غشوا | They cheated |
+| Inta 8ashshait | إنت غشيت | You (m) cheated |
+| Inti 8ashshaiti | إنتي غشيتي | You (f) cheated |
+| Intu 8ashshaitu | إنتو غشيتو | You (pl) cheated |
+| I7na 8ashshaina | إحنا غشينا | We cheated |
+| Huwwe 8ashsh | هو غش | He cheated |
+| Heyye 8ashshat | هي غشت | She cheated |
+| Humme 8ashshu | هم غشوا | They cheated |
 
 #### 
 
@@ -2078,36 +2061,36 @@ This category can be divided into 3 groups:
 
 This small group has a unique conjugation style:
 
-| Transliteration | Arabic | English |
+| Arabizi | Arabic | English |
 | ----- | ----- | ----- |
 | Ana nseet | أنا نسيت | I forgot |
-| inta nseet | إنت نسيت | You (m) forgot |
-| inti nseeti | إنتي نسيتي | You (f) forgot |
-| intu nseetu | إنتو نسيتو | You (pl) forgot |
-| i7na nseena | إحنا نسينا | We forgot |
-| huwwe nisi | هو نسي | He forgot |
-| heyye niset | هي نسيت | She forgot |
-| humme nisu | هم نسيوا | They forgot |
-| Ana s7eet | أنا صحيت | I woke up |
-| inta s7eet | إنت صحيت | You (m) woke up |
-| inti s7eeti | إنتي صحيتي | You (f) woke up |
-| intu s7eetu | إنتو صحيتو | You (pl) woke up |
-| i7na s7eena | إحنا صحينا | We woke up |
-| huwwe si7i | هو صحى | He woke up |
-| heyye si7et | هي صحت | She woke up |
-| humme si7u | هم صحوا | They woke up |
+| Inta nseet | إنت نسيت | You (m) forgot |
+| Inti nseeti | إنتي نسيتي | You (f) forgot |
+| Intu nseetu | إنتو نسيتو | You (pl) forgot |
+| I7na nseena | إحنا نسينا | We forgot |
+| Huwwe nisi | هو نسي | He forgot |
+| Heyye niset | هي نسيت | She forgot |
+| Humme nisu | هم نسيوا | They forgot |
+| Ana 9/s7eet | أنا صحيت | I woke up |
+| Inta 9/s7eet | إنت صحيت | You (m) woke up |
+| Inti 9/s7eeti | إنتي صحيتي | You (f) woke up |
+| Intu 9/s7eetu | إنتو صحيتو | You (pl) woke up |
+| I7na 9/s7eena | إحنا صحينا | We woke up |
+| Huwwe 9/si7i | هو صحى | He woke up |
+| Heyye 9/si7et | هي صحت | She woke up |
+| Humme 9/si7u | هم صحوا | They woke up |
 | Ana ajeet | أنا جيت | I came |
-| inta ajeet | إنت جيت | You (m) came |
-| inti ajeeti | إنتي جيتي | You (f) came |
-| intu ajeetu | إنتو جيتو | You (pl) came |
-| i7na ajeena | إحنا جينا | We came |
-| huwwe aja | هو إجا | He came |
-| heyye ajat | هي إجت | She came |
-| humme aju | هم إجوا | They came |
+| Inta ajeet | إنت جيت | You (m) came |
+| Inti ajeeti | إنتي جيتي | You (f) came |
+| Intu ajeetu | إنتو جيتو | You (pl) came |
+| I7na ajeena | إحنا جينا | We came |
+| Huwwe aja | هو إجا | He came |
+| Heyye ajat | هي إجت | She came |
+| Humme aju | هم إجوا | They came |
 
-## Command Tense 
+# Command Tense 
 
-| Transliteration (M / F / Plural) | Arabic | English |
+| Arabizi (M / F / Plural) | Arabic | English |
 | :---- | ----- | :---- |
 | Kul / kuli / kulu | كل/ي/وا | Eat |
 | Eshrab / eshrabi / eshrabu | اشرب/ي/وا | Drink |
@@ -2119,7 +2102,7 @@ This small group has a unique conjugation style:
 | Edrus / edrusi / edrusu | ادرس/ي/وا | Study |
 | Eshte8el / eshte8li / eshte8lu | اشتغل/ي/وا | Work |
 | Ektub / ektubi / ektubu | اكتب/ي/وا | Write |
-| Eqra2 / eqra2i / e2ra2u | اقرأ/ي/وا | Read |
+| Eqra2 / eqra2i / eqra2u | اقرأ/ي/وا | Read |
 | Ersum / ersumi / ersumu | ارسم/ي/وا | Draw |
 | Emshi / emshi / emshu | امشي/ي/وا | Walk |
 | Etbu5 / etbu5i / etbu5u | اطبخ/ي/وا | Cook |
@@ -2132,8 +2115,8 @@ This small group has a unique conjugation style:
 | 5ud / 5udi / 5udu | خد/ي/وا | Take |
 | Naam / naami / naamu | نام/ي/وا | Sleep |
 | E8sel / e8sli / e8selu | اغسل/ي/وا | Wash |
-| et7ammam / et7ammami / et7ammamu | تحمّم/ي/وا | Shower |
-| Es7a / es7i / es7u | اصحى/ي/وا | Wake up |
+| Et7ammam / et7ammami / et7ammamu | تحمّم/ي/وا | Shower |
+| E9/s7a / e9/s7i / e9/s7u | اصحى/ي/وا | Wake up |
 | E3od / e3odi / e3odu | اقعد/ي/وا | Sit |
 | Isma3 / isma3i / isma3u | اسمع/ي/وا | Listen |
 | Shoof / shoofi / shoofu | شوف/ي/وا | See |
@@ -2144,21 +2127,21 @@ This small group has a unique conjugation style:
 | Eshteri / eshteri / eshteru | اشتري/ي/وا | Buy |
 | Sawwi / sawwi / sawwu | سوي/ي/وا | Do / make |
 | Soo2 / soo2i / soo2u | سوق/ي/وا | Drive |
-| et3allam / et3allami / et3allamu | تعلّم/ي/وا | Learn |
+| Et3allam / et3allami / et3allamu | تعلّم/ي/وا | Learn |
 | Es2al / es2ali / es2alu | اسأل/ي/وا | Ask |
-| estanna / estanni / estannu | استنى/ي/وا | Wait |
+| Estanna / estanni / estannu | استنى/ي/وا | Wait |
 | El3ab / el3abi / el3abu | العب/ي/وا | Play |
-| efham / efhami / efhamu | افهم/ي/وا | Understand |
+| Efham / efhami / efhamu | افهم/ي/وا | Understand |
 | Shemm / shemmi / shemmu | شم/ي/وا | Smell |
-| etzakkar / etzakari / etzakkaru | تذكر/ي/وا | Remember |
+| Etzakkar / etzakkari / etzakkaru | تذكر/ي/وا | Remember |
 | Jeeb / jeebi / jeebu | جيب/ي/وا | Bring |
 | Saa3ed / saa3di / saa3du | ساعد/ي/وا | Help |
 | Laa2i / laa2i / laa2u | لاقي/ي/وا | Find |
 | Ebda / Ballesh | ابدا / بلّش | Start |
 | Wa2ef / wa2fi / wa2fu | وقف/ي/وا | Stop / stand up |
-| 5alles / 5allsi / 5allsu | خلّص/ي/وا | Finish |
+| 5alle9/s / 5all9/si / 5all9/su | خلّص/ي/وا | Finish |
 | Wajje3 / wajj3i / wajj3u | وجّع/ي/وا | Hurt |
-| 2oss / 2ossi / 2ossu | قص/ي/وا | Cut |
+| 2o9/ss / 2o9/ssi / 2o9/ssu | قص/ي/وا | Cut |
 | Efta7 / efta7i / efta7u | افتح/ي/وا | Open |
 | Sakker / sakkri / sakkeru | سكّر/ي/وا | Close |
 | Ed7ak / ed7aki / ed7aku | اضحك/ي/وا | Smile / Laugh |
@@ -2166,16 +2149,16 @@ This small group has a unique conjugation style:
 | Emsek / emseki / emseku | امسك/ي/وا | Hold |
 | Ertaa7 / ertaa7i / ertaa7u | ارتاح/ي/وا | Relax |
 | 5alleek / 5alleeki / 5alleeku | خليك/ي/و | Stay |
-| Jahhez / Jahhzzi / Jahhzu | حضّر/ي/وا | Prepare |
+| Jahhez / jahhzi / jahhzu | حضّر/ي/وا | Prepare |
 | Insa / insi / insu | انسَ/ي/وا | Forget |
-| etmarran / etmarrani / etmarranu | تمرّن/ي/وا | Exercise |
+| Etmarran / etmarrani / etmarranu | تمرّن/ي/وا | Exercise |
 | Kun / kuni / kunu | كن/ي/وا | Be |
-| Sir / siri / siru | صير/ي/وا | Become |
-| Elbis / elbesi / elbesu | البس/ي/وا | Wear |
+| 9/sir / 9/siri / 9/siru | صير/ي/وا | Become |
+| Elbes / elbesi / elbesu | البس/ي/وا | Wear |
 | Eshla7 / eshla7i / eshla7u | شلح/ي/وا | Undress |
 | 8ayyer / 8ayyri / 8ayyru | غيّر/ي/وا | Change |
 | Etla3 / etli3i / etlu3u | اطلع/ي/وا | Go out/up |
-| Da77k / da77ki / da7ku | ضحّك/ي/وا | Make someone laugh |
+| Da77ek / da77ki / da77ku | ضحّك/ي/وا | Make someone laugh |
 | Zahhe2 / zahh2i / zahh2u | زهّق/ي/وا | Bore |
 | Salli / salli / sallu | سلّي/ي/وا | Entertain |
 | Jannin / jannini / janninu | جنّن/ي/وا | Drive someone crazy |
@@ -2185,9 +2168,9 @@ This small group has a unique conjugation style:
 | Naddef / naddfi / naddfu | نظّف/ي/وا | Clean |
 | Ratteb / rattbi / rattbu | رتّب/ي/وا | Organize |
 | Zonn / zonni / zannu | ظن/ي/وا | Assume |
-| etlob / etlobi / etlobu | اطلب/ي/وا | Request / order |
+| Etlob / etlobi / etlobu | اطلب/ي/وا | Request / order |
 | 7ukk / 7ukki / 7ukku | حك/ي/وا | Scratch |
-| ekrah / ekrahi / ekrahu | اكره/ي/وا | Hate |
+| Ekrah / ekrahi / ekrahu | اكره/ي/وا | Hate |
 | Jaawweb / jaawwebi / jaawwebu | جاوب/ي/وا | Answer |
 | Rudd / ruddi / ruddu | رد/ي/وا | Respond |
 | Dall / dalli / dallu | ضل/ي/وا | Stay / keep on |
@@ -2209,21 +2192,21 @@ This small group has a unique conjugation style:
 | Eskot / eskoti / eskotu | اسكت/ي/وا | Be quiet |
 | 7arrek / 7arrki / 7arrku | حرّك/ي/وا | Move (something) |
 | 3allem / 3allmi / 3allmu | علّم/ي/وا | Teach |
-| et6alla3 / et6alla3i / et6alla3u | اتطلع/ي/وا | Look |
-| ew3a / ew3i / ew3u | أوعى/ي/وا | Watch out |
+| Et6alla3 / et6alla3i / et6alla3u | اتطلع/ي/وا | Look |
+| Ew3a / ew3i / ew3u | أوعى/ي/وا | Watch out |
 | Deer baalak / Deeri / Deeru | دير بالك / ديري / ديروا | Take care / Be careful |
 | Deer baalak 3ala 7aalak | دير بالك على حالك | Take care of yourself |
 | Entebeh / entebhi / entebhu | انتبه/ي/وا | Pay attention / Be careful |
-| farji / farju | فرجي/وا | Show |
+| Farji / farju | فرجي/وا | Show |
 | Haat / haati / haatu | هات/ي/وا | Give me |
 | Shwai shwai | شوي شوي | Slowly |
 | Jahhez / jahhzi / jahhzu 7aalak/ek/kom | جهز حالك | Get ready  |
 
-## Causative Verbs
+# Causative Verbs
 
-### Doubled Middle 
+## Doubled Middle 
 
-| Transliteration | Arabic | English |
+| Arabizi | Arabic | English |
 | ----- | ----- | ----- |
 | Ana bad7ak | بضحك | I laugh |
 | Ana bada77ek | بضحِّك | I make people laugh |
@@ -2237,13 +2220,13 @@ This small group has a unique conjugation style:
 | Ana ba5awwef | بخوِّف | I scare / make people scared |
 | Ana bajhaz | بجهز | I get ready |
 | Ana bajahhez | بجهِّز | I prepare / make something or someone ready |
-| Ana ba3asseb | بعصِّب | I get angry / make someone angry |
+| Ana ba3a9/sseb | بعصِّب | I get angry / make someone angry |
 | Ana ba5rab | أنا بخرب | I get ruined/messed up |
 | Ana ba5arreb | أنا بخرِّب | I ruin/break/mess something up  |
 
-### T Causative Verbs 
+## T Causative Verbs 
 
-| Transliteration | Arabic | English |
+| Arabizi | Arabic | English |
 | ----- | ----- | ----- |
 | Bazakker | بذكر | I remind |
 | Batzakkar | بتذكر | I remember |
@@ -2256,38 +2239,40 @@ This small group has a unique conjugation style:
 | Bat7ammas | بتحمس | I get excited |
 | Bawajje3 | بوجع | I hurt (something/someone) |
 | Batwajja3 | بتوجع | I get hurt |
-| Basawwer | بصور | I take a picture (of something) |
-| Batsawwar | بتصور | I get photographed |
+| Ba9/sawwer | بصور | I take a picture (of something) |
+| Bat9/sawwar | بتصور | I get photographed |
 | Badaaye2 | بدايق | I upset (someone) |
 | Batdaaya2 | بتدايق | I get upset |
 | Bat2assaf | بتأسف | I apologize |
 
-### N Causative Verbs
+## N Causative Verbs
 
-| Transliteration | Arabic | English |
+| Arabizi | Arabic | English |
 | ----- | ----- | ----- |
 | Baz3ej | بزعج | I annoy |
 | Banz3ej | بنزعج | I get annoyed |
-| Maz3ooj/e | مزعوج | Annoyed |
-| Muz3ej/e | مزعج | Annoying |
+| Maz3ooj / Maz3ooje/a | مزعوج | Annoyed |
+| Muz3ej / Muz3je/a | مزعج | Annoying |
 | Laish maz3ooj | ليش مزعوج | Why are you annoyed? |
 | Bakoon maz3ooj lamma at3ab | بكون مزعوج لما اتعب | I'm annoyed when I get tired |
 | Banz3ej izza ma akalet | بنزعج اذا ما اكلت | I get annoyed if I haven't eaten |
 | Babse6 | ببسط | I make someone happy |
 | Banbese6 | بنبسط | I get happy |
 | Enbese6 (fi/bi) | انبسط | Have fun / enjoy |
-| Mabsoo6/a | مبسوط | Happy |
+| Mabsoo6 / Mabsoo6a | مبسوط | Happy |
 | Meen mish mabsoo6 | مين مش مبسوط | Who isn't happy? |
 | Bakoon mabsoo6 iza bashufek | بكون مبسوط اذا بشوفك | I'm / I'd be happy if I see you |
-| Btenbese6 fi el-saif | بتنبسط في الصيف؟ | Do you have fun in / enjoy summer? |
+| Btenbese6 fi el-9/saif | بتنبسط في الصيف؟ | Do you have fun in / enjoy summer? |
 | Bakser | بكسر | I break |
 | Bankeser | بنكسر | I get broken |
 | Ma tekser | ما تكسر | Don't break (command) |
-| El-s7oon enkasaru bil8ala6 | الصحون انكسروا بالغلط | The plates broke by accident |
+| El-9/s7oon enkasaru bil8ala6 | الصحون انكسروا بالغلط | The plates broke by accident |
+| Ana ba7rej | بحرج | I embarrass |
+| Ana ban7erej | بنحرج | I get embarrassed |
 
-## Verb \+ Prepositions Collocations 
+# Verb \+ Prepositions Collocations 
 
-| Transliteration | Arabic | English |
+| Arabizi | Arabic | English |
 | ----- | ----- | ----- |
 | Ana ba7ki ma3 | أنا بحكي مع | I speak / talk to or with |
 | Ana ba7ki la- | أنا بحكي لـ | I say to / tell |
@@ -2300,20 +2285,20 @@ This small group has a unique conjugation style:
 | Ana basma3 | أنا بسمع | I hear / listen |
 | Ana basma3 la- | أنا بسمع لـ | I listen to |
 | Ana baaji 3ala | أنا باجي على | I come to |
-| Ana babii3 (X) | أنا ببيع | I sell (something) |
+| Ana babee3 (X) | أنا ببيع | I sell (something) |
 | Ana bas2al (X) | أنا بسأل | I ask (a question) |
 | Ana bastanna (X) | أنا بستنى | I wait for |
 | Ana bat6alla3 3ala | أنا بتطلع على | I look at |
 | Ana bashra7 la- | أنا بشرح لـ | I explain to |
 | Ana ba3zem 3ala | أنا بعزم على | I invite (someone) to |
 | Ana ba6lob min | أنا بطلب من | I ask / request something from someone |
-| Ana ba6lob | أنا بطلب | I request / order |
+| Ana ba6lub | أنا بطلب | I request / order |
 | Ana bajawweb 3ala | أنا بجاوب على | I answer (a question) |
 | Ana barudd 3ala | أنا برد على | I respond to / answer |
-| BiySiir la- / ma3 | بيصير لـ / مع | It happens to / with |
-| Saar \+ duration | صار \+ مدة | Have been doing something for a period of time |
+| Bey9/seer la- / ma3 | بيصير لـ / مع | It happens to / with |
+| 9/saar \+ duration | صار \+ مدة | Have been doing something for a period of time |
 | Ana barinn 3ala / la- | أنا برن على / لـ | I call |
-| Ana battaSil 3ala / la- | أنا بتصل على / لـ | I call / contact |
+| Ana batta9/sel 3ala / la- | أنا بتصل على / لـ | I call / contact |
 | Ana bab3at la- | أنا ببعت لـ | I send to |
 | Ana bakha66e6 la- | أنا بخطط لـ | I plan to / for |
 | Ana balta2i ma3 / fi | أنا بلتقي مع / في | I meet with / meet at |
@@ -2356,8 +2341,8 @@ This small group has a unique conjugation style:
 | Ana bat7ammas la- | أنا بتحمس لـ | I get excited about / look forward to |
 | Ana bat3ab min | أنا بتعب من | I get tired from / of |
 | Ana banze3ej min | أنا بنزعج من | I get annoyed by / with |
-| Ana ba3aSSeb min | أنا بعصب من | I get angry because of / about |
-| Ana ba3aSSeb 3ala | أنا بعصب على | I get angry at someone |
+| Ana ba3a9/sseb min | أنا بعصب من | I get angry because of / about |
+| Ana ba3a9/sseb 3ala | أنا بعصب على | I get angry at someone |
 | Ana baz3al min | أنا بزعل من | I get upset with someone / because of something |
 | Ana batDaaya2 min | أنا بتضايق من | I get annoyed / upset by something |
 | Ana baz3al 3ala | أنا بزعل على | I feel sad for someone / feel upset about a loss |
@@ -2365,23 +2350,21 @@ This small group has a unique conjugation style:
 | Ana bat2assaf la / min | أنا بتأسف لَ / من | I apologize to |
 | Ana basaa3ed fi | أنا بساعد في | I help with (a task or activity) |
 | Ana ba7ess fi / bi- | أنا بحس في / بـ | I feel / sense (something); I feel for / empathize with (someone) |
-| Ana basarre5 3ala | أنا بصرّخ على | I yell at someone |
+| Ana ba9/sarre5 3ala | أنا بصرّخ على | I yell at someone |
 | Ana bafham 3ala | أنا بفهم على | I understand what someone is saying / I get what they mean |
 | Ana bafham bi- | أنا بفهم بـ | I know about / I know my way around a subject |
 
-## Grammar Terminology 
+# Grammar Terminology 
 
-## Grammar Termonology 
-
-| Transliteration | Plural | Arabic | English |
+| Arabizi | Plural | Arabic | English |
 | ----- | ----- | ----- | ----- |
-| Ma3na | ma3aani | معنى | Meaning – meanings |
+| Ma3na (m) | ma3aani | معنى | Meaning – meanings |
 | Raqam | arqaam | رقم | Number – numbers |
 | 7arf | 7roof | حرف | Letter – letters / preposition |
 | Kelme | kelmaat | كلمة | Word – words |
 | Jumle | jumal | جملة | Sentence – sentences |
 | Esem | asmaa2 | اسم | Noun – nouns |
-| Sifa | sifaat | صفة | Adjective – adjectives / trait – traits |
+| 9/sifa | 9/sifaat | صفة | Adjective – adjectives / trait – traits |
 | Jame3 | — | جمع | Plural |
 | Zarf | zroof | ظرف | Adverb – adverbs / circumstance – circumstances |
 | Fe3el | af3aal | فعل | Verb – verbs |
@@ -2396,7 +2379,7 @@ This small group has a unique conjugation style:
 | 7aades | 7awaades | حادث | Accident – accidents |
 | Bil8ala6 | — | بالغلط | Accidentally |
 | Bazeed | — | بزيد | I add |
-| Ziaadeh | ziaadaat | زيادة | Extra / increase |
+| Ziyaade/a | Ziyaadaat | زيادة | Extra / increase |
 | Ba2eem | — | بقيم | I remove / take away |
 | Muraaja3a | muraaja3aat | مراجعة | Review |
 | Ana baraaje3 | — | أنا براجع | I review |
@@ -2404,51 +2387,60 @@ This small group has a unique conjugation style:
 | Daafe3 | dawaafe3 | دافع | Motivation |
 | Mu7aadase/a | Mu7aadasat | محادثة | Conversation |
 | Misaal / mithaal  | amsile/a | مثال | Example |
-| Idaafa |   | إضافة | Addition |
-| qaanoon  | qawaneen | قانون | Rule / law  |
+| Idaafa | Idaafaat | إضافة / إضافات | Addition |
+| Qaanoon  | qawaneen | قانون | Rule / law  |
 | Lu8a  | Lu8aat  | لغة | Language  |
-|  |  |  |  |
+
+# People, Family and Professions
 
 ## People 
 
-| Transliteration | Plural  | Arabic (S / Pl) | English |
+| Arabizi | Plural  | Arabic (S / Pl) | English |
 | :---- | :---- | ----- | :---- |
-| Sha5s | Ash5aas | **شخص / أشخاص** | Person |
+| Sha59/s | Ash5aa9/s | **شخص / أشخاص** | Person |
 | 7ada | — | **حدا** | Someone |
-| Wa7deh | — | **وحدة** | Female someone |
-| Sadeeq | Asdiqaa2 | **صديق / أصدقاء** | Friend |
-| Sâa7eb | S7aab | **صاحب / صحاب** | Friend/boyfriend |
-| saa7be/a | saa7baat  | **صاحبة / صاحبات** | Female friend |
-| Sadeeqa | Sadeeqaat | **صديقة / صديقات** | Female friend |
-| Jâar | Jeeraan | **جار / جيران** | Neighbour |
-| Jâara | Jâaraat | **جارة / جارات** | Female neighbour |
+| Wa7de/a | — | **وحدة** | Female someone |
+| 9/sadeeq | A9/sdiqaa2 | **صديق / أصدقاء** | Friend |
+| 9/saa7eb | 9/s7aab | **صاحب / صحاب** | Friend/boyfriend |
+| 9/saa7be/a | 9/saa7baat | **صاحبة / صاحبات** | Female friend |
+| 9/sadeeqa | 9/sadeeqaat | **صديقة / صديقات** | Female friend |
+| Jaar | Jeeraan | **جار / جيران** | Neighbour |
+| Jaara | Jaaraat | **جارة / جارات** | Female neighbour |
 | Walad | wlaad | **ولد / أولاد** | Boy / Child |
 | Benet | Banaat | **بنت / بنات** | Girl / Daughter |
-| Sâbiyyeh | Sabaya | **صبية / صبايا** | Young woman |
+| 9/sabiyye/a | 9/sabaaya | **صبية / صبايا** | Young woman |
 | Shab | Shabaab | **شب / شباب** | Young man |
 | Mara | Neswaan | **مرة / نسوان** | Woman |
-| Zalameh | Zlaam | **زلمة / زلام** | Man |
-| 5ityaar | 5ataayra | **ختيار / ختيارة** | Old man |
+| Zalame/a (m) | Zlaam | **زلمة / زلام** | Man |
+| 5ityaar | 5ataayra | **ختيار / ختايرة** | Old man |
 | 5ityaara | 5ityaaraat | **ختيارة / ختيارات** | Old woman |
 | Naas | — | **ناس** | People (Plural) |
 | Jamaa3a | Jamaa3aat | **جماعة / جماعات** | A group of people |
+| Irani / Iraniyye/a | Iraniyyeen | **إيراني/ة / إيرانيين** | Iranian |
+| Amriki / Amrikiyye/a | Amrikiyyeen | **أمريكي/ة / أمريكيين** | American |
+| Koori / Kooriyye/a | Kooriyyeen | **كوري/ة / كوريين** | Korean |
+| 3arabi / 3arabiyye/a | 3arab | **عربي/ة / عرب** | Arab / Arabic |
+| Deef / Deefe/a | Dyoof | **ضيف/ة / ضيوف** | Guest |
+| Zakar | zukoor | **ذكر** | Male |
+| Ensaan | naas | **إنسان** | Human |
+| Masee7i/yye | masee7iyeen/aat | **مسيحي** | Christian |
 
 ## Family
 
-| Transliteration | Plural | Arabic (S / Pl) | English |
+| Arabizi | Plural | Arabic (S / Pl) | English |
 | :---- | :---- | :---- | :---- |
 | Qareeb / 2areeb | Qaraayeb / 2araayeb | **قريب / قرايب** | Relative |
-| 3aileh | 3iyal  | **عيلة / عيل**  | Family |
+| 3aile/a | 3iyal  | **عيلة / عيل**  | Family |
 | Em | Emmayyaat | **أم / أميات** | Mother |
 | Ab / Abu | Abbayyaat | **أبو / أبيات** | Father |
 | A5 / A5u | E5we/a | **أخ / إخوة** | Brother |
 | U5t | 5awaat | **أخت / خوات** | Sister |
 | Sit | Sittaat | **ست / ستات** | Grandmother |
 | Seed | Syaad | **سيد / سياد** | Grandfather |
-| 3am | 3maam | **عم / عمامة** | Uncle (Paternal) |
-| 3ammeh | 3ammaat | **عمة / عمات** | Aunt (Paternal) |
+| 3am | 3maam | **عم / عمام** | Uncle (Paternal) |
+| 3amme/a | 3ammaat | **عمة / عمات** | Aunt (Paternal) |
 | 5aal | 5waal | **خال / خوال** | Uncle (Maternal) |
-| 5aaleh | 5aalaat | **خالة / خالات** | Aunt (Maternal) |
+| 5aale/a | 5aalaat | **خالة / خالات** | Aunt (Maternal) |
 | Eben | Walaad | **ابن / أبناء** | Son |
 | Benet | Banaat | **بنت / بنات** | Daughter |
 | Mara | Neswaan | **مرة / نسوان** | Wife / Woman |
@@ -2458,166 +2450,165 @@ This small group has a unique conjugation style:
 | Eben 5aal | Walaad 5aal | **ابن خال / ولاد خال** | Cousin (Male, maternal) |
 | Bent 5aal | Banaat 5aal | **بنت خال / بنات خال** | Cousin (Female, maternal) |
 | 7afeed | A7faad | **حفيد / أحفاد** | Grandson |
-| 7afeedeh | 7afeedaat | **حفيدة / حفيدات** | Granddaughter |
+| 7afeede/a | 7afeedaat | **حفيدة / حفيدات** | Granddaughter |
 | A7faad | — | **أحفاد** | Grandchildren (Plural) |
+| Ahel | — | **أهل** | Parents / Family |
 
 ## Professions 
 
-| Transliteration | Plural | Arabic (S / Pl) | English |
+| Arabizi | Plural | Arabic (S / Pl) | English |
 | :---- | :---- | ----- | :---- |
 | Sayyed | Saada | **سيد / سادة** | Mr. / Sir |
 | Sit | Sittaat | **ست / ستات** | Mrs. / Ms. |
-| Doktoar / Doktora | Dakaatrah | **دكتور/ة / دكاترة** | Doctor |
+| Doktoor / Doktoora | Dakaatra | **دكتور/ة / دكاترة** | Doctor |
 | Doctoar snan | Dakaatret snan | **دكتور سنان / دكاترة سنان** | Dentist |
-| Mummared / a | Mummaredoon / een | **ممرض/ة / ممرضين** | Nurse |
-| M3allem / e | M3allemeen | **معلم/ة / معلمين** | Teacher |
-| Ustaaz / a | Asatzeh | **أستاز/ة / أساتزة** | Professor / Teacher |
-| Muwazzaf / a | Muwazzafeen | **موظف/ة / موظفين** | Employee |
-| Saa7eb | S7aab | **صاحب / صحاب** | Owner |
-| Mudeer / a | Mudeereen / Mudaraa | **مدير/ة / مدراء** | Manager / Director |
-| Mu7aaseb / a | Mu7aasbeen | **محاسب/ة / محاسبين** | Accountant |
-| Muhandes / a | Muhandeseen | **مهندس/ة / مهندسين** | Engineer |
-| Mu7aami / ye | Mu7aameen | **محامي/ة / محامين** | Lawyer |
-| Zboon / e | Zabaayen | **زبون/ة / زباين** | Customer |
+| Mumarred / Mumarreda | Mumarredeen | **ممرض/ة / ممرضين** | Nurse |
+| M3allem / M3allme/a | M3allemeen | **معلم/ة / معلمين** | Teacher |
+| Ustaaz / Ustaaze/a | Asatze/a | **أستاز/ة / أساتزة** | Professor / Teacher |
+| Muwazzaf / Muwazzafe/a | Muwazzafeen | **موظف/ة / موظفين** | Employee |
+| 9/saa7eb | 9/s7aab | **صاحب / صحاب** | Owner |
+| Mudeer / Mudeere/a | Mudeereen / Mudaraa | **مدير/ة / مدراء** | Manager / Director |
+| Mu7aaseb / Mu7aasbe/a | Mu7aasbeen | **محاسب/ة / محاسبين** | Accountant |
+| Muhandes / Muhandse/a | Muhandeseen | **مهندس/ة / مهندسين** | Engineer |
+| Mu7aami / Mu7aamiye/a | Mu7aameen | **محامي/ة / محامين** | Lawyer |
+| Zboon / Zboone/a | Zabaayen | **زبون/ة / زباين** | Customer |
 | 7alla2 | 7alla2een | **حلاق / حلاقين** | Barber |
-| Kwafair / a | Kwafaireen | **كوافير/ة / كوافيرين** | Hairdresser |
-| Mu8anni / ye | Mu8anneen | **مغني/ة / مغنين** | Singer |
-| 6aaleb / a | 6ullaab | **طالب/ة / طلاب** | Student |
+| Kwafair / Kwafaire/a | Kwafaireen | **كوافير/ة / كوافيرين** | Hairdresser |
+| Mu8anni / Mu8anniye/a | Mu8anneen | **مغني/ة / مغنين** | Singer |
+| 6aaleb / 6aalbe/a | 6ullaab | **طالب/ة / طلاب** | Student |
 | shuffair  sawaaq/2 | Shufariyye sawaa2een | **شوفير سواق**  |   driver  |
 
-## Food & Drink 
+# Food & Drink 
 
-### Breakfast & Snacks
+## Breakfast & Snacks
 
-| Arabic | Transliteration | English |
-| :---- | :---- | :---- |
-| خبز | 5ubez | Bread |
-| زبدة | Zibdeh | Butter |
-| كورن فليكس | Corn Flicks | Cereal |
-| جوز هند | Joz hind | Coconut |
-| كريمة | Kraima | Cream |
-| أكل | Akel | Food |
-| عسل | 3asal | Honey |
-| بوظة | Buzah | Ice cream |
-| طاطلي / تاتلي | Ta6li / tatli | Jam |
-| خردل | 5ardal | Mustard |
-| زبدة الفستق | Zibdet Alfustu2 | Peanut butter |
-| فستق | Fustu2 | Peanuts |
-| بوشار | Bushar | Popcorn |
-| زبيب | Zbeeb | Raisin |
-| قرفة | 2erfeh | Sinamonn Cinnamon |
-| شاي | Shai | Tea |
-| خبزة | 5ubza | a loaf of bread |
-| بيضة | baida | an egg |
-| جبنة | Jebneh | cheese |
-| قهوة | Ahweh | coffee |
-| بيض | baid | eggs |
-| عصير | 3a9ir | juice |
-| حليب | 7alib | milk |
-| لبن | Laban | ourgat |
-| لبنة | labaneh | sower cream |
-| فطور | Ftur | tomatoBreakfast |
+| Arabizi | Plural | Arabic (S / Pl) | English |
+| :---- | :---- | :---- | :---- |
+| 5ubez | — | خبز | Bread |
+| Zibde/a | — | زبدة | Butter |
+| Cornflakes | — | كورن فليكس | Cornflakes / Cereal |
+| Joz hind | — | جوز هند | Coconut |
+| Kraima | — | كريمة | Cream |
+| Akel | — | أكل | Food |
+| 3asal | — | عسل | Honey |
+| Booza | — | بوظة | Ice cream |
+| Ta6li / tatli | — | طاطلي / تاتلي | Jam |
+| 5ardal | — | خردل | Mustard |
+| Zibdet Alfustu2 | — | زبدة الفستق | Peanut butter |
+| Fustu2 | — | فستق | Peanuts |
+| Bushar | — | بوشار | Popcorn |
+| Zbeeb | — | زبيب | Raisins (collective) |
+| 2erfe/a | — | قرفة | Cinnamon |
+| Shaay | — | شاي | Tea |
+| 5ubza | 5ubzaat | خبزة / خبزات | a loaf of bread |
+| Baida | Baid / Baidaat | بيضة / بيض / بيضات | an egg |
+| Jebne/a | — | جبنة | cheese |
+| 2ahwe | — | قهوة | Coffee |
+| Baid | — | بيض | Eggs (collective) |
+| 3a9/sir | 3a9/saayer | عصير / عصاير | juice |
+| 7aleeb | — | حليب | milk |
+| Laban | — | لبن | Yogurt |
+| Labane/a | — | لبنة | Labneh / Strained yogurt |
+| Ftur | — | فطور | Breakfast |
+| Mayy / mayye/a (f) | — | مي | Water |
 
-### Fruits
+## Fruits
 
-| Arabic | Transliteration | English |
-| :---- | :---- | :---- |
-| لوز | Loz | Almond |
-| تفاح | Tuffa7 | Apple |
-| مشمش | Meshmesh | Apricot |
-| موز | Moz | Banana |
-| توت | Toot | Berry |
-| كرز | Karaz | Cherries |
-| تين | Teen | Figs |
-| فواكه / فواكي | Fawakeh / fawaki | Fruits |
-| عنب | 3enab | Grapes |
-| لوز أخضر | Loz a5dar | Green almond |
-| ليمون | Laimoon | Lemon |
-| برتقال / بردقان | Burtuqal / Burd2an | Orange |
-| خوخ / خوخ | 5oa5 / Khoakh | Peach |
-| برقوق | Bar2u2 | Plum |
-| رمان | Rumman | Pomigranet |
-| فراولة | Farawla | Strawberry |
-| كلمنتينا | Kalamantina | Tangerine (Clementine) |
-| جوز | Joz | Walnut |
-| بطيخ / بطيخ | Batti5 / Battikh | Watermelon |
-| شمام | Shummam | cantilope |
+| Arabizi | Plural | Arabic (S / Pl) | English |
+| :---- | :---- | :---- | :---- |
+| Loz | — | لوز | Almonds (collective) |
+| Tuffa7 | — | تفاح | Apples (collective) |
+| Meshmesh | — | مشمش | Apricots (collective) |
+| Moz | — | موز | Bananas (collective) |
+| Toot | — | توت | Berries (collective) |
+| Karaz | — | كرز | Cherries |
+| Teen | — | تين | Figs |
+| Fawakeh / fawaki | — | فواكه / فواكي | Fruit / Fruits (plural) |
+| 3enab | — | عنب | Grapes |
+| Loz a5dar | — | لوز أخضر | Green almond |
+| Laimoon | — | ليمون | Lemon |
+| Burtuqal / Burd2an | — | برتقال / بردقان | Oranges (collective) |
+| 5oo5 | — | خوخ | Peaches (collective) |
+| Bar2u2 | — | برقوق | Plum |
+| Rumman | — | رمان | Pomegranate |
+| Farawla | — | فراولة | Strawberry |
+| Kalamantina | — | كلمنتينا | Tangerine (Clementine) |
+| Joz | — | جوز | Walnuts (collective) |
+| Ba66ee5 | — | بطيخ | Watermelon (collective) |
+| Shummam | — | شمام | Cantaloupe |
 
-### Vegetables
+## Vegetables
 
-| Arabic | Transliteration | English |
-| ----- | :---- | :---- |
-| فاصوليا | Fasulia | Beans |
-| بنجر | Banjar | Beet |
-| فلفل حلو | Felfel 7ilu | Bell pepper |
-| ملفوف | Malfuf | Cabbage |
-| جزر | Jazar | Carrots |
-| كرفس | Krafs | Celery |
-| ذرة | Durah | Corn |
-| خيار | 5iar | Cucumber |
-| باذنجان | Baitenjan | Eggplant |
-| تومة | Tomeh | Garlic |
-| كاسة | kaseh | Glass |
-| فلفل حراق / بهرا | Felfel Be7re2 / behre' | Hot pepper |
-| أكلت | Akalet | I ate |
-| شربت | Shrebet | I drank |
-| خس / خس | 5ass / khass | Latus |
-| ليمون | Laimun | Lemon |
-| فطر | Fiter | Mushroom |
-| زيت | Zait | Oil |
-| زيت زيتون | Zait zaitun | Olive oil |
-| زيتون | Zaitun | Olives |
-| بصل | basal | Onion |
-| فلفل | Felfel | Pepper |
-| صحن | Sa7en | Plate |
-| بطاطا / بطاطا | Ba6a6a / Batata | Potato |
-| فجل | Fejel | Radish |
-| ملح | Male7 | Salt |
-| سكر | Sukkar | Sugar |
-| خضرة / خضرة | 5udra / Khudra | Vegetables |
-| زهر | Zahar | cauliflower |
-| سلطة / سلتة | sala6a / salta | salad |
-| سبانخ | sabane5 | spinach |
-| بندورة | Bandora | tomato |
-| كوسا | Kusa | zucchini |
-| نعنع  | na3na3 | Mint |
+| Arabizi | Plural | Arabic (S / Pl) | English |
+| :---- | :---- | :---- | :---- |
+| Fa9/sulia | — | فاصوليا | Beans |
+| Banjar | — | بنجر | Beet |
+| Felfel 7ilu | — | فلفل حلو | Bell pepper |
+| Malfuf | — | ملفوف | Cabbage |
+| Jazar | — | جزر | Carrots |
+| Krafs | — | كرفس | Celery |
+| Dura | — | ذرة | Corn |
+| 5ayaar | — | خيار | Cucumber |
+| Baitenjan | — | باذنجان | Eggplant |
+| Tome/a | — | تومة | Garlic |
+| Felfel Be7re2 / behre' | — | فلفل حراق / بهرا | Hot pepper |
+| 5ass | — | خس | Lettuce |
+| Laimoon | — | ليمون | Lemon |
+| Fiter | — | فطر | Mushroom |
+| Zaitoon | — | زيتون | Olives |
+| Ba9/sal | — | بصل | Onion |
+| Felfel | — | فلفل | Pepper |
+| Ba6a6a | — | بطاطا | Potatoes (collective) |
+| Fejel | — | فجل | Radish |
+| 5udra | — | خضرة | Vegetables (collective) |
+| Zahar | — | زهر | cauliflower |
+| Sabane5 | — | سبانخ | spinach |
+| Bandora | — | بندورة | tomato |
+| Kusa | — | كوسا | zucchini |
+| Na3na3 | — | نعنع  | Mint |
 
-Meat & Other Food Items
+## Meat & Other Food Items
 
-| Arabic | Transliteration | English |
-| ----- | :---- | :---- |
-| لحم عجل | La7em 3ejel | Beef |
-| جاج | Jaj | Chicken |
-| صدف محار صغير / صدف | Sadaf ma7ar s8eir / sadaf | Clams |
-| سلطعون | Salta3on | Crab |
-| عشا | 3asha | Dinner |
-| سمك | Samak | Fish |
-| لحمة مفرومة | La7meh mafrumeh | Ground beef |
-| لحم خروف | La7em 5aruf | Lamb |
-| عدس | 3adas | Lentil |
-| غدا | 8ada | Lunch |
-| لحمة | La7meh | Meat |
-| محار | Ma7ar | Oyster |
-| لحم خنزير | La7em 5anzir | Pork |
-| رز | Ruz | Rice |
-| نقانق / سجق | Na2ane2 / sujo2 | Sausage |
-| جمبري | Gambari | Shrimp |
-| شوربة | Shoraba | Soup |
-| حبش | 7abash | Turkey |
-| مكسرات | Mukassaraat | Nutts  |
-| فستق حلبي | Fustu2 7alabi | Pistachio  |
+| Arabizi | Plural | Arabic (S / Pl) | English |
+| :---- | :---- | :---- | :---- |
+| La7em 3ejel | — | لحم عجل | Beef |
+| Jaaj | — | جاج | Chicken |
+| 9/sadaf ma7ar 9/s8eir / 9/sadaf | — | صدف محار صغير / صدف | Clams |
+| Salta3on | Sal6a3oonaat | سلطعون / سلطعونات | Crab |
+| 3asha (m) | — | عشا | Dinner |
+| Samak | — | سمك | Fish |
+| La7me/a mafroome/a | — | لحمة مفرومة | Ground meat / Ground beef |
+| La7em 5aroof | — | لحم خروف | Lamb |
+| 3adas | — | عدس | Lentils (collective) |
+| 8ada (m) | — | غدا | Lunch |
+| La7me/a | — | لحمة | Meat |
+| Ma7ar | — | محار | Oyster |
+| La7em 5anzir | — | لحم خنزير | Pork |
+| Ruz | — | رز | Rice |
+| Na2ane2 / sujo2 | — | نقانق / سجق | Sausage |
+| Gambari | — | جمبري | Shrimp |
+| Shoraba | Shorabaat | شوربة / شوربات | Soup |
+| 7abash | — | حبش | Turkey |
+| Mukassaraat | — | مكسرات | Nuts (plural) |
+| Fustu2 7alabi | — | فستق حلبي | Pistachio  |
+| Akle | Aklaat | أكلة / أكلات | Dish / Meal |
+| Albaan |  | ألبان | Dairy |
+| Zait | — | زيت | Oil |
+| Zait zaitoon | — | زيت زيتون | Olive oil |
+| Male7 | — | ملح | Salt |
+| Sukkar | — | سكر | Sugar |
+| Sala6a | Sala6aat | سلطة / سلطات | Salad |
 
-### Household 
+# Household Items
 
-| Transliteration | Plural  | Arabic (S / Pl) | English |
+| Arabizi | Plural  | Arabic (S / Pl) | English |
 | :---- | :---- | ----- | :---- |
 | Bait | Byoot | **بيت / بيوت** | House |
-| Shu8ul | Ash8aal | **شغل / أشغال** | Work |
 | Baab | Bwaab | **باب / أبواب** | Door |
 | Shubbaak | Shabaabeek | **شباك / شبابيك** | Window |
 | 8urfa | 8uraf | **غرفة / غرف** | Room |
 | Matba5 | Mataabe5 | **مطبخ / مطابخ** | Kitchen |
-| Tâwla | Taawlaat | **طاولة / طاولات** | Table |
+| Taawla | Taawlaat | **طاولة / طاولات** | Table |
 | Kursi | Karaasi | **كرسي / كراسي** | Chair |
 | Tallaja | Tallajaat | **تلاجة / تلاجات** | Fridge |
 | Freezer | Freezeraat | **فريزر / فريزرات** | Freezer |
@@ -2626,99 +2617,99 @@ Meat & Other Food Items
 | Ma3la2a | Ma3aale2 | **معلقة / معالق** | Spoon |
 | Shoka | Shuwaak | **شوكة / شوك** | Fork |
 | Sekkeena | Sakaakeen | **سكينة / سكاكين** | Knife |
-| Sa7en | S7oon | **صحن / صحون** | Plate |
-| Kaasa | Kaasaat | **كاسة / كاسات** | Cup |
-| Sofa | Sofaat | **صوفا / صوفات** | Sofa |
-| Kanabaai | Kanabaayaat | **كنباي / كنبايات** | Sofa |
+| 9/sa7en | 9/s7oon | **صحن / صحون** | Plate |
+| Kaasa | Kaasaat | **كاسة / كاسات** | Cup / Glass |
+| 9/sofa | 9/sofaat | **صوفا / صوفات** | Sofa |
+| Kanabaay / kanabaae/a | Kanabaayaat | **كنباي / كنبايات** | Sofa |
 | Tanjara | Tanaajer | **طنجرة / طناجر** | Pot |
 | Ma2la | Ma2aali | **مقلى / مقالي** | Pan |
 | Ma8rafa | Ma8aaref | **مغرفة / مغارف** | Spatula / Ladle |
 | Jaat | Jaataat | **جاط / جاطات** | Big bowl |
-| Siniyyeh | Sawaani | **صينية / صواني** | Flat sheet / Tray |
-| Zibdiyyeh | Zabaadi | **زبدية / زبادي** | Bowl |
-| Majla | Majaali | **مجلى / مجالي** | Sink |
+| 9/siniyye/a | 9/sawaani | **صينية / صواني** | Flat sheet / Tray |
+| Zibdiyye/a | Zabaadi | **زبدية / زبادي** | Bowl |
+| Majla (m) | Majaali | **مجلى / مجالي** | Sink |
 | Jali | — | **جلي** | Dishes (Mass noun) |
 | Jallaay | Jallaayaat | **جلاي / جلايات** | Dish washer |
-| 7anafiyyeh | 7anafiyyaat | **حنفية / حنفيات** | Faucet |
-| 5azaaneh | 5azaayen | **خزانة / خزائن** | Cupboard / Closet |
+| 7anafiyye/a | 7anafiyyaat | **حنفية / حنفيات** | Faucet |
+| 5azaane/a | 5azaayen | **خزانة / خزائن** | Cupboard / Closet |
 | Jarrar | Jarraraat | **جرّار / جرارات** | Drawer |
 | Bashkeer | Bashaakeer | **بشكير / بشاكير** | Towel |
-| Ma7rameh | Ma7arem | **محرمة / محارم** | tissue / napkin |
+| Ma7rame/a | Ma7arem | **محرمة / محارم** | tissue / napkin |
 | Muftaa7 | Mafaatee7 | **مفتاح / مفاتيح** | Key |
-| Kanabaayeh | Kanabaayaat | **كنباي / كنبايات** | Sofa |
 | Ma5adda | Ma5addaat | **مخدّة / مخدات** | Pillow |
 | Tilfizyon | Tilfizyonaat | **تلفزيون / تلفزيونات** | TV |
-| Sijjade/a | Sajjaad / sijjadaat  | **سجادةة / سجاد** | Carpet |
+| Sijjade/a | Sajjaad / sijjadaat  | **سجادة / سجاد** | Carpet |
 | 7ait | 7eetaan | **حيط / حيطان** | Wall |
-| Saala | Saalaat | **صالة / صالات** | Living room |
-| Salon | Salonaat | **صالون / صالونات** | Guest room |
-| Noam | — | **نوم** | Sleep (Noun) |
+| 9/saala | 9/saalaat | **صالة / صالات** | Living room |
+| 9/salon | 9/salonaat | **صالون / صالونات** | Guest room |
 | 8urfet noam | 8uraf noam | **غرفة نوم / غرف نوم** | A bedroom |
 | 8urfet El-noam | — | **غرفة النوم** | The bedroom |
 | Ta5t | T5oot | **تخت / تخوت** | Bed |
 | Dawwu | Dwaaw | **ضو / ضواو** | Light |
 | 7ammaam | 7ammaamaat | **حمام / حمامات** | Bathroom |
-| Mraayeh | Maraaya | **مراية / مرايا** | Mirror |
-| Kabbineh | Kabbinaat | **كبينة / كبينات** | Toilet seat |
-| Ma8saleh | Ma8aasel | **مغسلة / مغاسل** | Sink |
+| Mraay / mraaye/a | Maraaya | **مراية / مرايا** | Mirror |
+| Kabbine/a | Kabbinaat | **كبينة / كبينات** | Toilet seat |
+| Ma8sale/a | Ma8aasel | **مغسلة / مغاسل** | Sink |
 | 8asil | — | **غسيل** | Laundry (Mass noun) |
-| 8assaaleh | 8assaalaat | **غسالة / غسالات** | Washing machine |
-| Furshayeh | Faraashi | **فرشاي / فراشي** | Brush |
+| 8assaale/a | 8assaalaat | **غسالة / غسالات** | Washing machine |
+| Furshaay / furshaaye/a | Faraashi | **فرشاي / فراشي** | Brush |
 | Furshayet snan | Faraashi snan | **فرشاية سنان / فراشي سنان** | Tooth brush |
 | Ma3joon | — | **معجون** | Toothpaste |
 | Banio | Baniohaat | **بانيو / بانيوهات** | Bathtub |
 | Dush | Dushaat | **دوش / دوشات** | Showerhead |
-| Manshafeh | Manaashef | **منشفة / مناشف** | Big towel |
+| Manshafe/a | Manaashef | **منشفة / مناشف** | Big towel |
 | Bri2 | Abaaree2 | **بريق / أباريق** | Kettle |
 | Sallet zbaale | Silaal zbaale | **سلة زبالة / سلال** | Trash can |
 | Zbaale | — | **زبالة** | Trash |
 
+# Body Parts and Clothing
+
 ## Body Parts
 
-| Transliteration | Plural | Arabic (S / Pl) | English |
+| Arabizi | Plural | Arabic (S / Pl) | English |
 | :---- | :---- | :---- | :---- |
 | Raas | Rooos | **راس / رؤوس** | Head |
 | Sha3ar | — | **شعر** | Hair (Mass noun) |
 | 3aqel / 3a2el | 3qool / 32ool | **عقل / عقول** | Mind / Brain |
-| Daan (F) | Dinain | **دان / دنين** | Ear |
+| Daan (f) | Dinain | **دان / دنين** | Ear |
 | Wijeh | Wujooh | **وجه / وجوه** | Face |
-| 3ain (F) | 3yoon | **عين / عيون** | Eye |
+| 3ain (f) | 3yoon | **عين / عيون** | Eye |
 | Mun5aar | Mana5eer | **منخار / مناخير** | Nose |
 | Tomm | Tmaam | **تم / تمام** | Mouth |
 | Sin | Snaan | **سن / سنان** | Tooth |
 | Li7ye | Le7a | **لحية / لحى** | Beard |
 | 7aajeb | 7awaajeb | **حاجب / حواجب** | Eyebrow |
-| Jissem | aJsaam | **جسم / جسام** | Body |
-| Raqabe / Ra2abe | Raqabaat / Ra2abaat | **رقبة / رقبات** | Neck |
+| Jissem | aJsaam | **جسم / أجسام** | Body |
+| Raqabe/a / Ra2abe/a | Raqabaat / Ra2abaat | **رقبة / رقبات** | Neck |
 | 7aleq / 7ale2 | 7looq / 7loo2 | **حلق / حلوق** | Throat |
 | Kitef | Ktaaf | **كتف / كتاف** | Shoulder |
-| Sâder | Sdoor | **صدر / صدور** | Chest |
+| 9/saader | 9/sdoor | **صدر / صدور** | Chest |
 | Qalb / 2alb | Quloob / 2uloob | **قلب / قلوب** | Heart |
-| Bâ6en | B6oon | **بطن / بطون** | Stomach / Belly |
-| Dâher | Dhoor | **ضهر / ضهور** | Back |
-| Eed (F) | Eedain | **إيد / إيدين** | Hand / Arm |
-| Osba3 | Asaabe3 | **أصبع / أصابع** | Finger |
-| Ejer (F) | Ejrain | **إجر / إجرين** | Leg / Foot |
+| Baa6en | B6oon | **بطن / بطون** | Stomach / Belly |
+| Daaher | Dhoor | **ضهر / ضهور** | Back |
+| Eed (f) | Eedain | **إيد / إيدين** | Hand / Arm |
+| O9/sba3 | A9/saabe3 | **أصبع / أصابع** | Finger |
+| Ejer (f) | Ejrain | **إجر / إجرين** | Leg / Foot |
 | Ejrain | — | **إجرين** | Legs / Feet (Dual/Plural) |
 | Rukbe | Rukab | **ركبة / ركب** | Knee |
 
 ## Clothing
 
-| Transliteration | Plural | Arabic (S / Pl) | English |
+| Arabizi | Plural | Arabic (S / Pl) | English |
 | :---- | :---- | :---- | :---- |
 | Lebes | — | **لبس** | Clothing / To wear |
 | Awaa3i | — | **أواعي** | Clothes (Plural) |
-| Rasmi | rasmiyeen /aat | **رسمي** | Formal |
-| Qamees / 2amees | Qumsan / 2umsan | **قميص / قمصان** | Button shirt |
+| Rasmi | rasmiyeen / rasmiyaat | **رسمي** | Formal |
+| Qamee9/s / 2amee9/s | Qum9/san / 2um9/san | **قميص / قمصان** | Button shirt |
 | Blooze | Balayez | **بلوزة / بلايز** | Shirt / Blouse |
 | Kum | Kmaam | **كم / كمام** | Sleeve |
-| Noss kum | — | **نص كم** | Short sleeve |
+| No9/ss kum | — | **نص كم** | Short sleeve |
 | Jakait | Jakaitaat | **جاكيت / جاكيتات** | Jacket |
 | Ban6aloan | Bana6eel / ban6aloanaat | **بنطلون / بنطلونات** | Pants |
 | Short | Shortaat | **شورت / شورتات** | Shorts |
-| Taqiyye / ta2iyye | Tawaaqi / tawa2i | **طاقية / طواقي** | Hat |
+| Taqiyye/a / Ta2iyye/a | Tawaaqi / tawa2i | **طاقية / طواقي** | Hat |
 | Naddaara | Naddaaraat | **نضارة / نضارات** | Glasses |
-| Nadaara shamsiyye | Naddaaraat shamsiyye | **نضارة شمسية / نضارات شمسية** | Sunglasses |
+| Naddaara shamsiyye | Naddaaraat shamsiyye | **نضارة شمسية / نضارات شمسية** | Sunglasses |
 | Qshaa6 / 2shaa6 | 2ushut | **قشاط / قشاطات** | Belt |
 | Ban6aloan ryaada | Bana6eel / Ban6aloanaat ryaada | **بنطلون رياضة / بنطلونات رياضة** | Sweatpants |
 | Bloozet ryaada | Balayez ryaada | **بلوزة رياضة / بلايز رياضة** | Sweatshirt |
@@ -2728,26 +2719,28 @@ Meat & Other Food Items
 | Kundara | Kanaader | **كندرة / كنادر** | Formal shoes |
 | Fus6aan / fustaan | Fasateen | **فستان / فساتين** | Dress |
 | Tannoora | Tananeer | **تنورة / تنانير** | Skirt |
-| Juzdaan | Jazadeen | **جزدان / جزايدن** | Purse / Wallet |
+| Juzdaan | Jazadeen | **جزدان / جزادين** | Purse / Wallet |
 | Saa3a | Saa3aat | **ساعة / ساعات** | Watch |
 | Balbes | — | **بلبس** | I wear / I'm putting on |
 | Ba8ayyer | — | **بغير** | I change |
 | Bashla7 | — | **بشلح** | I undress |
 
+# Nature and Places
+
 ## Nature 
 
-| Transliteration | Plural | Arabic (S / Pl) | English |
+| Arabizi | Plural | Arabic (S / Pl) | English |
 | :---- | :---- | ----- | :---- |
 | 6abee3a | — | **طبيعة** | Nature |
-| Sama |  | **سما / سماوات** | Sky |
-| Shams |  | **شمس / شموس** | Sun |
-| Qamar / 2amar |  | **قمر / أقمار** | Moon |
+| Sama (f) | — | **سما** | Sky |
+| Shams (f) | Shmoos | **شمس / شموس** | Sun |
+| Qamar / 2amar | A2maar | **قمر / أقمار** | Moon |
 | 8aime | 8yoom | **غيمة / غيوم** | Cloud |
 | Nejme | Nujoom | **نجمة / نجوم** | Star |
-| Ma6ar |  | **مطر / أمطار** | Rain |
-| Talj |  | **تلج / تلوج** | Snow |
-| Hawa | — | **هوا** | Air / Wind |
-| Ard | Aradi | **أرض / أراضي** | Ground / Land / Floor |
+| Ma6ar | Am6aar | **مطر / أمطار** | Rain |
+| Talj | Tlooj | **تلج / تلوج** | Snow |
+| Hawa (m) | — | **هوا** | Air / Wind |
+| Ard (f) | Aradi | **أرض / أراضي** | Ground / Land / Floor |
 | Traab | — | **تراب** | Soil / Dirt |
 | 7asheesh | — | **حشيش** | Grass |
 | Shajara | Shajar | **شجرة / شجر** | Tree |
@@ -2755,22 +2748,22 @@ Meat & Other Food Items
 | Nabaat | Nabaataat | **نبات / نباتات** | Plants (General) |
 | Warda | Ward / Wrood | **وردة / ورد / ورود** | Flower |
 | Jabal | Jbaal | **جبل / جبال** | Mountain |
-| Ba7ar |  | **بحر / بحور** | Ocean / Sea |
-| Sha66 |  | **شط / شطوط** | Beach |
+| Ba7ar | B7oor | **بحر / بحور** | Ocean / Sea |
+| Sha66 | Sh6oo6 | **شط / شطوط** | Beach |
 | Bu7ayra | Bu7ayraat | **بحيرة / بحيرات** | Lake |
-| Naar |  | **نار / نيران** | Fire |
+| Naar (f) | — | **نار** | Fire |
 | Manzar | Manaazer  | **منظر / مناظر** | View / Scenery |
-| Waraqa / 2a | Waraq / 2 | **ورقة / ورق** | Leaf |
+| Waraqa / Wara2a | Waraq / Wara2 | **ورقة / ورق** | Leaf |
 | 8aabe | 8aabaat | **غابة / غابات** | Forest |
 | Ramel | Rmaal | **رمل / رمال** | Sand |
-| Sa5ra | S5oor | **صخرة / صخور** | Rock |
+| 9/sa5ra | 9/s5oor | **صخرة / صخور** | Rock |
 | 7ajar | 7jaar | **حجر / حجار** | Stone |
 | Bustaan | Basateen | **بستان / بساتين** | Orchard / Garden |
-| sa7ra | sa7raat | **صحراء** | Desert  |
+| 9/sa7ra | 9/sa7raat | **صحراء** | Desert  |
 
 ## Places
 
-| Transliteration | Plural | Arabic (S / Pl) | English |
+| Arabizi | Plural | Arabic (S / Pl) | English |
 | :---- | :---- | :---- | :---- |
 | Makaan | Amaken | **مكان / أماكن** | Place |
 | Juwwa | — | **جوا** | Inside |
@@ -2781,12 +2774,12 @@ Meat & Other Food Items
 | Qarya | Qariaat / qura  | **قرية / قرى** | Village |
 | Madrasa | Madaares | **مدرسة / مدارس** | School |
 | Jaam3a | Jaam3aat | **جامعة / جامعات** | University |
-| Mustashfa | Mustashfayaat | **مستشفى / مستشفيات** | Hospital |
-| 3eyaada | 3eyaadaat | **عيادة / عيادات** | Doctor's clinic |
+| Mustashfa (m) | Mustashfayaat | **مستشفى / مستشفيات** | Hospital |
+| 3iyaade/a | 3iyaadaat | **عيادة / عيادات** | Doctor's clinic |
 | Maktab | Makaateb | **مكتب / مكاتب** | Office |
 | Sharika | Sharikaat | **شركة / شركات** | Company |
 | Ma63am | Ma6aa3em | **مطعم / مطاعم** | Restaurant |
-| 9aidaliyya | 9aidaliyyaat | **صيدلية / صيدليات** | Pharmacy |
+| 9/saidaliyye/a | 9/saidaliyyaat | **صيدلية / صيدليات** | Pharmacy |
 | Otail | Otailaat | **أوتيل / أوتيلات** | Hotel |
 | Muntazah | Muntazahaat | **منتزه / منتزهات** | Park |
 | 7adeeqa / 7adee2a | 7adaa2eq | **حديقة / حدائق** | Garden |
@@ -2796,12 +2789,12 @@ Meat & Other Food Items
 | Supermarket | Supermarketaat | **سوبرماركت / سوبرماركتات** | Supermarket |
 | Dukkaan | Dakaakeen | **دكان / دكاكين** | Groceries Store |
 | Mall | Mallaat | **مول / مولات** | Mall |
-| Salon | Salonaat | **صالون / صالونات** | Hair Salon |
+| 9/salon | 9/salonaat | **صالون / صالونات** | Hair Salon |
 | 7afle | 7aflaat | **حفلة / حفلات** | Party |
 | 3azoome | 3azaayem  | **عزومة / عزومات** | House gathering / Invitation |
 | Shaare3 | Shawaare3 | **شارع / شوارع** | Street |
 | 3emaara | 3emaaraat | **عمارة / عمارات** | Building |
-| Mabna | Mabaani | **مبنى / مباني** | Building |
+| Mabna (m) | Mabaani | **مبنى / مباني** | Building |
 | Gym | Gymaat | **جم / جمات** | Gym |
 | Sa7et el-bait | Saa7aat el-bait | **ساحة البيت / ساحات البيت** | House yard |
 | Berke | Birak | **بركة / برك** | Pool |
@@ -2809,24 +2802,24 @@ Meat & Other Food Items
 | Balkoane | Balkoanaat | **بلكونة / بلكونات** | Balcony |
 | Manzar | Manaazer  | **منظر / مناظر** | View |
 
-## Animals
+# Animals
 
-| Transliteration | Plural | Arabic | English |
+| Arabizi | Plural | Arabic | English |
 | ----- | ----- | ----- | ----- |
 | **7aywaan** | 7aywaanaat | حيوان | Animal |
 | **Besse/a** | besas | بسة | Cat |
 | **Kalb** | klaab | كلب | Dog |
 | **Jaaje/a** | jaajaat | جاجة | Chicken |
 | **Deek** | dyook | ديك | Rooster |
-| **9oo9** | 9ee9aan | صوص | Chick |
+| **9/soo9/s** | 9/see9/saan | صوص | Chick |
 | **7maar** | 7ameer | حمار | Donkey |
 | **5aroof** | 5erfaan | خروف | Sheep |
 | **7ayye/a** | 7ayaaya | حية | Snake |
 | **5anzeer** | 5anazeer | خنزير | Pig  |
-| **Samak**  | samak | سمك | Fish (general) |
+| **Samak**  | Samak | سمك | Fish (general) |
 | **Samake/a** | samakaat | سمكة | Fish |
 | **Tair** | tyoor | طير | Bird |
-| **3asfoor** | 3asaafeer | عصفور | Small bird / sparrow |
+| **3a9/sfoor** | 3a9/saafeer | عصفور | Small bird / sparrow |
 | **7ashara** | 7asharaat | حشرة | Insect |
 | **Dubaan** | — | دبان | Flies (general) |
 | **Dubaane/a** | dubaanaat | دبانة | Fly |
@@ -2834,35 +2827,34 @@ Meat & Other Food Items
 | **Namle/a** | namlaat | نملة | Ant |
 | **His-his** | his-his | بعوضة  | Mosquito (general) |
 | **His-hise/a** | his-hisaat | هسهسة | Mosquito |
-| **Sarsoor** | saraseer | صرصور | Cockroach |
+| **9/sar9/soor** | 9/sara9/seer | صرصور | Cockroach |
 | **3ankaboot** | 3anaakeb | عنكبوت | Spider |
 | **Faar** | firaan | فار | Mouse |
 | **Ba2ar** | — | بقر | Cows / cattle (general) |
 | **Ba2ara** | ba2araat | بقرة | Cow |
-| **7saan** | 7usun | حصان | Horse |
+| **79/saan** | 7u9/sun | حصان | Horse |
 | **2erd** | 2rood | قرد | Monkey |
 | **Sinjaab** | sanaajeb | سنجاب | Squirrel |
 | **Na7el** | — | نحل | Bees (general) |
 | **Na7le/a** | na7laat | نحلة | Bee |
 | **7adee2et el-7aywaanaat** | 7adaaye2 el-7aywaanaat  | حديقة الحيوانات | The zoo |
 | **8azaal** | 8uzlaan | غزال | Deer |
-| **Albaan** |  | ألبان | Dairy |
-| **deil** | dyool | ذيل | Tale  |
+| **Deil** | dyool | ذيل | Tail |
 
 # Travel and Weather 
 
 ## Travel 
 
-| Transliteration | Plural / Forms | Arabic | English |
+| Arabizi | Plural / Forms | Arabic | English |
 | :---- | :---- | ----- | :---- |
 | **Basaafer** | — | بسافر | I travel |
 | **Ba6eer** | — | بطير | I fly |
 | **6eer / i / u** | — | طير/ي/وا | Fly (command) / go away / vanish quickly |
 | **Ba7jez** | — | بحجز | I book / reserve |
-| **Bawsal** | — | بوصل | I arrive |
+| **Baw9/sal** | — | بوصل | I arrive |
 | **Bazoor** | — | بزور | I visit |
-| **Basawwer** | — | بصور | I take a photo (photograph) |
-| **Ta9weer** |  | تصوير | Photography (noun) |
+| **Ba9/sawwer** | — | بصور | I take a photo (photograph) |
+| **Ta9/sweer** |  | تصوير | Photography (noun) |
 | **Banbese6** | — | بنبسط | I get happy / enjoy myself |
 | **Enbese6** | m: Enbese6 f: Enbes6i p: Enbes6u | انبسط | Enjoy / be happy (command) |
 | **Byebse6** | — | بيبسط | It causes happiness / makes someone happy |
@@ -2870,37 +2862,41 @@ Meat & Other Food Items
 | **Shta2etlek / shta2tellek** | — | شتقتلك | I missed you (to a female) |
 | **Safar** | — | سفر | Traveling (noun) |
 | **Safra** | safraat (سفرات) | سفرة | (Travel) trip |
-| **Re7le** | re7al (رحلات / رِحل) | رحلة | (Local) trip / outing / flight |
+| **Re7le/a** | re7al (رحلات / رِحل) | رحلة | (Local) trip / outing / flight |
 | **Ma6aar** | ma6aaraat (مطارات) | مطار | Airport |
 | **6ayyaara** | 6ayyaaraat (طيارات) | طيارة | Airplane / flight |
 | **Maw3ed** | mawa3eed (مواعيد) | موعد | Appointment (time) |
 | **Maw3ed el-6ayyaara** | — | موعد الطيارة | Flight time |
 | **Tazkara** | tazaaker (تذاكر) | تذكرة | Ticket |
 | **7ajez** | 7ujoozaat (حجوزات) | حجز | Booking / reservation |
-| **Shanta** | shanaati / shunat (شناتي) | شنتة | Bag |
+| **Shan6a** | shanaati / shunat (شناتي) | شنتة | Bag |
 | **Shantet safar** | — | شنتة سفر | Suitcase |
 | **Shantet daher** | — | شنتة ضهر | Backpack |
-| **Soora** | suwar (صور) | صورة | Photo |
+| **9/soora** | 9/suwar (صور) | صورة | Photo |
 | **Msaafer** | msaafrīn (مسافرين) | مسافر | Traveling (progressive) / Passenger |
 | **Raakeb** | rukkaab (ركاب) | راكب | Passenger |
 | **6ayyar** | 6ayyārīn (طيارين) | طيار | Pilot |
-| **Sawwaa2** | sawwaa2īn (سواقين) | سواق | Driver |
+| **Sawwaa2** | sawwaa2een (سواقين) | سواق | Driver |
 | **7aqq / 7a22** | — | حق | Right / cost |
 | **2addaish 7a22** | — | قديش حق | How much does … cost? |
 | **2addaish 7a22o / ha** | m: 7a22o f: 7a22ha | قديش حقو/ها | How much does it cost? |
 | **7a22 el-tazkara** | — | حق التذكرة | The ticket’s cost |
 | **Bibalaash / bbalaash** | — | ببلاش | For free |
-| **Tewsal / i bil-salaame** | m: Tewsal f: Tewsli | توصل بالسلامة | Safe travels (May you arrive in safety) |
+| **Tew9/sal / i bil-salaame** | m: Tew9/sal f: Tew9/sli | توصل بالسلامة | Safe travels (May you arrive in safety) |
 | **Tru7 u terja3 bil-salaame** | — | تروح وترجع بالسلامة | Safe travels (May you go and come back in safety) |
-| **Allah ysallmek / ak** | m: ysallmak f: ysallmik | الله يسلمك | Response to "Tewsal bil-salaame" or "Al-7amdellah 3al-salaame" |
+| **Allah ysallmak / ysallmek** | m: ysallmak f: ysallmek | الله يسلمك | Response to "Tewsal bil-salaame" or "Al-7amdellah 3al-salaame" |
 | **Al-7amdellah 3al-salaame** | — | الحمد لله عالسلامة | Welcome back (Thank God for your safety) |
 | **Enbes6u bi-re7letkom** | — | انبسطوا برحلتكم | Enjoy (plural) your trip\! |
 | **Saaye7** | **Suyyaa7** | سائح | Tourist – tourists |
 | **Ajnabi** | **Aajaaneb** | أجنبي | Foreigner – foreigners |
+| **Laffe** | **Laffaat** | لفة / لفات | A drive / A ride around |
+| **Mishwaar** | **Mashaweer** | مشوار / مشاوير | Outing |
+| **5aime/a** | **8eyam** | خيمة | Tent |
+| **Ta5yeem** |  | تخييم | Camping |
 
 ## Weather
 
-| Transliteration | Plural | Arabic | English |
+| Arabizi | Plural | Arabic | English |
 | ----- | ----- | ----- | ----- |
 | Jaww | Ajwaa2 | جو | Weather / atmosphere / vibe |
 | Ta2es | — | طقس | Weather (more formal) |
@@ -2920,7 +2916,7 @@ Meat & Other Food Items
 | Bettallej | — | بتتلج | It's snowing |
 | El-jaw la6eef | — | الجو لطيف | The weather is pleasant |
 | El-jaw 7elu | — | الجو حلو | The weather / vibe is nice |
-| Hawa | — | هوا | Wind / air |
+| Hawa (m) | — | هوا | Wind / air |
 | El-denia hawa | — | الدنيا هوا | It's windy |
 | Shuroo2 el-shams / el-shuroo2 | — | شروق الشمس | Sunrise |
 | 8uroob el-shams / el-8uroob | — | غروب الشمس | Sunset |
@@ -2930,11 +2926,11 @@ Meat & Other Food Items
 | 2addaish darjet el-7araara? | — | قديش درجة الحرارة؟ | What's the temperature? |
 | Keef el-jaww? | — | كيف الجو؟ | How's the weather? / How's the vibe? |
 | El-jaww mitwatter | — | الجو متوتر | The atmosphere is tense |
-| 9aif | — | صيف | Summer |
+| 9/saif | — | صيف | Summer |
 | 5areef | — | خريف | Autumn / Fall |
-| Shita | — | شتا | Winter |
+| Shita (m) | — | شتا | Winter |
 | Rabee3 | — | ربيع | Spring |
-| Fasel | Fsool | فصل | Season |
+| Fa9/sel | F9/sool | فصل | Season |
 | Ajwaa2 | — | أجواء | Atmosphere / ambience / overall vibe |
 | Ajwaa2 el-3eed | — | أجواء العيد | Eid vibes / Eid atmosphere |
 | Jawwi | — | جوي | My thing / my kind of scene |
@@ -2945,52 +2941,82 @@ Meat & Other Food Items
 | 5ud nafas | — | خد نفس | Take a breath |
 | Hawa ndeef | — | هوا نظيف | Clean air |
 | El-denia naar | — | الدنيا نار | It's boiling hot |
-| 3etme / 3etma | — | عتمة | Darkness |
-| 3aasefe | 3awaasef | عاصفة | Storm |
-| El-denia 3awaasef | — | الدنيا عواصف | It's stormy |
+| 3etme/a | — | عتمة | Darkness |
+| 3aa9/sefe | 3awaa9/sef | عاصفة | Storm |
+| El-denia 3awaa9/sef | — | الدنيا عواصف | It's stormy |
 | Barq | — | برق | Lightning |
 | Ra3ed | — | رعد | Thunder |
-| Sama saafye | — | سما صافية | Clear sky |
+| Sama 9/saafye | — | سما صافية | Clear sky |
 | **Shamsiyye/a** | Shamsiyyaat | شمسية | Umbrella |
 | **R6oobe/a** | — | رطوبة | Humidity / moisture |
 | **Re6eb** | — | رطب | Humid / moist |
 | **Daafi** | — | دافي | Warm |
 
-## Wedding \+ Marriage 
+# Wedding \+ Marriage 
 
-| Transliteration | Plural | Arabic | English |
+| Arabizi | Plural | Arabic | English |
 | ----- | ----- | ----- | ----- |
 | 5utbe | 5utbaat | خطبة | Engagement |
-| 5ateeb | 5utaba? | خطيب | Fiancé |
-| 5ateebe | — | خطيبة | Fiancée |
+| 5ateeb | 5u66aab | خطيب / خطاب | Fiancé |
+| 5ateebe | 5ateebaat | خطيبة / خطيبات | Fiancée |
 | 3urus | A3raas  | عرس | Wedding |
-| 3aroos | — | عروس | Bride |
-| 3arees | — | عريس | Groom |
+| 3aroos/a | 3araayes | عروس / عرايس | Bride |
+| 3arees | 3ersaan | عريس / عرسان | Groom |
 | 3ersaan | — | عرسان | Bride and groom |
 | Badlet 3aroos | — | بدلة عروس | Bride's dress |
 | 5aatem | 5awaatem | خاتم | Ring |
-| Shahar 3asal | — | شهر عسل | Honeymoon |
+| Shahar 3asal | Shuhoor 3asal | شهر عسل | Honeymoon |
 | Ana batjawwaz |  | أنا بتجوز | I get married  |
 
-## Random Nouns 
+# Health and Sickness
 
-| Transliteration | Plural | Arabic (S / Pl) | English |
-| :---- | ----- | ----- | :---- |
+| Arabizi | Plural | Arabic | English |
+| :---- | :---- | ----- | :---- |
+| Marad | Amraad | مرض / أمراض | Sickness / Illness / Disease |
+| Bamrad |  | بمرض | I get sick |
+| Marid / Marida |  | مريض/ة | Sick |
+| Enfluanza |  | إنفلونزا | Flu (fever, body aches, etc.) |
+| Mfalwez / Mfalweze/a |  | مفلوز/ة | Having the flu (adjective \+ current state) |
+| Bafalwez |  | بفلوز | I get the flu |
+| Rashe7 |  | رشح | A cold / Common cold |
+| Barashe7 |  | برشح | I catch a cold |
+| Mrashe7 / Mrash7a |  | مرشح/ة | Having a cold (adjective \+ current state) |
+| 7araara |  | حرارة | Fever / Temperature |
+| Qa77a / 2a77a |  | قحة | A cough / Coughing (noun) |
+| Baqu77 / ba2u77 |  | بقح | I cough |
+| 3ates |  | عطس | Sneezing (noun) |
+| 3atsa | 3atsaat | عطسة / عطسات | A sneeze |
+| Ba3tos |  | بعطس | I sneeze |
+| Dawa (m) | Adwiye/a | دوا / أدوية | Medicine / Medicines |
+| Waja3 | awjaa3 | وجع \- أوجاع | Pain |
+| Ba6eeb |  | بطيب | I get better / recover / heal (from illness or injury) |
+| Baskar |  | بسكر | I get drunk |
+| Sakraan / Sakraane/a |  | سكران/ة | Drunk |
+| Mustashfa (m) | Mustashfayaat | مستشفى / مستشفيات | Hospital / Hospitals |
+| 3iyaade/a | 3iyaadaat | عيادة / عيادات | Clinic / Doctor’s office |
+| 9/saidaliyye/a | 9/saidaliyyaat | صيدلية / صيدليات | Pharmacy |
+| Doktoor / Doktoora | Dakaatra | دكتور/ة / دكاترة | Doctor / Doctors |
+| Mumarred / Mumarreda | Mumarredeen | ممرض/ة / ممرضين | Nurse |
+
+# Miscellaneous Nouns
+
+| Arabizi | Plural | Arabic (S / Pl) | English |
+| :---- | :---- | ----- | :---- |
 | Su2aal | As2ila | **سؤال / أسئلة** | Question |
 | Jawaab | Ajwibe/a | **جواب** | Answer  |
 | Dars | Droos | **درس / دروس** | Lesson |
-| Lu3beh | Al3aab | **لعبة / ألعاب** | Game |
+| Lu3be/a | Al3aab | **لعبة / ألعاب** | Game |
 | Reyaada | Reyaadaat | **رياضة / رياضات** | Sport |
-| Mqass / m2ass | m2assaat | **مقص** | Scissors  |
-| 3eed milaad | A3yaad milaad | **عيد ميلاد** | Birtday  |
+| Mqa9/ss / m2a9/ss | m2a9/ssaat | **مقص** | Scissors  |
+| 3eed milaad | A3yaad milaad | **عيد ميلاد** | Birthday |
 | Seyyara | Seyyaraat | **سيارة / سيارات** | Car |
 | Ktaab | Kutub | **كتاب / كتب** | Book |
 | Eshi | Ashya2 | **اشي / أشياء** | Thing / something |
 | Wala eshi | — | **ولا اشي** | Nothing |
 | Wala 7ada | — | **ولا حدا** | No one |
-| Soat | Aswaat | **صوت / أصوات** | Sound / Voice |
-| Waraqa / 2a | Waraq / 2 | **ورقة / ورق** | Paper / Sheet |
-| Noa3 | Anwaa3 | **نوع / أنواع** | Type / kind |
+| 9/soat | A9/swaat | **صوت / أصوات** | Sound / Voice |
+| Waraqa / Wara2a | Waraq / Wara2 | **ورقة / ورق** | Paper / Sheet |
+| No3 | Anwaa3 | **نوع / أنواع** | Type / kind |
 | 7aal | — | **حال** | Self |
 | 7aal | A7waal | **حال / أحوال** | State / Condition |
 | La7aal | — | **لحال** | Alone / on one's own |
@@ -2998,36 +3024,34 @@ Meat & Other Food Items
 | 3utle | 3u6laat | **عطلة / عطلات** | Holiday / day off |
 | Musaa3ada | Musaa3adaat | **مساعدة / مساعدات** | Help |
 | Risaale | Rasaayel  | **رسالة / رسائل** | Message / Letter |
-| Mishwaar | MAshaweer  | **مشوار / مشاوير** | Outing |
 | Ijtemaa3 | Ijtemaa3aat | **اجتماع / اجتماعات** | Meeting |
 | 5u66a | 5u6a6 | **خطة / خطط** | Plan |
-| Ma9aari | — | **مصاري** | Money (Plural) |
+| Ma9/saari | — | **مصاري** | Money (Plural) |
 | 7saab | 7saabaat | **حساب / حسابات** | Check / Bill / Account |
 | U8niyye | A8aani | **أغنية / أغاني** | Song |
 | Kezbe | Kezbaat | **كذبة / كذبات** | A lie |
 | El-kezeb | — | **الكذب** | Lying |
-| Buq3a / 23a | Buqa3 / 2a3 | **بقعة / بقع** | Stain |
+| Buq3a / Bu23a | Buqa3 / Bu2a3 | **بقعة / بقع** | Stain |
 | Kahraba | — | **كهربا** | Electricity |
 | Banzeen | — | **بنزين** | Car gas |
 | Azme | Azmaat | **أزمة / أزمات** | Crisis / Traffic jam |
 | Tamreen | Tamaareen | **تمرين / تمارين** | Exercise |
-| Tariqa / 2a | 6uruq / 6uru2 | **طريقة / طرق** | Way / Method |
+| 6ariqa / 6aree2a | 6uruq / 6uru2 | **طريقة / طرق** | Way / Method |
 | Waajeb | Waajebaat | **واجب / واجبات** | Homework / Duty |
-| Wa7eed | Wa7eedeen | **وحيد / وحيدين** | Only / Lonely |
 | Hadiyye | Hadaya | **هدية / هدايا** | Gift |
-| 5aime/a | 8eyam | **خيمة** | Tent |
-| ta5yeem |  | **تخييم** | Camping |
-| daafe3  | Dawaafe3 | **دافع** | Motivation |
-| ser | asraar | **سر** | Secret  |
+| Daafe3  | Dawaafe3 | **دافع** | Motivation |
+| Ser | asraar | **سر** | Secret  |
 | Sbaa7a |  | **سباحة** | Swimming (noun) |
 | 5abar  | a5baar  | **خبر** | Piece of news \- news |
-| Zakar  | zukoor | **ذكر** | Male  |
-| ensaan | naas | **إنسان** | Human |
-| 7arb | 7roob | **حرب** | War  |
-| 7ayaat / 7ayaah (f) |  | **حياة** | Life  |
-| Masee7i/yye | masee7iyeen/aat | **مسيحي** | Christian  |
+| 7arb (f) | 7roob | **حرب** | War  |
+| 7ayaat / 7ayaah (f) | — | **حياة** | Life  |
 | Mashroo3 | Masharee3 | **مشروع / مشاريع** | Project |
 | Dareebe/a | Daraayeb | **ضريبة / ضرائب** | Tax |
-| Saraa7a | صراحة | **Honesty / frankness** |  |
-| 8ala6 |  | **غلط** | Mistake / Error |
+| 9/saraa7a | — | **صراحة** | Honesty / Frankness |
+| 8ala6 | A8laa6 | **غلط / أغلاط** | Mistake / Error |
+| 7aafez | 7awaafez | **حافز / حوافز** | Incentive / Motivation |
+| Tarjame | Tarjamaat | **ترجمة / ترجمات** | Translation |
+| 3aalam | — | **عالم** | World / People |
+| Shu8ul | Ash8aal | **شغل / أشغال** | Work |
+| Noam | — | **نوم** | Sleep (Noun) |
 

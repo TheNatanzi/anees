@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06T10:01:29-08:00",
+ "built": "2026-12-06T15:31:32-08:00",
  "method": "Step 3 of the full audit: reconcile the settled reader rows of all 13 lessons with what already exists\n(data/grammar-sweep-2026-09-24.json: 302 grammar rows + 31 unfiled + 147 vocab fixes) and write\n\n    data/full-audit-2026-09-26.json     rows (every error, one source of truth), per-pass counts, per-lesson agreement,\n                                        machine-caught / missed, sweep reconciliation\n    plan/FULL-AUDIT-2026-09-26.md       per-lesson tables + totals (Medi's reading copy)\n\nRules: nothing the sweep verified is dropped without a stated reason (a sweep row the readers did not find is KEPT,\ntagged source \"sweep-2026-09-24\", and listed under \"sweep rows the readers missed\"); everything new is added.\nVocab-B and grammar-B rows are never scored here: they go to Amal's review page (step 5).\n\n    python scripts/full_audit_build.py",
  "sweep_compat": {
   "built": "2026-09-26",
@@ -30419,6 +30419,34 @@
     "new_bucket_group": null
    },
    {
+    "id": "FA-e67228f2",
+    "date": "2026-12-03",
+    "t": "1:01:57",
+    "t_amal": "1:02:00",
+    "medi_said": "على أغلب كمان.",
+    "amal_said": "شو يعني على الأغلب؟",
+    "chat": null,
+    "wrong": "على أغلب",
+    "right": "على الأغلب",
+    "confidence": "high",
+    "confidence_why": "r1+r2",
+    "signal": "amal-ruling",
+    "machine_audit": false,
+    "mode": "speaking",
+    "source": "audit-2026-09-26",
+    "uid": "FA-e67228f2",
+    "sweep_id": null,
+    "mistake": "The set phrase has el-; Amal's question used على الأغلب but she did not flag it.",
+    "bucket": "A1",
+    "bucket2": null,
+    "new_bucket_group": null,
+    "amal_confirmed": {
+     "at": "2026-12-06T23:24:42.560452+00:00",
+     "pattern": "p-3ala-a8lab-no-el",
+     "rule_id": 113164
+    }
+   },
+   {
     "id": "FA-a71610c0",
     "date": "2026-12-04",
     "t": "08:45",
@@ -30578,6 +30606,34 @@
     "bucket": "B8",
     "bucket2": "B1",
     "new_bucket_group": null
+   },
+   {
+    "id": "FA-3617a3bb",
+    "date": "2026-12-04",
+    "t": "24:46",
+    "t_amal": null,
+    "medi_said": "محلنا يكون معًا كل جمعة.",
+    "amal_said": "ممتاز.",
+    "chat": "ma7alna beykoon malaan kul jum3a",
+    "wrong": "يكون",
+    "right": "بيكون",
+    "confidence": "high",
+    "confidence_why": "Real let-pass: habitual (every Friday) without b-; she said ممتاز.",
+    "signal": "amal-ruling",
+    "machine_audit": false,
+    "mode": "speaking",
+    "source": "audit-2026-09-26",
+    "uid": "FA-3617a3bb",
+    "sweep_id": null,
+    "mistake": "Habit (kul jum3a) takes bikoon (her chat beykoon); no voiced fix; engine معًا = malaan.",
+    "bucket": "B8",
+    "bucket2": "B1",
+    "new_bucket_group": null,
+    "amal_confirmed": {
+     "at": "2026-12-06T23:24:26.741726+00:00",
+     "pattern": "p-habit-ykoon-no-b",
+     "rule_id": 113163
+    }
    },
    {
     "id": "FA-bcc0367a",
@@ -30833,6 +30889,34 @@
     "new_bucket_group": null
    },
    {
+    "id": "FA-57eee9c8",
+    "date": "2026-12-04",
+    "t": "47:07",
+    "t_amal": null,
+    "medi_said": "إديها يكونوا نعمين لما،",
+    "amal_said": "Whenever.",
+    "chat": "eedaiha beykoonu naa3meen kulma t7ut craim 3alaihom",
+    "wrong": "يكونوا",
+    "right": "بيكونوا",
+    "confidence": "high",
+    "confidence_why": "Real let-pass of b- on habitual bikoon; different from A19 (placement).",
+    "signal": "amal-ruling",
+    "machine_audit": false,
+    "mode": "speaking",
+    "source": "audit-2026-09-26",
+    "uid": "FA-57eee9c8",
+    "sweep_id": null,
+    "mistake": "Habit takes biykoonu (her chat beykoonu); she voiced only 'Whenever'.",
+    "bucket": "B8",
+    "bucket2": "B1",
+    "new_bucket_group": null,
+    "amal_confirmed": {
+     "at": "2026-12-06T23:24:26.741726+00:00",
+     "pattern": "p-habit-ykoon-no-b",
+     "rule_id": 113163
+    }
+   },
+   {
     "id": "FA-9e10430e",
     "date": "2026-12-04",
     "t": "47:22",
@@ -30900,6 +30984,34 @@
     "bucket": "B5",
     "bucket2": null,
     "new_bucket_group": null
+   },
+   {
+    "id": "FA-27c1a5db",
+    "date": "2026-12-04",
+    "t": "49:46",
+    "t_amal": null,
+    "medi_said": "جزdenek يكون، uh، ثقيل،",
+    "amal_said": "حلو.",
+    "chat": "laish juzdaanek beykoon t2eel kul yoam A7ad",
+    "wrong": "يكون",
+    "right": "بيكون",
+    "confidence": "high",
+    "confidence_why": "Real let-pass: habit (every Sunday) without b-.",
+    "signal": "amal-ruling",
+    "machine_audit": false,
+    "mode": "speaking",
+    "source": "audit-2026-09-26",
+    "uid": "FA-27c1a5db",
+    "sweep_id": null,
+    "mistake": "Habit (kul yoam A7ad) takes bikoon (her chat beykoon); she said حلو, no voiced fix.",
+    "bucket": "B8",
+    "bucket2": "B1",
+    "new_bucket_group": null,
+    "amal_confirmed": {
+     "at": "2026-12-06T23:24:26.741726+00:00",
+     "pattern": "p-habit-ykoon-no-b",
+     "rule_id": 113163
+    }
    },
    {
     "id": "FA-b74bc2bf",
@@ -120435,7 +120547,7 @@
    "chat": "...3ashaan sayyaara saa2at 3alaaih bil8ala6",
    "wrong": "علي",
    "right": "عليه",
-   "kind": "grammar-B",
+   "kind": "dropped-by-amal",
    "tier": null,
    "bucket": "D3",
    "bucket2": null,
@@ -120459,7 +120571,19 @@
    "machine_had": false,
    "bucket_name": "endings on prepositions",
    "uid": "FA-94112950",
-   "n": 1911
+   "n": 1911,
+   "amal_ruling": {
+    "kind": "skip",
+    "pattern": "p-3alai-for-3alaih",
+    "reason": "He says 3alaih",
+    "at": "2026-12-06T23:25:59.318321+00:00",
+    "rule_id": 113165,
+    "before": {
+     "kind": "grammar-B",
+     "signal": "none",
+     "confidence": "low"
+    }
+   }
   },
   {
    "id": "A21",
@@ -129167,13 +129291,13 @@
    "chat": null,
    "wrong": "على أغلب",
    "right": "على الأغلب",
-   "kind": "grammar-B",
+   "kind": "grammar",
    "tier": null,
    "bucket": "A1",
    "bucket2": null,
    "mode": "speaking",
-   "signal": "none",
-   "confidence": "low",
+   "signal": "amal-ruling",
+   "confidence": "high",
    "why": "The set phrase has el-; Amal's question used على الأغلب but she did not flag it.",
    "english": "most likely too",
    "ids": [
@@ -129191,7 +129315,18 @@
    "machine_had": false,
    "bucket_name": "el- (the)",
    "uid": "FA-e67228f2",
-   "n": 2168
+   "n": 2168,
+   "amal_ruling": {
+    "kind": "confirm",
+    "pattern": "p-3ala-a8lab-no-el",
+    "at": "2026-12-06T23:24:42.560452+00:00",
+    "rule_id": 113164,
+    "before": {
+     "kind": "grammar-B",
+     "signal": "none",
+     "confidence": "low"
+    }
+   }
   },
   {
    "id": "A1",
@@ -129679,13 +129814,13 @@
    "chat": "ma7alna beykoon malaan kul jum3a",
    "wrong": "يكون",
    "right": "بيكون",
-   "kind": "grammar-B",
+   "kind": "grammar",
    "tier": null,
    "bucket": "B8",
    "bucket2": "B1",
    "mode": "speaking",
-   "signal": "none",
-   "confidence": "medium",
+   "signal": "amal-ruling",
+   "confidence": "high",
    "why": "Habit (kul jum3a) takes bikoon (her chat beykoon); no voiced fix; engine معًا = malaan.",
    "english": "our shop is full every Friday",
    "ids": [
@@ -129703,7 +129838,18 @@
    "machine_had": false,
    "bucket_name": "bakoon / ykoon",
    "uid": "FA-3617a3bb",
-   "n": 2183
+   "n": 2183,
+   "amal_ruling": {
+    "kind": "confirm",
+    "pattern": "p-habit-ykoon-no-b",
+    "at": "2026-12-06T23:24:26.741726+00:00",
+    "rule_id": 113163,
+    "before": {
+     "kind": "grammar-B",
+     "signal": "none",
+     "confidence": "medium"
+    }
+   }
   },
   {
    "id": "A11",
@@ -130090,13 +130236,13 @@
    "chat": "He's weak when he's having the flue",
    "wrong": "huwe yekoon da'eef",
    "right": "huwwe bekoon da3eef",
-   "kind": "grammar-B",
+   "kind": "grammar",
    "tier": null,
    "bucket": "B8",
    "bucket2": "B1",
    "mode": "speaking",
-   "signal": "none",
-   "confidence": "low",
+   "signal": "amal-ruling",
+   "confidence": "high",
    "why": "A habitual main clause takes bikoon, not ykoon; she voiced no b- fix and steered to her preferred هو ضعيف لما يكون مفلوس. Right is my reading.",
    "english": "he is weak when he has the flu",
    "ids": [
@@ -130114,7 +130260,19 @@
    "machine_had": false,
    "bucket_name": "bakoon / ykoon",
    "uid": "FA-b2d3acf6",
-   "n": 2195
+   "n": 2195,
+   "amal_ruling": {
+    "kind": "confirm",
+    "pattern": "p-habit-ykoon-no-b",
+    "at": "2026-12-06T23:24:26.741726+00:00",
+    "rule_id": 113163,
+    "before": {
+     "kind": "grammar-B",
+     "signal": "none",
+     "confidence": "low"
+    }
+   },
+   "compat_same_moment_as": "FA-cc254dc4"
   },
   {
    "id": "1204-r3-30",
@@ -130261,13 +130419,13 @@
    "chat": "eedaiha beykoonu naa3meen kulma t7ut craim 3alaihom",
    "wrong": "يكونوا",
    "right": "بيكونوا",
-   "kind": "grammar-B",
+   "kind": "grammar",
    "tier": null,
    "bucket": "B8",
    "bucket2": "B1",
    "mode": "speaking",
-   "signal": "none",
-   "confidence": "medium",
+   "signal": "amal-ruling",
+   "confidence": "high",
    "why": "Habit takes biykoonu (her chat beykoonu); she voiced only 'Whenever'.",
    "english": "her hands are soft",
    "ids": [
@@ -130285,7 +130443,18 @@
    "machine_had": false,
    "bucket_name": "bakoon / ykoon",
    "uid": "FA-57eee9c8",
-   "n": 2200
+   "n": 2200,
+   "amal_ruling": {
+    "kind": "confirm",
+    "pattern": "p-habit-ykoon-no-b",
+    "at": "2026-12-06T23:24:26.741726+00:00",
+    "rule_id": 113163,
+    "before": {
+     "kind": "grammar-B",
+     "signal": "none",
+     "confidence": "medium"
+    }
+   }
   },
   {
    "id": "A20",
@@ -130434,13 +130603,13 @@
    "chat": "laish juzdaanek beykoon t2eel kul yoam A7ad",
    "wrong": "يكون",
    "right": "بيكون",
-   "kind": "grammar-B",
+   "kind": "grammar",
    "tier": null,
    "bucket": "B8",
    "bucket2": "B1",
    "mode": "speaking",
-   "signal": "none",
-   "confidence": "medium",
+   "signal": "amal-ruling",
+   "confidence": "high",
    "why": "Habit (kul yoam A7ad) takes bikoon (her chat beykoon); she said حلو, no voiced fix.",
    "english": "your bag is heavy every Sunday",
    "ids": [
@@ -130458,7 +130627,18 @@
    "machine_had": false,
    "bucket_name": "bakoon / ykoon",
    "uid": "FA-27c1a5db",
-   "n": 2205
+   "n": 2205,
+   "amal_ruling": {
+    "kind": "confirm",
+    "pattern": "p-habit-ykoon-no-b",
+    "at": "2026-12-06T23:24:26.741726+00:00",
+    "rule_id": 113163,
+    "before": {
+     "kind": "grammar-B",
+     "signal": "none",
+     "confidence": "medium"
+    }
+   }
   },
   {
    "id": "A23",
@@ -132373,7 +132553,7 @@
  ],
  "rulings_applied": [
   {
-   "at": "2026-12-06T18:01:31.843880+00:00",
+   "at": "2026-12-06T23:31:36.044112+00:00",
    "rules": [
     1928,
     1929,
@@ -132453,6 +132633,9 @@
     110836,
     110837,
     110840,
+    113163,
+    113164,
+    113165,
     2026,
     2027,
     2028,
