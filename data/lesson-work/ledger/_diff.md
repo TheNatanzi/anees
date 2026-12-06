@@ -47,6 +47,7 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 | 2026-12-01 | 96.8 | 171 | 84.8 | 33 | 204 | 0 / 1 |
 | 2026-12-03 | 96.4 | 252 | 90.0 | 26 | 250 | 1 / 1 |
 | 2026-12-04 | 96.2 | 278 | 88.8 -> **87.9** | 32 | 276 -> **256** | 2 / 1 |
+| 2026-12-05 | None -> **97.1** | None -> **258** | None -> **88.1** | None -> **27** | None -> **227** | 0 / 1 |
 
 
 ## Conflicts
@@ -212,6 +213,9 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 - 2026-12-04 08:10 C1 settled: تلت. (word-bank right) vs تلت -> ربع (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-12-04 09:59 C1q Medi?: بردان (word-bank right) vs بردان -> بارد (readers wrong) - which word of the phrase was wrong: Medi
 - 2026-12-04 37:49 C1 settled: lama (word-bank right) vs lama -> kul ma (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
+- 2026-12-05 01:16 C1q Medi?: أسود (word-bank right) vs أسود -> أسوأ (readers wrong) - which word of the phrase was wrong: Medi
+- 2026-12-05 23:12 C1a both stand: بالغلط, (word-bank right) vs بالغلط -> غلطان (readers asked) - he asked for another word: both stand
+- 2026-12-05 44:00 C1a both stand: مشهور. (word-bank right) vs مشهور (for well known) -> معروف (readers asked) - he asked for another word: both stand
 
 ## Medi's corrections (PR-15)
 

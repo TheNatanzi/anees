@@ -697,12 +697,12 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Naaje7 / Naaj7a | ناجح/ة | Successful |
 | Fudooli / Fudooliyye/a | فضولي/ة | Curious / Inquisitive / Nosy |
 | Zaki / Zakiyye/a / Azkiya | ذكي/ة / أذكياء | Smart |
-| Ahbal / Hable/a / Habaayel | أهبل/هبلة / هبايل | Silly / Foolish / Stupid |
+| Ahbal / Habla / Habaayel | أهبل/هبلة / هبايل | Silly / Foolish / Stupid |
 | 8abi / 8abiyye/a / A8biya | غبي/ة / أغبياء | Stupid |
 | Anaani / Anaaniyye/a | أناني/ة | Selfish |
 | Jaddi / Jaddiyye/a | جدي/ة | Serious |
 | Ne8esh / Ne8she/a | نغش/ة | Fun / Charming / Playful / Cute |
-| Baaye5 / Baay5e/a | بايخ/ة | Lame / Corny / Unfunny |
+| Baaye5 / Baay5a | بايخ/ة | Lame / Corny / Unfunny |
 | 5afeef dam | خفيف دم | Funny / Witty / Pleasant company (literally: light-blooded) |
 | T2eel dam | ثقيل دم | Unfunny / Annoying / Tiresome / Cringey (literally: heavy-blooded) |
 | 5ajool / 5ajoole/a | خجول/ة | Shy / Timid (character trait) |
@@ -712,10 +712,10 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Beyda77ek | بيضحك | Funny (verb: makes you laugh) |
 | 3aneed / 3aneede/a | عنيد/ة | Stubborn |
 | Majnoon / Majnoone/a / Majaneen | مجنون/ة / مجانين | Crazy (مجنون في \= crazy about) |
-| Shaa6er / Shaa6re/a / Shu66aar | شاطر/ة / شطار | Skilled / Clever / Good at something |
+| Shaa6er / Shaa6ra | شاطر/ة | Skilled / Clever / Good at something |
 | Kazzaab / Kazzaabe/a | كذاب/ة | Liar / Dishonest |
 | Saree7 / Saree7a | صريح/ة | Frank / Direct / Outspoken |
-| Ma7zooz / Ma7zooze/a | محظوظ/ة | Lucky |
+| Ma7zooz / Ma7zooza | محظوظ/ة | Lucky |
 
 ### General Adjectives
 
