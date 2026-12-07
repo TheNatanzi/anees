@@ -652,7 +652,7 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Mista3jel / Mista3jle/a | مستعجل/ة | In a hurry / Rushed |
 | 3ayaan / 3ayaane/a | عيان/ة | Sick |
 | Mitshajje3 / Mitshajje3a | متشجع/ة | Encouraged / Motivated |
-| Meste7i / Mest7iyye/a | مستحي/ة | Shy / Feeling embarrassed |
+| Misti7i / Mist7iyye/a | مستحي/ة | Shy / Feeling embarrassed |
 | Kaslaan / Kaslaane/a | كسلان/ة | Lazy / Feeling too lazy to do something |
 | 9/se77i / 9/se77iyye/a | صحي/ة | Healthy / Healthful |
 
@@ -667,7 +667,7 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Kareem / Kareeme/a | كريم/ة | Generous |
 | Ba5eel / Ba5eele/a | بخيل/ة | Stingy |
 | Naaje7 / Naaj7a | ناجح/ة | Successful |
-| Fudooli / Fudooliyye/a | فضولي/ة | Curious / Inquisitive / Nosy |
+| Fudooli / Fudooliyye/a | فضولي/ة | Curious / Inquisitive |
 | Zaki / Zakiyye/a / Azkiya | ذكي/ة / أذكياء | Smart |
 | Ahbal / Habla / Habaayel | أهبل/هبلة / هبايل | Silly / Foolish / Stupid |
 | 8abi / 8abiyye/a / A8biya | غبي/ة / أغبياء | Stupid |
@@ -683,7 +683,7 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Haadi / Haadye/a | هادي/ة | Calm |
 | Beyda77ek | بيضحك | Funny (verb: makes you laugh) |
 | 3aneed / 3aneede/a | عنيد/ة | Stubborn |
-| Majnoon / Majnoone/a / Majaneen | مجنون/ة / مجانين | Crazy (مجنون في \= crazy about) |
+| Majnoon / Majnoone/a / Majaneen (fi) | مجنون/ة / مجانين (في) | Crazy (about) |
 | Shaa6er / Shaa6ra | شاطر/ة | Skilled / Clever / Good at something |
 | Kazzaab / Kazzaabe/a | كذاب/ة | Liar / Dishonest |
 | 9/saree7 / 9/saree7a | صريح/ة | Frank / Direct / Outspoken |
