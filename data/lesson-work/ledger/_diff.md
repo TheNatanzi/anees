@@ -4,50 +4,50 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 
 | Lesson | Words % | Words scored | Grammar % | Slips | Uses | Conflicts (settled / Medi?) |
 |---|---|---|---|---|---|---|
-| 2026-08-25 | 89.7 -> **89.2** | 229 -> **208** | 86.0 -> **85.6** | 33 | 215 -> **208** | 3 / 0 |
-| 2026-09-04 | 92.5 -> **92.0** | 80 -> **75** | 66.4 -> **63.9** | 43 | 128 -> **119** | 0 / 0 |
-| 2026-09-05 | 92.6 -> **92.5** | 128 -> **126** | 76.6 | 37 | 154 | 1 / 1 |
-| 2026-09-10 | 91.8 -> **92.0** | 214 -> **193** | 80.5 | 43 | 221 -> **220** | 2 / 1 |
-| 2026-09-11 | 93.4 -> **91.8** | 181 -> **147** | 80.0 -> **78.0** | 42 | 210 -> **191** | 5 / 0 |
-| 2026-09-14 | 97.2 -> **96.9** | 231 -> **208** | 78.9 -> **77.9** | 44 | 209 -> **199** | 2 / 1 |
-| 2026-09-15 | 96.0 -> **95.3** | 215 -> **181** | 78.3 -> **77.4** | 44 | 203 -> **195** | 1 / 0 |
-| 2026-09-16 | 94.1 -> **93.2** | 204 -> **176** | 85.8 -> **85.2** | 35 | 239 -> **230** | 1 / 1 |
-| 2026-09-17 | 95.3 -> **94.9** | 150 -> **136** | 82.9 -> **81.6** | 37 | 216 -> **201** | 0 / 0 |
-| 2026-09-18 | 89.6 -> **86.3** | 72 -> **51** | 74.2 -> **73.6** | 33 | 124 -> **121** | 1 / 1 |
-| 2026-09-19 | 87.1 -> **86.4** | 85 -> **81** | 94.2 -> **94.0** | 3 | 52 -> **50** | 0 / 0 |
-| 2026-09-21 | 94.2 -> **93.8** | 459 -> **411** | 83.7 -> **83.0** | 64 | 381 -> **365** | 1 / 0 |
-| 2026-09-23 | 89.8 -> **89.4** | 176 -> **156** | 83.2 -> **82.4** | 39 | 232 -> **221** | 1 / 1 |
-| 2026-09-26 | 93.5 -> **92.8** | 369 -> **320** | 86.9 -> **86.3** | 35 | 267 -> **255** | 7 / 2 |
-| 2026-09-28 | 93.4 | 272 -> **241** | 88.9 -> **88.2** | 25 | 225 -> **212** | 1 / 0 |
-| 2026-09-30 | 94.2 -> **94.6** | 226 -> **194** | 90.1 -> **89.7** | 21 | 212 -> **204** | 1 / 0 |
-| 2026-10-01 | 96.4 -> **96.2** | 208 -> **198** | 91.8 -> **91.6** | 15 | 170 -> **166** | 1 / 0 |
-| 2026-10-02 | 95.5 -> **95.1** | 211 -> **193** | 86.4 -> **86.5** | 27 | 199 -> **200** | 2 / 1 |
-| 2026-10-05 | 95.1 -> **94.5** | 284 -> **256** | 88.8 -> **88.4** | 24 | 215 -> **207** | 3 / 1 |
-| 2026-10-06 | 92.6 -> **92.5** | 217 -> **187** | 81.6 -> **81.2** | 33 | 179 -> **176** | 1 / 0 |
-| 2026-10-08 | 96.3 -> **95.8** | 254 -> **216** | 86.6 -> **86.2** | 27 | 201 -> **196** | 1 / 0 |
-| 2026-10-09 | 97.8 | 316 -> **275** | 87.2 -> **86.9** | 37 | 288 -> **282** | 1 / 1 |
-| 2026-10-10 | 96.6 -> **96.1** | 291 -> **267** | 90.4 -> **90.2** | 26 | 270 -> **264** | 1 / 0 |
-| 2026-10-12 | 96.6 -> **95.8** | 193 -> **167** | 86.0 -> **85.7** | 32 | 229 -> **224** | 0 / 0 |
-| 2026-10-14 | 92.7 -> **92.2** | 262 -> **237** | 91.4 | 17 | 174 -> **175** | 0 / 0 |
-| 2026-10-26 | 95.1 -> **94.1** | 295 -> **264** | 91.8 -> **91.2** | 23 | 231 -> **215** | 0 / 0 |
-| 2026-10-27 | 95.9 -> **95.8** | 233 -> **190** | 88.8 -> **87.8** | 23 | 197 -> **180** | 0 / 0 |
-| 2026-10-28 | 96.4 -> **96.7** | 179 -> **153** | 87.6 -> **86.6** | 22 | 178 -> **164** | 0 / 1 |
-| 2026-10-30 | 94.7 -> **93.9** | 273 -> **231** | 90.7 -> **90.4** | 28 | 289 -> **280** | 2 / 0 |
-| 2026-11-02 | 97.8 -> **97.5** | 269 -> **242** | 87.2 -> **86.8** | 35 | 235 -> **227** | 1 / 0 |
-| 2026-11-04 | 97.7 -> **97.3** | 266 -> **237** | 91.7 -> **91.5** | 27 | 206 -> **200** | 1 / 0 |
+| 2026-08-25 | 89.7 -> **89.4** | 229 -> **212** | 86.0 -> **85.6** | 33 | 215 -> **208** | 3 / 0 |
+| 2026-09-04 | 92.5 -> **92.6** | 80 -> **81** | 66.4 -> **63.9** | 43 | 128 -> **119** | 0 / 0 |
+| 2026-09-05 | 92.6 -> **92.5** | 128 -> **127** | 76.6 | 37 | 154 | 1 / 1 |
+| 2026-09-10 | 91.8 -> **92.2** | 214 -> **199** | 80.5 | 43 | 221 -> **220** | 1 / 1 |
+| 2026-09-11 | 93.4 -> **92.3** | 181 -> **156** | 80.0 -> **78.0** | 42 | 210 -> **191** | 5 / 0 |
+| 2026-09-14 | 97.2 -> **97.1** | 231 -> **221** | 78.9 -> **77.9** | 44 | 209 -> **199** | 2 / 1 |
+| 2026-09-15 | 96.0 -> **95.3** | 215 -> **190** | 78.3 -> **77.4** | 44 | 203 -> **195** | 1 / 0 |
+| 2026-09-16 | 94.1 -> **93.5** | 204 -> **184** | 85.8 -> **85.2** | 35 | 239 -> **230** | 1 / 1 |
+| 2026-09-17 | 95.3 -> **95.2** | 150 -> **147** | 82.9 -> **81.6** | 37 | 216 -> **201** | 0 / 0 |
+| 2026-09-18 | 89.6 -> **87.0** | 72 -> **54** | 74.2 -> **73.6** | 33 | 124 -> **121** | 1 / 1 |
+| 2026-09-19 | 87.1 -> **86.6** | 85 -> **82** | 94.2 -> **94.0** | 3 | 52 -> **50** | 0 / 0 |
+| 2026-09-21 | 94.2 -> **94.0** | 459 -> **427** | 83.7 -> **83.0** | 64 | 381 -> **365** | 2 / 0 |
+| 2026-09-23 | 89.8 -> **90.0** | 176 -> **165** | 83.2 -> **82.4** | 39 | 232 -> **221** | 1 / 1 |
+| 2026-09-26 | 93.5 -> **93.1** | 369 -> **342** | 86.9 -> **86.3** | 35 | 267 -> **255** | 7 / 2 |
+| 2026-09-28 | 93.4 -> **93.8** | 272 -> **256** | 88.9 -> **88.2** | 25 | 225 -> **212** | 1 / 0 |
+| 2026-09-30 | 94.2 -> **94.9** | 226 -> **204** | 90.1 -> **89.7** | 21 | 212 -> **204** | 1 / 0 |
+| 2026-10-01 | 96.4 -> **96.3** | 208 -> **201** | 91.8 -> **91.6** | 15 | 170 -> **166** | 1 / 0 |
+| 2026-10-02 | 95.5 -> **95.6** | 211 -> **214** | 86.4 -> **86.5** | 27 | 199 -> **200** | 3 / 1 |
+| 2026-10-05 | 95.1 -> **95.3** | 284 -> **279** | 88.8 -> **88.4** | 24 | 215 -> **207** | 3 / 1 |
+| 2026-10-06 | 92.6 -> **93.3** | 217 -> **208** | 81.6 -> **81.2** | 33 | 179 -> **176** | 1 / 0 |
+| 2026-10-08 | 96.3 -> **95.5** | 254 -> **232** | 86.6 -> **86.2** | 27 | 201 -> **196** | 1 / 0 |
+| 2026-10-09 | 97.8 -> **98.0** | 316 -> **299** | 87.2 -> **86.9** | 37 | 288 -> **282** | 1 / 1 |
+| 2026-10-10 | 96.6 -> **96.2** | 291 -> **277** | 90.4 -> **90.2** | 26 | 270 -> **264** | 1 / 0 |
+| 2026-10-12 | 96.6 -> **96.3** | 193 -> **174** | 86.0 -> **85.7** | 32 | 229 -> **224** | 0 / 0 |
+| 2026-10-14 | 92.7 -> **92.8** | 262 -> **256** | 91.4 | 17 | 174 -> **175** | 0 / 0 |
+| 2026-10-26 | 95.1 -> **95.0** | 295 -> **278** | 91.8 -> **91.2** | 23 | 231 -> **215** | 0 / 0 |
+| 2026-10-27 | 95.9 -> **96.0** | 233 -> **200** | 88.8 -> **87.8** | 23 | 197 -> **180** | 0 / 0 |
+| 2026-10-28 | 96.4 -> **96.9** | 179 -> **162** | 87.6 -> **86.6** | 22 | 178 -> **164** | 0 / 1 |
+| 2026-10-30 | 94.7 -> **94.4** | 273 -> **252** | 90.7 -> **90.4** | 28 | 289 -> **280** | 2 / 0 |
+| 2026-11-02 | 97.8 -> **97.7** | 269 -> **260** | 87.2 -> **86.8** | 35 | 235 -> **227** | 2 / 0 |
+| 2026-11-04 | 97.7 -> **97.6** | 266 -> **252** | 91.7 -> **91.5** | 27 | 206 -> **200** | 2 / 0 |
 | 2026-11-05 | 96.6 -> **96.5** | 118 -> **113** | 91.9 -> **91.7** | 7 | 86 -> **84** | 1 / 1 |
-| 2026-11-10 | 96.1 -> **95.8** | 322 -> **295** | 91.1 -> **90.7** | 25 | 235 -> **225** | 2 / 1 |
-| 2026-11-11 | 98.0 -> **98.3** | 255 -> **231** | 87.9 -> **87.5** | 26 | 199 -> **192** | 1 / 2 |
-| 2026-11-12 | 97.7 -> **97.4** | 149 -> **135** | 87.4 -> **87.0** | 25 | 174 -> **169** | 1 / 1 |
-| 2026-11-16 | 95.0 -> **94.8** | 379 -> **328** | 88.8 -> **88.4** | 36 | 294 -> **284** | 2 / 1 |
-| 2026-11-17 | 96.9 -> **97.0** | 305 -> **250** | 89.4 -> **88.9** | 30 | 255 -> **244** | 0 / 1 |
-| 2026-11-24 | 91.8 -> **91.5** | 243 -> **223** | 85.7 -> **85.3** | 29 | 196 -> **191** | 0 / 1 |
-| 2026-11-28 | 94.6 -> **94.0** | 240 -> **210** | 90.3 -> **89.9** | 15 | 155 -> **148** | 0 / 1 |
-| 2026-11-30 | 95.3 -> **94.1** | 235 -> **202** | 88.3 -> **88.2** | 25 | 206 -> **204** | 0 / 0 |
-| 2026-12-01 | 96.8 -> **95.7** | 171 -> **150** | 84.8 -> **84.3** | 33 | 204 -> **198** | 0 / 1 |
-| 2026-12-03 | 96.4 -> **96.9** | 252 -> **229** | 90.0 -> **89.3** | 26 -> **27** | 250 -> **244** | 1 / 0 |
-| 2026-12-04 | 96.2 | 278 -> **264** | 87.9 -> **85.8** | 32 -> **35** | 256 -> **240** | 2 / 1 |
-| 2026-12-05 | 97.1 -> **96.9** | 258 -> **228** | 87.6 -> **87.2** | 27 | 218 -> **211** | 0 / 1 |
+| 2026-11-10 | 96.1 -> **96.0** | 322 -> **314** | 91.1 -> **90.7** | 25 | 235 -> **225** | 2 / 1 |
+| 2026-11-11 | 98.0 -> **98.3** | 255 -> **240** | 87.9 -> **87.5** | 26 | 199 -> **192** | 1 / 2 |
+| 2026-11-12 | 97.7 -> **97.6** | 149 -> **143** | 87.4 -> **87.0** | 25 | 174 -> **169** | 1 / 1 |
+| 2026-11-16 | 95.0 | 379 -> **353** | 88.8 -> **88.4** | 36 | 294 -> **284** | 2 / 1 |
+| 2026-11-17 | 96.9 -> **97.3** | 305 -> **273** | 89.4 -> **88.9** | 30 | 255 -> **244** | 0 / 1 |
+| 2026-11-24 | 91.8 -> **92.1** | 243 -> **233** | 85.7 -> **85.3** | 29 | 196 -> **191** | 0 / 1 |
+| 2026-11-28 | 94.6 | 240 -> **233** | 90.3 -> **89.9** | 15 | 155 -> **148** | 0 / 1 |
+| 2026-11-30 | 95.3 -> **95.4** | 235 -> **227** | 88.3 -> **88.2** | 25 | 206 -> **204** | 0 / 1 |
+| 2026-12-01 | 96.8 -> **96.0** | 171 -> **164** | 84.8 -> **84.3** | 33 | 204 -> **198** | 0 / 1 |
+| 2026-12-03 | 96.4 -> **97.2** | 252 -> **251** | 90.0 -> **89.3** | 26 -> **27** | 250 -> **244** | 1 / 1 |
+| 2026-12-04 | 96.2 -> **96.5** | 278 -> **282** | 87.9 -> **85.8** | 32 -> **35** | 256 -> **240** | 2 / 1 |
+| 2026-12-05 | 97.1 | 258 -> **244** | 87.6 -> **87.2** | 27 | 218 -> **211** | 0 / 1 |
 
 
 ## Conflicts
@@ -55,6 +55,7 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 - 2026-08-25 08:50 C1 settled: مغني (word-bank right) vs مغني -> مغيم (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-08-25 22:48 C1 settled: اشتغلتهم (word-bank right) vs اشتغلتهم -> شغلهم (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-08-25 52:21 C1 settled: طويل (word-bank right) vs صوت طويل -> صوت عالي (amal-tap wrong) - Word Bank said right, Amal said no to that word: her no counts
+- 2026-08-25 52:21 C1p both stand: صوت (word-bank right) vs صوت طويل -> صوت عالي (amal-tap wrong) - slip elsewhere in the phrase: the word stays right
 - 2026-09-04 20:36 C1a both stand: محادثة (word-bank right) vs محادثة -> محادثة = conversation (readers asked) - he asked for another word: both stand
 - 2026-09-04 21:59 C1a both stand: بحرج (word-bank right) vs بحرج -> بحرج = I embarrass; بنحرج = I get embarrassed (readers asked) - he asked for another word: both stand
 - 2026-09-05 10:38 C1a both stand: كل (word-bank right) vs كل الناس -> الكل (readers asked) - he asked for another word: both stand
@@ -71,7 +72,6 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 - 2026-09-10 15:52 C3 settled: نزعجتي معي (use-counter use) vs معي -> مني (readers slip D2) - one turn was both a use and a slip of the same rule: one attempt, wrong
 - 2026-09-10 17:00 C1a both stand: أكتر (word-bank right) vs واحد أكتر -> كمان واحد (readers asked) - he asked for another word: both stand
 - 2026-09-10 17:01 C1a both stand: واحد (word-bank right) vs واحد أكتر -> كمان واحد (readers asked) - he asked for another word: both stand
-- 2026-09-10 29:46 C1 settled: سكرتي (word-bank right) vs سكرتي -> كسرتي (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-09-11 06:30 C1 settled: مغني (word-bank right) vs مغني -> مغيمة (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-09-11 06:48 C1 settled: أكتر (word-bank right) vs أكتر -> كمان / تانية (my reading) (amal-tap wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-09-11 06:48 C1 settled: أكتر (word-bank right) vs أكتر -> كمان / تانية (my reading) (amal-tap wrong) - Word Bank said right, Amal said no to that word: her no counts
@@ -101,6 +101,7 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 - 2026-09-21 43:48 C1 settled: طريق (word-bank right) vs طريق -> الطريقة (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-09-21 48:35 C1r both stand: تاني. (word-bank right) vs الـ تحت تاني -> عكس الملعقة (readers not-scored) - the Word Bank's context review already settled it: unchanged
 - 2026-09-21 49:00 C2b both stand: المقلاة (readers wrong) vs بالعكس المقلاة -> عكس الملعقة (readers slip A2) - a different word and a wrong form in one word: both count
+- 2026-09-21 50:29 C1 settled: قصير (word-bank right) vs قصير -> واطية (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-09-21 1:11:15 C1p both stand: حق (word-bank right) vs منك حق -> معك حق (readers wrong) - slip elsewhere in the phrase: the word stays right
 - 2026-09-23 23:56 C2 settled: بتتسأليني (readers wrong) vs بتتسأليني -> بتسأليني (readers slip B12) - one slip was counted twice (word + grammar): counted once, as grammar
 - 2026-09-23 34:07 C1r both stand: سألت، (word-bank right) vs سألت -> طلبت (readers wrong) - the Word Bank's context review already settled it: unchanged
@@ -134,6 +135,7 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 - 2026-10-02 09:50 C1 settled: سفر. (word-bank right) vs سفر -> أسافر (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-10-02 15:40 C1q Medi?: عشا (word-bank right) vs عشا -> عشرة (talat 3ashara) (readers wrong) - which word of the phrase was wrong: Medi
 - 2026-10-02 27:18 C1r both stand: اليوم (word-bank right) vs اليوم -> المرة (readers wrong) - the Word Bank's context review already settled it: unchanged
+- 2026-10-02 52:13 C1 settled: الطريقة (word-bank right) vs الطريقة -> الطريق (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-10-05 03:49 C1r both stand: خريف، (word-bank right) vs خريف -> خروف (readers wrong) - the Word Bank's context review already settled it: unchanged
 - 2026-10-05 37:28 C1 settled: أكثر (word-bank right) vs أكثر -> أحسن (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-10-05 37:34 C1q Medi?: إشي. (word-bank right) vs إشي -> واحدة (readers wrong) - which word of the phrase was wrong: Medi
@@ -160,9 +162,11 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 - 2026-10-30 41:59 C1 settled: الماضي (word-bank right) vs الماضي -> الجاي (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-10-30 56:40 C1r both stand: مزعوج. (word-bank right) vs مزعوج -> مزعج (readers wrong) - the Word Bank's context review already settled it: unchanged
 - 2026-11-02 21:44 C1p both stand: يوم (word-bank right) vs يوم الثلاث -> يوم الاثنين (readers wrong) - slip elsewhere in the phrase: the word stays right
+- 2026-11-02 24:10 C1 settled: بعصب (word-bank right) vs بعصب -> تضايقت (readers not-scored) - Word Bank said right, Amal said no to that word: her no counts; her word is not on her list, so neither counts
 - 2026-11-02 43:48 C1 settled: حفلة. (word-bank right) vs حفلة -> الحرب (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-11-04 10:01 C1 settled: إضافه (word-bank right) vs إضافه -> زيادة (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-11-04 23:41 C1p both stand: أغلب (word-bank partial) vs أغلب المرة -> أغلب الوقت (readers wrong) - slip elsewhere in the phrase: the word stays right
+- 2026-11-04 23:41 C1 settled: المرة (word-bank right) vs أغلب المرة -> أغلب الوقت (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-11-04 49:58 C1r both stand: مختلف. (word-bank right) vs طالب مختلف -> غير طالب (readers not-scored) - the Word Bank's context review already settled it: unchanged
 - 2026-11-05 02:10 C1 settled: مفتاح (word-bank right) vs مفتاح -> مرتاح (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-11-05 26:00 C1q Medi?: زياد (word-bank right) vs زياد -> زيادة (readers wrong) - which word of the phrase was wrong: Medi
@@ -185,13 +189,16 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 - 2026-11-16 46:40 C1p both stand: كتير. (word-bank right) vs أشتغل كتير -> شغل كتير (readers not-scored) - slip elsewhere in the phrase: the word stays right
 - 2026-11-17 1:01:33 C1q Medi?: لا (word-bank right) vs لا فاتي -> فترة (readers wrong) - which word of the phrase was wrong: Medi
 - 2026-11-24 21:23 C1a both stand: فكر؟ (word-bank right) vs فكر -> أفكار (readers not-scored) - he asked for another word: both stand
+- 2026-11-24 23:12 C1r both stand: كل (word-bank right) vs كل شي -> إشي / أي إشي (readers wrong) - the Word Bank's context review already settled it: unchanged
 - 2026-11-24 30:58 C1a both stand: شهر (word-bank right) vs ام شهر -> مرشح (readers asked) - he asked for another word: both stand
 - 2026-11-24 50:33 C1p both stand: مرة (word-bank right) vs لا واحدة مرة -> لأول مرة (readers not-scored) - slip elsewhere in the phrase: the word stays right
 - 2026-11-24 50:33 C1q Medi?: واحدة (word-bank right) vs لا واحدة مرة -> لأول مرة (readers not-scored) - which word of the phrase was wrong: Medi
 - 2026-11-28 11:05 C1a both stand: بطاطا (word-bank right) vs بطاطا مفرومة (question) -> بطاطا مهروسة (readers not-scored) - he asked for another word: both stand
 - 2026-11-28 59:26 C1q Medi?: Atis (word-bank right) vs Atis -> عطسة (readers wrong) - which word of the phrase was wrong: Medi
+- 2026-11-30 32:55 C1q Medi?: صراحة (word-bank right) vs صراحة -> صريح (readers wrong) - which word of the phrase was wrong: Medi
 - 2026-12-01 19:12 C1q Medi?: بشرح (word-bank right) vs بشرح -> برشح (readers wrong) - which word of the phrase was wrong: Medi
 - 2026-12-03 52:34 C3 settled: بتصرخي بتصرخ (use-counter use) vs بتصرخ لي -> بتصرخ علي (readers slip D2) - one turn was both a use and a slip of the same rule: one attempt, wrong
+- 2026-12-03 53:45 C1q Medi?: بوظه (word-bank right) vs بتشخ-- بوظه -> بتصرخ (readers not-scored) - which word of the phrase was wrong: Medi
 - 2026-12-03 55:29 C1r both stand: خفيف، (word-bank right) vs خفيف -> ثقيل (readers wrong) - the Word Bank's context review already settled it: unchanged
 - 2026-12-04 08:10 C1 settled: تلت. (word-bank right) vs تلت -> ربع (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 - 2026-12-04 09:59 C1q Medi?: بردان (word-bank right) vs بردان -> بارد (readers wrong) - which word of the phrase was wrong: Medi
