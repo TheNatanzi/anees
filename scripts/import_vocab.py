@@ -40,7 +40,8 @@ def roles_from_header(cells):
     roles = []
     for c in cells:
         l = c.lower()
-        if 'translit' in l:
+        # Amal's Doc 2026-12-06 renamed every "Transliteration" header to "Arabizi" (also "Arabizi (M / F / Plural)")
+        if 'translit' in l or 'arabizi' in l:
             roles.append('arabizi')
         elif 'plural' in l or 'forms' in l:
             roles.append('plural')
@@ -85,6 +86,8 @@ def arabizi_forms(s):
     # must not append ak to ek, or index an isolated "ek?" as a word.
     if re.fullmatch(r'Allah ysallmek\s*/\s*ak', s, re.I):
         return ['Allah ysallmek', 'Allah ysallmak']
+    if re.fullmatch(r'Allah ysallmak\s*/\s*ysallmek', s, re.I):      # the same row since 2026-12-06
+        return ['Allah ysallmak', 'Allah ysallmek']
     opinion=re.fullmatch(r'(Shu ra2y)ak/ek(?:\?|\s*\+ verb \(no b-\)|\s+bi-/fi…\?)',s,re.I)
     if opinion:
         # The following text describes how to complete the construction; it
@@ -100,6 +103,17 @@ def arabizi_forms(s):
     # feminine spellings. Never index the suffix fragment "a la" as a word.
     if re.fullmatch(r'mishtaaq/2/a\s+la', s, re.I):
         return ['mishtaaq la', 'mishtaa2 la', 'mishtaaqa la', 'mishtaa2a la']
+    # Amal 2026-12-06: one Doc row for "I call", two verbs, each with its prepositions in brackets.
+    call=re.fullmatch(r'(Ana bat\S+) \(3ala / la-\) (Ana barenn) \(3ala / la-\)',s,re.I)
+    if call:
+        return [call[1],call[2]]
+    # "Shu 2a9dak/ek?": the attached -ek replaces -ak; a bare "ek?" is not a word.
+    yours=re.fullmatch(r'(.*\w)ak/ek(\??)',s,re.I)
+    if yours:
+        return [yours[1]+suffix+yours[2] for suffix in ('ak','ek')]
+    # "Miyye/a u e7da3sh", "La7me/a mafroome/a": the e/a ending inside a phrase is two spellings of the whole phrase.
+    if ' / ' not in s and re.search(r'\we/a (?=\w)',s):
+        return [re.sub(r'(?<=\w)e/a(?!\w)',v,s) for v in ('e','a')]
     # q/2 is an alternative spelling of one consonant, not a word boundary.
     alternate=re.search(r'(?<=[A-Za-z0-9])(q/2|2/q)',s,re.I)
     if alternate:
@@ -194,7 +208,7 @@ def parse_markdown(text):
         for role, c in zip(rr, cells):
             if role:
                 rec[role] = (rec[role] + ' / ' + c) if rec[role] and c else (rec[role] or c)
-        rec = fix_swapped(rec)
+        rec = plain_spelling(fix_swapped(rec))
         if not rec['arabizi'] or rec['arabizi'] in ('—', '-', '–') or not rec['arabic']:
             continue
         order += 1
@@ -207,6 +221,23 @@ def fix_swapped(rec):
     """Some Doc tables put Arabic under the Transliteration header and vice versa: trust the script, not the header."""
     if ARABIC.search(rec['arabizi']) and not ARABIC.search(rec['arabic']):
         rec['arabizi'], rec['arabic'] = rec['arabic'], rec['arabizi']
+    return rec
+
+
+NINE_S = re.compile(r'9/s(s?)', re.I)
+
+
+def plain_spelling(rec):
+    """Amal's Doc 2026-12-06 writes every ص as "9/s" ("9/saree7", "No9/ss", "5alle9/s"): one consonant with two spellings,
+    like q/2, never a word boundary (split on "/" it gave 30 words all spelled "9"). Her letter 9 (RULES.md S1) is the
+    spelling shown; the s spelling is kept in 's_spelling' and becomes an alias. A closing "(m)" / "(f)" is the noun's
+    gender ("Shams (f)"), not part of the word."""
+    raw = re.sub(r'\s*\([mf]\)\s*$', '', rec['arabizi'])
+    rec['arabizi'] = NINE_S.sub(lambda m: '99' if m.group(1) else '9', raw)
+    if rec['arabizi'] != raw:
+        # keep a capital first letter: "9/saree7" was "Saree7"
+        rec['s_spelling'] = NINE_S.sub(lambda m: ('S' if m.start() == 0 else 's') + ('s' if m.group(1) else ''), raw)
+    rec['plural'] = NINE_S.sub(lambda m: '99' if m.group(1) else '9', rec['plural'])
     return rec
 
 
@@ -247,7 +278,7 @@ def parse_html(html_text):
                 for role, c in zip(rr, cells):
                     if role:
                         rec[role] = (rec[role] + ' / ' + c) if rec[role] and c else (rec[role] or c)
-                rec = fix_swapped(rec)
+                rec = plain_spelling(fix_swapped(rec))
                 if not rec['arabizi'] or rec['arabizi'] in ('—', '-', '–') or not rec['arabic']:
                     continue
                 order += 1
@@ -266,7 +297,27 @@ def same_word(a, b):
     return len(lo) >= 1 and hi.startswith(lo) and len(lo) * 2 < len(hi)
 
 
+def _load_renames():
+    d = {}
+    try:
+        d = json.loads((Path(__file__).resolve().parent.parent / 'data' / 'vocab' / 'key_renames.json').read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        pass
+    return d.get('by_english') or {}, d.get('by_arabic') or {}
+
+
+RENAMED_EN, RENAMED_AR = _load_renames()
+
+
 def source_key(row):
+    """The word's key; a word Amal respelled keeps the key it had (data/vocab/key_renames.json)."""
+    key = _spelling_key(row)
+    if f"{key}|{row.get('english', '').strip().lower()}" in RENAMED_EN:
+        return RENAMED_EN[f"{key}|{row['english'].strip().lower()}"]
+    return RENAMED_AR.get(f"{key}|{arabic_norm(source_arabic_forms(row)[0])}", key) if row.get('arabic') else key
+
+
+def _spelling_key(row):
     """Preserve reviewed lexical distinctions lost by loose transliteration."""
     raw=row['arabizi'].strip()
     # Preserve identities from the earlier importer while repairing display
@@ -316,6 +367,8 @@ def to_words(rows):
     dup_merged = 0
     for r in rows:
         forms = arabizi_forms(r['arabizi'])
+        if r.get('s_spelling'):
+            forms = list(dict.fromkeys(forms + arabizi_forms(r['s_spelling'])))
         key0 = source_key(r)
         if not key0:
             continue
@@ -447,10 +500,21 @@ def _json(path, default):
         return default
 
 
+def refuse_shrunk(n, prev_n, min_words=MIN_WORDS):
+    """The same floor sync() has, BEFORE any file is written. 2026-12-06: new Doc headers parsed as 0 words; sync() would
+    have refused, but the JSON lists were already emptied, so 41 lessons lost words and nothing published for 2 days."""
+    if n < min_words or n < 0.8 * prev_n:
+        raise RuntimeError(f'refusing to write: only {n} words parsed (last list {prev_n}, floor {min_words}); Doc layout changed?')
+
+
 def write_public(words, snap):
     """docs/data/words.json = the Doc's words + archived words a past lesson still uses (with_history)."""
     prev = _json(DOCS_DATA / 'words.json', {}).get('items') or []
     used = {e.get('word_key') for e in _json(EVIDENCE, {}).get('events') or []}
+    # a review may bind a use to a word the matcher had not (09-15 مرات -> 'sometimes'): those keys are used too
+    review = _json(DOCS_DATA / 'word-bank-review.json', {})
+    used |= {p['changes']['word_key'] for p in (review.get('patches') or {}).values() if (p.get('changes') or {}).get('word_key')}
+    used |= {a['event'].get('word_key') for a in review.get('additions') or []}
     items, archive = with_history([{k: w[k] for k in PUBLIC_FIELDS} for w in words], prev, _json(ARCHIVE, {}), used)
     io.open(ARCHIVE, 'w', encoding='utf-8').write(json.dumps(archive, ensure_ascii=False, indent=1, sort_keys=True) + '\n')
     io.open(DOCS_DATA / 'words.json', 'w', encoding='utf-8').write(json.dumps({k: v for k, v in snap.items() if k != 'items'} | {'items': items}, ensure_ascii=False))
@@ -478,6 +542,7 @@ def main():
         return
     rows = parse_html(text) if kind == 'html' else parse_markdown(text)
     words, merged = to_words(rows)
+    refuse_shrunk(len(words), _json(VOCAB / 'words.json', {}).get('words') or 0)
     VOCAB.mkdir(parents=True, exist_ok=True); DOCS_DATA.mkdir(parents=True, exist_ok=True)
     snap = {'doc_id': DOC_ID, 'source': label, 'exported': datetime.datetime.now().isoformat(timespec='seconds'), 'rows': len(rows), 'words': len(words), 'merged_duplicates': merged, 'items': words}
     io.open(VOCAB / 'words.json', 'w', encoding='utf-8').write(json.dumps(snap, ensure_ascii=False, indent=0))
