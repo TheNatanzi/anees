@@ -699,6 +699,7 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | 3aadi / 3aadiyye/a | عادي/ة | Normal / Okay |
 | 2adeem / 2adeeme/a / 2daam | قديم/ة / قدام | Old (object) |
 | Sahel / Sahle/a | سهل/ة | Easy |
+| Basee6 / Basee6a | بسيط/ة | Simple |
 | 9/sa3b / 9/sa3be/a | صعب/ة | Difficult |
 | Sayyi2 / Sayyi2a | سيئ/ة | Bad |
 | Beyzahheq/2 | بيزهق | Boring (verb: makes you bored) |

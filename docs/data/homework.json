@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T19:56:52-08:00",
+ "built": "2026-12-10T13:47:17-08:00",
  "tasks": [
   {
    "id": "d9bbdc34-52c8-4199-be07-f4c50fc2f24e",
@@ -1181,6 +1181,57 @@
    },
    "ai_at": "2026-12-02T15:16:23.414589+00:00",
    "created_at": "2026-12-01T22:30:21.134+00:00"
+  },
+  {
+   "id": "55c3c566-b452-4476-a337-b52601bc2ec8",
+   "task_id": "66fd1243-cc42-4bcb-ba2b-086822dad800",
+   "answer": "Huwwe 7ewel yb3at risale bass makan biddik internet",
+   "script": "arabizi",
+   "ai": {
+    "via": "claude-plan",
+    "fixed": "Huwwe 7aawal yib3atlik risaale bass ma kaan 3indik internet",
+    "model": "claude-sonnet-5-5",
+    "reason": "biddik = you want. Had = kaan 3indik. And send you = yib3atlik.",
+    "verdict": "wrong",
+    "cost_usd": 0,
+    "examples": 10
+   },
+   "ai_at": "2026-12-10T21:47:14.787667+00:00",
+   "created_at": "2026-12-10T21:37:20.327+00:00"
+  },
+  {
+   "id": "31de6210-1454-472e-8350-af3c9b9131b6",
+   "task_id": "eaf9c126-d28f-4ea3-b956-93a176219e9b",
+   "answer": "Bisara7 e7na kan biddna nis2al sa3adik bi ishi",
+   "script": "arabizi",
+   "ai": {
+    "via": "claude-plan",
+    "fixed": "bi-saraa7a, kunna biddna nutlob musaa3adtak bi ishi",
+    "model": "claude-sonnet-5-5",
+    "reason": "\"nis2al sa3adik\" isn't it: ask for help = nutlob musaa3adtak. Biddna after kunna.",
+    "verdict": "wrong",
+    "cost_usd": 0,
+    "examples": 10
+   },
+   "ai_at": "2026-12-10T21:46:57.154124+00:00",
+   "created_at": "2026-12-10T21:39:15.727+00:00"
+  },
+  {
+   "id": "dea17df7-38e6-4a3a-8da7-3602d6c4af4b",
+   "task_id": "71f1aad8-36e0-4205-a489-0337c0b75f59",
+   "answer": "A7elik sakneen b3ad min hon?",
+   "script": "arabizi",
+   "ai": {
+    "via": "claude-plan",
+    "fixed": "Ahlek saakneen ba3eed min hoan?",
+    "model": "claude-sonnet-5-5",
+    "reason": "Ahlek with ه, not 7. Living far = ba3eed, not b3ad.",
+    "verdict": "close",
+    "cost_usd": 0,
+    "examples": 10
+   },
+   "ai_at": "2026-12-10T21:46:43.38098+00:00",
+   "created_at": "2026-12-10T21:39:51.838+00:00"
   }
  ],
  "verdicts": [
@@ -1517,9 +1568,9 @@
   "wrong": 15,
   "points": 10.0,
   "pct": 37.0,
-  "waiting": 0,
+  "waiting": 3,
   "checking": 0,
-  "todo": 3,
+  "todo": 0,
   "agreed": 17,
   "overruled": 10
  },
