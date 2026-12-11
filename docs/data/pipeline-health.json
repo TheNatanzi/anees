@@ -1,21 +1,20 @@
 {
  "about": "Is the hourly robot publishing? Written by scripts/pipeline_health.py (publish guard + hourly job); read by js/stale.js. stalled = no hourly publish for more than 2 h while work waits.",
- "last_publish_utc": "2026-12-10T04:08:04Z",
- "last_publish_sha": "b0f70397cbe95d04323a5268f152f38354e49b55",
- "last_block_reason": "lesson_ledger: exit 1: 2026-11-28: ledger is older than its inputs (docs/data/words.json, scripts/transcript_marks.py): rebuild (build_lessons_page_data.py) | 2026-11-30: ledger is older than its inputs (docs/data/words.json, scripts/transcript_marks.py): rebuild (build_lessons_page_data.py) | ledger: FAIL 44 problem(s)",
- "last_block_utc": "2026-12-10T21:52:40Z",
- "first_block_reason": "lesson_ledger: exit 1: 2026-11-28: ledger is older than its inputs (docs/data/words.json, scripts/transcript_marks.py): rebuild (build_lessons_page_data.py) | 2026-11-30: ledger is older than its inputs (docs/data/words.json, scripts/transcript_marks.py): rebuild (build_lessons_page_data.py) | ledger: FAIL 44 problem(s)",
- "blocked_since_utc": "2026-12-10T21:52:40Z",
+ "last_publish_utc": "2026-12-11T02:12:21Z",
+ "last_publish_sha": "217dc2deed803783cc19b06f8a624166c787c65a",
+ "last_block_reason": null,
+ "last_block_utc": null,
+ "first_block_reason": null,
+ "blocked_since_utc": null,
  "open_failures": [
   "tutor: build_lessons_page_data.py failed (TimeoutExpired: Command '['C:\\\\Users\\\\Mahdi\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\python.exe', 'C:\\\\dev\\\\anees-hourly"
  ],
  "pending": [
   "1 open failure(s): tutor",
-  "1 blocked push(es) since the last publish",
   "second listen not applied: 2026-10-26, 2026-11-16, 2026-11-24, 2026-11-28, 2026-11-30, 2026-12-01, 2026-12-03, 2026-12-04, 2026-12-05"
  ],
- "hours_since_publish": 17.7,
- "stalled": true,
- "generated_at": "2026-12-10T21:52:40Z",
- "plain_reason": "the lesson ledger check failed"
+ "hours_since_publish": 0.0,
+ "stalled": false,
+ "generated_at": "2026-12-11T02:12:21Z",
+ "plain_reason": "waiting: 1 open failure(s): tutor; second listen not applied: 2026-10-26, 2026-11-16, 2026-11-24..."
 }
