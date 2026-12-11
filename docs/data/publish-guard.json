@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T18:12:21-08:00",
+ "updated": "2026-12-10T21:01:57-08:00",
  "result": "pass",
- "source": "hourly: tutor refresh",
- "checked_commit": "217dc2deed80",
- "secs": 185.7,
+ "source": "hourly: lessons 2026-12-10",
+ "checked_commit": "19462003134a",
+ "secs": 520.2,
  "checks": [
   {
    "id": "step_failures",
@@ -11,13 +11,13 @@
    "ok": false,
    "secs": 0.0,
    "what": "no build step failed in this run",
-   "detail": "apply_amal_audit_rulings.py exit 1: requests.exceptions.SSLError: HTTPSConnectionPool(host='yljcbdxvnkfrwvelypfu.supabase.co', port=443): Max retries exceeded with url: /rest/v1/amal_rules?select=%2A&source=eq.review&order=created_at.as; build_lessons_page_data.py failed (TimeoutExpired: Command '['C:\\\\Users\\\\Mahdi\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\python.exe', 'C:\\\\dev\\\\anees-hourly\\\\scripts\\\\build_lessons_page_data.py']' timed out after 1800 seconds) (open since 2026-12-08T18:22, tutor)"
+   "detail": "apply_amal_audit_rulings.py exit 1: requests.exceptions.SSLError: HTTPSConnectionPool(host='yljcbdxvnkfrwvelypfu.supabase.co', port=443): Max retries exceeded with url: /rest/v1/amal_rules?select=%2A&source=eq.review&order=created_at.as"
   },
   {
    "id": "clean_tree",
    "required": true,
    "ok": true,
-   "secs": 0.1,
+   "secs": 0.2,
    "what": "what is checked is exactly what gets published",
    "detail": "nothing uncommitted under docs, data/full-audit-2026-09-26.json, data/accuracy, RULE-BOOK.md, data/lesson-work/ledger, data/lesson-work/ledger-amal.json"
   },
@@ -25,15 +25,15 @@
    "id": "json_data",
    "required": true,
    "ok": true,
-   "secs": 4.2,
+   "secs": 6.5,
    "what": "every docs/data JSON file parses and has its shape",
-   "detail": "219 JSON files parse"
+   "detail": "222 JSON files parse"
   },
   {
    "id": "rule_registry",
    "required": true,
    "ok": true,
-   "secs": 3.5,
+   "secs": 3.1,
    "what": "every correction is a registry entry whose rule is proven: code + a guard test, or the readers' brief + a real moment (RULES.md S6, rules/registry.json)",
    "detail": "rule_registry: OK - 286 rules: enforced 194 (code 185, brief 9), written 72, moment-only 12, needs Medi 0, superseded 8"
   },
@@ -41,9 +41,9 @@
    "id": "lesson_coverage",
    "required": true,
    "ok": true,
-   "secs": 1.2,
+   "secs": 2.7,
    "what": "every lesson reaches every page (Lessons, Word Bank, Grammar, Progress, audio)",
-   "detail": "all 44 lessons reach every page"
+   "detail": "all 45 lessons reach every page"
   },
   {
    "id": "review_done",
@@ -51,7 +51,7 @@
    "ok": true,
    "secs": 0.0,
    "what": "every lesson has a finished same-day review",
-   "detail": "all 44 lessons reviewed"
+   "detail": "all 45 lessons reviewed"
   },
   {
    "id": "lesson_type_read",
@@ -59,21 +59,21 @@
    "ok": true,
    "secs": 0.0,
    "what": "no default lesson type shown as a reading",
-   "detail": "every lesson type was read (44 lessons)"
+   "detail": "every lesson type was read (45 lessons)"
   },
   {
    "id": "taught_words_cross_check",
    "required": true,
    "ok": true,
-   "secs": 1.2,
+   "secs": 1.7,
    "what": "every Tutor new word of a lesson is in its taught words (or says why not); no off-lesson window hides Amal teaching",
-   "detail": "34 lesson type read(s) cover their Tutor new words; no off-lesson window has Amal teaching"
+   "detail": "35 lesson type read(s) cover their Tutor new words; no off-lesson window has Amal teaching"
   },
   {
    "id": "lesson_ledger",
    "required": true,
    "ok": true,
-   "secs": 10.4,
+   "secs": 16.8,
    "what": "LS-11 one lesson ledger: every number on Lessons, Word Bank and Grammar is a count over the marked transcript; every producer item is one mark; every disagreement is settled by a rule or listed for Medi",
    "detail": "ledger: OK"
   },
@@ -81,7 +81,7 @@
    "id": "accuracy_gates",
    "required": true,
    "ok": true,
-   "secs": 2.8,
+   "secs": 3.6,
    "what": "Lessons, Word Bank, Grammar and the audit agree; verified only above the 95% agreement bar",
    "detail": "accuracy check: OK"
   },
@@ -89,31 +89,31 @@
    "id": "check_numbers",
    "required": true,
    "ok": true,
-   "secs": 7.0,
+   "secs": 10.0,
    "what": "every number shown on every page is recomputed from raw and matches",
-   "detail": "numbers: OK 1521 checks"
+   "detail": "numbers: OK 1549 checks"
   },
   {
    "id": "check_rules",
    "required": true,
    "ok": true,
-   "secs": 10.5,
+   "secs": 12.5,
    "what": "the standing rules (RULES.md + Medi's rules) hold in the data (worker D, eng-audit-d)",
-   "detail": "...1 checked) | PASS block  AMAL-onsite         0  Amal's pages and Tutor data link only to Anees itself (no claude.ai, Google Docs/Drive or other login-only site)"
+   "detail": "...6 checked) | PASS block  AMAL-onsite         0  Amal's pages and Tutor data link only to Anees itself (no claude.ai, Google Docs/Drive or other login-only site)"
   },
   {
    "id": "check_pages",
    "required": true,
    "ok": true,
-   "secs": 16.5,
+   "secs": 14.4,
    "what": "page health: links, audio clips, no blank numbers (worker F)",
-   "detail": "pages OK: 98 pages, every link, data file and clip resolves (0 references to unpublished clips play from the full lesson recording)"
+   "detail": "pages OK: 99 pages, every link, data file and clip resolves (0 references to unpublished clips play from the full lesson recording)"
   },
   {
    "id": "arabizi_gaps",
    "required": true,
    "ok": true,
-   "secs": 4.3,
+   "secs": 3.1,
    "what": "no Arabic-only word on the error cards (RULES.md S1)",
    "detail": "arabizi gaps on error cards and transcript lines: 0 words, 0 uses"
   },
@@ -121,72 +121,76 @@
    "id": "recordings_complete",
    "required": true,
    "ok": true,
-   "secs": 1.6,
+   "secs": 1.2,
    "what": "freshness: every recording of every lesson in the raw archive (ANEES_RAW) is transcribed - none dropped (rule TR-17)",
    "detail": "recordings: every recording of every lesson is transcribed"
   },
   {
    "id": "tests_py",
    "required": true,
-   "ok": true,
-   "secs": 96.9,
+   "ok": false,
+   "secs": 444.4,
    "what": "fast offline tests on the committed data (no network, no paid API)",
-   "detail": "................... [ 93%] | ..................................................................       [100%] | 998 passed, 1 skipped, 3 xfailed in 86.36s (0:01:26)"
+   "detail": "timed out after 180 s"
   },
   {
    "id": "tests_node",
    "required": true,
-   "ok": true,
-   "secs": 12.0,
+   "ok": false,
+   "secs": 0.0,
    "what": "page math tests (FSRS, word bank, flashcard stats, the guard's own status line)",
-   "detail": "ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 11754.1119"
+   "detail": "not run: the guard used its 300 s budget"
   },
   {
    "id": "rehear_rows",
    "required": true,
-   "ok": true,
-   "secs": 11.4,
+   "ok": false,
+   "secs": 0.0,
    "what": "every Gemini re-hear row (TR-22, by: gemini-rehear) changes exactly its own line to its planned text and no other line, on the page builder's own lines; a lesson marked 'Second listen: applied' holds exactly its plan's rows (PG-27)",
-   "detail": "rehear rows: OK"
+   "detail": "not run: the guard used its 300 s budget"
   },
   {
    "id": "review_freshness",
    "required": false,
    "ok": false,
-   "secs": 0.9,
+   "secs": 0.0,
    "what": "the two readers read the transcript the pages show now",
-   "detail": "2026-10-05: transcript changed after the readers read it; 2026-10-06: transcript changed after the readers read it; 2026-10-08: transcript changed after the readers read it; 2026-10-09: transcript changed after the readers read it; 2026-10-10: transcript changed after the readers read it; 2026-10-12: transcript changed after the readers read it; 2026-10-14: transcript changed after the readers read it; 2026-10-27: transcript changed after the readers read it; 2026-10-28: transcript changed after the readers read it; 2026-12-03: transcript changed after the readers read it"
+   "detail": "not run: the guard used its 300 s budget"
   },
   {
    "id": "data_freshness",
    "required": false,
-   "ok": true,
-   "secs": 0.6,
+   "ok": false,
+   "secs": 0.0,
    "what": "the pages are not older than their newest source (raw lessons, Amal trigger, last publish)",
-   "detail": "every lesson in the raw archive is on the site; Amal trigger, Amal's word Doc and publishing are current"
+   "detail": "not run: the guard used its 300 s budget"
   },
   {
    "id": "medi_corrections",
    "required": false,
    "ok": false,
-   "secs": 0.3,
+   "secs": 0.0,
    "what": "Medi's transcript corrections: none orphaned, held or quarantined, no rule paused by probation (PR-15; a warning only, never blocks)",
-   "detail": "exit 1: mirror older than 2 h (run: python scripts/medi_corrections.py pull)"
+   "detail": "not run: the guard used its 300 s budget"
   },
   {
    "id": "foreign_script",
    "required": false,
    "ok": false,
-   "secs": 0.4,
+   "secs": 0.0,
    "what": "no transcript line shows the engine's language switch (Chinese/Japanese/Russian/Hebrew/Hindi letters) unfixed (TR-25; a warning only)",
-   "detail": "exit 1: ...2-01 1468.68 'عياד-- عيادة هي مكتب الدكتور.'; 2026-12-01 2145.39 'أ ク ラ ブ المراض.'; 2026-12-01 2149.07 \"Oh, that's right. Plural. أ ク ラ ブ المرا-\"; 2026-12-03 1422.09 'خالة رناد. זה خالة رناد؟'; 2026-12-05 410.99 'יש، اا، יש تخلط.'; 2026-12-05 1234.73 'Uh, ът.'; 2026-12-05 1273.71 'Uh, ът. Okay. Uh,'"
+   "detail": "not run: the guard used its 300 s budget"
   }
  ],
  "warnings": [
-  "step_failures: apply_amal_audit_rulings.py exit 1: requests.exceptions.SSLError: HTTPSConnectionPool(host='yljcbdxvnkfrwvelypfu.supabase.co', port=443): Max retries exceeded with url: /rest/v1/amal_rules?select=%2A&source=eq.review&order=created_at.as; build_lessons_page_data.py failed (TimeoutExpired: Command '['C:\\\\Users\\\\Mahdi\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\python.exe', 'C:\\\\dev\\\\anees-hourly\\\\scripts\\\\build_lessons_page_data.py']' timed out after 1800 seconds) (open since 2026-12-08T18:22, tutor)",
-  "review_freshness: 2026-10-05: transcript changed after the readers read it; 2026-10-06: transcript changed after the readers read it; 2026-10-08: transcript changed after the readers read it; 2026-10-09: transcript changed after the readers read it; 2026-10-10: transcript changed after the readers read it; 2026-10-12: transcript changed after the readers read it; 2026-10-14: transcript changed after the readers read it; 2026-10-27: transcript changed after the readers read it; 2026-10-28: transcript changed after the readers read it; 2026-12-03: transcript changed after the readers read it",
-  "medi_corrections: exit 1: mirror older than 2 h (run: python scripts/medi_corrections.py pull)",
-  "foreign_script: exit 1: ...2-01 1468.68 'عياד-- عيادة هي مكتب الدكتور.'; 2026-12-01 2145.39 'أ ク ラ ブ المراض.'; 2026-12-01 2149.07 \"Oh, that's right. Plural. أ ク ラ ブ المرا-\"; 2026-12-03 1422.09 'خالة رناد. זה خالة رناد؟'; 2026-12-05 410.99 'יש، اا، יש تخلط.'; 2026-12-05 1234.73 'Uh, ът.'; 2026-12-05 1273.71 'Uh, ът. Okay. Uh,'"
+  "step_failures: apply_amal_audit_rulings.py exit 1: requests.exceptions.SSLError: HTTPSConnectionPool(host='yljcbdxvnkfrwvelypfu.supabase.co', port=443): Max retries exceeded with url: /rest/v1/amal_rules?select=%2A&source=eq.review&order=created_at.as",
+  "tests_py: timed out after 180 s",
+  "tests_node: not run: the guard used its 300 s budget",
+  "rehear_rows: not run: the guard used its 300 s budget",
+  "review_freshness: not run: the guard used its 300 s budget",
+  "data_freshness: not run: the guard used its 300 s budget",
+  "medi_corrections: not run: the guard used its 300 s budget",
+  "foreign_script: not run: the guard used its 300 s budget"
  ],
  "last_block": {
   "at": "2026-12-10T13:52:40-08:00",
@@ -197,6 +201,6 @@
   "secs": 295.8,
   "commits_waiting": "1"
  },
- "blocks_before_this_pass": 1,
+ "blocks_before_this_pass": 0,
  "note": "Written only when every required check passed, right before the push. When a check fails the hourly job does not publish, so this page keeps showing the last pass until the next one; the reason for a block is in the hourly log (C:/dev/anees/data/lessons/hourly.log) and in data/publish-guard/state.json on the PC, and appears here as \"last block\" once a later run passes."
 }
