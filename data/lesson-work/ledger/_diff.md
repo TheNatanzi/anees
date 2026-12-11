@@ -47,7 +47,8 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 | 2026-12-01 | 96.8 | 173 | 84.8 | 33 | 204 | 0 / 1 |
 | 2026-12-03 | 96.4 | 253 | 89.7 | 27 | 252 | 1 / 1 |
 | 2026-12-04 | 96.2 | 280 | 86.8 | 35 | 257 | 2 / 1 |
-| 2026-12-05 | 97.1 | 259 | 87.6 | 27 | 218 | 0 / 1 |
+| 2026-12-05 | 97.1 | 259 -> **257** | 87.6 | 27 | 218 | 0 / 1 |
+| 2026-12-10 | None -> **96.6** | None -> **278** | None -> **90.5** | None -> **27** | None -> **243** | 1 / 1 |
 
 
 ## Conflicts
@@ -217,6 +218,8 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 - 2026-12-05 01:16 C1q Medi?: أسود (word-bank right) vs أسود -> أسوأ (readers wrong) - which word of the phrase was wrong: Medi
 - 2026-12-05 23:12 C1a both stand: بالغلط, (word-bank right) vs بالغلط -> غلطان (readers asked) - he asked for another word: both stand
 - 2026-12-05 44:00 C1a both stand: مشهور. (word-bank right) vs مشهور (for well known) -> معروف (readers asked) - he asked for another word: both stand
+- 2026-12-10 39:24 C1q Medi?: مستحي. (word-bank right) vs مستحي -> خجول (readers wrong) - which word of the phrase was wrong: Medi
+- 2026-12-10 41:57 C1 settled: بتلاقي (word-bank right) vs بتلاقي -> تلتقي (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
 
 ## Medi's corrections (PR-15)
 
