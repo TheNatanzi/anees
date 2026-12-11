@@ -1,9 +1,73 @@
 {
  "rule": "AM-31",
- "updated": "2026-12-10T18:08:22-08:00",
+ "updated": "2026-12-10T20:50:12-08:00",
  "about": "Grammar the tutor added on her Tutor page: her words, Claude's rewrite as a rule with a letter-number, and her answer. Only her 'Yes, add it' adds the rule (scripts/tutor_grammar.py).",
- "waiting_for_tutor": 11,
+ "waiting_for_tutor": 12,
  "items": [
+  {
+   "sid": "heard-20261210-2628",
+   "text": "أكثر جو بارد بالسنة. مظبوط كمان.",
+   "example": "",
+   "at": "2026-12-11T04:49:41+00:00",
+   "state": "proposed",
+   "versions": [
+    {
+     "grammar": true,
+     "id": "C14",
+     "family": "C",
+     "name": "aktar + noun + adjective: superlative",
+     "one_line": "Another way to say 'the coldest day' or 'the coldest weather' is aktar, then the noun, then the plain adjective.",
+     "formula": "aktar + noun + adjective (+ bil-sene)",
+     "examples": [
+      {
+       "arabizi": "",
+       "arabic": "أكثر جو بارد بالسنة.",
+       "english": "The coldest weather of the year.",
+       "hers": true,
+       "date": "2026-12-10",
+       "t": "26:28"
+      },
+      {
+       "arabizi": "",
+       "arabic": "شو كان أكثر إشي زاكي؟",
+       "english": "What was the tastiest thing?",
+       "hers": true,
+       "date": "2026-11-28",
+       "t": "10:00"
+      }
+     ],
+     "why": "She offered this as another way to say 'the coldest day of the year', after explaining that the student's 'aktar bard' needed the comparative abrad.",
+     "overlaps": {
+      "id": "C3",
+      "name": "comparatives",
+      "why": "C3 covers comparative forms like a7san and aktar, but not aktar around a noun and its adjective to mean 'the most ...'."
+     },
+     "checked": {
+      "new": true,
+      "covered_by": null,
+      "why": "No rule or proposal teaches the superlative built as aktar + noun + plain adjective; C3 only covers comparative forms and not using el- in front.",
+      "her_examples": 2,
+      "cost_usd": 0.021418
+     },
+     "v": 1,
+     "made_at": "2026-12-11T04:49:41+00:00",
+     "model": "claude-sonnet-5-5",
+     "cost_usd": null,
+     "asked": null,
+     "heard_run": "2026-12-10",
+     "readers": [
+      "a"
+     ]
+    }
+   ],
+   "heard": {
+    "date": "2026-12-10",
+    "t": "26:28",
+    "quote": "أكثر جو بارد بالسنة. مظبوط كمان.",
+    "line": "أكثر جو بارد بالسنة. مظبوط كمان.",
+    "before": "Mm."
+   }
+  },
   {
    "sid": "heard-20261205-0223",
    "text": "الكل I mean we treat it as one، يسمع dano.",

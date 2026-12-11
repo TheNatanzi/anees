@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:07:15-08:00",
+ "updated": "2026-12-10T20:48:54-08:00",
  "method": "    python scripts/build_lessons_page_data.py            -> docs/data/lessons.json + docs/data/lessons/<date>.json\n    python scripts/build_lessons_page_data.py --dump D   -> print a condensed transcript of lesson D (for reading)\n\nEverything is on the LESSON CLOCK = the audio the lesson page plays (docs/lessons/<date>/audio/...).\nWord timings come from the raw engine files, put on that clock by calibrating against the page itself:\nevery page line carries data-t (its first word's time on the page audio) and data-row\n(<source>:row:<index into that source's Scribe words>), so offset = data-t - words[index].start, which is\nconstant per track (checked: spread < 0.02 s).\n\nSources per lesson (C:/dev/anees/data/lessons/<date>/):\n  per-speaker Scribe (scribe_Medi.json / scribe_Amal.json [+ scribe_Amal_seg33.json on 09-15])  09-11 .. 09-23 except 09-18\n  one diarized Scribe (scribe.json), speaker taken from the page line each word falls in         09-18\n  words_labeled.json (already on the lesson clock, speaker labelled)                              08-25, 09-04, 09-05\n  nothing with word timings (page has line start times only)                                       09-10 -> timing metrics null\n  + data/backfill/gapfill/<date>/gapfill_<side>.json: a side whose track was empty, recovered from the mixed Meet\n    recording or the person's own late-transcribed track (scripts/fill_meet_gaps.py); its lines join the turns tagged\n    gap_fill + source (+ from_meet for Meet lines), its words join the timings.\n\nWord scores run the Word Bank page's own JS (scripts/lessons_page_node.cjs) so they count exactly like it.\nGrammar mistakes = the 2026-09-24 hand sweep (data/grammar-sweep-2026-09-24.json), speaking rows in an\napproved bucket (docs/data/grammar-buckets.json) + unfiled rows in NEW-B18 (approved as B18).\nGrammar uses = docs/data/grammar-usage.json (owned by another worker; read at build time).\nLesson types are Claude's reading of each lesson (LESSON_TYPES by hand, else the same-day reader's\ndata/lesson-work/lesson-types/<date>.json - LS-01), marked type_source 'claude-read'.\nNo paid APIs, nothing re-transcribed. Missing data -> null + a note, never a guess.",
  "definitions": {
   "start_local": "When the recording started, local time with offset. From the Meet recording's tracks.json, its folder name, or source.json. Null if none of these exist.",
@@ -18903,7 +18903,7 @@
     "unique_rows": 115,
     "eligible": 253,
     "excluded": 0,
-    "pending": 5,
+    "pending": 2,
     "eligible_pct": 96.4,
     "excluded_why": {},
     "verified_pct": null
@@ -18917,7 +18917,7 @@
     "unscored_mistakes": 1,
     "eligible": 27,
     "excluded": 0,
-    "pending": 6,
+    "pending": 1,
     "denominator": {
      "valid": false,
      "reasons": [
@@ -19147,7 +19147,7 @@
      "coverage: 1 stretches of Medi's speech written as '[speaking ...]' markers (00:09 in all)",
      "coverage: speaker labels agree with an independent check on only 85.3 % of 882 lines (own-track loudness (each labelled line: is the labelled person's own track >= 6 dB louder?))",
      "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3798 s) compared with a second model",
-     "checks: 11 scored rows need an audio or human check (5 words, 6 grammar)"
+     "checks: 3 scored rows need an audio or human check (2 words, 1 grammar)"
     ],
     "agreement": {
      "status": "withheld",
@@ -19382,7 +19382,7 @@
     "unique_rows": 128,
     "eligible": 280,
     "excluded": 0,
-    "pending": 2,
+    "pending": 0,
     "eligible_pct": 96.2,
     "excluded_why": {},
     "verified_pct": null
@@ -19396,7 +19396,7 @@
     "unscored_mistakes": 1,
     "eligible": 35,
     "excluded": 0,
-    "pending": 17,
+    "pending": 3,
     "denominator": {
      "valid": false,
      "reasons": [
@@ -19684,7 +19684,7 @@
     "reasons": [
      "reader agreement: pass 1 46.8 %; 2 consecutive passes at >= 95 % are needed",
      "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 4044 s) compared with a second model",
-     "checks: 19 scored rows need an audio or human check (2 words, 17 grammar)"
+     "checks: 3 scored rows need an audio or human check (0 words, 3 grammar)"
     ],
     "agreement": {
      "status": "withheld",
@@ -19918,19 +19918,19 @@
    },
    "words": {
     "unique": 143,
-    "right": 246,
+    "right": 244,
     "wrong": 2,
     "partial": 11,
     "pct": 97.1,
-    "scored": 259,
+    "scored": 257,
     "audit_wrong": 2,
     "audit_partial": 5,
     "not_on_sheet": 1,
     "rehear_word_conflicts": 0,
     "unique_rows": 134,
-    "eligible": 259,
+    "eligible": 257,
     "excluded": 0,
-    "pending": 1,
+    "pending": 0,
     "eligible_pct": 97.1,
     "excluded_why": {},
     "verified_pct": null
@@ -19944,7 +19944,7 @@
     "unscored_mistakes": 0,
     "eligible": 26,
     "excluded": 1,
-    "pending": 5,
+    "pending": 0,
     "denominator": {
      "valid": false,
      "reasons": [
@@ -20164,7 +20164,7 @@
     "turns": 1106,
     "chat_lines": 40,
     "vocab_errors": 8,
-    "vocab_correct": 252,
+    "vocab_correct": 250,
     "grammar_errors": 27,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
@@ -20175,7 +20175,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-12-05.json",
-    "marks": 527,
+    "marks": 525,
     "conflicts": 3,
     "resolved": 0,
     "needs_medi": 1,
@@ -20218,8 +20218,7 @@
     "reasons": [
      "reader agreement: pass 1 51.5 %; 2 consecutive passes at >= 95 % are needed",
      "coverage: 18 stretches of Medi's speech written as '[speaking ...]' markers (01:02 in all)",
-     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3792 s) compared with a second model",
-     "checks: 6 scored rows need an audio or human check (1 words, 5 grammar)"
+     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3792 s) compared with a second model"
     ],
     "agreement": {
      "status": "withheld",
@@ -20350,6 +20349,566 @@
      "_lesson_s": 3792.0,
      "first_t": 29.83,
      "last_t": 3784.43,
+     "missing": [],
+     "holes": [],
+     "missing_s": 0,
+     "hole_s": 0,
+     "covered_pct": 100.0
+    }
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "start_local": "2026-12-10T15:19:49-07:00",
+   "start_source": "tracks.json (recording start = page-audio 0:00)",
+   "source": {
+    "attribution": "per-speaker-tracks",
+    "timing": "engine"
+   },
+   "duration_min": 58.6,
+   "type": "review-words",
+   "review_mode": "speaking",
+   "type_why": "Mixed, with review a little ahead: 29:58-58:12 (about 28 min) is practice of the Personality Traits card set he had already studied (27:26 'درست الـ Personality Traits set'; 34:30 'حط عنيد بجملة'): she names a trait in English, he gives the Arabic, then says her English sentences in Arabic (39:12 'Shall we translate now?'). 01:34-26:36 (about 25 min) is free talk about his hospital visit and gallbladder surgery, the date and the weather; he stepped away 19:14-20:45 and they talked about the flashcard upload tool 27:53-29:55.",
+   "type_source": "claude-read",
+   "type_read_by": "claude -p (review_lesson.py)",
+   "summary": {
+    "headline": "Personality traits review: 3aneed, anaani, 5ajool, m2addab, weqe7, 7anoon, ahbal, used in sentences",
+    "rules": [
+     {
+      "title": "5ajool = a shy person (trait); mista7i = feeling shy or ashamed",
+      "bullets": [
+       "5ajool / 5ajoole describes someone's character",
+       "mista7i is from the feelings list"
+      ],
+      "examples": [
+       {
+        "t": "39:52",
+        "line": "خجول is a trait. مستحي is more of a feeling"
+       },
+       {
+        "t": "47:33",
+        "line": "خطيبتي كانت خجولة لما... - my fiancée was shy when..."
+       }
+      ]
+     },
+     {
+      "title": "Colder / coldest = abrad, not aktar bard",
+      "pattern": "aktar yoam baared bil-sene = the coldest day of the year",
+      "bullets": [
+       "baared becomes abrad, like kbeer becomes akbar",
+       "Another way: aktar + noun + baared"
+      ],
+      "examples": [
+       {
+        "t": "25:40",
+        "line": "بارد، أبرد - cold, colder"
+       },
+       {
+        "t": "25:45",
+        "line": "كبير، أكبر - big, bigger"
+       },
+       {
+        "t": "26:07",
+        "line": "أكثر يوم بارد بالسنة - the coldest day of the year"
+       },
+       {
+        "t": "26:28",
+        "line": "أكثر جو بارد بالسنة - the coldest weather of the year"
+       }
+      ]
+     },
+     {
+      "title": "Idaafe overrules any rule: kul banaat 5aalti, no el-",
+      "pattern": "kul + banaat + 5aali / 5aalti",
+      "bullets": [
+       "kul + plural normally takes el-: kul el-banaat",
+       "In an idaafe the first word drops el-"
+      ],
+      "examples": [
+       {
+        "t": "38:11",
+        "line": "بنات خالي، خالتي - my cousins (girls)"
+       },
+       {
+        "t": "38:33",
+        "line": "إضافة always overrules any rule"
+       },
+       {
+        "t": "38:40",
+        "line": "كل بنات خالتي وخالي مجانين - all my cousins are crazy"
+       }
+      ]
+     },
+     {
+      "title": "Trait plurals: 3aneed > 3aneedeen, but majnoon > majaneen",
+      "bullets": [
+       "3aneed takes the regular -een",
+       "majnooneen is too long, so it is majaneen",
+       "3inaad is the noun: stubbornness"
+      ],
+      "examples": [
+       {
+        "t": "35:08",
+        "line": "عنيدين - stubborn (plural)"
+       },
+       {
+        "t": "36:46",
+        "line": "مجانين - It would be too long to be مجنونين"
+       },
+       {
+        "t": "35:13",
+        "line": "عناد is stubbornness"
+       }
+      ]
+     },
+     {
+      "title": "3aadatan + beykoon + adjective + lamma: usually is ... when ...",
+      "pattern": "3aadatan betkoon + adjective + lamma + verb with no b-",
+      "bullets": [
+       "Usual or 'when' states need beykoon before the adjective",
+       "After lamma the verb drops b-: lamma y3asseb",
+       "Use the verb (gets angry) so you don't say beykoon twice",
+       "Not polite = mish m2addab, not ma m2addab"
+      ],
+      "examples": [
+       {
+        "t": "41:34",
+        "line": "هي عادة بتكون هادية لما تلتقي... - she is usually quiet when she meets..."
+       },
+       {
+        "t": "51:06",
+        "line": "يعصب because لما - gets angry"
+       },
+       {
+        "t": "51:28",
+        "line": "هو بيكون وقح لما يعصب - he's rude when he gets angry"
+       },
+       {
+        "t": "50:08",
+        "line": "مش مؤدب - not polite"
+       }
+      ]
+     },
+     {
+      "title": "5afeef dam = funny, cool; t2eel dam = lame, cringy",
+      "pattern": "5afeef / t2eel + dam",
+      "bullets": [
+       "The adjective comes first: 5afeef dam, not dam 5afeef"
+      ],
+      "examples": [
+       {
+        "t": "52:37",
+        "line": "خفيف دم - fun, cool"
+       },
+       {
+        "t": "52:50",
+        "line": "ثقيل دم - lame, cringy, not funny"
+       }
+      ]
+     },
+     {
+      "title": "My favorite thing about = el-ishi el-mufaddal 3indi fi",
+      "pattern": "el-ishi el-mufaddal 3indi fi + person",
+      "bullets": [
+       "Both words take el-",
+       "Use 3indi (favorite to me) and fi (in), not 3an (about)"
+      ],
+      "examples": [
+       {
+        "t": "55:02",
+        "line": "الإشي المفضل - the favorite thing"
+       },
+       {
+        "t": "55:10",
+        "line": "عندي - to me"
+       },
+       {
+        "t": "55:42",
+        "line": "الإشي المفضل عندي في خطيبتي هي حنونة - my favorite thing about my fiancée is she's caring"
+       }
+      ]
+     }
+    ],
+    "also": [
+     "Free talk 01:34-26:36: hospital visit, gallbladder surgery, the date and time, the cold weather",
+     "He did not finish the trait set at home, so some words were missed: 3aneed, m2addab, 5ajool",
+     "baayer (lame): he did not remember it and they agreed to delete it",
+     "Medi stepped away 19:14-20:45; talk about the flashcard upload tool 27:53-29:55",
+     "Ended early at 58:12 because he was tired after surgery"
+    ]
+   },
+   "words": {
+    "unique": 119,
+    "right": 265,
+    "wrong": 6,
+    "partial": 7,
+    "pct": 96.6,
+    "scored": 278,
+    "audit_wrong": 6,
+    "audit_partial": 5,
+    "not_on_sheet": 6,
+    "rehear_word_conflicts": 0,
+    "unique_rows": 113,
+    "eligible": 278,
+    "excluded": 0,
+    "pending": 2,
+    "eligible_pct": 96.6,
+    "excluded_why": {},
+    "verified_pct": null
+   },
+   "grammar": {
+    "uses": 243,
+    "mistakes": 27,
+    "pct": 90.5,
+    "estimate": false,
+    "scored_mistakes": 23,
+    "unscored_mistakes": 4,
+    "eligible": 27,
+    "excluded": 0,
+    "pending": 2,
+    "denominator": {
+     "valid": false,
+     "reasons": [
+      "9 slips are in rules the counter found 0 uses of in this lesson",
+      "9 rules have more slips than counted uses (A22, A23, A7, B2, B3, B9, C12, C9)"
+     ],
+     "uses": 226,
+     "slips": 27,
+     "slips_latin": 0,
+     "slips_in_zero_use_rules": 9,
+     "rules_slips_over_uses": [
+      "A22",
+      "A23",
+      "A7",
+      "B2",
+      "B3",
+      "B9",
+      "C12",
+      "C9",
+      "E1"
+     ]
+    },
+    "verified_pct": null
+   },
+   "talk": {
+    "medi_s": 1123.9,
+    "amal_s": 585.7,
+    "speak_pct": 65.7,
+    "listen_pct": 34.3,
+    "window": [
+     0.0,
+     3514.4
+    ]
+   },
+   "fillers": {
+    "count": 212,
+    "per_min": 11.32,
+    "top": [
+     [
+      "uh",
+      62
+     ],
+     [
+      "امم",
+      52
+     ],
+     [
+      "um",
+      34
+     ],
+     [
+      "آآ",
+      24
+     ],
+     [
+      "اه",
+      20
+     ],
+     [
+      "mm",
+      12
+     ]
+    ],
+    "in_turns": 198,
+    "comparable": true
+   },
+   "latency": {
+    "median_s": 1.57,
+    "p75_s": 2.65,
+    "n": 218
+   },
+   "flow": {
+    "wpm": 70.2,
+    "n_turns": 223,
+    "arabic_words": 804
+   },
+   "new_words": [],
+   "taught": [],
+   "taught_words": [
+    {
+     "latin": null,
+     "arabic": "ليالي",
+     "english": "nights (plural of ليل; he said ثلاث ليل)",
+     "t": "03:00"
+    },
+    {
+     "latin": null,
+     "arabic": "مستعجل",
+     "english": "in a hurry (he said عاجل for 'I had to hurry'; she said it doesn't work there)",
+     "t": "06:31"
+    },
+    {
+     "latin": null,
+     "arabic": "جدي / جدية",
+     "english": "serious (he said أنجاد, then جدًا)",
+     "t": "07:36"
+    },
+    {
+     "latin": null,
+     "arabic": "بعتني",
+     "english": "he sent me (he was stuck on 'send'; باعت at 08:12)",
+     "t": "08:26"
+    },
+    {
+     "latin": null,
+     "arabic": "جراحة",
+     "english": "surgery (he guessed jarrahi)",
+     "t": "09:06"
+    },
+    {
+     "latin": null,
+     "arabic": "مرارة",
+     "english": "gallbladder; used a lot in an expression for frustration",
+     "t": "10:05"
+    },
+    {
+     "latin": null,
+     "arabic": "بفقع",
+     "english": "explodes (in the expression 'you made my gallbladder explode' = you frustrate me)",
+     "t": "10:16"
+    },
+    {
+     "latin": null,
+     "arabic": "بتجاهل",
+     "english": "ignore (he asked for the verb)",
+     "t": "16:32"
+    },
+    {
+     "latin": null,
+     "arabic": "كل شوي",
+     "english": "every little while",
+     "t": "18:21"
+    },
+    {
+     "latin": null,
+     "arabic": "آخر فترة",
+     "english": "lately, the last while",
+     "t": "21:18"
+    },
+    {
+     "latin": null,
+     "arabic": "أبرد",
+     "english": "colder / coldest (comparative of بارد)",
+     "t": "25:22"
+    },
+    {
+     "latin": null,
+     "arabic": "أعطيتيني",
+     "english": "you gave me (to a woman; he asked for the past tense)",
+     "t": "27:14"
+    },
+    {
+     "latin": null,
+     "arabic": "كمّل",
+     "english": "go on, continue (she said it with its meaning: 'كمل go on')",
+     "t": "32:08"
+    },
+    {
+     "latin": null,
+     "arabic": "عنيد",
+     "english": "stubborn (he did not know it; plural عنيدين at 35:08)",
+     "t": "34:09"
+    },
+    {
+     "latin": null,
+     "arabic": "عناد",
+     "english": "stubbornness",
+     "t": "35:13"
+    },
+    {
+     "latin": null,
+     "arabic": "أناني",
+     "english": "selfish (from أنا; he said أنانينة)",
+     "t": "35:39"
+    },
+    {
+     "latin": null,
+     "arabic": "مجانين",
+     "english": "crazy (plural of مجنون)",
+     "t": "36:44"
+    },
+    {
+     "latin": null,
+     "arabic": "خجول",
+     "english": "shy, timid (a trait; مستحي is a feeling)",
+     "t": "39:49"
+    },
+    {
+     "latin": null,
+     "arabic": "هادية",
+     "english": "quiet, also calm (he only knew calm)",
+     "t": "41:13"
+    },
+    {
+     "latin": null,
+     "arabic": "تلتقي",
+     "english": "she meets (he said بتلاقي)",
+     "t": "42:00"
+    },
+    {
+     "latin": null,
+     "arabic": "مؤدب",
+     "english": "polite (he forgot it)",
+     "t": "44:02"
+    },
+    {
+     "latin": null,
+     "arabic": "وقح",
+     "english": "rude (he forgot it)",
+     "t": "50:33"
+    },
+    {
+     "latin": null,
+     "arabic": "الإشي المفضل عندي",
+     "english": "my favorite thing (he said إشي المفضل عن)",
+     "t": "55:02"
+    },
+    {
+     "latin": null,
+     "arabic": "باير",
+     "english": "lame (he did not remember it; they agreed to delete it)",
+     "t": "56:28"
+    },
+    {
+     "latin": null,
+     "arabic": "أهبل",
+     "english": "stupid, silly (masculine of هبلة; he forgot it)",
+     "t": "57:45"
+    }
+   ],
+   "coverage": "No CHAT lines; no echo-candidates file exists for this date. Latin-letter Arabic: 08:11-09:08 and 11:03-13:56. English-only: 10:10-11:00 (gallbladder), 27:53-29:55 (flashcard upload). Break 19:13-20:45. Engine mishearings: 03:05 'ثلاث لـ علي' = تلات ليالي; 06:13 عاجل = مستعجل; 08:54 Amal 'Ford' unclear; 09:25 mabara = ما بعرف; 12:47 'akaret enno adi' = فكرت إنه عادي; 16:51 'هل أجو النظرات' unreadable; 18:13 and 22:15 'كم مرة' = كمان مرة; 23:34 ورشة = وجع; 31:51 ماجد and 32:30-32:47 garbled; 33:37 سري = صريح; 34:52 كللتي = كل عيلتي; 35:02-35:23 أنين/أنيدين = عنيد/عنيدين; 42:02 هذا = حدا; 45:55 'بعتي مااها' = بحكي معها; 48:43 Amal 'كنت بدف' = كنت بعرف; 51:33 أسعاب = يعصب; 52:14 رسول = كسول; 58:34 romantic = مع السلامة. echo: Man = ما (11:47); echo: обычно = عادةً (21:00); echo: sajol = خجول (39:50); echo: نصة صفات = من هدول الصفات (30:12); echo: شلوف حالك بيوم = بتشوف حالك فيهم (30:44); echo: كتير وشة = كتير أشياء (22:56); echo: تشرفك = بشوفك (58:30). Names (كندي, البتراء at 12:51 and 43:59) not flagged. / Gap 19:10-20:45 (pause). Latin-transliterated stretches 08:11-14:00 (engine). Unclear and not scored: 03:39 ندورت, 16:51 هل أجو النظرات, 23:05-23:37 ورشة/أشن, 27:02 بالرتبة, 31:51 ماجد, 32:30-32:47, 34:36-34:52 كللت, 38:57-39:07 'liar' exchange, 52:14 رسول (probably engine for كسول). 21:00 engine wrote Russian обычно = عادة. 09:08 لازم جراحة has no verb but she gave none (GR-27). Names بتراء / kanadi not flagged.",
+   "notes": [
+    "timings: anees-20261210-recall-medi-seg117: page/engine offset spread 274.07s; anees-20261210-recall-medi: page/engine offset spread 0.12s",
+    "grammar: 4 of the 27 slips are in rules no counter can see his right uses of (the console's Unscored rules, e.g. B18); they are listed and counted as slips but left out of grammar.pct.",
+    "one ledger (LS-11): 1 moment(s) where two judges disagreed were settled by the existing rules: 41:57 Word Bank said right, Amal said no to that word: her no counts.",
+    "1 moment(s) wait for Medi (counted as before until he picks): 39:24."
+   ],
+   "page": "lessons/2026-12-10.html",
+   "detail": "data/lessons/2026-12-10.json",
+   "rehear": {
+    "status": "pending",
+    "since": "2026-12-11",
+    "label": "Second listen: pending",
+    "tip": "The second AI listen of your microphone (Gemini) has not been run for the transcript of this lesson yet. The transcript is ElevenLabs only."
+   },
+   "counts": {
+    "turns": 952,
+    "chat_lines": 0,
+    "vocab_errors": 17,
+    "vocab_correct": 267,
+    "grammar_errors": 27,
+    "grammar_not_counted": 0,
+    "vocab_errors_split": {
+     "wrong": 6,
+     "half": 5,
+     "off_list": 6
+    }
+   },
+   "ledger": {
+    "file": "data/lesson-work/ledger/2026-12-10.json",
+    "marks": 565,
+    "conflicts": 2,
+    "resolved": 1,
+    "needs_medi": 1,
+    "mode": "on",
+    "items": [
+     {
+      "id": "C1q-a90999816e",
+      "kind": "C1q",
+      "t": 2363.52,
+      "mmss": "39:24",
+      "line": "اه، شـ- مستحي.",
+      "question": "Was «مستحي» wrong here?",
+      "options": [
+       "wrong",
+       "other",
+       "none"
+      ],
+      "now": "once, as the slip (one utterance, one judgment, WS-39), until Amal answers",
+      "also": [],
+      "a": {
+       "by": "word-bank",
+       "verdict": "right",
+       "word": "مستحي.",
+       "word_key": "meste7i"
+      },
+      "b": {
+       "by": "readers",
+       "verdict": "wrong",
+       "wrong": "مستحي",
+       "fix": "خجول",
+       "bucket": null,
+       "signal": "prompt-then-fix"
+      },
+      "ask": "amal"
+     }
+    ]
+   },
+   "release": {
+    "status": "not verified",
+    "reasons": [
+     "reader agreement: pass 1 44.7 %; 2 consecutive passes at >= 95 % are needed",
+     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3516 s) compared with a second model",
+     "checks: 4 scored rows need an audio or human check (2 words, 2 grammar)"
+    ],
+    "agreement": {
+     "status": "withheld",
+     "passes": [
+      {
+       "pass": 1,
+       "r1": 81,
+       "r2": 64,
+       "agreed": 38,
+       "disputed": 47,
+       "agreement_pct": 44.7
+      }
+     ],
+     "between": [],
+     "threshold_pct": 95.0
+    },
+    "asr": {
+     "model_compared_excerpts": 0,
+     "model_compared_s": 0,
+     "lesson_s": 3516.0,
+     "human_listened_s": 0,
+     "reviewed": false
+    }
+   },
+   "coverage_by_person": {
+    "Medi": {
+     "_lesson_s": 3516.0,
+     "first_t": 119.14,
+     "last_t": 3513.7,
+     "missing": [],
+     "holes": [],
+     "missing_s": 0,
+     "hole_s": 0,
+     "covered_pct": 100.0
+    },
+    "Amal": {
+     "_lesson_s": 3516.0,
+     "first_t": 93.56,
+     "last_t": 3512.37,
      "missing": [],
      "holes": [],
      "missing_s": 0,

@@ -1,5 +1,5 @@
 {
- "built": "2026-12-05",
+ "built": "2026-12-10",
  "patterns": [
   {
    "id": "p-present-no-b",
@@ -30,7 +30,8 @@
     "FA-35e0f441",
     "FA-f9b6268c",
     "FA-081b6b09",
-    "FA-baf49155"
+    "FA-baf49155",
+    "FA-b0396e8b"
    ]
   },
   {
@@ -190,6 +191,29 @@
     "FA-b8c470fa",
     "FA-b8a2dd39",
     "FA-aea61310"
+   ]
+  },
+  {
+   "id": "p-el-dropped-after-fi-place",
+   "kind": "grammar",
+   "bucket": "D5",
+   "tier": null,
+   "title": "el- dropped on the known place/thing after fi / la (fi madrase -> fi el-madrase, fi injleezi -> fi el-injleezi, la 5areef -> la-el-5areef)",
+   "wrong": "fi madrase / la 5areef",
+   "right": "fi el-madrase / la-el-5areef",
+   "wrong_arabic": "في مدرسة / لـ خريف",
+   "right_arabic": "في المدرسة / للخريف",
+   "wrong_arabizi": null,
+   "right_arabizi": null,
+   "why": "After fi he leaves el- off a place everyone means (school), and Levantine says fi el-madrase / bil-madrase.",
+   "english": "because the kids are always in school",
+   "rows": [
+    "FA-7ad77653",
+    "FA-2a2d94b7",
+    "FA-92079e93",
+    "FA-12457c34",
+    "FA-b269f2d7",
+    "FA-6eb78130"
    ]
   },
   {
@@ -428,27 +452,6 @@
    ]
   },
   {
-   "id": "p-el-dropped-after-fi-place",
-   "kind": "grammar",
-   "bucket": "D5",
-   "tier": null,
-   "title": "el- dropped on the known place/thing after fi / la (fi madrase -> fi el-madrase, fi injleezi -> fi el-injleezi, la 5areef -> la-el-5areef)",
-   "wrong": "fi madrase / la 5areef",
-   "right": "fi el-madrase / la-el-5areef",
-   "wrong_arabic": "في مدرسة / لـ خريف",
-   "right_arabic": "في المدرسة / للخريف",
-   "wrong_arabizi": null,
-   "right_arabizi": null,
-   "why": "After fi he leaves el- off a place everyone means (school), and Levantine says fi el-madrase / bil-madrase.",
-   "english": "because the kids are always in school",
-   "rows": [
-    "FA-7ad77653",
-    "FA-2a2d94b7",
-    "FA-92079e93",
-    "FA-12457c34"
-   ]
-  },
-  {
    "id": "p-habit-ykoon-no-b",
    "kind": "grammar",
    "bucket": "B8",
@@ -610,6 +613,26 @@
    ]
   },
   {
+   "id": "p-zakar-for-tzakkar",
+   "kind": "vocab",
+   "bucket": null,
+   "tier": 2,
+   "title": "zakart (I mentioned) for 'I remembered' (-> tzakkaret)",
+   "wrong": "ana zakart tmaneen bil-mie",
+   "right": "ana tzakkaret tmaneen bil-mie",
+   "wrong_arabic": "أنا ذكرت ثمانين بالمية",
+   "right_arabic": "أنا تذكرت ثمانين بالمية",
+   "wrong_arabizi": null,
+   "right_arabizi": "Ana tzakkaret",
+   "why": "He meant 'I remembered 80 percent' but said zakart (I mentioned); you said 'exactly, excellent', so we are not sure you heard it.",
+   "english": "I remembered eighty percent.",
+   "rows": [
+    "FA-0fedd936",
+    "FA-a01c9be5",
+    "FA-077f4a92"
+   ]
+  },
+  {
    "id": "p-msa-tum-ending",
    "kind": "grammar",
    "bucket": "B5",
@@ -759,25 +782,6 @@
    "rows": [
     "FA-63219560",
     "FA-3e3e39b0"
-   ]
-  },
-  {
-   "id": "p-zakar-for-tzakkar",
-   "kind": "vocab",
-   "bucket": null,
-   "tier": 2,
-   "title": "zakart (I mentioned) for 'I remembered' (-> tzakkaret)",
-   "wrong": "ana zakart tmaneen bil-mie",
-   "right": "ana tzakkaret tmaneen bil-mie",
-   "wrong_arabic": "أنا ذكرت ثمانين بالمية",
-   "right_arabic": "أنا تذكرت ثمانين بالمية",
-   "wrong_arabizi": null,
-   "right_arabizi": "Ana tzakkaret",
-   "why": "He meant 'I remembered 80 percent' but said zakart (I mentioned); you said 'exactly, excellent', so we are not sure you heard it.",
-   "english": "I remembered eighty percent.",
-   "rows": [
-    "FA-0fedd936",
-    "FA-a01c9be5"
    ]
   },
   {
@@ -931,6 +935,25 @@
    "rows": [
     "FA-622f7da5",
     "FA-f079b581"
+   ]
+  },
+  {
+   "id": "p-she-form-for-he-form",
+   "kind": "grammar",
+   "bucket": "B18",
+   "tier": null,
+   "title": "She-form verb for a he/it subject (el-jarraa7 bitfakker -> bifakker, ba6ni wajja3at -> ba6ni wajja3ni)",
+   "wrong": "el-jarraa7 bitfakker / (ba6ni) wajja3at kteer",
+   "right": "el-jarraa7 bifakker / ba6ni wajja3ni kteer",
+   "wrong_arabic": "الجراح بتفكر / بطني وجعات كتير",
+   "right_arabic": "الجراح بيفكر / بطني وجعني كتير",
+   "wrong_arabizi": null,
+   "right_arabizi": null,
+   "why": "The surgeon and the stomach are both masculine, but he puts the verb in the she-form (and leaves off -ni, me, on the stomach one).",
+   "english": "the surgeon thinks that I... / my stomach hurt me a lot",
+   "rows": [
+    "FA-229af068",
+    "FA-72a75b4c"
    ]
   },
   {
@@ -2677,6 +2700,132 @@
    "english": "a big house",
    "rows": [
     "FA-d768ba02"
+   ]
+  },
+  {
+   "id": "p-bi-dropped-at-night",
+   "kind": "grammar",
+   "bucket": "D1",
+   "tier": null,
+   "title": "bi- dropped in 'at night' (ba3dain el-lail -> ba3dain bil-lail)",
+   "wrong": "ba3dain el-lail",
+   "right": "ba3dain bil-lail",
+   "wrong_arabic": "بعدين الليل",
+   "right_arabic": "بعدين بالليل",
+   "wrong_arabizi": null,
+   "right_arabizi": "Billail",
+   "why": "For 'at night' he says el-lail (the night) with no bi- in front, and your sheet has billail.",
+   "english": "then at night I...",
+   "rows": [
+    "FA-c55b8605"
+   ]
+  },
+  {
+   "id": "p-kunet-for-sarli",
+   "kind": "grammar",
+   "bucket": "B17",
+   "tier": null,
+   "title": "kunet (I was) for 'I have been' (ana kunet mareed -> sarli mareed)",
+   "wrong": "ana kunet mareed",
+   "right": "sarli mareed",
+   "wrong_arabic": "أنا كنت مريض",
+   "right_arabic": "صارلي مريض",
+   "wrong_arabizi": null,
+   "right_arabizi": null,
+   "why": "For 'I have been sick for more than a year' he says kunet (I was), and a thing still going on takes sarli.",
+   "english": "I have been sick for more than a year",
+   "rows": [
+    "FA-adcc8031"
+   ]
+  },
+  {
+   "id": "p-biwajje3-for-waja3",
+   "kind": "vocab",
+   "bucket": null,
+   "tier": 2,
+   "title": "biwajje3 (it hurts) used for the noun 'pain' (dawa biwajje3 -> dawa waja3)",
+   "wrong": "dawa biwajje3",
+   "right": "dawa waja3",
+   "wrong_arabic": "دواء بوجع",
+   "right_arabic": "دوا وجع",
+   "wrong_arabizi": null,
+   "right_arabizi": "Dawa waja3",
+   "why": "For 'pain medicine' he uses the verb (it hurts) where the noun waja3 (pain) belongs; you fixed the same mix-up later in the lesson.",
+   "english": "I take pain medicine",
+   "rows": [
+    "FA-a1a6d13f"
+   ]
+  },
+  {
+   "id": "p-basma3-3ala-for-la",
+   "kind": "grammar",
+   "bucket": "D2",
+   "tier": null,
+   "title": "basma3 + 3ala instead of la- (asma3 3ala jismi -> asma3 la-jismi)",
+   "wrong": "asma3 3ala jismi",
+   "right": "asma3 la-jismi",
+   "wrong_arabic": "أسمع على جسمي",
+   "right_arabic": "أسمع لجسمي",
+   "wrong_arabizi": null,
+   "right_arabizi": "Ana basma3 la-",
+   "why": "For 'listen to' he uses 3ala, and your sheet has basma3 la-; you heard jismi as ismi, so the preposition never got fixed.",
+   "english": "listen to my body",
+   "rows": [
+    "FA-4714a0ea"
+   ]
+  },
+  {
+   "id": "p-iyyaa-missing-after-gave",
+   "kind": "grammar",
+   "bucket": "D6",
+   "tier": null,
+   "title": "iyyaa (it) missing after 'you gave me' (kul shi 3ataiteeni -> kul shi 3ataiteeni iyyaa)",
+   "wrong": "kul shi inti 3ataiteeni",
+   "right": "kul shi inti 3ataiteeni iyyaa",
+   "wrong_arabic": "كل شي إنت آتيني",
+   "right_arabic": "كل شي إنتي أعطيتيني إياه",
+   "wrong_arabizi": null,
+   "right_arabizi": null,
+   "why": "In 'everything you gave me' he leaves off iyyaa (it), the word that points back to 'everything'; you fixed only the verb.",
+   "english": "I finished everything you gave me",
+   "rows": [
+    "FA-4a9d362c"
+   ]
+  },
+  {
+   "id": "p-he-for-she-pronoun",
+   "kind": "grammar",
+   "bucket": "A12",
+   "tier": null,
+   "title": "huwwe + he-verb while talking about a woman (huwwe bikoon -> heyye bitkoon)",
+   "wrong": "huwwe bikoon",
+   "right": "heyye bitkoon",
+   "wrong_arabic": "هو بيكون",
+   "right_arabic": "هي بتكون",
+   "wrong_arabizi": null,
+   "right_arabizi": null,
+   "why": "The sentence is about 'she', but he switches to huwwe and the he-verb; you answered with the word he needed (khajoole).",
+   "english": "whenever she is (shy)",
+   "rows": [
+    "FA-489e2fe4"
+   ]
+  },
+  {
+   "id": "p-i-past-for-she-past",
+   "kind": "grammar",
+   "bucket": "B5",
+   "tier": null,
+   "title": "I-past used for 'she did' (khateebti lamma iltaqeit -> lamma iltaqat)",
+   "wrong": "lamma iltaqeit",
+   "right": "lamma iltaqat",
+   "wrong_arabic": "لما التقيت",
+   "right_arabic": "لما التقت",
+   "wrong_arabizi": null,
+   "right_arabizi": null,
+   "why": "The subject is his fiancee (she), but he uses the I-form of the past verb; the she-form ends in -at.",
+   "english": "when she met my friends",
+   "rows": [
+    "FA-9e48d9d1"
    ]
   }
  ],
