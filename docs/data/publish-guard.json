@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-11T18:20:46-08:00",
+ "updated": "2026-12-11T18:27:50-08:00",
  "result": "pass",
- "source": "hourly: tutor refresh",
- "checked_commit": "3014bd25f516",
- "secs": 302.8,
+ "source": "hourly: 1 local commit(s)",
+ "checked_commit": "0483d64ac0f1",
+ "secs": 309.6,
  "checks": [
   {
    "id": "step_failures",
    "required": true,
-   "ok": false,
+   "ok": true,
    "secs": 0.0,
    "what": "no build step failed in this run",
-   "detail": "apply_amal_audit_rulings.py exit 1: requests.exceptions.SSLError: HTTPSConnectionPool(host='yljcbdxvnkfrwvelypfu.supabase.co', port=443): Max retries exceeded with url: /rest/v1/amal_rules?select=%2A&source=eq.review&order=created_at.as (open since 2026-12-08T18:22, tutor)"
+   "detail": "no build step failed (this run or an earlier one)"
   },
   {
    "id": "clean_tree",
    "required": true,
    "ok": true,
-   "secs": 0.1,
+   "secs": 0.2,
    "what": "what is checked is exactly what gets published",
    "detail": "nothing uncommitted under docs, data/full-audit-2026-09-26.json, data/accuracy, RULE-BOOK.md, data/lesson-work/ledger, data/lesson-work/ledger-amal.json"
   },
@@ -25,7 +25,7 @@
    "id": "json_data",
    "required": true,
    "ok": true,
-   "secs": 4.7,
+   "secs": 3.2,
    "what": "every docs/data JSON file parses and has its shape",
    "detail": "222 JSON files parse"
   },
@@ -33,7 +33,7 @@
    "id": "rule_registry",
    "required": true,
    "ok": true,
-   "secs": 3.0,
+   "secs": 0.5,
    "what": "every correction is a registry entry whose rule is proven: code + a guard test, or the readers' brief + a real moment (RULES.md S6, rules/registry.json)",
    "detail": "rule_registry: OK - 286 rules: enforced 194 (code 185, brief 9), written 72, moment-only 12, needs Medi 0, superseded 8"
   },
@@ -65,7 +65,7 @@
    "id": "taught_words_cross_check",
    "required": true,
    "ok": true,
-   "secs": 1.5,
+   "secs": 1.2,
    "what": "every Tutor new word of a lesson is in its taught words (or says why not); no off-lesson window hides Amal teaching",
    "detail": "35 lesson type read(s) cover their Tutor new words; no off-lesson window has Amal teaching"
   },
@@ -73,7 +73,7 @@
    "id": "lesson_ledger",
    "required": true,
    "ok": true,
-   "secs": 14.6,
+   "secs": 11.9,
    "what": "LS-11 one lesson ledger: every number on Lessons, Word Bank and Grammar is a count over the marked transcript; every producer item is one mark; every disagreement is settled by a rule or listed for Medi",
    "detail": "ledger: OK"
   },
@@ -81,7 +81,7 @@
    "id": "accuracy_gates",
    "required": true,
    "ok": true,
-   "secs": 2.7,
+   "secs": 14.1,
    "what": "Lessons, Word Bank, Grammar and the audit agree; verified only above the 95% agreement bar",
    "detail": "accuracy check: OK"
   },
@@ -89,7 +89,7 @@
    "id": "check_numbers",
    "required": true,
    "ok": true,
-   "secs": 5.8,
+   "secs": 15.9,
    "what": "every number shown on every page is recomputed from raw and matches",
    "detail": "numbers: OK 1549 checks"
   },
@@ -97,7 +97,7 @@
    "id": "check_rules",
    "required": true,
    "ok": true,
-   "secs": 10.8,
+   "secs": 45.7,
    "what": "the standing rules (RULES.md + Medi's rules) hold in the data (worker D, eng-audit-d)",
    "detail": "...6 checked) | PASS block  AMAL-onsite         0  Amal's pages and Tutor data link only to Anees itself (no claude.ai, Google Docs/Drive or other login-only site)"
   },
@@ -105,7 +105,7 @@
    "id": "check_pages",
    "required": true,
    "ok": true,
-   "secs": 20.2,
+   "secs": 27.8,
    "what": "page health: links, audio clips, no blank numbers (worker F)",
    "detail": "pages OK: 99 pages, every link, data file and clip resolves (0 references to unpublished clips play from the full lesson recording)"
   },
@@ -113,7 +113,7 @@
    "id": "arabizi_gaps",
    "required": true,
    "ok": true,
-   "secs": 3.0,
+   "secs": 7.6,
    "what": "no Arabic-only word on the error cards (RULES.md S1)",
    "detail": "arabizi gaps on error cards and transcript lines: 0 words, 0 uses"
   },
@@ -121,7 +121,7 @@
    "id": "recordings_complete",
    "required": true,
    "ok": true,
-   "secs": 1.8,
+   "secs": 2.0,
    "what": "freshness: every recording of every lesson in the raw archive (ANEES_RAW) is transcribed - none dropped (rule TR-17)",
    "detail": "recordings: every recording of every lesson is transcribed"
   },
@@ -129,9 +129,9 @@
    "id": "tests_py",
    "required": true,
    "ok": false,
-   "secs": 233.2,
+   "secs": 177.9,
    "what": "fast offline tests on the committed data (no network, no paid API)",
-   "detail": "timed out after 180 s"
+   "detail": "timed out after 168 s"
   },
   {
    "id": "tests_node",
@@ -183,8 +183,7 @@
   }
  ],
  "warnings": [
-  "step_failures: apply_amal_audit_rulings.py exit 1: requests.exceptions.SSLError: HTTPSConnectionPool(host='yljcbdxvnkfrwvelypfu.supabase.co', port=443): Max retries exceeded with url: /rest/v1/amal_rules?select=%2A&source=eq.review&order=created_at.as (open since 2026-12-08T18:22, tutor)",
-  "tests_py: timed out after 180 s",
+  "tests_py: timed out after 168 s",
   "tests_node: not run: the guard used its 300 s budget",
   "rehear_rows: not run: the guard used its 300 s budget",
   "review_freshness: not run: the guard used its 300 s budget",
@@ -201,6 +200,6 @@
   "secs": 6.3,
   "commits_waiting": ""
  },
- "blocks_before_this_pass": 2,
+ "blocks_before_this_pass": 0,
  "note": "Written only when every required check passed, right before the push. When a check fails the hourly job does not publish, so this page keeps showing the last pass until the next one; the reason for a block is in the hourly log (C:/dev/anees/data/lessons/hourly.log) and in data/publish-guard/state.json on the PC, and appears here as \"last block\" once a later run passes."
 }
