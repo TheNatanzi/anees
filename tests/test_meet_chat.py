@@ -12,6 +12,10 @@ import rehear_apply as RA              # noqa: E402
 import word_coverage as WC             # noqa: E402
 
 FIRST_CHAT = "2026-09-14"              # the first lesson whose page carries the Meet chat (earlier pages had none)
+# Lessons with NO Meet chat to merge (checked below against the raw folder and Drive, so a missed merge still fails):
+# 2026-12-10 was loaded from Recall tracks only; no host Meet recording or chat transcript ever reached Drive
+# (checked 2026-12-12, two days after the lesson), so its page legitimately has no chat lines.
+NO_MEET_CHAT = {"2026-12-10"}
 
 
 def lesson(date):
@@ -31,8 +35,15 @@ def test_pg_47_meet_chat_is_in_the_transcript_in_its_own_colour(tmp_path):
     assert any("el-yoam yoam el-5amees" in u["text"] for u in chat)
     # every published lesson page from the first chat lesson on carries chat lines (10-08 had none until 2026-10-10)
     dates = sorted(f[:-5] for f in os.listdir(os.path.join(ROOT, "docs", "lessons")) if re.fullmatch(r"20\d\d-\d\d-\d\d\.html", f))
-    empty = [x for x in dates if x >= FIRST_CHAT and not any(u["who"] == "chat" for u in lesson(x)["turns"])]
+    empty = [x for x in dates if x >= FIRST_CHAT and not any(u["who"] == "chat" for u in lesson(x)["turns"])
+             and x not in NO_MEET_CHAT]
     assert not empty, "lessons with no Meet chat line: %s" % empty
+    # an exempt lesson really has no chat to merge: no chat marker in its raw folder, no host recording with her chat in Drive
+    raw = os.environ.get("ANEES_RAW")
+    recs = H.meet_recordings(H.DRIVE) if H.DRIVE.exists() else []
+    for x in NO_MEET_CHAT:
+        assert not (raw and os.path.exists(os.path.join(raw, x, "meet-chat-transcript.txt"))), x
+        assert not any(r[2] == x and H.chat_has_tutor(r[0]) for r in recs), "%s now has a Meet chat: un-exempt it" % x
 
     # 2. chat rows are never his speech: word_coverage.report reads his spoken lines only
     rows = WC.report("2026-10-08")
