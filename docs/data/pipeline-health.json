@@ -2,8 +2,8 @@
  "about": "Is the hourly robot publishing? Written by scripts/pipeline_health.py (publish guard + hourly job); read by js/stale.js. stalled = no hourly publish for more than 2 h while work waits.",
  "last_publish_utc": "2026-12-15T02:04:07Z",
  "last_publish_sha": "186df5348f026c4a06b306d3f2ce6dd6b1966ed3",
- "last_block_reason": "review_done: no finished review (settled audit) for 2026-12-14; lesson_type_read: type not read yet (LS-01: the same-day reader, review_lesson.py step 2b, writes data/lesson-work/lesson-types/<date>.json): 2026-12-14; check_rules: exit 1: ... pinned runs use the pinned model (1522 checked) | PASS block AI-paid-logged 0 Every paid AI call since 2026-09-28 has a run line (828 checked) | PASS bloc...",
- "last_block_utc": "2026-12-16T02:10:13Z",
+ "last_block_reason": "review_done: no finished review (settled audit) for 2026-12-14; lesson_type_read: type not read yet (LS-01: the same-day reader, review_lesson.py step 2b, writes data/lesson-work/lesson-types/<date>.json): 2026-12-14; lesson_ledger: exit 1: 2026-12-10: Word Bank audit has 264 Correct, the ledger 263 | 2026-12-14: Word Bank audit has 273 Correct, the ledger 271 | ledger: FAIL 26 problem(s); accu...",
+ "last_block_utc": "2026-12-16T02:22:06Z",
  "first_block_reason": "lesson_coverage: 1 gap(s): 2026-12-14 missing from: grammar-console.json (Grammar); review_done: no finished review (settled audit) for 2026-12-14; lesson_type_read: type not read yet (LS-01: the same-day reader, review_lesson.py step 2b, writes data/lesson-work/lesson-types/<date>.json): 2026-12-14; lesson_ledger: exit 1: Grammar page B2: 92 uses, the ledgers 95 | Grammar page B5: 578 uses, th...",
  "blocked_since_utc": "2026-12-15T02:20:26Z",
  "open_failures": [
@@ -11,11 +11,11 @@
  ],
  "pending": [
   "1 open failure(s): refresh:2026-12-14",
-  "4 blocked push(es) since the last publish",
+  "5 blocked push(es) since the last publish",
   "second listen not applied: 2026-10-26, 2026-11-16, 2026-11-24, 2026-11-28, 2026-11-30, 2026-12-01, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-10, 2026-12-14"
  ],
- "hours_since_publish": 24.1,
+ "hours_since_publish": 24.3,
  "stalled": true,
- "generated_at": "2026-12-16T02:10:13Z",
- "plain_reason": "review_done: no finished review (settled audit) for 2026-12-14; lesson_type_read: type ..."
+ "generated_at": "2026-12-16T02:22:13Z",
+ "plain_reason": "the lesson ledger check failed"
 }
