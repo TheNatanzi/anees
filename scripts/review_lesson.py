@@ -616,13 +616,19 @@ def main():
     rc = py(os.path.join(HERE, "build_tutor_data.py"), check=False).returncode
     if rc:
         failures.append(f"build_tutor_data.py exit {rc}"); log("FAILED build_tutor_data.py exit", rc)
+    # 7d PG-48: English under every line on her cards. The steps above rewrite docs/data/amal-*.json (new card lines), but only
+    # the hourly Tutor refresh rebuilt docs/data/tutor-line-en.json: 2026-12-16 the 12-14 / 12-16 reviews added 75 card lines
+    # after the 18:04 refresh, coverage fell to 94% and test_pg_48 failed the publish guard. New lines only; a failed batch
+    # leaves those lines for the next run (never blocks).
+    py(os.path.join(HERE, "translate_lines.py"), "tutor", check=False)
     # 8 git: the local commit is kept either way (nothing lost); the push goes through the publish guard, and only when
     # nothing above failed (scripts/publish_guard.py; Medi decision 7, 2026-09-29)
     if not a.dry_run:
         subprocess.run(["git", "add", "-A", "data/full-audit-2026-09-26.json", "plan/FULL-AUDIT-2026-09-26.md", "docs", "data/lesson-work/full-audit",
                         "data/lesson-work/amal-new-words", "data/lesson-work/amal-new-words-verdicts.json", "data/lesson-work/lesson-types",
                         "data/lesson-work/taught-words-verdicts.json",   # AM-19 verdicts: were never committed (2026-11-16)
-                        "data/lesson-work/tutor-grammar"], cwd=REPO)
+                        "data/lesson-work/tutor-grammar",
+                        "data/lesson-work/translations"], cwd=REPO)   # PG-40 / PG-48 English caches (the lesson's and her cards')
         subprocess.run(["git", "commit", "-q", "-m", f"Same-day review {d}: two readers + third reader, pages fed, Amal's items\n\nCo-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>"], cwd=REPO)
         if failures:
             log("NOT PUSHED:", "; ".join(failures))
