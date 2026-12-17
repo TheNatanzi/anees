@@ -1,7 +1,7 @@
 {
  "about": "Rows two AIs disagree on (Claude readers: a mistake Amal signalled; Codex, listening to an independent transcription of the audio: not so, or cannot tell). Built by scripts/codex_rejudge.py. Amal answers on the Tutor page; her 'Correction is correct' makes the row a scored mistake, her reason drops it (scripts/apply_amal_audit_rulings.py).",
- "built": "2026-12-16T19:10:19-08:00",
- "count": 29,
+ "built": "2026-12-16T20:15:09-08:00",
+ "count": 31,
  "items": [
   {
    "id": "verify:FA-d11dd16d",
@@ -611,6 +611,48 @@
    "codex_verdict": "unsure",
    "audio": "lessons/2026-12-14/audio/lesson.mp3#t=1232,1264",
    "sec": 1242.0
+  },
+  {
+   "id": "verify:FA-9b72e517",
+   "uid": "FA-9b72e517",
+   "date": "2026-12-16",
+   "t": "16:17",
+   "t_amal": "16:19",
+   "kind": "vocab-A",
+   "bucket": null,
+   "tier": 2,
+   "medi_said": "Noon is ta-- ta-riban? ... No, ta-riban is almost. Noon is... qareeb? Qareeb.",
+   "amal_said": "أديبن. ... تأ أديبن.",
+   "chat": "ra7 arawwe7 2areeban",
+   "wrong": "qareeb",
+   "right": "قريباً (2areeban)",
+   "english": "I'll go home soon",
+   "readers_say": "For 'soon' (engine wrote 'Noon') he offered qareeb; the tutor gave 2areeban (sheet: 'soon | Qareeban | قريباً'); he had first wondered about ta2riban.",
+   "codex_says": "The transcriptions do not reliably distinguish قريب، قريباً and تقريباً. The tutor’s «I heard you said تأريبا» suggests clarification, but does not establish the claimed قريب → قريباً correction.",
+   "codex_verdict": "unsure",
+   "audio": "lessons/2026-12-16/audio/lesson.mp3#t=967,1000",
+   "sec": 977.0
+  },
+  {
+   "id": "verify:FA-40ca333d",
+   "uid": "FA-40ca333d",
+   "date": "2026-12-16",
+   "t": "43:22",
+   "t_amal": "43:25",
+   "kind": "vocab-A",
+   "bucket": null,
+   "tier": 1,
+   "medi_said": "لما بتواجه ... إشي، بتواجه صغير إشي،",
+   "amal_said": "تتوجع.",
+   "chat": "lamma btetwajja3 ishi s8eer",
+   "wrong": "بتواجه",
+   "right": "بتتوجع",
+   "english": "when she gets hurt by something small",
+   "readers_say": "He said 'faces' for 'gets hurt'; the tutor said تتوجع right after (sheet: 'i get hurt | Ana batwajja3'); may be the engine mishearing btetwajja3.",
+   "codex_says": "Both speakers’ words are transcribed as forms of «تتوجه/بتوجه», so the evidence cannot establish that the student chose the verb ‘face’. The tutor’s brief echo could address pronunciation, which would not qualify.",
+   "codex_verdict": "unsure",
+   "audio": "lessons/2026-12-16/audio/lesson.mp3#t=2592,2626",
+   "sec": 2602.0
   }
  ],
  "answered": [

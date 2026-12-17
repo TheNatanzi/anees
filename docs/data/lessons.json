@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:38:26-08:00",
+ "updated": "2026-12-16T20:33:14-08:00",
  "method": "    python scripts/build_lessons_page_data.py            -> docs/data/lessons.json + docs/data/lessons/<date>.json\n    python scripts/build_lessons_page_data.py --dump D   -> print a condensed transcript of lesson D (for reading)\n\nEverything is on the LESSON CLOCK = the audio the lesson page plays (docs/lessons/<date>/audio/...).\nWord timings come from the raw engine files, put on that clock by calibrating against the page itself:\nevery page line carries data-t (its first word's time on the page audio) and data-row\n(<source>:row:<index into that source's Scribe words>), so offset = data-t - words[index].start, which is\nconstant per track (checked: spread < 0.02 s).\n\nSources per lesson (C:/dev/anees/data/lessons/<date>/):\n  per-speaker Scribe (scribe_Medi.json / scribe_Amal.json [+ scribe_Amal_seg33.json on 09-15])  09-11 .. 09-23 except 09-18\n  one diarized Scribe (scribe.json), speaker taken from the page line each word falls in         09-18\n  words_labeled.json (already on the lesson clock, speaker labelled)                              08-25, 09-04, 09-05\n  nothing with word timings (page has line start times only)                                       09-10 -> timing metrics null\n  + data/backfill/gapfill/<date>/gapfill_<side>.json: a side whose track was empty, recovered from the mixed Meet\n    recording or the person's own late-transcribed track (scripts/fill_meet_gaps.py); its lines join the turns tagged\n    gap_fill + source (+ from_meet for Meet lines), its words join the timings.\n\nWord scores run the Word Bank page's own JS (scripts/lessons_page_node.cjs) so they count exactly like it.\nGrammar mistakes = the 2026-09-24 hand sweep (data/grammar-sweep-2026-09-24.json), speaking rows in an\napproved bucket (docs/data/grammar-buckets.json) + unfiled rows in NEW-B18 (approved as B18).\nGrammar uses = docs/data/grammar-usage.json (owned by another worker; read at build time).\nLesson types are Claude's reading of each lesson (LESSON_TYPES by hand, else the same-day reader's\ndata/lesson-work/lesson-types/<date>.json - LS-01), marked type_source 'claude-read'.\nNo paid APIs, nothing re-transcribed. Missing data -> null + a note, never a guess.",
  "definitions": {
   "start_local": "When the recording started, local time with offset. From the Meet recording's tracks.json, its folder name, or source.json. Null if none of these exist.",
@@ -21145,9 +21145,9 @@
     "verified_pct": null
    },
    "grammar": {
-    "uses": 264,
+    "uses": 253,
     "mistakes": 24,
-    "pct": 92.0,
+    "pct": 91.7,
     "estimate": false,
     "scored_mistakes": 21,
     "unscored_mistakes": 3,
@@ -21157,19 +21157,20 @@
     "denominator": {
      "valid": false,
      "reasons": [
-      "6 slips are in rules the counter found 0 uses of in this lesson",
-      "6 rules have more slips than counted uses (A11, A17, A18, A24, A5, B18)"
+      "8 slips are in rules the counter found 0 uses of in this lesson",
+      "7 rules have more slips than counted uses (A11, A17, A18, A24, A5, B12, B18)"
      ],
-     "uses": 248,
+     "uses": 233,
      "slips": 24,
      "slips_latin": 4,
-     "slips_in_zero_use_rules": 6,
+     "slips_in_zero_use_rules": 8,
      "rules_slips_over_uses": [
       "A11",
       "A17",
       "A18",
       "A24",
       "A5",
+      "B12",
       "B18"
      ]
     },
@@ -21496,7 +21497,7 @@
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-12-14.json",
-    "marks": 607,
+    "marks": 611,
     "conflicts": 7,
     "resolved": 2,
     "needs_medi": 1,
@@ -21612,47 +21613,209 @@
     "timing": "engine"
    },
    "duration_min": 65.9,
-   "type": "free-speak",
-   "review_mode": null,
-   "type_why": "Not read yet: default until the same-day reader (review_lesson.py, scripts/lesson_type_read.py) reads this lesson. The publish guard blocks while this shows.",
+   "type": "review-words",
+   "review_mode": "speaking",
+   "type_why": "Mostly a review of the feelings and states words (about 40 of 64 min): she gives English and he says the Arabic, e.g. 16:34 'تتذكر شو يعني stressed؟', 47:08 'بتتذكر شو يعني grumpy, agitated', 50:49 'شو sleepy؟', 1:03:44 'محروج ومجروح', each word then used in his own stories (embarrassed at a party 30:45-37:02, sick 37:18-40:50, the proposal 41:05-47:00). Mixed with new verbs she gave when he asked or got stuck: بحرج / بنحرج (35:15-36:14), بعيّط 'I cry' (42:47, drilled in tenses 1:01:49-1:02:44), بركب 'I ride' (1:01:26), and the rule بشتاق (habit) vs مشتاق (now) 51:02-55:15.",
    "type_source": "claude-read",
-   "type_read_by": null,
+   "type_read_by": "claude -p (review_lesson.py)",
+   "summary": {
+    "headline": "Feelings words review in his own stories, plus new verbs: ba7rej / ban7erej, ba3ayye6 (cry), barkab (ride)",
+    "rules": [
+     {
+      "title": "Verb from a state word: drop the m- and the oo, add b-: ma7rooj > ba7rej",
+      "pattern": "ma-X-oo-Y > ba-XY; a t- form = get + state",
+      "bullets": [
+       "ba7rej = I embarrass; ban7erej = I get embarrassed",
+       "mitshajje3 has a t-, so batshajje3 = I get motivated",
+       "Without the t-: bashajje3 = I motivate, I encourage"
+      ],
+      "examples": [
+       {
+        "t": "25:14",
+        "line": "So it's a T. If I take out the T... بشجع - I motivate you, I encourage you"
+       },
+       {
+        "t": "35:47",
+        "line": "we take out the او. So we have حرج. بحرج - I embarrass someone"
+       },
+       {
+        "t": "36:06",
+        "line": "ba7rej = ban7erej"
+       },
+       {
+        "t": "36:14",
+        "line": "men7rej - another way to say محرج"
+       }
+      ]
+     },
+     {
+      "title": "bashtaa2 = I miss (habit); mishtaa2 = I miss you now (a state)",
+      "pattern": "habit / when = bashtaa2; now = ana mishtaa2 lek; past = shta2et lek",
+      "bullets": [
+       "bashtaa2 is for a habit or a when: every day, when you travel",
+       "Missing someone right now is a state, so the adjective mishtaa2",
+       "I missed you = shta2etlek; kunt mishtaa2 = I was missing you"
+      ],
+      "examples": [
+       {
+        "t": "52:46",
+        "line": "I miss you every day... All these keywords. بشتاق"
+       },
+       {
+        "t": "53:49",
+        "line": "أنا مشتاق لك - I miss you (now)"
+       },
+       {
+        "t": "55:03",
+        "line": "اشتقت لك - I missed you"
+       },
+       {
+        "t": "55:11",
+        "line": "كنت مشتاق - I was missing you"
+       }
+      ]
+     },
+     {
+      "title": "A state is an adjective after kunt: kunet mfalwez, mrashe7 (not kunt influenza)",
+      "pattern": "kaan 3indi + noun / kunt + adjective",
+      "bullets": [
+       "kaan 3indi rasha7 = I had a cold (noun)",
+       "kunet mrashe7 = I was having a cold (state)",
+       "Same with mfalwez (flu) and 3ayyaan (sick)"
+      ],
+      "examples": [
+       {
+        "t": "39:21",
+        "line": "كان عندي influenza بس كنت influezed because influezed is a state, it's an adjective"
+       },
+       {
+        "t": "39:51",
+        "line": "كان عندي رشح بس كنت مرشح - I had a cold, I was having a cold"
+       },
+       {
+        "t": "40:01",
+        "line": "kunet mfalwez u 3ayyaan u mrashe7 - I had the flu, was sick and had a cold"
+       }
+      ]
+     },
+     {
+      "title": "ba3ayye6 = I cry, in all its forms",
+      "pattern": "ba3ayye6 / bet3ayyet / 3ayyatu / ma t3ayyti / 3ayyatet",
+      "bullets": [
+       "heyye dayman bet3ayyet = she always cries",
+       "3ayyatu = they cried; ma t3ayyti = don't cry (to a woman)"
+      ],
+      "examples": [
+       {
+        "t": "43:04",
+        "line": "ba3ayye6 = I cry"
+       },
+       {
+        "t": "45:02",
+        "line": "ما بتعيّت - she doesn't cry"
+       },
+       {
+        "t": "1:02:13",
+        "line": "عيطوا - they cried"
+       },
+       {
+        "t": "1:02:28",
+        "line": "ما تعيطي - don't cry"
+       }
+      ]
+     },
+     {
+      "title": "ma7rooj / misti7i / majroo7 take min: ana ma7rooj minnek",
+      "pattern": "feeling + min + person",
+      "bullets": [
+       "ma7rooj minnek = embarrassed by you",
+       "misti7i minnek = ashamed of / by you",
+       "majroo7 minnek = hurt by you (not 3aleik)"
+      ],
+      "examples": [
+       {
+        "t": "57:20",
+        "line": "ana misti7i minnek - I am ashamed by you"
+       },
+       {
+        "t": "1:04:18",
+        "line": "مجروح منك - I'm hurt by you"
+       },
+       {
+        "t": "1:04:41",
+        "line": "Ana mahruj minik - I'm embarrassed by you"
+       }
+      ]
+     },
+     {
+      "title": "majroo7 = hurt emotionally; mawjoo3 = in pain physically",
+      "bullets": [
+       "majroo7 is emotional, mawjoo3 is physical",
+       "There is no good word for sore yet"
+      ],
+      "examples": [
+       {
+        "t": "09:02",
+        "line": "مجروح that's like emotional more، مش physical"
+       },
+       {
+        "t": "09:13",
+        "line": "موجوع is physical"
+       }
+      ]
+     }
+    ],
+    "also": [
+     "Review quiz of feelings words: motivated, stressed, change of scenery, fresh air, grumpy (mnarfez), sleepy, hungry, thirsty",
+     "Stories told with them: embarrassed at a birthday party, when he was sick, the proposal to Rinad",
+     "Warm-up 01:47-16:33: back at work after surgery, the date, clothes, temperature, three quarters",
+     "Card plurals talk 27:50-29:47: only irregular plurals should show; she may add all plurals",
+     "mfarfe6 (on edge, fed up) 47:16: he brought the word himself; she added it to the list"
+    ]
+   },
    "words": {
-    "unique": 106,
-    "right": 215,
-    "wrong": 2,
+    "unique": 114,
+    "right": 220,
+    "wrong": 10,
     "partial": 4,
-    "pct": 98.2,
-    "scored": 221,
-    "audit_wrong": 0,
-    "audit_partial": 0,
+    "pct": 94.9,
+    "scored": 234,
+    "audit_wrong": 8,
+    "audit_partial": 1,
+    "not_on_sheet": 8,
     "rehear_word_conflicts": 0,
-    "unique_rows": 105,
-    "eligible": 221,
+    "unique_rows": 111,
+    "eligible": 234,
     "excluded": 0,
-    "pending": 0,
-    "eligible_pct": 98.2,
+    "pending": 2,
+    "eligible_pct": 94.9,
     "excluded_why": {},
     "verified_pct": null
    },
    "grammar": {
-    "uses": 168,
-    "mistakes": 0,
-    "pct": 100.0,
+    "uses": 191,
+    "mistakes": 11,
+    "pct": 94.2,
     "estimate": false,
-    "scored_mistakes": 0,
+    "scored_mistakes": 11,
     "unscored_mistakes": 0,
-    "eligible": 0,
+    "eligible": 11,
     "excluded": 0,
     "pending": 0,
     "denominator": {
-     "valid": true,
-     "reasons": [],
-     "uses": 168,
-     "slips": 0,
-     "slips_latin": 0,
-     "slips_in_zero_use_rules": 0,
-     "rules_slips_over_uses": []
+     "valid": false,
+     "reasons": [
+      "1 slips are in rules the counter found 0 uses of in this lesson",
+      "2 rules have more slips than counted uses (A13, B18)"
+     ],
+     "uses": 181,
+     "slips": 11,
+     "slips_latin": 1,
+     "slips_in_zero_use_rules": 1,
+     "rules_slips_over_uses": [
+      "A13",
+      "B18"
+     ]
     },
     "verified_pct": null
    },
@@ -21709,10 +21872,192 @@
     "arabic_words": 1086
    },
    "new_words": [],
-   "taught": [],
-   "taught_words": [],
-   "coverage": null,
-   "notes": [],
+   "taught": [
+    {
+     "latin": "ba7rej / ban7erej",
+     "arabic": "بحرج / بنحرج",
+     "review": false
+    },
+    {
+     "latin": "ba3ayye6",
+     "arabic": "بعيّط",
+     "review": false
+    },
+    {
+     "latin": "barkab",
+     "arabic": "بركب",
+     "review": false
+    }
+   ],
+   "taught_words": [
+    {
+     "latin": "el-3amaliyye",
+     "arabic": "العملية",
+     "english": "the operation (surgery); she typed 'humme rannu 3alayy ba3ed el-3amaliyye'",
+     "t": "04:05"
+    },
+    {
+     "latin": null,
+     "arabic": "الجراحة",
+     "english": "surgery (the other word she gave with العملية)",
+     "t": "04:05"
+    },
+    {
+     "latin": null,
+     "arabic": "سبب",
+     "english": "reason",
+     "t": "05:55"
+    },
+    {
+     "latin": null,
+     "arabic": "هدف",
+     "english": "goal",
+     "t": "06:01"
+    },
+    {
+     "latin": "7aafez",
+     "arabic": "حافز",
+     "english": "motivation, incentive (also دافع)",
+     "t": "06:10"
+    },
+    {
+     "latin": null,
+     "arabic": "دافع",
+     "english": "motivation (the other word for it)",
+     "t": "06:10"
+    },
+    {
+     "latin": "mitshajje3",
+     "arabic": "متشجع",
+     "english": "motivated (she typed it after he could not find it)",
+     "t": "06:51"
+    },
+    {
+     "latin": "talt rbaa3",
+     "arabic": "تلات أرباع",
+     "english": "three quarters (he asked; ربع, plural أرباع)",
+     "t": "07:20"
+    },
+    {
+     "latin": "mad8oot",
+     "arabic": "مضغوط",
+     "english": "stressed (he said matrut)",
+     "t": "17:03"
+    },
+    {
+     "latin": null,
+     "arabic": "بغير جو",
+     "english": "I change scenery (he said بغير الدنيا)",
+     "t": "17:42"
+    },
+    {
+     "latin": "bashem hawa",
+     "arabic": "بشم هوا",
+     "english": "I get some fresh air (he said بشم النفس)",
+     "t": "19:08"
+    },
+    {
+     "latin": null,
+     "arabic": "خذ نفس",
+     "english": "take a breath (imperative; خذي to a woman)",
+     "t": "19:30"
+    },
+    {
+     "latin": "ma7rooj",
+     "arabic": "محروج",
+     "english": "embarrassed (in her question; he did not know it)",
+     "t": "26:39"
+    },
+    {
+     "latin": "qessa / essa",
+     "arabic": "قصة",
+     "english": "story (he asked; plural قصص, essas)",
+     "t": "27:41"
+    },
+    {
+     "latin": "shu el-essa",
+     "arabic": "شو القصة",
+     "english": "what's the story / what's going on",
+     "t": "30:28"
+    },
+    {
+     "latin": "men7rej",
+     "arabic": "منحرج",
+     "english": "embarrassed (another way to say محرج)",
+     "t": "36:14"
+    },
+    {
+     "latin": null,
+     "arabic": "مرشح",
+     "english": "having a cold (the state; رشح = a cold)",
+     "t": "39:51"
+    },
+    {
+     "latin": "mfalwez",
+     "arabic": "مفلوز",
+     "english": "having the flu (he said كنت انفلونزا)",
+     "t": "40:01"
+    },
+    {
+     "latin": "talabet eed",
+     "arabic": "طلبت إيد",
+     "english": "I asked for (her) hand, proposed",
+     "t": "42:44"
+    },
+    {
+     "latin": null,
+     "arabic": "مصوّر",
+     "english": "photographer (he asked)",
+     "t": "44:05"
+    },
+    {
+     "latin": "mfarfe6/a",
+     "arabic": "مفرفط / مفرفطة",
+     "english": "fed up / about to burst; he brought it, she explained it and typed it ('Let's add this one')",
+     "t": "48:25"
+    },
+    {
+     "latin": null,
+     "arabic": "نعسان",
+     "english": "sleepy (he could not find it)",
+     "t": "50:54"
+    },
+    {
+     "latin": null,
+     "arabic": "خجول",
+     "english": "shy as a trait (مستحي = the feeling; he forgot it)",
+     "t": "55:34"
+    },
+    {
+     "latin": null,
+     "arabic": "اطلع علي",
+     "english": "look at me (he said يشوفني)",
+     "t": "58:31"
+    },
+    {
+     "latin": "8er 3an",
+     "arabic": "غير عن",
+     "english": "other than (he asked)",
+     "t": "59:39"
+    },
+    {
+     "latin": "7ayaati si7iiyye",
+     "arabic": "حياة صحية",
+     "english": "a healthy life (he asked; حياة is feminine)",
+     "t": "59:56"
+    },
+    {
+     "latin": "rkebet",
+     "arabic": "ركبت",
+     "english": "I rode (she typed 'lamma kunet z8eer ana rkebet 7usun' when he could not say it)",
+     "t": "1:01:05"
+    }
+   ],
+   "coverage": "00:21-06:03 Medi's lines are engine filler (repeated 'آآآ') - his opening talk (work, surgery, week, motivation) is lost; only Amal's replies and chat (shta2et la-el-shu8ul, humme rannu 3alayy ba3ed el-3amaliyye, usboo3i kaan beyzahhe2) remain, so nothing there is scored except a low tier-0 row for حافز. Many Medi turns are Latin-transliterated by the engine (07:00-17:47, 50:00-51:31, 1:01:49-1:05:39). Engine sound-alikes: 'Kama-kamara?'/'Camara?'/'Camera'/'كم مرة' = kamaan marra; 'Noon' = soon; 'Matrut'/'madkut'/'ماكود' = mad8oot; 'متروش'/'محروش' = ma7rooj; 'احببت' = طلبت; 'عيد زناج' = eed Rinad (name); 'عندي احساس' = 3indi 2usas; 'إستان'/'حزن' = 7saan/7usun; 'and the' (32:23) = 3indi; 'خبطت' (Amal 46:05) = خططت; 'sauce' (1:02:56) = 2usas. Rinad/Renad (his fiancee) treated as a name. 13:11 'sixteen ... stinon hamsa ... Hamsou sixteen' = he meant 65, self-fixed to 5amse u sitteen before Amal - not scored. 12:17 time answer self-fixed. 24:21 بتتشجع / 41:46 بتزلب / 14:41 شوي كتير / 54:55 كنت مشتاق are questions, not slips. 44:30 تتعيت -> he said تعيط himself before Amal: self-fix. 1:02:26 matayati self-fixed. No echo-candidates file exists for 2026-12-16. / Opening 00:21-06:03 and several later Medi turns are runs of آآآ noise (engine hallucination), so Amal's visible fixes at 02:36-04:23 (اشتقت للشغل x2, لا شغلي, اشتقت لموظفينك, العملية أو الجراحة) and at 05:30-06:10 (motivation: دافع / حافز, سبب / هدف) have no readable Medi line; not filed because medi_said cannot be quoted. Much of the lesson is Medi in English (meta questions about the cards at 28:00-29:50, explaining Farsi, etc.) - left out. Engine echoes: 'أديبن' = تقريبا/قريبا (16:19); 'أكس أن' = نعسان, 'تبا أن' = تعبان, 'جو أن' = جوعان, 'أتشأن' = عطشان, 'شبان' = شبعان, 'أن' = سقعان, 'Matrut/madkut' = مضغوط (pronunciation, S4, not filed), 'sauce' = قصص (1:02:56), 'احساس' = قصص (48:51, Amal's chat 'essas'), 'محروش' = محروج, 'حندرة' = كندرة, 'beyba/ayatu' = عيّطوا, 'Noel' = أول / عيد (Amal's own engine), 'مشحروج' = محروج. Self-fixes not filed (GR-22): راح براوي -> راح أراوي (15:56), لازم يكون -> لازم أكون (22:25), لما yekun/bakun -> لما أكون (17:09, Amal only confirmed), وما عمل -> عملت (45:41), mayati -> matayati (1:02:26). Not filed: Amal supplying the next word mid-sentence (بنت at 34:11, 'Birthday party' 33:51); his questions about the rule (كنت عندي? 39:15, ما / which preposition 51:42); 'حوالي ... sixteen / stinon hamsa / Hamsou' = خمسة وستين (13:08-13:21, number slip self-fixed, Amal only typed 5amse u sitteen); English words not on her sheet (remaro/renovate, proposal, surprise, ex-girlfriend except the one voiced fix, pets, sixteen). Amal typed chat that cleans up his Arabic but never voiced (GR-19): ان روح -> نروح (33:31, likely engine), لما أنا بجرب (23:56, her chat keeps the b-, so no slip). Echo-candidates file for this date does not exist.",
+   "notes": [
+    "one ledger (LS-11): 1 moment(s) where two judges disagreed were settled by the existing rules: 19:05 Word Bank said right, Amal said no to that word: her no counts.",
+    "3 moment(s) wait for Medi (counted as before until he picks): 39:04; 39:49; 57:52."
+   ],
    "page": "lessons/2026-12-16.html",
    "detail": "data/lessons/2026-12-16.json",
    "rehear": {
@@ -21724,36 +22069,146 @@
    "counts": {
     "turns": 1112,
     "chat_lines": 35,
-    "vocab_errors": 2,
-    "vocab_correct": 219,
-    "grammar_errors": 0,
+    "vocab_errors": 19,
+    "vocab_correct": 223,
+    "grammar_errors": 11,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
-     "wrong": 2,
-     "half": 0,
-     "off_list": 0
+     "wrong": 10,
+     "half": 1,
+     "off_list": 8
     }
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-12-16.json",
-    "marks": 407,
-    "conflicts": 0,
-    "resolved": 0,
-    "needs_medi": 0,
+    "marks": 457,
+    "conflicts": 7,
+    "resolved": 1,
+    "needs_medi": 3,
     "mode": "on",
-    "items": []
+    "items": [
+     {
+      "id": "C1q-1a1d010b13",
+      "kind": "C1q",
+      "t": 2343.5,
+      "mmss": "39:04",
+      "line": "Uh, uh, كان عندي انفلونزا و...",
+      "question": "Which of the student's words was wrong here?",
+      "options": [
+       "كان",
+       "عندي",
+       "انفلونزا",
+       "other",
+       "none"
+      ],
+      "now": "both judgments count as before until Amal answers",
+      "also": [
+       "39:04",
+       "39:06"
+      ],
+      "a": {
+       "by": "word-bank",
+       "verdict": "right",
+       "word": "كان",
+       "word_key": "huwe kAn"
+      },
+      "b": {
+       "by": "readers",
+       "verdict": "not-scored",
+       "wrong": "كان عندي انفلونزا",
+       "fix": "كنت مفلوز",
+       "bucket": null,
+       "signal": "recast"
+      },
+      "ask": "amal"
+     },
+     {
+      "id": "C1q-90f0b5e5f2",
+      "kind": "C1q",
+      "t": 2388.98,
+      "mmss": "39:49",
+      "line": "كان عندي رشح. رش.",
+      "question": "Which of the student's words was wrong here?",
+      "options": [
+       "كان",
+       "عندي",
+       "رشح",
+       "other",
+       "none"
+      ],
+      "now": "both judgments count as before until Amal answers",
+      "also": [
+       "39:49"
+      ],
+      "a": {
+       "by": "word-bank",
+       "verdict": "right",
+       "word": "كان",
+       "word_key": "huwe kAn"
+      },
+      "b": {
+       "by": "readers",
+       "verdict": "not-scored",
+       "wrong": "كان عندي رشح",
+       "fix": "كنت مرشح",
+       "bucket": null,
+       "signal": "explicit-no"
+      },
+      "ask": "amal"
+     },
+     {
+      "id": "C1q-643a8b0d82",
+      "kind": "C1q",
+      "t": 3471.73,
+      "mmss": "57:52",
+      "line": "يشوفني،",
+      "question": "Was «يشوفني» wrong here?",
+      "options": [
+       "wrong",
+       "other",
+       "none"
+      ],
+      "now": "both judgments count as before until Amal answers",
+      "also": [],
+      "a": {
+       "by": "word-bank",
+       "verdict": "right",
+       "word": "يشوفني",
+       "word_key": "ana bashuf"
+      },
+      "b": {
+       "by": "readers",
+       "verdict": "not-scored",
+       "wrong": "يشوفني",
+       "fix": "بيطلع علي",
+       "bucket": null,
+       "signal": "explicit-no"
+      },
+      "ask": "amal"
+     }
+    ]
    },
    "release": {
     "status": "not verified",
     "reasons": [
-     "reader agreement: no reader pass; 2 consecutive passes at >= 95 % are needed",
+     "reader agreement: pass 1 47.5 %; 2 consecutive passes at >= 95 % are needed",
      "coverage: Medi not transcribed 02:08-06:01 while the other person talks",
-     "coverage: no source audit of the raw audio for this lesson (run scripts/source_audit.py)",
-     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3954 s) compared with a second model"
+     "coverage: Medi talks 02:38-05:59 (74 s of speech on their own track) with no transcript line",
+     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3954 s) compared with a second model",
+     "checks: 2 scored rows need an audio or human check (2 words, 0 grammar)"
     ],
     "agreement": {
      "status": "withheld",
-     "passes": [],
+     "passes": [
+      {
+       "pass": 1,
+       "r1": 52,
+       "r2": 47,
+       "agreed": 29,
+       "disputed": 32,
+       "agreement_pct": 47.5
+      }
+     ],
      "between": [],
      "threshold_pct": 95.0
     },
@@ -21775,6 +22230,11 @@
        127.99,
        361.01,
        "no transcript for Medi while the other person talks"
+      ],
+      [
+       158.3,
+       359.0,
+       "Medi talks 02:38-05:59 (74 s of speech on their own track) with no transcript line"
       ]
      ],
      "holes": [],
