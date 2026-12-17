@@ -1,6 +1,6 @@
 {
  "about": "Scored rows that need an independent audio or human check before they count in any verified total. Record each check in data/accuracy/verifications.json (append-only: uid, method audio|human, reviewer, verdict confirmed|rejected|changed, evidence {t_start, t_end, quote}, confidence, at).",
- "count": 23,
+ "count": 28,
  "by_date": {
   "2026-10-27": 1,
   "2026-11-10": 1,
@@ -12,7 +12,9 @@
   "2026-11-30": 2,
   "2026-12-03": 3,
   "2026-12-04": 3,
-  "2026-12-10": 4
+  "2026-12-10": 4,
+  "2026-12-14": 3,
+  "2026-12-16": 2
  },
  "rows": [
   {
@@ -596,6 +598,132 @@
    },
    "listen_from": "56:59",
    "listen_to": "58:05"
+  },
+  {
+   "uid": "FA-1cea35aa",
+   "date": "2026-12-14",
+   "t": "01:33",
+   "t_amal": "01:40",
+   "kind": "grammar",
+   "tier": null,
+   "bucket": "B13",
+   "medi_said": "برا نشوف إن",
+   "amal_said": "رح نشوف.",
+   "wrong": "برا نشوف",
+   "right": "رح نشوف",
+   "why_check": [
+    "reader confidence low",
+    "decided by the third reader alone, in one pass only"
+   ],
+   "check": "audio or human",
+   "stage": "waiting for Amal (the two AIs disagree)",
+   "second_judge": {
+    "reviewer": "codex gpt-6-astra",
+    "verdict": "rejected",
+    "reason": "No separate future-marker correction is established: Medi's independent transcriptions contain «راح نشوف», which Amal echoes. Her explicit objection concerns «نشوف عن»."
+   },
+   "listen_from": "01:23",
+   "listen_to": "02:00"
+  },
+  {
+   "uid": "FA-5a3fbefa",
+   "date": "2026-12-14",
+   "t": "15:17",
+   "t_amal": "15:21",
+   "kind": "vocab-A",
+   "tier": 3,
+   "bucket": null,
+   "medi_said": "نستعمل الـ بكون لما an adjective لم الـ فعل.",
+   "amal_said": "صفى.",
+   "wrong": "an adjective",
+   "right": "صفة",
+   "why_check": [
+    "decided by the third reader alone, in one pass only"
+   ],
+   "check": "audio or human",
+   "stage": "waiting for Amal (the two AIs disagree)",
+   "second_judge": {
+    "reviewer": "codex gpt-6-astra",
+    "verdict": "unsure",
+    "reason": "Medi clearly says “an adjective” and subsequently «الصفة», but neither independent transcription of Amal's track establishes that she supplied «صفة». The mixed transcripts cannot reliably distinguish her supply from his own continuation."
+   },
+   "listen_from": "15:07",
+   "listen_to": "15:41"
+  },
+  {
+   "uid": "FA-90320974",
+   "date": "2026-12-14",
+   "t": "20:42",
+   "t_amal": "20:43",
+   "kind": "vocab-A",
+   "tier": 0,
+   "bucket": null,
+   "medi_said": "غيوم؟",
+   "amal_said": "بيض. Or you-- they use بيد.",
+   "wrong": "white plural (stuck)",
+   "right": "بيض",
+   "why_check": [
+    "reader confidence low"
+   ],
+   "check": "audio or human",
+   "stage": "waiting for Amal (the two AIs disagree)",
+   "second_judge": {
+    "reviewer": "codex gpt-6-astra",
+    "verdict": "unsure",
+    "reason": "Amal supplies or echoes the colour, but the mixed dialect transcription already gives Medi «بيود» before her echo. The evidence cannot distinguish a missing vocabulary item from a pronunciation-only exchange, which would be excluded."
+   },
+   "listen_from": "20:32",
+   "listen_to": "21:03"
+  },
+  {
+   "uid": "FA-9b72e517",
+   "date": "2026-12-16",
+   "t": "16:17",
+   "t_amal": "16:19",
+   "kind": "vocab-A",
+   "tier": 2,
+   "bucket": null,
+   "medi_said": "Noon is ta-- ta-riban? ... No, ta-riban is almost. Noon is... qareeb? Qareeb.",
+   "amal_said": "أديبن. ... تأ أديبن.",
+   "wrong": "qareeb",
+   "right": "قريباً (2areeban)",
+   "why_check": [
+    "the transcript under it is disputed (engine wrote something else)"
+   ],
+   "check": "audio",
+   "stage": "waiting for Amal (the two AIs disagree)",
+   "second_judge": {
+    "reviewer": "codex gpt-6-astra",
+    "verdict": "unsure",
+    "reason": "The transcriptions do not reliably distinguish قريب، قريباً and تقريباً. Amal’s «I heard you said تأريبا» suggests clarification, but does not establish the claimed قريب → قريباً correction."
+   },
+   "listen_from": "16:07",
+   "listen_to": "16:39"
+  },
+  {
+   "uid": "FA-40ca333d",
+   "date": "2026-12-16",
+   "t": "43:22",
+   "t_amal": "43:25",
+   "kind": "vocab-A",
+   "tier": 1,
+   "bucket": null,
+   "medi_said": "لما بتواجه ... إشي، بتواجه صغير إشي،",
+   "amal_said": "تتوجع.",
+   "wrong": "بتواجه",
+   "right": "بتتوجع",
+   "why_check": [
+    "reader confidence low"
+   ],
+   "check": "audio or human",
+   "stage": "waiting for Amal (the two AIs disagree)",
+   "second_judge": {
+    "reviewer": "codex gpt-6-astra",
+    "verdict": "unsure",
+    "reason": "Both speakers’ words are transcribed as forms of «تتوجه/بتوجه», so the evidence cannot establish that Medi chose the verb ‘face’. Amal’s brief echo could address pronunciation, which would not qualify."
+   },
+   "listen_from": "43:12",
+   "listen_to": "43:45"
   }
  ]
 }

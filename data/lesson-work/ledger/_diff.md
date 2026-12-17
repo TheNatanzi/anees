@@ -49,7 +49,8 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 | 2026-12-04 | 96.2 | 280 | 86.8 | 35 | 257 | 2 / 1 |
 | 2026-12-05 | 97.1 | 257 | 87.6 | 27 | 218 | 0 / 1 |
 | 2026-12-10 | 96.6 | 278 -> **277** | 90.1 | 27 | 232 | 1 / 1 |
-| 2026-12-14 | None -> **98.0** | None -> **282** | None -> **100.0** | None -> **0** | None -> **234** | 0 / 0 |
+| 2026-12-14 | None -> **93.4** | None -> **303** | None -> **91.7** | None -> **24** | None -> **253** | 2 / 1 |
+| 2026-12-16 | None -> **94.9** | None -> **234** | None -> **94.2** | None -> **11** | None -> **191** | 1 / 3 |
 
 
 ## Conflicts
@@ -221,6 +222,20 @@ A cell 'a -> **b**' moved from a to b; a single number did not move.
 - 2026-12-05 44:00 C1a both stand: مشهور. (word-bank right) vs مشهور (for well known) -> معروف (readers asked) - he asked for another word: both stand
 - 2026-12-10 39:24 C1q Medi?: مستحي. (word-bank right) vs مستحي -> خجول (readers wrong) - which word of the phrase was wrong: Medi
 - 2026-12-10 41:57 C1 settled: بتلاقي (word-bank right) vs بتلاقي -> تلتقي (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
+- 2026-12-14 25:59 C1 settled: خفيف (word-bank right) vs خفيف -> خريف (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
+- 2026-12-14 44:05 C1 settled: الزبدية (word-bank right) vs الزبدية -> الزبدة (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
+- 2026-12-14 44:45 C1q Medi?: أكتر (word-bank right) vs أكتر إشي -> زيادة (readers wrong) - which word of the phrase was wrong: Medi
+- 2026-12-14 44:52 C1q Medi?: أكتر (word-bank right) vs أكتر إشي -> زيادة (readers wrong) - which word of the phrase was wrong: Medi
+- 2026-12-14 44:52 C1q Medi?: إشي. (word-bank right) vs أكتر إشي -> زيادة (readers wrong) - which word of the phrase was wrong: Medi
+- 2026-12-14 48:54 C1r both stand: لما (word-bank right) vs لما -> كل ما (readers wrong) - the Word Bank's context review already settled it: unchanged
+- 2026-12-14 50:41 C1p both stand: معروف (word-bank right) vs معروف is famous -> مشهور = famous, معروف = well-known (readers wrong) - slip elsewhere in the phrase: the word stays right
+- 2026-12-16 19:05 C1 settled: النفس (word-bank right) vs النفس -> هوا (readers wrong) - Word Bank said right, Amal said no to that word: her no counts
+- 2026-12-16 39:04 C1q Medi?: كان (word-bank right) vs كان عندي انفلونزا -> كنت مفلوز (readers not-scored) - which word of the phrase was wrong: Medi
+- 2026-12-16 39:04 C1q Medi?: عندي (word-bank right) vs كان عندي انفلونزا -> كنت مفلوز (readers not-scored) - which word of the phrase was wrong: Medi
+- 2026-12-16 39:06 C1q Medi?: انفلونزا (word-bank right) vs كان عندي انفلونزا -> كنت مفلوز (readers not-scored) - which word of the phrase was wrong: Medi
+- 2026-12-16 39:49 C1q Medi?: كان (word-bank right) vs كان عندي رشح -> كنت مرشح (readers not-scored) - which word of the phrase was wrong: Medi
+- 2026-12-16 39:49 C1q Medi?: عندي (word-bank right) vs كان عندي رشح -> كنت مرشح (readers not-scored) - which word of the phrase was wrong: Medi
+- 2026-12-16 57:52 C1q Medi?: يشوفني (word-bank right) vs يشوفني -> بيطلع علي (readers not-scored) - which word of the phrase was wrong: Medi
 
 ## Medi's corrections (PR-15)
 
