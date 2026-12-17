@@ -1,9 +1,7 @@
 {
  "about": "Scored rows that need an independent audio or human check before they count in any verified total. Record each check in data/accuracy/verifications.json (append-only: uid, method audio|human, reviewer, verdict confirmed|rejected|changed, evidence {t_start, t_end, quote}, confidence, at).",
- "count": 28,
+ "count": 26,
  "by_date": {
-  "2026-10-27": 1,
-  "2026-11-10": 1,
   "2026-11-11": 1,
   "2026-11-16": 2,
   "2026-11-17": 2,
@@ -17,56 +15,6 @@
   "2026-12-16": 2
  },
  "rows": [
-  {
-   "uid": "FA-d11dd16d",
-   "date": "2026-10-27",
-   "t": "23:36",
-   "t_amal": "23:38",
-   "kind": "vocab-A",
-   "tier": 1,
-   "bucket": null,
-   "medi_said": "So صار لها فتحة--",
-   "amal_said": "فترة.",
-   "wrong": "فتحة",
-   "right": "فترة",
-   "why_check": [
-    "reader confidence low"
-   ],
-   "check": "audio or human",
-   "stage": "waiting for Amal (the two AIs disagree)",
-   "second_judge": {
-    "reviewer": "codex gpt-6-astra",
-    "verdict": "rejected",
-    "reason": "Pronunciation only: «فتحة— فترة» appears to be a root-letter slip while attempting فترة. Amal supplies «فترة», but the evidence does not establish a separate vocabulary-choice error."
-   },
-   "listen_from": "23:26",
-   "listen_to": "23:58"
-  },
-  {
-   "uid": "FA-f83533c5",
-   "date": "2026-11-10",
-   "t": "49:49",
-   "t_amal": "49:52",
-   "kind": "vocab-A",
-   "tier": 3,
-   "bucket": null,
-   "medi_said": "دائمًا أحس so.",
-   "amal_said": "بحس. هيك.",
-   "wrong": "so",
-   "right": "هيك",
-   "why_check": [
-    "decided by the third reader alone, in one pass only"
-   ],
-   "check": "audio or human",
-   "stage": "waiting for Amal (the two AIs disagree)",
-   "second_judge": {
-    "reviewer": "codex gpt-6-astra",
-    "verdict": "unsure",
-    "reason": "Amal's supply of «هيك» and Medi's repetition are supported, but the alleged English «so» is unclear: independent versions give «بحس» or «بحسو». These cannot reliably distinguish an English substitution from an unfinished phrase or another form."
-   },
-   "listen_from": "49:39",
-   "listen_to": "50:12"
-  },
   {
    "uid": "FA-931bba49",
    "date": "2026-11-11",

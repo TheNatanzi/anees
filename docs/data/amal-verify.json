@@ -1,50 +1,8 @@
 {
  "about": "Rows two AIs disagree on (Claude readers: a mistake Amal signalled; Codex, listening to an independent transcription of the audio: not so, or cannot tell). Built by scripts/codex_rejudge.py. Amal answers on the Tutor page; her 'Correction is correct' makes the row a scored mistake, her reason drops it (scripts/apply_amal_audit_rulings.py).",
- "built": "2026-12-17T09:37:09-08:00",
- "count": 31,
+ "built": "2026-12-17T09:51:54-08:00",
+ "count": 29,
  "items": [
-  {
-   "id": "verify:FA-d11dd16d",
-   "uid": "FA-d11dd16d",
-   "date": "2026-10-27",
-   "t": "23:36",
-   "t_amal": "23:38",
-   "kind": "vocab-A",
-   "bucket": null,
-   "tier": 1,
-   "medi_said": "So صار لها فتحة--",
-   "amal_said": "فترة.",
-   "chat": null,
-   "wrong": "فتحة",
-   "right": "فترة",
-   "english": "She has been (sick) for a while.",
-   "readers_say": "He said فتحة (opening) for the new word فترة and the tutor supplied فترة; could be a sound slip or the engine.",
-   "codex_says": "Pronunciation only: «فتحة— فترة» appears to be a root-letter slip while attempting فترة. The tutor supplies «فترة», but the evidence does not establish a separate vocabulary-choice error.",
-   "codex_verdict": "rejected",
-   "audio": "lessons/2026-10-27/audio/lesson.mp3#t=1406,1439",
-   "sec": 1416.0
-  },
-  {
-   "id": "verify:FA-f83533c5",
-   "uid": "FA-f83533c5",
-   "date": "2026-11-10",
-   "t": "49:49",
-   "t_amal": "49:52",
-   "kind": "vocab-A",
-   "bucket": null,
-   "tier": 3,
-   "medi_said": "دائمًا أحس so.",
-   "amal_said": "بحس. هيك.",
-   "chat": "dayman ba7ess heik",
-   "wrong": "so",
-   "right": "هيك",
-   "english": "I always feel that way",
-   "readers_say": "English 'so' dropped into an Arabic sentence; sheet: 'like this / this way | Heik | هيك'; the tutor supplied هيك and he repeated بحس هيك.",
-   "codex_says": "The tutor's supply of «هيك» and the student's repetition are supported, but the alleged English «so» is unclear: independent versions give «بحس» or «بحسو». These cannot reliably distinguish an English substitution from an unfinished phrase or another form.",
-   "codex_verdict": "unsure",
-   "audio": "lessons/2026-11-10/audio/lesson.mp3#t=2979,3013",
-   "sec": 2989.0
-  },
   {
    "id": "verify:FA-931bba49",
    "uid": "FA-931bba49",
@@ -2373,6 +2331,32 @@
    }
   },
   {
+   "id": "verify:FA-d11dd16d",
+   "uid": "FA-d11dd16d",
+   "date": "2026-10-27",
+   "t": "23:36",
+   "t_amal": "23:38",
+   "kind": "vocab-A",
+   "bucket": null,
+   "tier": 1,
+   "medi_said": "So صار لها فتحة--",
+   "amal_said": "فترة.",
+   "chat": null,
+   "wrong": "فتحة",
+   "right": "فترة",
+   "english": "She has been (sick) for a while.",
+   "readers_say": "He said فتحة (opening) for the new word فترة and the tutor supplied فترة; could be a sound slip or the engine.",
+   "codex_says": "Pronunciation only: «فتحة— فترة» appears to be a root-letter slip while attempting فترة. The tutor supplies «فترة», but the evidence does not establish a separate vocabulary-choice error.",
+   "codex_verdict": "rejected",
+   "audio": "lessons/2026-10-27/audio/lesson.mp3#t=1406,1439",
+   "sec": 1416.0,
+   "answered": {
+    "kind": "audit_confirm",
+    "reason": null,
+    "at": "2026-12-17T17:45:01.551758+00:00"
+   }
+  },
+  {
    "id": "verify:FA-bea50373",
    "uid": "FA-bea50373",
    "date": "2026-10-28",
@@ -2422,6 +2406,32 @@
     "kind": "audit_confirm",
     "reason": null,
     "at": "2026-11-02T15:01:51.581071+00:00"
+   }
+  },
+  {
+   "id": "verify:FA-f83533c5",
+   "uid": "FA-f83533c5",
+   "date": "2026-11-10",
+   "t": "49:49",
+   "t_amal": "49:52",
+   "kind": "vocab-A",
+   "bucket": null,
+   "tier": 3,
+   "medi_said": "دائمًا أحس so.",
+   "amal_said": "بحس. هيك.",
+   "chat": "dayman ba7ess heik",
+   "wrong": "so",
+   "right": "هيك",
+   "english": "I always feel that way",
+   "readers_say": "English 'so' dropped into an Arabic sentence; sheet: 'like this / this way | Heik | هيك'; the tutor supplied هيك and he repeated بحس هيك.",
+   "codex_says": "The tutor's supply of «هيك» and the student's repetition are supported, but the alleged English «so» is unclear: independent versions give «بحس» or «بحسو». These cannot reliably distinguish an English substitution from an unfinished phrase or another form.",
+   "codex_verdict": "unsure",
+   "audio": "lessons/2026-11-10/audio/lesson.mp3#t=2979,3013",
+   "sec": 2989.0,
+   "answered": {
+    "kind": "audit_confirm",
+    "reason": null,
+    "at": "2026-12-17T17:46:19.429474+00:00"
    }
   }
  ],
