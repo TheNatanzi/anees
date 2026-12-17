@@ -1,65 +1,14 @@
 {
  "about": "Scored rows that need an independent audio or human check before they count in any verified total. Record each check in data/accuracy/verifications.json (append-only: uid, method audio|human, reviewer, verdict confirmed|rejected|changed, evidence {t_start, t_end, quote}, confidence, at).",
- "count": 15,
+ "count": 13,
  "by_date": {
-  "2026-12-03": 3,
+  "2026-12-03": 1,
   "2026-12-04": 3,
   "2026-12-10": 4,
   "2026-12-14": 3,
   "2026-12-16": 2
  },
  "rows": [
-  {
-   "uid": "FA-3cbb9a0f",
-   "date": "2026-12-03",
-   "t": "42:31",
-   "t_amal": "42:33",
-   "kind": "vocab-A",
-   "tier": 2,
-   "bucket": null,
-   "medi_said": "بتحب تكون مشفى",
-   "amal_said": "ناشفة.",
-   "wrong": "مشفى",
-   "right": "ناشفة",
-   "why_check": [
-    "decided by the third reader alone, in one pass only"
-   ],
-   "check": "audio or human",
-   "stage": "waiting for Amal (the two AIs disagree)",
-   "second_judge": {
-    "reviewer": "codex gpt-6-astra",
-    "verdict": "rejected",
-    "reason": "Pronunciation only: both independent learner transcriptions give «مشافة», not an identifiable use of the word «مشفى». The exchange supports a sound-level repair to «ناشفة», not the claimed vocabulary or grammatical-form error."
-   },
-   "listen_from": "42:21",
-   "listen_to": "42:53"
-  },
-  {
-   "uid": "FA-703fce50",
-   "date": "2026-12-03",
-   "t": "53:45",
-   "t_amal": "53:48",
-   "kind": "vocab-A",
-   "tier": 1,
-   "bucket": null,
-   "medi_said": "خطيبتي بتشخ-- بوظه.",
-   "amal_said": "بتصرخ.",
-   "wrong": "بتشخ-- بوظه",
-   "right": "بتصرخ",
-   "why_check": [
-    "reader confidence low",
-    "decided by the third reader alone, in one pass only"
-   ],
-   "check": "audio or human",
-   "stage": "waiting for Amal (the two AIs disagree)",
-   "second_judge": {
-    "reviewer": "codex gpt-6-astra",
-    "verdict": "unsure",
-    "reason": "Amal supplies «بتصرخ», which Medi repeats, but his preceding «بتشخ، بوزه» is too unclear to distinguish a vocabulary failure from an excluded pronunciation slip or unfinished attempt."
-   },
-   "listen_from": "53:35",
-   "listen_to": "54:08"
-  },
   {
    "uid": "FA-e67228f2",
    "date": "2026-12-03",
