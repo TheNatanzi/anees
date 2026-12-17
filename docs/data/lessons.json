@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:03:12-08:00",
+ "updated": "2026-12-16T19:38:26-08:00",
  "method": "    python scripts/build_lessons_page_data.py            -> docs/data/lessons.json + docs/data/lessons/<date>.json\n    python scripts/build_lessons_page_data.py --dump D   -> print a condensed transcript of lesson D (for reading)\n\nEverything is on the LESSON CLOCK = the audio the lesson page plays (docs/lessons/<date>/audio/...).\nWord timings come from the raw engine files, put on that clock by calibrating against the page itself:\nevery page line carries data-t (its first word's time on the page audio) and data-row\n(<source>:row:<index into that source's Scribe words>), so offset = data-t - words[index].start, which is\nconstant per track (checked: spread < 0.02 s).\n\nSources per lesson (C:/dev/anees/data/lessons/<date>/):\n  per-speaker Scribe (scribe_Medi.json / scribe_Amal.json [+ scribe_Amal_seg33.json on 09-15])  09-11 .. 09-23 except 09-18\n  one diarized Scribe (scribe.json), speaker taken from the page line each word falls in         09-18\n  words_labeled.json (already on the lesson clock, speaker labelled)                              08-25, 09-04, 09-05\n  nothing with word timings (page has line start times only)                                       09-10 -> timing metrics null\n  + data/backfill/gapfill/<date>/gapfill_<side>.json: a side whose track was empty, recovered from the mixed Meet\n    recording or the person's own late-transcribed track (scripts/fill_meet_gaps.py); its lines join the turns tagged\n    gap_fill + source (+ from_meet for Meet lines), its words join the timings.\n\nWord scores run the Word Bank page's own JS (scripts/lessons_page_node.cjs) so they count exactly like it.\nGrammar mistakes = the 2026-09-24 hand sweep (data/grammar-sweep-2026-09-24.json), speaking rows in an\napproved bucket (docs/data/grammar-buckets.json) + unfiled rows in NEW-B18 (approved as B18).\nGrammar uses = docs/data/grammar-usage.json (owned by another worker; read at build time).\nLesson types are Claude's reading of each lesson (LESSON_TYPES by hand, else the same-day reader's\ndata/lesson-work/lesson-types/<date>.json - LS-01), marked type_source 'claude-read'.\nNo paid APIs, nothing re-transcribed. Missing data -> null + a note, never a guess.",
  "definitions": {
   "start_local": "When the recording started, local time with offset. From the Meet recording's tracks.json, its folder name, or source.json. Null if none of these exist.",
@@ -20927,47 +20927,251 @@
     "timing": "engine"
    },
    "duration_min": 62.7,
-   "type": "free-speak",
-   "review_mode": null,
-   "type_why": "Not read yet: default until the same-day reader (review_lesson.py, scripts/lesson_type_read.py) reads this lesson. The publish guard blocks while this shows.",
+   "type": "review-words",
+   "review_mode": "speaking",
+   "type_why": "Mixed, with word review ahead; she said at 09:20 'no new stuff today': colors 09:37-33:30 (about 20 min, 18:49 'كل إشي بالطبيعة وشو لونه') and personality / feeling adjectives 45:02-1:01:43 (about 16 min, 47:06 'شو يعني stingy؟', 1:01:59 'ضل بس ... feelings and states'), with a short beykoon review 14:32-18:06 ('امتى بنستعمل بيكون؟'). Free talk 01:00-09:35 and 33:30-45:00 (his diet after surgery, the holiday concert, the remodel); Medi spoke to someone at his door 33:50-34:12.",
    "type_source": "claude-read",
-   "type_read_by": null,
+   "type_read_by": "claude -p (review_lesson.py)",
+   "summary": {
+    "headline": "Review day: colors in nature, beykoon, and personality words (5ajool, ba5eel, 3aneed, anaani)",
+    "rules": [
+     {
+      "title": "Use beykoon with habit words; not for a current state or a general fact",
+      "pattern": "3aadatan / daiman / marraat / kul / lamma / kul ma + beykoon + adjective",
+      "bullets": [
+       "Habit words: 3aadatan, abadan, daiman, marraat, kul, in winter",
+       "When-words: lamma, kul ma, 7atta law",
+       "No beykoon for now or a fact: el-shames safra (the sun is yellow)"
+      ],
+      "examples": [
+       {
+        "t": "16:53",
+        "line": "عادة، أبدا، دايما - usually, never, always"
+       },
+       {
+        "t": "18:47",
+        "line": "el-shames safra - the sun is yellow"
+       },
+       {
+        "t": "20:11",
+        "line": "el-sama betkoon soda billail - the sky is black at night"
+       },
+       {
+        "t": "27:28",
+        "line": "el-shajar fi el-5areef beykoonu 9ufur - in autumn the trees are yellow"
+       },
+       {
+        "t": "49:08",
+        "line": "s7aabi el-beed daymaan beykoonu ba5eeleen kulmu nroo7 3ala mat3am - my white friends are always stingy whenever we go to a restaurant"
+       }
+      ]
+     },
+     {
+      "title": "Colors agree with the noun: safra, zar2a, soda for feminine; 9ufur, 5udur, beed for plural",
+      "pattern": "a9far > safra > 9ufur",
+      "bullets": [
+       "shams and sama are feminine: safra, zar2a",
+       "A plural noun takes the plural color: 8yoom beed, shajar 5udur",
+       "a5dar > 5udur (plural)"
+      ],
+      "examples": [
+       {
+        "t": "18:42",
+        "line": "الشمس صفرا - the sun is yellow"
+       },
+       {
+        "t": "19:51",
+        "line": "el-sama zar2a - the sky is blue"
+       },
+       {
+        "t": "20:53",
+        "line": "el-8yoom beed - the clouds are white"
+       },
+       {
+        "t": "23:10",
+        "line": "plural for أخضر is خضر"
+       }
+      ]
+     },
+     {
+      "title": "Its color / its taste: noun + loan-ha / ta3m-o + color",
+      "pattern": "el-bluze loanha a7mar",
+      "bullets": [
+       "loan and ta3m take the owner ending: loano, loanha, loanhom",
+       "After loan the color stays plain: loanhom a5dar"
+      ],
+      "examples": [
+       {
+        "t": "31:11",
+        "line": "طعمه - its taste"
+       },
+       {
+        "t": "31:28",
+        "line": "el-bluze loanha a7mar - the shirt's color is red"
+       },
+       {
+        "t": "33:02",
+        "line": "el-zree3a loanhom a5dar - the plants are green"
+       }
+      ]
+     },
+     {
+      "title": "All the same: kulhom nafs el-ishi",
+      "bullets": [
+       "nafs needs a noun after it",
+       "kulhom = all of them"
+      ],
+      "examples": [
+       {
+        "t": "25:10",
+        "line": "كلهم نفس الإشي - they are all the same"
+       }
+      ]
+     },
+     {
+      "title": "An adjective after 'my X' takes el-; an idaafe chain takes none",
+      "pattern": "s7aabi el-beed / al3aab banaat a5uy",
+      "bullets": [
+       "s7aabi is already definite, so the adjective gets el-",
+       "Idaafe: no el- at all",
+       "sayaarto el-jdeede = his new car"
+      ],
+      "examples": [
+       {
+        "t": "48:24",
+        "line": "صحابي البيض - my white friends"
+       },
+       {
+        "t": "30:34",
+        "line": "ألعاب بنات أخوي - my brother's daughters' toys"
+       },
+       {
+        "t": "38:34",
+        "line": "سيارته الجديدة - his new car"
+       }
+      ]
+     },
+     {
+      "title": "Was doing / used to: kaan + verb with no b-",
+      "pattern": "kaan / kaanat + verb (no b-)",
+      "bullets": [
+       "Not a new tense; it was used before",
+       "It can also mean 'used to'"
+      ],
+      "examples": [
+       {
+        "t": "36:34",
+        "line": "كان في حدا يبيع - someone was selling"
+       },
+       {
+        "t": "38:42",
+        "line": "wa7de kaanat tbee3 saleeb 7ajar - a woman was selling a stone cross"
+       },
+       {
+        "t": "38:14",
+        "line": "kaan biddo yeshteri - he wanted to buy"
+       }
+      ]
+     },
+     {
+      "title": "Upsetting / tiring = the b- verb: beydaaye2, beyza33el, betta3eb",
+      "pattern": "it is upsetting = beydaaye2; I am upset = mitdaaye2",
+      "bullets": [
+       "mitdaaye2 = I am upset; betdaaye2 = I get upset",
+       "beydaaye2 = upsetting; beyza33el = saddening",
+       "Treated as an adjective it can take beykoon"
+      ],
+      "examples": [
+       {
+        "t": "52:32",
+        "line": "متضايق is I am upset. بتضايق is I get upset"
+       },
+       {
+        "t": "52:52",
+        "line": "beydaaye2 - upsetting"
+       },
+       {
+        "t": "54:17",
+        "line": "بيكون بضايق - it is upsetting"
+       },
+       {
+        "t": "57:35",
+        "line": "7atta law el-jiraa7a kaanat betta3eb, ana ru7et 3ala concert - even though the surgery was tiring, I went to the concert"
+       }
+      ]
+     },
+     {
+      "title": "mashhoor = famous; ma3roof = well-known",
+      "bullets": [
+       "He had them backwards at first"
+      ],
+      "examples": [
+       {
+        "t": "51:36",
+        "line": "ana kaan biddi ashuf el-mu8anni el-mashhoor - I wanted to see the famous singer"
+       },
+       {
+        "t": "52:10",
+        "line": "ana kaan biddi alte2i ma3 el-mu8anni el-ma3roof - I wanted to meet the well-known singer"
+       }
+      ]
+     }
+    ],
+    "also": [
+     "Warm-up 01:00-14:32: feeling better, diet after gallbladder surgery, the remodel, the holiday concert, date and clothes",
+     "Trait review 45:02-1:01:43: 5ajool, ba5eel, 3aneed, anaani, majaneen, kazzaab, jiddi, in sentences with kul ma, iza",
+     "Free talk 33:30-45:00: a stone cross at the concert, far from running after surgery, foods with fat",
+     "Next: the last adjectives list, feelings and states (about 30 words)",
+     "Medi spoke with someone at his door 33:50-34:12"
+    ]
+   },
    "words": {
-    "unique": 134,
-    "right": 273,
-    "wrong": 2,
-    "partial": 7,
-    "pct": 98.0,
-    "scored": 282,
-    "audit_wrong": 0,
-    "audit_partial": 0,
+    "unique": 149,
+    "right": 275,
+    "wrong": 12,
+    "partial": 16,
+    "pct": 93.4,
+    "scored": 303,
+    "audit_wrong": 10,
+    "audit_partial": 10,
+    "not_on_sheet": 6,
     "rehear_word_conflicts": 0,
-    "unique_rows": 128,
-    "eligible": 282,
+    "unique_rows": 141,
+    "eligible": 303,
     "excluded": 0,
-    "pending": 0,
-    "eligible_pct": 98.0,
+    "pending": 2,
+    "eligible_pct": 93.4,
     "excluded_why": {},
     "verified_pct": null
    },
    "grammar": {
-    "uses": 234,
-    "mistakes": 0,
-    "pct": 100.0,
+    "uses": 264,
+    "mistakes": 24,
+    "pct": 92.0,
     "estimate": false,
-    "scored_mistakes": 0,
-    "unscored_mistakes": 0,
-    "eligible": 0,
+    "scored_mistakes": 21,
+    "unscored_mistakes": 3,
+    "eligible": 24,
     "excluded": 0,
-    "pending": 0,
+    "pending": 1,
     "denominator": {
-     "valid": true,
-     "reasons": [],
-     "uses": 234,
-     "slips": 0,
-     "slips_latin": 0,
-     "slips_in_zero_use_rules": 0,
-     "rules_slips_over_uses": []
+     "valid": false,
+     "reasons": [
+      "6 slips are in rules the counter found 0 uses of in this lesson",
+      "6 rules have more slips than counted uses (A11, A17, A18, A24, A5, B18)"
+     ],
+     "uses": 248,
+     "slips": 24,
+     "slips_latin": 4,
+     "slips_in_zero_use_rules": 6,
+     "rules_slips_over_uses": [
+      "A11",
+      "A17",
+      "A18",
+      "A24",
+      "A5",
+      "B18"
+     ]
     },
     "verified_pct": null
    },
@@ -21025,10 +21229,249 @@
    },
    "new_words": [],
    "taught": [],
-   "taught_words": [],
-   "coverage": null,
+   "taught_words": [
+    {
+     "latin": "duhoon",
+     "arabic": "دهون",
+     "english": "fats (he asked)",
+     "t": "03:21"
+    },
+    {
+     "latin": null,
+     "arabic": "معلب",
+     "english": "processed / canned food",
+     "t": "05:20"
+    },
+    {
+     "latin": "sabab",
+     "arabic": "سبب",
+     "english": "reason (he asked); plural أسباب at 06:05",
+     "t": "05:54"
+    },
+    {
+     "latin": null,
+     "arabic": "مرارة",
+     "english": "gallbladder (given again; first given 12-10)",
+     "t": "06:38"
+    },
+    {
+     "latin": "beykaffi",
+     "arabic": "بيكفي",
+     "english": "is enough (she typed it fixing his بكافي: ma bashrab mai beykaffi)",
+     "t": "07:54"
+    },
+    {
+     "latin": "mit7ammes",
+     "arabic": "متحمس",
+     "english": "excited (he said متهمس)",
+     "t": "08:22"
+    },
+    {
+     "latin": "mad8oot",
+     "arabic": "مضغوط",
+     "english": "stressed (he asked; متوتر = nervous)",
+     "t": "09:20"
+    },
+    {
+     "latin": null,
+     "arabic": "زهري",
+     "english": "pink (he always forgets it)",
+     "t": "09:54"
+    },
+    {
+     "latin": "kaneese/a",
+     "arabic": "كنيسة",
+     "english": "church (he tried it, she gave the right form and typed it)",
+     "t": "11:24"
+    },
+    {
+     "latin": "tult",
+     "arabic": "تلت",
+     "english": "a third (el-saa3a wa7da u tult = 1:20)",
+     "t": "12:42"
+    },
+    {
+     "latin": "5udur",
+     "arabic": "خضر",
+     "english": "green (plural of أخضر; he asked)",
+     "t": "23:10"
+    },
+    {
+     "latin": "5areef",
+     "arabic": "خريف",
+     "english": "autumn (he was stuck)",
+     "t": "26:21"
+    },
+    {
+     "latin": null,
+     "arabic": "وردة",
+     "english": "a flower / rose (singular, feminine; ورد = plural)",
+     "t": "28:02"
+    },
+    {
+     "latin": "al3aab",
+     "arabic": "ألعاب",
+     "english": "toys (he said لوبة)",
+     "t": "30:26"
+    },
+    {
+     "latin": "el-zree3a",
+     "arabic": "الزريعة",
+     "english": "plants (he was stuck; plural زريعات)",
+     "t": "32:05"
+    },
+    {
+     "latin": null,
+     "arabic": "حديد",
+     "english": "metal, iron (he asked)",
+     "t": "33:48"
+    },
+    {
+     "latin": null,
+     "arabic": "صخر",
+     "english": "rock (with حجر = stone)",
+     "t": "34:36"
+    },
+    {
+     "latin": null,
+     "arabic": "يبيع",
+     "english": "sells (كان في حدا يبيع = someone was selling; he was stuck)",
+     "t": "36:31"
+    },
+    {
+     "latin": "saleeb",
+     "arabic": "صليب",
+     "english": "cross (he checked 'You guys say Salib?', she confirmed صليب حجر and typed saleeb 7ajar)",
+     "t": "37:30"
+    },
+    {
+     "latin": null,
+     "arabic": "ركض",
+     "english": "running (he asked)",
+     "t": "41:14"
+    },
+    {
+     "latin": "jiraa7a",
+     "arabic": "جراحة",
+     "english": "surgery (he forgot it; first given 12-10)",
+     "t": "41:35"
+    },
+    {
+     "latin": "3amaliyye",
+     "arabic": "عملية",
+     "english": "operation (she typed '3amaliyye = operation')",
+     "t": "41:39"
+    },
+    {
+     "latin": null,
+     "arabic": "جراح",
+     "english": "surgeon (she asked 'What's a surgeon?', confirmed جراح)",
+     "t": "42:11"
+    },
+    {
+     "latin": "zibde",
+     "arabic": "زبدة",
+     "english": "butter (he said زبدية)",
+     "t": "44:09"
+    },
+    {
+     "latin": null,
+     "arabic": "زبدية",
+     "english": "a kind of bowl / dish",
+     "t": "44:11"
+    },
+    {
+     "latin": "zyaade",
+     "arabic": "زيادة",
+     "english": "too much (bet7ebbo zyaade = she likes it too much)",
+     "t": "44:56"
+    },
+    {
+     "latin": null,
+     "arabic": "غالي علي",
+     "english": "dear to me",
+     "t": "45:24"
+    },
+    {
+     "latin": null,
+     "arabic": "خجول",
+     "english": "shy (trait; مستحي is a feeling; he forgot it)",
+     "t": "46:06"
+    },
+    {
+     "latin": null,
+     "arabic": "بخيل",
+     "english": "stingy (he forgot it; plural بخيلين)",
+     "t": "47:24"
+    },
+    {
+     "latin": null,
+     "arabic": "آسيويين",
+     "english": "Asians (he did not know it)",
+     "t": "49:36"
+    },
+    {
+     "latin": "beydaaye2",
+     "arabic": "بضايق",
+     "english": "upsetting (متضايق = I am upset)",
+     "t": "52:45"
+    },
+    {
+     "latin": "beyza33el",
+     "arabic": "بزعل",
+     "english": "saddening",
+     "t": "53:15"
+    },
+    {
+     "latin": null,
+     "arabic": "بطيب",
+     "english": "gets better, gets well (she asked if he remembered it)",
+     "t": "57:44"
+    },
+    {
+     "latin": null,
+     "arabic": "كذاب",
+     "english": "liar (opposite of صريح; he said kiziba)",
+     "t": "58:07"
+    },
+    {
+     "latin": null,
+     "arabic": "مجانين",
+     "english": "crazy (plural of مجنون; he said majnunin; given again)",
+     "t": "58:15"
+    },
+    {
+     "latin": "3aneed",
+     "arabic": "عنيد",
+     "english": "stubborn (he forgot it; feminine عنيدة)",
+     "t": "58:46"
+    },
+    {
+     "latin": null,
+     "arabic": "مساعدة",
+     "english": "help (the noun; مساعدتي = my help)",
+     "t": "59:43"
+    },
+    {
+     "latin": null,
+     "arabic": "أناني",
+     "english": "selfish (he said أنينة)",
+     "t": "1:01:25"
+    },
+    {
+     "latin": null,
+     "arabic": "أنينة / قنينة",
+     "english": "a bottle (plural أناني, like أناني المي = water bottles)",
+     "t": "1:01:28",
+     "key": "انينه"
+    }
+   ],
+   "coverage": "Whole file read. 34:56-41:58 and 56:00-1:02:30 are Latin-transliterated by the engine (Medi's Arabic in Latin letters). Engine noise: 01:08 أنا سلام, 06:45 garbage, 12:09 النيكينغ = el-tnein, 22:34 هشيش = 7asheesh (S4), 08:24 متهمس = mit7ammes (S4), 38:23 shadida = jdeede (S4), 48:07 بيد = beed (S4), 52:22-55:08 بداية = forms of daaye2. No echo-candidates file for this date. Left out: 03:38 الدهور for دهون (S4 slip on new word), 12:19 fusha numbers (engine normalisation), 19:24 / 25:10 / 1:00:52 repeats of her line, 43:50 self-fix إنه -> اللي, 51:55-52:06 self-fix مغني معروف -> المغني المعروف, 53:24 بداية لما (Amal called it grey, optional بيكون), 56:57 b- kept or not (Amal: optional), 1:00:44 عنيدة supplied mid-search. 'concert' (10:42, 35:38) and 'gym' are not tier 3: concert is not on her sheet, gym is written جم on it. Medi turns counted: 415 with Arabic script plus about 45 Latin-Arabic turns. / Whole file read. Mixed script: 35:00-49:00 and 55:00-1:02 Medi lines mostly Latin (transliterated Arabic), read as Arabic. Echo guesses (no echo-candidates file found): 12:09 النيكينغ = الإثنين; 29:48 الخريف = الخنزير; 57:56 'Sorry.' = صريح; 33:20 'سكني' is on her sheet (gray) so not an error. Names: حيفا (05:41) and Iran not flagged; 'إم ريناد / Rinad' is a name. Skipped as not errors: 08:24 متهمس for متحمس (S4), 13:36 بردقاني (S4), 21:37 بستك/بستي (word on sheet), 10:22 'شو راح أعمل أو شو أعمل' (question about the rule), 43:47 إنه -> اللي (self-fix, her 'هذا واحد' too weak), 38:14 kan bidu ish- -> yashtari (restart), 53:09 بزار (S4), 47:21 أنسيت (engine for نسيت), shadida for jdeede (j->sh / engine). Not on her sheet so not tier 3: remodel, concert, process, surgery, Asian, metal, internet. Chat at 06:41 and 18:09 look like swapped speaker labels (Amal lines that read as Medi questions). 30:13 لوبة (S4) with Amal giving ألعاب not filed.",
    "notes": [
-    "2 stretches of Medi's Arabic are '[speaking Arabic]' (engine heard speech, wrote no words): counted as talk time, but their fillers and words are missing from fillers and flow."
+    "2 stretches of Medi's Arabic are '[speaking Arabic]' (engine heard speech, wrote no words): counted as talk time, but their fillers and words are missing from fillers and flow.",
+    "grammar: 3 of the 24 slips are in rules no counter can see his right uses of (the console's Unscored rules, e.g. B18); they are listed and counted as slips but left out of grammar.pct.",
+    "one ledger (LS-11): 2 moment(s) where two judges disagreed were settled by the existing rules: 25:59 Word Bank said right, Amal said no to that word: her no counts; 44:05 Word Bank said right, Amal said no to that word: her no counts.",
+    "1 moment(s) wait for Medi (counted as before until he picks): 44:45."
    ],
    "page": "lessons/2026-12-14.html",
    "detail": "data/lessons/2026-12-14.json",
@@ -21041,36 +21484,80 @@
    "counts": {
     "turns": 1213,
     "chat_lines": 40,
-    "vocab_errors": 2,
-    "vocab_correct": 280,
-    "grammar_errors": 0,
+    "vocab_errors": 28,
+    "vocab_correct": 281,
+    "grammar_errors": 24,
     "grammar_not_counted": 0,
     "vocab_errors_split": {
-     "wrong": 2,
-     "half": 0,
-     "off_list": 0
+     "wrong": 12,
+     "half": 10,
+     "off_list": 6
     }
    },
    "ledger": {
     "file": "data/lesson-work/ledger/2026-12-14.json",
-    "marks": 540,
-    "conflicts": 0,
-    "resolved": 0,
-    "needs_medi": 0,
+    "marks": 607,
+    "conflicts": 7,
+    "resolved": 2,
+    "needs_medi": 1,
     "mode": "on",
-    "items": []
+    "items": [
+     {
+      "id": "C1q-173a2ad0d9",
+      "kind": "C1q",
+      "t": 2684.58,
+      "mmss": "44:45",
+      "line": "أنا آكل كتير عشان-- آآ، too much أكتر إشي.",
+      "question": "Which of the student's words was wrong here?",
+      "options": [
+       "أكتر",
+       "إشي",
+       "other",
+       "none"
+      ],
+      "now": "both judgments count as before until Amal answers",
+      "also": [
+       "44:52",
+       "44:52"
+      ],
+      "a": {
+       "by": "word-bank",
+       "verdict": "right",
+       "word": "أكتر",
+       "word_key": "aktar~2"
+      },
+      "b": {
+       "by": "readers",
+       "verdict": "wrong",
+       "wrong": "أكتر إشي",
+       "fix": "زيادة",
+       "bucket": null,
+       "signal": "recast"
+      },
+      "ask": "amal"
+     }
+    ]
    },
    "release": {
     "status": "not verified",
     "reasons": [
-     "reader agreement: no reader pass; 2 consecutive passes at >= 95 % are needed",
+     "reader agreement: pass 1 62.5 %; 2 consecutive passes at >= 95 % are needed",
      "coverage: 2 stretches of Medi's speech written as '[speaking ...]' markers (00:16 in all)",
-     "coverage: no source audit of the raw audio for this lesson (run scripts/source_audit.py)",
-     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3762 s) compared with a second model"
+     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3762 s) compared with a second model",
+     "checks: 3 scored rows need an audio or human check (2 words, 1 grammar)"
     ],
     "agreement": {
      "status": "withheld",
-     "passes": [],
+     "passes": [
+      {
+       "pass": 1,
+       "r1": 66,
+       "r2": 71,
+       "agreed": 50,
+       "disputed": 30,
+       "agreement_pct": 62.5
+      }
+     ],
      "between": [],
      "threshold_pct": 95.0
     },
@@ -21108,6 +21595,197 @@
      "_lesson_s": 3762.0,
      "first_t": 61.26,
      "last_t": 3751.09,
+     "missing": [],
+     "holes": [],
+     "missing_s": 0,
+     "hole_s": 0,
+     "covered_pct": 100.0
+    }
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "start_local": "2026-12-16T15:35:56-07:00",
+   "start_source": "tracks.json (recording start = page-audio 0:00)",
+   "source": {
+    "attribution": "per-speaker-tracks",
+    "timing": "engine"
+   },
+   "duration_min": 65.9,
+   "type": "free-speak",
+   "review_mode": null,
+   "type_why": "Not read yet: default until the same-day reader (review_lesson.py, scripts/lesson_type_read.py) reads this lesson. The publish guard blocks while this shows.",
+   "type_source": "claude-read",
+   "type_read_by": null,
+   "words": {
+    "unique": 106,
+    "right": 215,
+    "wrong": 2,
+    "partial": 4,
+    "pct": 98.2,
+    "scored": 221,
+    "audit_wrong": 0,
+    "audit_partial": 0,
+    "rehear_word_conflicts": 0,
+    "unique_rows": 105,
+    "eligible": 221,
+    "excluded": 0,
+    "pending": 0,
+    "eligible_pct": 98.2,
+    "excluded_why": {},
+    "verified_pct": null
+   },
+   "grammar": {
+    "uses": 168,
+    "mistakes": 0,
+    "pct": 100.0,
+    "estimate": false,
+    "scored_mistakes": 0,
+    "unscored_mistakes": 0,
+    "eligible": 0,
+    "excluded": 0,
+    "pending": 0,
+    "denominator": {
+     "valid": true,
+     "reasons": [],
+     "uses": 168,
+     "slips": 0,
+     "slips_latin": 0,
+     "slips_in_zero_use_rules": 0,
+     "rules_slips_over_uses": []
+    },
+    "verified_pct": null
+   },
+   "talk": {
+    "medi_s": 1081.6,
+    "amal_s": 878.3,
+    "speak_pct": 55.2,
+    "listen_pct": 44.8,
+    "window": [
+     0.0,
+     3952.9
+    ]
+   },
+   "fillers": {
+    "count": 837,
+    "per_min": 46.43,
+    "top": [
+     [
+      "آآ",
+      638
+     ],
+     [
+      "uh",
+      122
+     ],
+     [
+      "um",
+      55
+     ],
+     [
+      "hmm",
+      6
+     ],
+     [
+      "mm",
+      4
+     ],
+     [
+      "امم",
+      4
+     ]
+    ],
+    "in_turns": 837,
+    "comparable": true
+   },
+   "latency": {
+    "median_s": 1.32,
+    "p75_s": 2.14,
+    "n": 267
+   },
+   "flow": {
+    "wpm": 155.8,
+    "n_turns": 146,
+    "arabic_words": 1086
+   },
+   "new_words": [],
+   "taught": [],
+   "taught_words": [],
+   "coverage": null,
+   "notes": [],
+   "page": "lessons/2026-12-16.html",
+   "detail": "data/lessons/2026-12-16.json",
+   "rehear": {
+    "status": "pending",
+    "since": "2026-12-17",
+    "label": "Second listen: pending",
+    "tip": "The second AI listen of your microphone (Gemini) has not been run for the transcript of this lesson yet. The transcript is ElevenLabs only."
+   },
+   "counts": {
+    "turns": 1112,
+    "chat_lines": 35,
+    "vocab_errors": 2,
+    "vocab_correct": 219,
+    "grammar_errors": 0,
+    "grammar_not_counted": 0,
+    "vocab_errors_split": {
+     "wrong": 2,
+     "half": 0,
+     "off_list": 0
+    }
+   },
+   "ledger": {
+    "file": "data/lesson-work/ledger/2026-12-16.json",
+    "marks": 407,
+    "conflicts": 0,
+    "resolved": 0,
+    "needs_medi": 0,
+    "mode": "on",
+    "items": []
+   },
+   "release": {
+    "status": "not verified",
+    "reasons": [
+     "reader agreement: no reader pass; 2 consecutive passes at >= 95 % are needed",
+     "coverage: Medi not transcribed 02:08-06:01 while the other person talks",
+     "coverage: no source audit of the raw audio for this lesson (run scripts/source_audit.py)",
+     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3954 s) compared with a second model"
+    ],
+    "agreement": {
+     "status": "withheld",
+     "passes": [],
+     "between": [],
+     "threshold_pct": 95.0
+    },
+    "asr": {
+     "model_compared_excerpts": 0,
+     "model_compared_s": 0,
+     "lesson_s": 3954.0,
+     "human_listened_s": 0,
+     "reviewed": false
+    }
+   },
+   "coverage_by_person": {
+    "Medi": {
+     "_lesson_s": 3954.0000000000005,
+     "first_t": 20.53,
+     "last_t": 3942.25,
+     "missing": [
+      [
+       127.99,
+       361.01,
+       "no transcript for Medi while the other person talks"
+      ]
+     ],
+     "holes": [],
+     "missing_s": 233.0,
+     "hole_s": 0,
+     "covered_pct": 94.1
+    },
+    "Amal": {
+     "_lesson_s": 3954.0000000000005,
+     "first_t": 106.81,
+     "last_t": 3943.43,
      "missing": [],
      "holes": [],
      "missing_s": 0,
