@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:51:38-08:00",
+ "updated": "2026-12-17T10:07:18-08:00",
  "method": "    python scripts/build_lessons_page_data.py            -> docs/data/lessons.json + docs/data/lessons/<date>.json\n    python scripts/build_lessons_page_data.py --dump D   -> print a condensed transcript of lesson D (for reading)\n\nEverything is on the LESSON CLOCK = the audio the lesson page plays (docs/lessons/<date>/audio/...).\nWord timings come from the raw engine files, put on that clock by calibrating against the page itself:\nevery page line carries data-t (its first word's time on the page audio) and data-row\n(<source>:row:<index into that source's Scribe words>), so offset = data-t - words[index].start, which is\nconstant per track (checked: spread < 0.02 s).\n\nSources per lesson (C:/dev/anees/data/lessons/<date>/):\n  per-speaker Scribe (scribe_Medi.json / scribe_Amal.json [+ scribe_Amal_seg33.json on 09-15])  09-11 .. 09-23 except 09-18\n  one diarized Scribe (scribe.json), speaker taken from the page line each word falls in         09-18\n  words_labeled.json (already on the lesson clock, speaker labelled)                              08-25, 09-04, 09-05\n  nothing with word timings (page has line start times only)                                       09-10 -> timing metrics null\n  + data/backfill/gapfill/<date>/gapfill_<side>.json: a side whose track was empty, recovered from the mixed Meet\n    recording or the person's own late-transcribed track (scripts/fill_meet_gaps.py); its lines join the turns tagged\n    gap_fill + source (+ from_meet for Meet lines), its words join the timings.\n\nWord scores run the Word Bank page's own JS (scripts/lessons_page_node.cjs) so they count exactly like it.\nGrammar mistakes = the 2026-09-24 hand sweep (data/grammar-sweep-2026-09-24.json), speaking rows in an\napproved bucket (docs/data/grammar-buckets.json) + unfiled rows in NEW-B18 (approved as B18).\nGrammar uses = docs/data/grammar-usage.json (owned by another worker; read at build time).\nLesson types are Claude's reading of each lesson (LESSON_TYPES by hand, else the same-day reader's\ndata/lesson-work/lesson-types/<date>.json - LS-01), marked type_source 'claude-read'.\nNo paid APIs, nothing re-transcribed. Missing data -> null + a note, never a guess.",
  "definitions": {
   "start_local": "When the recording started, local time with offset. From the Meet recording's tracks.json, its folder name, or source.json. Null if none of these exist.",
@@ -14460,9 +14460,9 @@
     "estimate": false,
     "scored_mistakes": 24,
     "unscored_mistakes": 2,
-    "eligible": 25,
-    "excluded": 1,
-    "pending": 1,
+    "eligible": 24,
+    "excluded": 2,
+    "pending": 0,
     "denominator": {
      "valid": false,
      "reasons": [
@@ -14738,8 +14738,7 @@
      "coverage: 4 stretches of Medi's speech written as '[speaking ...]' markers (00:26 in all)",
      "coverage: Medi talks 12:29-18:11 (105 s of speech on their own track) with no transcript line",
      "coverage: speaker labels agree with an independent check on only 83.9 % of 788 lines (own-track loudness (each labelled line: is the labelled person's own track >= 6 dB louder?))",
-     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3786 s) compared with a second model",
-     "checks: 1 scored rows need an audio or human check (0 words, 1 grammar)"
+     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3786 s) compared with a second model"
     ],
     "agreement": {
      "status": "withheld",
@@ -15564,7 +15563,7 @@
     "unique_rows": 170,
     "eligible": 380,
     "excluded": 0,
-    "pending": 1,
+    "pending": 0,
     "eligible_pct": 95.0,
     "excluded_why": {},
     "verified_pct": null
@@ -15578,7 +15577,7 @@
     "unscored_mistakes": 3,
     "eligible": 36,
     "excluded": 0,
-    "pending": 1,
+    "pending": 0,
     "denominator": {
      "valid": false,
      "reasons": [
@@ -15851,8 +15850,7 @@
     "status": "not verified",
     "reasons": [
      "reader agreement: pass 1 43.8 %; 2 consecutive passes at >= 95 % are needed",
-     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3852 s) compared with a second model",
-     "checks: 2 scored rows need an audio or human check (1 words, 1 grammar)"
+     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3852 s) compared with a second model"
     ],
     "agreement": {
      "status": "withheld",
@@ -16186,7 +16184,7 @@
     "unique_rows": 139,
     "eligible": 303,
     "excluded": 0,
-    "pending": 1,
+    "pending": 0,
     "eligible_pct": 96.9,
     "excluded_why": {},
     "verified_pct": null
@@ -16200,7 +16198,7 @@
     "unscored_mistakes": 3,
     "eligible": 30,
     "excluded": 0,
-    "pending": 1,
+    "pending": 0,
     "denominator": {
      "valid": false,
      "reasons": [
@@ -16417,8 +16415,7 @@
     "status": "not verified",
     "reasons": [
      "reader agreement: pass 1 68.8 %; 2 consecutive passes at >= 95 % are needed",
-     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3768 s) compared with a second model",
-     "checks: 2 scored rows need an audio or human check (1 words, 1 grammar)"
+     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3768 s) compared with a second model"
     ],
     "agreement": {
      "status": "withheld",
@@ -16623,7 +16620,7 @@
     "unique_rows": 115,
     "eligible": 244,
     "excluded": 0,
-    "pending": 1,
+    "pending": 0,
     "eligible_pct": 91.8,
     "excluded_why": {},
     "verified_pct": null
@@ -16928,8 +16925,7 @@
     "status": "not verified",
     "reasons": [
      "reader agreement: pass 1 68.4 %; 2 consecutive passes at >= 95 % are needed",
-     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3486 s) compared with a second model",
-     "checks: 1 scored rows need an audio or human check (1 words, 0 grammar)"
+     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3486 s) compared with a second model"
     ],
     "agreement": {
      "status": "withheld",
@@ -17175,11 +17171,13 @@
     "not_on_sheet": 3,
     "rehear_word_conflicts": 0,
     "unique_rows": 110,
-    "eligible": 241,
-    "excluded": 0,
-    "pending": 2,
-    "eligible_pct": 94.6,
-    "excluded_why": {},
+    "eligible": 240,
+    "excluded": 1,
+    "pending": 0,
+    "eligible_pct": 94.8,
+    "excluded_why": {
+     "rejected on a human check by Amal": 1
+    },
     "verified_pct": null
    },
    "grammar": {
@@ -17191,7 +17189,7 @@
     "unscored_mistakes": 0,
     "eligible": 15,
     "excluded": 0,
-    "pending": 1,
+    "pending": 0,
     "denominator": {
      "valid": false,
      "reasons": [
@@ -17529,8 +17527,7 @@
     "status": "not verified",
     "reasons": [
      "reader agreement: pass 1 42.2 %; 2 consecutive passes at >= 95 % are needed",
-     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3726 s) compared with a second model",
-     "checks: 3 scored rows need an audio or human check (2 words, 1 grammar)"
+     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3726 s) compared with a second model"
     ],
     "agreement": {
      "status": "withheld",
@@ -17779,7 +17776,7 @@
     "unique_rows": 110,
     "eligible": 236,
     "excluded": 0,
-    "pending": 1,
+    "pending": 0,
     "eligible_pct": 95.3,
     "excluded_why": {},
     "verified_pct": null
@@ -17793,7 +17790,7 @@
     "unscored_mistakes": 1,
     "eligible": 25,
     "excluded": 0,
-    "pending": 1,
+    "pending": 0,
     "denominator": {
      "valid": false,
      "reasons": [
@@ -18108,8 +18105,7 @@
     "reasons": [
      "reader agreement: pass 1 57.4 %; 2 consecutive passes at >= 95 % are needed",
      "coverage: speaker labels agree with an independent check on only 89.7 % of 921 lines (own-track loudness (each labelled line: is the labelled person's own track >= 6 dB louder?))",
-     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3822 s) compared with a second model",
-     "checks: 2 scored rows need an audio or human check (1 words, 1 grammar)"
+     "speech recognition not reviewed: nobody listened; 0 excerpts (0 s of 3822 s) compared with a second model"
     ],
     "agreement": {
      "status": "withheld",
