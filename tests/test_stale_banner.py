@@ -28,7 +28,11 @@ def test_banner_appears_when_build_changes(tmp_path, rest_stub):
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     with sync_playwright() as pw:
         b = pw.chromium.launch(); pg = b.new_page(viewport={'width': 375, 'height': 812}); rest_stub.attach(pg.context)   # FC-08
-        pg.goto(f'http://127.0.0.1:{port}/cards.html'); pg.wait_for_selector('[data-t="cat:topics"]', state='attached', timeout=20000)   # home is the category menu since 4facdef (2026-09-22); #start only appears inside a set
+        # home is the category menu since 4facdef (2026-09-22); #start only appears inside a set.
+        # Wait raised 20 s -> 60 s (2026-12-17): cards.html loads data/word-bank-review.json, which grew 11.6 MB (2026-10-14)
+        # -> 23.1 MB (2026-12-16); the menu now takes ~7 s on an idle PC and went past 20 s inside the guard's 4-worker run.
+        # Only the wait changed; every assertion below is the same.
+        pg.goto(f'http://127.0.0.1:{port}/cards.html'); pg.wait_for_selector('[data-t="cat:topics"]', state='attached', timeout=60000)
         assert pg.evaluate('AneesStale.check()') is not None and pg.locator('#stale-bar').count() == 0
         # Medi 2026-11-17: new DATA only (same code hash) -> no bar; the page reloads itself quietly once he is idle
         code = json.loads((site / 'data' / 'build.json').read_text(encoding='utf-8')).get('code')
