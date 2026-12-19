@@ -175055,6 +175055,30 @@
         "entry_id": "ana bakUn:command"
       }
     },
+    "dc2547ccd0f9300fa629649aa7110770759489d30371de927ce7fad3ad981e62": {
+      "expected": {
+        "source_sha256": "a31be8a0d3a4dc47c7189e757a95343ef7e7d45ee9a812f5a9a5e743f9cde923",
+        "row_id": "cover:2026-12-14:3406.49",
+        "word_key": "heiye kAnat",
+        "text": "kanet",
+        "t_start": 3406.49,
+        "t_end": 3410.47,
+        "assessment": "helped",
+        "reason": "He quotes the tutor's words (56:41 «كنت is I was، بس جراحة is it.») to ask about them: a repeat, not credited, not a mistake (WS-36)"
+      },
+      "changes": {
+        "assessment": "helped",
+        "reason": "He quotes the tutor's words (56:41 «كنت is I was، بس جراحة is it.») to ask about them: a repeat, not credited, not a mistake (WS-36)",
+        "by": "word-coverage",
+        "rule": "WS-31",
+        "immediate_repeat": true,
+        "repeat": true,
+        "repeat_of": {
+          "t": 3401.59,
+          "text": "كنت is I was، بس جراحة is it."
+        }
+      }
+    },
     "9de3d688f178eb5164cc263bef504ab1c85546f16a4def89f5067e3ddf11be10": {
       "expected": {
         "source_sha256": "a31be8a0d3a4dc47c7189e757a95343ef7e7d45ee9a812f5a9a5e743f9cde923",
@@ -176150,6 +176174,31 @@
         "rule": "WS-36",
         "audit_bin": "not_counted",
         "audit_kind": "repeat"
+      }
+    },
+    "2d97c077570987f8e16790adb29fb0a4552656ea17e6a743dc9c087ec3fe7206": {
+      "expected": {
+        "source_sha256": "4fac0430b0a0e0454d49df1004dbcda5be53724a984f86c50211a04773dea7e8",
+        "row_id": "cover:2026-12-16:2620.4",
+        "word_key": "ana ba3aiyet",
+        "text": "بتعيط",
+        "t_start": 2620.4,
+        "t_end": 2628.4,
+        "assessment": "helped",
+        "reason": "Repeat of the tutor's fix of a counted slip at 43:39 («بتعيّت.»): not credited, not a mistake (WS-31)"
+      },
+      "changes": {
+        "assessment": "helped",
+        "reason": "Repeat of the tutor's fix of a counted slip at 43:39 («بتعيّت.»): not credited, not a mistake (WS-31)",
+        "by": "word-coverage",
+        "rule": "WS-31",
+        "immediate_repeat": true,
+        "repeat": true,
+        "repeat_of": {
+          "t": 2619.02,
+          "text": "بتعيّت."
+        },
+        "entry_id": "ana ba3aiyet:present"
       }
     },
     "9f187616fd7ef01773b952a136e5a19fe0a900e4d7161898cee4e15970690015": {
@@ -189150,8 +189199,7 @@
         "rule": "WS-30",
         "classification": "lexical",
         "coverage": true,
-        "vocab_points": 1,
-        "entry_id": "ana ba7rej:present"
+        "vocab_points": 1
       },
       "by": "word-coverage"
     },
@@ -215246,6 +215294,52 @@
           "text": "اخترنا."
         },
         "entry_id": "ana ba5tAr:past"
+      },
+      "by": "word-coverage"
+    },
+    {
+      "anchor_id": "4bdc31a4fa496dc233970beb85676eb0c33bf7392bda5092d14aaed551022e68",
+      "expected_source": "c3d2485c636774575b167b2b32105ae9523d2685283d840abf0ffac2a434135b",
+      "event": {
+        "id": "b34e179352ae4997c0bad54d658434a32623777fb477046996204c7aaa1c825b",
+        "lesson_date": "2026-09-14",
+        "word_key": "3amalIye",
+        "local_start": 431.635,
+        "local_end": 432.435,
+        "candidate_keys": [
+          "3amalIye"
+        ],
+        "source_id": "anees-20260914-recall-medi",
+        "source_sha256": "c3d2485c636774575b167b2b32105ae9523d2685283d840abf0ffac2a434135b",
+        "row_id": "cover:2026-09-14:431.82",
+        "item_ids": [],
+        "t_start": 431.82,
+        "t_end": 432.62,
+        "speaker": "Medi",
+        "speaker_basis": "participant_track_not_voice_verified",
+        "text": "عملينا",
+        "original_text": "عملنا,",
+        "match_method": "word_coverage",
+        "assessment": "independent",
+        "assessment_status": "provisional",
+        "spoken": true,
+        "wording_status": "asr",
+        "review_ids": [],
+        "version": "speaking-evidence-1",
+        "context": [
+          {
+            "row_id": "cover:2026-09-14:431.82",
+            "speaker": "Medi",
+            "text": "عملينا؟",
+            "timeline_start": 431.82,
+            "timeline_end": 432.62
+          }
+        ],
+        "reason": "Word he said on his own (WS-30: a word said alone counts like any other)",
+        "rule": "WS-30",
+        "classification": "lexical",
+        "coverage": true,
+        "vocab_points": 1
       },
       "by": "word-coverage"
     },
@@ -591121,24 +591215,24 @@
       "anchor_id": "5c7de09c3bca0a5f220d6a76458ce59fe5756c8d8fe90c569f6ab0e2ecd7d130",
       "expected_source": "a31be8a0d3a4dc47c7189e757a95343ef7e7d45ee9a812f5a9a5e743f9cde923",
       "event": {
-        "id": "3b934c9ccfc328ffec943c0f3460e0096d2692e3b937e091b22141663a883be8",
+        "id": "06ff788079b56bda7090daee39cfb46287878f8f486b9706cf9cd70e4d7192ca",
         "lesson_date": "2026-12-14",
-        "word_key": "jAra",
-        "local_start": 2480.461,
-        "local_end": 2481.301,
+        "word_key": "jarA7",
+        "local_start": 2512.481,
+        "local_end": 2513.181,
         "candidate_keys": [
-          "jAra"
+          "jarA7"
         ],
         "source_id": "anees-20261214-recall-medi",
         "source_sha256": "a31be8a0d3a4dc47c7189e757a95343ef7e7d45ee9a812f5a9a5e743f9cde923",
-        "row_id": "cover:2026-12-14:2497.64",
+        "row_id": "cover:2026-12-14:2529.66",
         "item_ids": [],
-        "t_start": 2497.64,
-        "t_end": 2498.48,
+        "t_start": 2529.66,
+        "t_end": 2530.36,
         "speaker": "Medi",
         "speaker_basis": "participant_track_not_voice_verified",
-        "text": "Jarah",
-        "original_text": "Jarah. Okay.",
+        "text": "جراح",
+        "original_text": "The jarah?",
         "match_method": "word_coverage",
         "assessment": "independent",
         "assessment_status": "provisional",
@@ -591148,11 +591242,11 @@
         "version": "speaking-evidence-1",
         "context": [
           {
-            "row_id": "cover:2026-12-14:2497.64",
+            "row_id": "cover:2026-12-14:2529.66",
             "speaker": "Medi",
-            "text": "Jarah. Okay.",
-            "timeline_start": 2497.64,
-            "timeline_end": 2498.48
+            "text": "The جراح?",
+            "timeline_start": 2529.66,
+            "timeline_end": 2530.36
           }
         ],
         "reason": "Word he said on his own (WS-30: a word said alone counts like any other)",
@@ -592817,7 +592911,7 @@
         "text": "kanet",
         "original_text": "Uh, it's not kanet? Is it 'cause jiraha? Kanet.",
         "match_method": "word_coverage",
-        "assessment": "independent",
+        "assessment": "helped",
         "assessment_status": "provisional",
         "spoken": true,
         "wording_status": "asr",
@@ -592832,12 +592926,68 @@
             "timeline_end": 3410.47
           }
         ],
-        "reason": "Word he said on his own (WS-30: a word said alone counts like any other)",
-        "rule": "WS-30",
+        "reason": "He quotes the tutor's words (56:41 «كنت is I was، بس جراحة is it.») to ask about them: a repeat, not credited, not a mistake (WS-36)",
+        "rule": "WS-31",
         "classification": "lexical",
         "coverage": true,
-        "vocab_points": 1,
+        "immediate_repeat": true,
+        "repeat": true,
+        "repeat_of": {
+          "t": 3401.59,
+          "text": "كنت is I was، بس جراحة is it."
+        },
         "entry_id": "ana bakUn:past"
+      },
+      "by": "word-coverage"
+    },
+    {
+      "anchor_id": "5c7de09c3bca0a5f220d6a76458ce59fe5756c8d8fe90c569f6ab0e2ecd7d130",
+      "expected_source": "a31be8a0d3a4dc47c7189e757a95343ef7e7d45ee9a812f5a9a5e743f9cde923",
+      "event": {
+        "id": "0e271453c5ccad114b0d6971fd00667052484a30a36087b2b3c045c3ffdf4062",
+        "lesson_date": "2026-12-14",
+        "word_key": "jirA7a",
+        "local_start": 3389.311,
+        "local_end": 3393.291,
+        "candidate_keys": [
+          "jirA7a"
+        ],
+        "source_id": "anees-20261214-recall-medi",
+        "source_sha256": "a31be8a0d3a4dc47c7189e757a95343ef7e7d45ee9a812f5a9a5e743f9cde923",
+        "row_id": "cover:2026-12-14:3406.49",
+        "item_ids": [],
+        "t_start": 3406.49,
+        "t_end": 3410.47,
+        "speaker": "Medi",
+        "speaker_basis": "participant_track_not_voice_verified",
+        "text": "jiraha",
+        "original_text": "Uh, it's not kanet? Is it 'cause jiraha? Kanet.",
+        "match_method": "word_coverage",
+        "assessment": "helped",
+        "assessment_status": "provisional",
+        "spoken": true,
+        "wording_status": "asr",
+        "review_ids": [],
+        "version": "speaking-evidence-1",
+        "context": [
+          {
+            "row_id": "cover:2026-12-14:3406.49",
+            "speaker": "Medi",
+            "text": "Uh, it's not kanet? Is it 'cause jiraha? Kanet.",
+            "timeline_start": 3406.49,
+            "timeline_end": 3410.47
+          }
+        ],
+        "reason": "Repeat of the tutor's recast of his line at 56:41 («كنت is I was، بس جراحة is it.»): not credited, not a mistake (WS-31)",
+        "rule": "WS-31",
+        "classification": "lexical",
+        "coverage": true,
+        "immediate_repeat": true,
+        "repeat": true,
+        "repeat_of": {
+          "t": 3401.59,
+          "text": "كنت is I was، بس جراحة is it."
+        }
       },
       "by": "word-coverage"
     },
@@ -596377,6 +596527,214 @@
       "anchor_id": "ecb47bae7eb76c99d031b58b85f77443d1689e220ab1d5e5143b62a70fe8403a",
       "expected_source": "4fac0430b0a0e0454d49df1004dbcda5be53724a984f86c50211a04773dea7e8",
       "event": {
+        "id": "a06fe25e426fad76d2a3ed7b80b20a73d32b373119e540e60a5ed5d192549139",
+        "lesson_date": "2026-12-16",
+        "word_key": "ana ba3aiyet",
+        "local_start": 2567.39,
+        "local_end": 2567.99,
+        "candidate_keys": [
+          "ana ba3aiyet"
+        ],
+        "source_id": "anees-20261216-recall-medi",
+        "source_sha256": "4fac0430b0a0e0454d49df1004dbcda5be53724a984f86c50211a04773dea7e8",
+        "row_id": "cover:2026-12-16:2568.48",
+        "item_ids": [],
+        "t_start": 2568.48,
+        "t_end": 2569.08,
+        "speaker": "Medi",
+        "speaker_basis": "participant_track_not_voice_verified",
+        "text": "بعيط",
+        "original_text": "بعيط؟",
+        "match_method": "word_coverage",
+        "assessment": "helped",
+        "assessment_status": "provisional",
+        "spoken": true,
+        "wording_status": "asr",
+        "review_ids": [],
+        "version": "speaking-evidence-1",
+        "context": [
+          {
+            "row_id": "cover:2026-12-16:2568.48",
+            "speaker": "Medi",
+            "text": "بعيط؟",
+            "timeline_start": 2568.48,
+            "timeline_end": 2569.08
+          }
+        ],
+        "reason": "Repeat of the tutor's fix of a counted slip at 42:46 («بعيت.»): not credited, not a mistake (WS-31)",
+        "rule": "WS-31",
+        "classification": "lexical",
+        "coverage": true,
+        "immediate_repeat": true,
+        "repeat": true,
+        "repeat_of": {
+          "t": 2566.78,
+          "text": "بعيت."
+        },
+        "entry_id": "ana ba3aiyet:present"
+      },
+      "by": "word-coverage"
+    },
+    {
+      "anchor_id": "ecb47bae7eb76c99d031b58b85f77443d1689e220ab1d5e5143b62a70fe8403a",
+      "expected_source": "4fac0430b0a0e0454d49df1004dbcda5be53724a984f86c50211a04773dea7e8",
+      "event": {
+        "id": "ab9b82edb8d830e72b21ea2428a0921873f6d0a6128007b1238160ec3a0ec065",
+        "lesson_date": "2026-12-16",
+        "word_key": "ana ba3aiyet",
+        "local_start": 2570.15,
+        "local_end": 2570.55,
+        "candidate_keys": [
+          "ana ba3aiyet"
+        ],
+        "source_id": "anees-20261216-recall-medi",
+        "source_sha256": "4fac0430b0a0e0454d49df1004dbcda5be53724a984f86c50211a04773dea7e8",
+        "row_id": "cover:2026-12-16:2571.24",
+        "item_ids": [],
+        "t_start": 2571.24,
+        "t_end": 2571.64,
+        "speaker": "Medi",
+        "speaker_basis": "participant_track_not_voice_verified",
+        "text": "بعيط",
+        "original_text": "بعيط.",
+        "match_method": "word_coverage",
+        "assessment": "helped",
+        "assessment_status": "provisional",
+        "spoken": true,
+        "wording_status": "asr",
+        "review_ids": [],
+        "version": "speaking-evidence-1",
+        "context": [
+          {
+            "row_id": "cover:2026-12-16:2571.24",
+            "speaker": "Medi",
+            "text": "بعيط.",
+            "timeline_start": 2571.24,
+            "timeline_end": 2571.64
+          }
+        ],
+        "reason": "Repeat of the tutor's recast of his line at 42:49 («بعيت six to a T six.»): not credited, not a mistake (WS-31)",
+        "rule": "WS-31",
+        "classification": "lexical",
+        "coverage": true,
+        "immediate_repeat": true,
+        "repeat": true,
+        "repeat_of": {
+          "t": 2569.78,
+          "text": "بعيت six to a T six."
+        },
+        "entry_id": "ana ba3aiyet:present"
+      },
+      "by": "word-coverage"
+    },
+    {
+      "anchor_id": "ecb47bae7eb76c99d031b58b85f77443d1689e220ab1d5e5143b62a70fe8403a",
+      "expected_source": "4fac0430b0a0e0454d49df1004dbcda5be53724a984f86c50211a04773dea7e8",
+      "event": {
+        "id": "35130ba63f0c773bb05705133804c03ce9d9041a4a04e57c54f4ecafde4475f8",
+        "lesson_date": "2026-12-16",
+        "word_key": "ana ba3aiyet",
+        "local_start": 2572.85,
+        "local_end": 2573.63,
+        "candidate_keys": [
+          "ana ba3aiyet"
+        ],
+        "source_id": "anees-20261216-recall-medi",
+        "source_sha256": "4fac0430b0a0e0454d49df1004dbcda5be53724a984f86c50211a04773dea7e8",
+        "row_id": "cover:2026-12-16:2573.94",
+        "item_ids": [],
+        "t_start": 2573.94,
+        "t_end": 2574.72,
+        "speaker": "Medi",
+        "speaker_basis": "participant_track_not_voice_verified",
+        "text": "بعيط",
+        "original_text": "بعيط.",
+        "match_method": "word_coverage",
+        "assessment": "helped",
+        "assessment_status": "provisional",
+        "spoken": true,
+        "wording_status": "asr",
+        "review_ids": [],
+        "version": "speaking-evidence-1",
+        "context": [
+          {
+            "row_id": "cover:2026-12-16:2573.94",
+            "speaker": "Medi",
+            "text": "بعيط.",
+            "timeline_start": 2573.94,
+            "timeline_end": 2574.72
+          }
+        ],
+        "reason": "Repeat of the tutor's recast of his line at 42:49 («بعيت six to a T six.»): not credited, not a mistake (WS-31)",
+        "rule": "WS-31",
+        "classification": "lexical",
+        "coverage": true,
+        "immediate_repeat": true,
+        "repeat": true,
+        "repeat_of": {
+          "t": 2569.78,
+          "text": "بعيت six to a T six."
+        },
+        "entry_id": "ana ba3aiyet:present"
+      },
+      "by": "word-coverage"
+    },
+    {
+      "anchor_id": "ecb47bae7eb76c99d031b58b85f77443d1689e220ab1d5e5143b62a70fe8403a",
+      "expected_source": "4fac0430b0a0e0454d49df1004dbcda5be53724a984f86c50211a04773dea7e8",
+      "event": {
+        "id": "3e66c52d444943b3475cf571fd28faaeff4707bb2e57013b0e4362b86eed6d76",
+        "lesson_date": "2026-12-16",
+        "word_key": "ana ba3aiyet",
+        "local_start": 2576.45,
+        "local_end": 2581.11,
+        "candidate_keys": [
+          "ana ba3aiyet"
+        ],
+        "source_id": "anees-20261216-recall-medi",
+        "source_sha256": "4fac0430b0a0e0454d49df1004dbcda5be53724a984f86c50211a04773dea7e8",
+        "row_id": "cover:2026-12-16:2577.54",
+        "item_ids": [],
+        "t_start": 2577.54,
+        "t_end": 2582.2,
+        "speaker": "Medi",
+        "speaker_basis": "participant_track_not_voice_verified",
+        "text": "بتعيط",
+        "original_text": "أوكي. هي دايمًا بتعيط،",
+        "match_method": "word_coverage",
+        "assessment": "helped",
+        "assessment_status": "provisional",
+        "spoken": true,
+        "wording_status": "asr",
+        "review_ids": [],
+        "version": "speaking-evidence-1",
+        "context": [
+          {
+            "row_id": "cover:2026-12-16:2577.54",
+            "speaker": "Medi",
+            "text": "أوكي. هي دايمًا بتعيط،",
+            "timeline_start": 2577.54,
+            "timeline_end": 2582.2
+          }
+        ],
+        "reason": "Repeat of the tutor's recast of his line at 42:55 («بعيت.»): not credited, not a mistake (WS-31)",
+        "rule": "WS-31",
+        "classification": "lexical",
+        "coverage": true,
+        "immediate_repeat": true,
+        "repeat": true,
+        "repeat_of": {
+          "t": 2575.3,
+          "text": "بعيت."
+        },
+        "entry_id": "ana ba3aiyet:present"
+      },
+      "by": "word-coverage"
+    },
+    {
+      "anchor_id": "ecb47bae7eb76c99d031b58b85f77443d1689e220ab1d5e5143b62a70fe8403a",
+      "expected_source": "4fac0430b0a0e0454d49df1004dbcda5be53724a984f86c50211a04773dea7e8",
+      "event": {
         "id": "0487f02de5706a41f945e3641ad6c34348acb371aea86372665339177485d932",
         "lesson_date": "2026-12-16",
         "word_key": "ana ba7dar",
@@ -596417,6 +596775,58 @@
         "coverage": true,
         "vocab_points": 1,
         "entry_id": "ana ba7dar:present"
+      },
+      "by": "word-coverage"
+    },
+    {
+      "anchor_id": "ecb47bae7eb76c99d031b58b85f77443d1689e220ab1d5e5143b62a70fe8403a",
+      "expected_source": "4fac0430b0a0e0454d49df1004dbcda5be53724a984f86c50211a04773dea7e8",
+      "event": {
+        "id": "2d97c077570987f8e16790adb29fb0a4552656ea17e6a743dc9c087ec3fe7206",
+        "lesson_date": "2026-12-16",
+        "word_key": "ana ba3aiyet",
+        "local_start": 2619.31,
+        "local_end": 2627.31,
+        "candidate_keys": [
+          "ana ba3aiyet"
+        ],
+        "source_id": "anees-20261216-recall-medi",
+        "source_sha256": "4fac0430b0a0e0454d49df1004dbcda5be53724a984f86c50211a04773dea7e8",
+        "row_id": "cover:2026-12-16:2620.4",
+        "item_ids": [],
+        "t_start": 2620.4,
+        "t_end": 2628.4,
+        "speaker": "Medi",
+        "speaker_basis": "participant_track_not_voice_verified",
+        "text": "بتعيط",
+        "original_text": "بتعيط. هو دايمًا بتعيط. وأنا، hmm، أنا حكيت،",
+        "match_method": "word_coverage",
+        "assessment": "helped",
+        "assessment_status": "provisional",
+        "spoken": true,
+        "wording_status": "asr",
+        "review_ids": [],
+        "version": "speaking-evidence-1",
+        "context": [
+          {
+            "row_id": "cover:2026-12-16:2620.4",
+            "speaker": "Medi",
+            "text": "بتعيط. هو دايمًا بتعيط. وأنا، hmm، أنا حكيت،",
+            "timeline_start": 2620.4,
+            "timeline_end": 2628.4
+          }
+        ],
+        "reason": "Repeat of the tutor's fix of a counted slip at 43:39 («بتعيّت.»): not credited, not a mistake (WS-31)",
+        "rule": "WS-31",
+        "classification": "lexical",
+        "coverage": true,
+        "immediate_repeat": true,
+        "repeat": true,
+        "repeat_of": {
+          "t": 2619.02,
+          "text": "بتعيّت."
+        },
+        "entry_id": "ana ba3aiyet:present"
       },
       "by": "word-coverage"
     },
@@ -596707,6 +597117,105 @@
       "anchor_id": "ecb47bae7eb76c99d031b58b85f77443d1689e220ab1d5e5143b62a70fe8403a",
       "expected_source": "4fac0430b0a0e0454d49df1004dbcda5be53724a984f86c50211a04773dea7e8",
       "event": {
+        "id": "d8c47620bd53cf746f25e4f27b9b86660a49ac18dbf5791d7194b51a0cc2466e",
+        "lesson_date": "2026-12-16",
+        "word_key": "ana ba3aiyet",
+        "local_start": 2668.99,
+        "local_end": 2675.15,
+        "candidate_keys": [
+          "ana ba3aiyet"
+        ],
+        "source_id": "anees-20261216-recall-medi",
+        "source_sha256": "4fac0430b0a0e0454d49df1004dbcda5be53724a984f86c50211a04773dea7e8",
+        "row_id": "cover:2026-12-16:2670.08",
+        "item_ids": [],
+        "t_start": 2670.08,
+        "t_end": 2676.24,
+        "speaker": "Medi",
+        "speaker_basis": "participant_track_not_voice_verified",
+        "text": "تعيط",
+        "original_text": "uh، تتعل-- تتعيت. What was it again؟ تعيط.",
+        "match_method": "word_coverage",
+        "assessment": "independent",
+        "assessment_status": "provisional",
+        "spoken": true,
+        "wording_status": "asr",
+        "review_ids": [],
+        "version": "speaking-evidence-1",
+        "context": [
+          {
+            "row_id": "cover:2026-12-16:2670.08",
+            "speaker": "Medi",
+            "text": "uh، تتعل-- تتعيت. What was it again؟ تعيط.",
+            "timeline_start": 2670.08,
+            "timeline_end": 2676.24
+          }
+        ],
+        "reason": "Word he said on his own (WS-30: a word said alone counts like any other)",
+        "rule": "WS-30",
+        "classification": "lexical",
+        "coverage": true,
+        "vocab_points": 1,
+        "entry_id": "ana ba3aiyet:future"
+      },
+      "by": "word-coverage"
+    },
+    {
+      "anchor_id": "ecb47bae7eb76c99d031b58b85f77443d1689e220ab1d5e5143b62a70fe8403a",
+      "expected_source": "4fac0430b0a0e0454d49df1004dbcda5be53724a984f86c50211a04773dea7e8",
+      "event": {
+        "id": "72261883c1ecd3ca9582048c78161f6f6a4b9d71da07478e81e70862da58d71f",
+        "lesson_date": "2026-12-16",
+        "word_key": "ana ba3aiyet",
+        "local_start": 2676.45,
+        "local_end": 2677.09,
+        "candidate_keys": [
+          "ana ba3aiyet"
+        ],
+        "source_id": "anees-20261216-recall-medi",
+        "source_sha256": "4fac0430b0a0e0454d49df1004dbcda5be53724a984f86c50211a04773dea7e8",
+        "row_id": "cover:2026-12-16:2677.54",
+        "item_ids": [],
+        "t_start": 2677.54,
+        "t_end": 2678.18,
+        "speaker": "Medi",
+        "speaker_basis": "participant_track_not_voice_verified",
+        "text": "تعيط",
+        "original_text": "تعيط.",
+        "match_method": "word_coverage",
+        "assessment": "helped",
+        "assessment_status": "provisional",
+        "spoken": true,
+        "wording_status": "asr",
+        "review_ids": [],
+        "version": "speaking-evidence-1",
+        "context": [
+          {
+            "row_id": "cover:2026-12-16:2677.54",
+            "speaker": "Medi",
+            "text": "تعيط.",
+            "timeline_start": 2677.54,
+            "timeline_end": 2678.18
+          }
+        ],
+        "reason": "Repeat of the tutor's recast of his line at 44:34 («تعيّت، تعيّت. مهم. شكلها ما عيطت.»): not credited, not a mistake (WS-31)",
+        "rule": "WS-31",
+        "classification": "lexical",
+        "coverage": true,
+        "immediate_repeat": true,
+        "repeat": true,
+        "repeat_of": {
+          "t": 2674.38,
+          "text": "تعيّت، تعيّت. مهم. شكلها ما عيطت."
+        },
+        "entry_id": "ana ba3aiyet:future"
+      },
+      "by": "word-coverage"
+    },
+    {
+      "anchor_id": "ecb47bae7eb76c99d031b58b85f77443d1689e220ab1d5e5143b62a70fe8403a",
+      "expected_source": "4fac0430b0a0e0454d49df1004dbcda5be53724a984f86c50211a04773dea7e8",
+      "event": {
         "id": "2570b8f7243a7651d4958770e5feaa510d4c2b197e8a59db16e6380dc010bbc5",
         "lesson_date": "2026-12-16",
         "word_key": "awal",
@@ -596889,6 +597398,58 @@
           "t": 2693.1,
           "text": "أول مرة."
         }
+      },
+      "by": "word-coverage"
+    },
+    {
+      "anchor_id": "ecb47bae7eb76c99d031b58b85f77443d1689e220ab1d5e5143b62a70fe8403a",
+      "expected_source": "4fac0430b0a0e0454d49df1004dbcda5be53724a984f86c50211a04773dea7e8",
+      "event": {
+        "id": "01a4e4340667683373e67db953a417ecd09f59e350eaaecc259d0901b8d4d91c",
+        "lesson_date": "2026-12-16",
+        "word_key": "ana ba3aiyet",
+        "local_start": 2702.03,
+        "local_end": 2702.87,
+        "candidate_keys": [
+          "ana ba3aiyet"
+        ],
+        "source_id": "anees-20261216-recall-medi",
+        "source_sha256": "4fac0430b0a0e0454d49df1004dbcda5be53724a984f86c50211a04773dea7e8",
+        "row_id": "cover:2026-12-16:2703.12",
+        "item_ids": [],
+        "t_start": 2703.12,
+        "t_end": 2703.96,
+        "speaker": "Medi",
+        "speaker_basis": "participant_track_not_voice_verified",
+        "text": "بتعيط",
+        "original_text": "ما بتعيط",
+        "match_method": "word_coverage",
+        "assessment": "helped",
+        "assessment_status": "provisional",
+        "spoken": true,
+        "wording_status": "asr",
+        "review_ids": [],
+        "version": "speaking-evidence-1",
+        "context": [
+          {
+            "row_id": "cover:2026-12-16:2703.12",
+            "speaker": "Medi",
+            "text": "ما بتعيط",
+            "timeline_start": 2703.12,
+            "timeline_end": 2703.96
+          }
+        ],
+        "reason": "Repeat of the tutor's fix of a counted slip at 45:01 («ما بتعيّت.»): not credited, not a mistake (WS-31)",
+        "rule": "WS-31",
+        "classification": "lexical",
+        "coverage": true,
+        "immediate_repeat": true,
+        "repeat": true,
+        "repeat_of": {
+          "t": 2701.64,
+          "text": "ما بتعيّت."
+        },
+        "entry_id": "ana ba3aiyet:present"
       },
       "by": "word-coverage"
     },
@@ -597272,6 +597833,53 @@
           "t": 2765.4,
           "text": "خبطت لا."
         }
+      },
+      "by": "word-coverage"
+    },
+    {
+      "anchor_id": "ecb47bae7eb76c99d031b58b85f77443d1689e220ab1d5e5143b62a70fe8403a",
+      "expected_source": "4fac0430b0a0e0454d49df1004dbcda5be53724a984f86c50211a04773dea7e8",
+      "event": {
+        "id": "cc1ba8b73298ce2e1753ba63ac9d12092cc236f08023256a733113b855ca4eb1",
+        "lesson_date": "2026-12-16",
+        "word_key": "ana ba3aiyet",
+        "local_start": 2818.63,
+        "local_end": 2823.91,
+        "candidate_keys": [
+          "ana ba3aiyet"
+        ],
+        "source_id": "anees-20261216-recall-medi",
+        "source_sha256": "4fac0430b0a0e0454d49df1004dbcda5be53724a984f86c50211a04773dea7e8",
+        "row_id": "cover:2026-12-16:2819.72",
+        "item_ids": [],
+        "t_start": 2819.72,
+        "t_end": 2825,
+        "speaker": "Medi",
+        "speaker_basis": "participant_track_not_voice_verified",
+        "text": "بعيط",
+        "original_text": "Yeah, exactly. [ضحك] بعيط.",
+        "match_method": "word_coverage",
+        "assessment": "independent",
+        "assessment_status": "provisional",
+        "spoken": true,
+        "wording_status": "asr",
+        "review_ids": [],
+        "version": "speaking-evidence-1",
+        "context": [
+          {
+            "row_id": "cover:2026-12-16:2819.72",
+            "speaker": "Medi",
+            "text": "Yeah, exactly. [ضحك] بعيط.",
+            "timeline_start": 2819.72,
+            "timeline_end": 2825.0
+          }
+        ],
+        "reason": "Word he said on his own (WS-30: a word said alone counts like any other)",
+        "rule": "WS-30",
+        "classification": "lexical",
+        "coverage": true,
+        "vocab_points": 1,
+        "entry_id": "ana ba3aiyet:present"
       },
       "by": "word-coverage"
     },
@@ -598713,6 +599321,58 @@
         "classification": "lexical",
         "coverage": true,
         "vocab_points": 1
+      },
+      "by": "word-coverage"
+    },
+    {
+      "anchor_id": "ecb47bae7eb76c99d031b58b85f77443d1689e220ab1d5e5143b62a70fe8403a",
+      "expected_source": "4fac0430b0a0e0454d49df1004dbcda5be53724a984f86c50211a04773dea7e8",
+      "event": {
+        "id": "6c915c651b73e5a95e3168ced88685e3a2070d97fd3c9be1f7924581c4606d9a",
+        "lesson_date": "2026-12-16",
+        "word_key": "ana ba3aiyet",
+        "local_start": 3748.64,
+        "local_end": 3749.52,
+        "candidate_keys": [
+          "ana ba3aiyet"
+        ],
+        "source_id": "anees-20261216-recall-medi",
+        "source_sha256": "4fac0430b0a0e0454d49df1004dbcda5be53724a984f86c50211a04773dea7e8",
+        "row_id": "cover:2026-12-16:3749.73",
+        "item_ids": [],
+        "t_start": 3749.73,
+        "t_end": 3750.61,
+        "speaker": "Medi",
+        "speaker_basis": "participant_track_not_voice_verified",
+        "text": "تعيطي",
+        "original_text": "mataiti.",
+        "match_method": "word_coverage",
+        "assessment": "helped",
+        "assessment_status": "provisional",
+        "spoken": true,
+        "wording_status": "asr",
+        "review_ids": [],
+        "version": "speaking-evidence-1",
+        "context": [
+          {
+            "row_id": "cover:2026-12-16:3749.73",
+            "speaker": "Medi",
+            "text": "ما تعيطي.",
+            "timeline_start": 3749.73,
+            "timeline_end": 3750.61
+          }
+        ],
+        "reason": "He says the tutor's words back (62:28 «ما تعيطي.»): a repeat, not credited, not a mistake (WS-31)",
+        "rule": "WS-31",
+        "classification": "lexical",
+        "coverage": true,
+        "immediate_repeat": true,
+        "repeat": true,
+        "repeat_of": {
+          "t": 3748.38,
+          "text": "ما تعيطي."
+        },
+        "entry_id": "ana ba3aiyet:future"
       },
       "by": "word-coverage"
     },

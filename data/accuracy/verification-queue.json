@@ -1,6 +1,75 @@
 {
  "about": "Scored rows that need an independent audio or human check before they count in any verified total. Record each check in data/accuracy/verifications.json (append-only: uid, method audio|human, reviewer, verdict confirmed|rejected|changed, evidence {t_start, t_end, quote}, confidence, at).",
- "count": 0,
- "by_date": {},
- "rows": []
+ "count": 3,
+ "by_date": {
+  "2026-12-10": 2,
+  "2026-12-16": 1
+ },
+ "rows": [
+  {
+   "uid": "FA-2c6699f5",
+   "date": "2026-12-10",
+   "t": "08:57",
+   "t_amal": "09:06",
+   "kind": "vocab-A",
+   "tier": 0,
+   "bucket": null,
+   "medi_said": "And then is, is surgery, um, jarrahi or no?",
+   "amal_said": "surgery is-- yes، جراحة.",
+   "wrong": "jarrahi",
+   "right": "جراحة",
+   "why_check": [
+    "reader confidence low",
+    "decided by the third reader alone, in one pass only"
+   ],
+   "check": "audio or human",
+   "stage": "needs the second judge (audio)",
+   "second_judge": null,
+   "listen_from": "08:47",
+   "listen_to": "09:26"
+  },
+  {
+   "uid": "FA-229af068",
+   "date": "2026-12-10",
+   "t": "11:16",
+   "t_amal": null,
+   "kind": "grammar",
+   "tier": null,
+   "bucket": "B18",
+   "medi_said": "Il jarrah hakali enno, uh, bitfikr, uh, bit-bitzon enno ana",
+   "amal_said": null,
+   "wrong": "bitfikr",
+   "right": "بيفكر",
+   "why_check": [
+    "decided by the third reader alone, in one pass only"
+   ],
+   "check": "audio or human",
+   "stage": "needs the second judge (audio)",
+   "second_judge": null,
+   "listen_from": "11:06",
+   "listen_to": "11:36"
+  },
+  {
+   "uid": "FA-c8a14015",
+   "date": "2026-12-16",
+   "t": "43:36",
+   "t_amal": "43:39",
+   "kind": "vocab-A",
+   "tier": 0,
+   "bucket": null,
+   "medi_said": "what was it؟ بعال-- بعيت. What was it؟",
+   "amal_said": "بتعيّت.",
+   "wrong": "بعيت",
+   "right": "بتعيّط",
+   "why_check": [
+    "reader confidence low",
+    "decided by the third reader alone, in one pass only"
+   ],
+   "check": "audio or human",
+   "stage": "needs the second judge (audio)",
+   "second_judge": null,
+   "listen_from": "43:26",
+   "listen_to": "43:59"
+  }
+ ]
 }

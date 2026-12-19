@@ -161,7 +161,7 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 # Latest Topic
 
 | Arabizi | Plural | Arabic | English |
-| :---- | :---- | :---- | :---- |
+| :---- | ----- | :---- | :---- |
 | Ana ba9/sarre5 |  | أنا بصرّخ | I yell / shout |
 | Ana ba9/sarre5 3ala |  | أنا بصرّخ على | I yell at someone |
 | Kul ma |  | كل ما | Whenever / Every time |
@@ -171,6 +171,13 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Bi-9/saraa7a |  | بصراحة | Honestly / Frankly |
 | Betshatti |  | بتشتي | It rains |
 | Ana ba7aawel |  | أنا بحاول | I attempt / make an effort / try |
+| Ana ba3ayyet/6 | أنا بعيط | أنا بعيط | I cry |
+| 3amaliyye/a | 3amaliyyaat | عملية / عمليات | Operation / Surgery |
+| Jiraa7a | Jiraa7aat  | جراحة / جراحات | Surgery |
+| Jarraa7  | jarraa7een | جراح / جراحين | Surgeon  |
+| Maraara | maraaraat | مارارة | Gullblader  |
+| Dehen | Duhoon | دهن / دهون | Fat |
+|  |  |  |  |
 
 # Introductions, Greetings and Pleasantries
 
@@ -566,6 +573,7 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Arabizi | Arabic | English |
 | :---- | :---- | :---- |
 | Baared / Baarde/a | بارد/ة | Cold (food / drink) |
+| Daafi / dafye//a | دافي/ة | Warm |
 | Murr / Murra | مرّ/مرّة | Bitter |
 | Mistwi / Mistwye/a | مستوي/ة | Cooked through / Done |
 | Zaaki / Zaakye/a | زاكي/ة | Tasty / Delicious |
@@ -1093,8 +1101,7 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | أنا بحاول | Ana ba7aawel | I attempt / make an effort / try  |
 | بتشتي | Betshatti | It rains  |
 | أنا بصرّخ | Ana ba9/sarre5 | I yell / shout |
-| Ana ba7rej | أنا بحرج | I embarrass |
-| Ana ban7erej | أنا بنحرج | I get embarrassed |
+| Ana ba3ayyet/6 | أنا بعيط | I cry |
 
 	
 
@@ -2478,6 +2485,7 @@ This small group has a unique conjugation style:
 | Mu8anni / Mu8anniye/a | Mu8anneen | **مغني/ة / مغنين** | Singer |
 | 6aaleb / 6aalbe/a | 6ullaab | **طالب/ة / طلاب** | Student |
 | shuffair  sawaaq/2 | Shufariyye sawaa2een | **شوفير سواق**  |   driver  |
+| Jarraa7 | Jarraa7een | **جراح / جراحين** | Surgeon  |
 
 # Food & Drink 
 
@@ -2599,6 +2607,7 @@ This small group has a unique conjugation style:
 | Male7 | — | ملح | Salt |
 | Sukkar | — | سكر | Sugar |
 | Sala6a | Sala6aat | سلطة / سلطات | Salad |
+| Dehen  | duhoon | دهن / دهون  | Fat  |
 
 # Household Items
 
@@ -2998,6 +3007,11 @@ This small group has a unique conjugation style:
 | 9/saidaliyye/a | 9/saidaliyyaat | صيدلية / صيدليات | Pharmacy |
 | Doktoor / Doktoora | Dakaatra | دكتور/ة / دكاترة | Doctor / Doctors |
 | Mumarred / Mumarreda | Mumarredeen | ممرض/ة / ممرضين | Nurse |
+| 3amaliyye/a | 3amaliyyaat | عملية / عمليات | Operation / Surgery |
+| Jiraa7a | Jiraa7aat  | جراحة / جراحات | Surgery |
+| Jarraa7  | jarraa7een | جراح / جراحين | Surgeon  |
+| Maraara | maraaraat | مارارة | Gullblader  |
+| Dehen | Duhoon | دهن / دهون | Fat |
 
 # Miscellaneous Nouns
 
