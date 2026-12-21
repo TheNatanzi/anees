@@ -177,7 +177,8 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Jarraa7  | jarraa7een | جراح / جراحين | Surgeon  |
 | Maraara | maraaraat | مارارة | Gullblader  |
 | Dehen | Duhoon | دهن / دهون | Fat |
-|  |  |  |  |
+| Q/2essa | q/2essas | قصة \- قصص | Story |
+| Mfarrfe6 / mfarrfe6a  | Mfarfe6een | مفرفط \- مفرفطن | Overwhelmed / Fed up  |
 
 # Introductions, Greetings and Pleasantries
 
@@ -577,7 +578,7 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Murr / Murra | مرّ/مرّة | Bitter |
 | Mistwi / Mistwye/a | مستوي/ة | Cooked through / Done |
 | Zaaki / Zaakye/a | زاكي/ة | Tasty / Delicious |
-| 6aaza | طازة | Fresh (M/F) |
+| 6aaza | طازة | Fresh   |
 | 7aamed / 7aamde/a | حامض/ة | Sour |
 | Maale7 / Maal7a | مالح/ة | Salty |
 | Su5un / Su5na | سخن/ة | Hot (food / drink) |
@@ -663,6 +664,7 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Misti7i / Mist7iyye/a | مستحي/ة | Shy / Feeling embarrassed |
 | Kaslaan / Kaslaane/a | كسلان/ة | Lazy / Feeling too lazy to do something |
 | 9/se77i / 9/se77iyye/a | صحي/ة | Healthy / Healthful |
+| Mfarfe6/t / Mfarfe6/ta  | مفرفط/ة | Overwhelmed / fed up / Extremely bored/Agitated   |
 
 ## Personality and Character Traits
 
@@ -696,6 +698,7 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Kazzaab / Kazzaabe/a | كذاب/ة | Liar / Dishonest |
 | 9/saree7 / 9/saree7a | صريح/ة | Frank / Direct / Outspoken |
 | Ma7zooz / Ma7zooza | محظوظ/ة | Lucky |
+|  |  |  |
 
 ## General Adjectives
 
@@ -746,19 +749,19 @@ Select a topic to open its tab, or a section to jump directly to its heading.
 | Arabizi | Arabic | English |
 | ----- | ----: | ----- |
 | Loan / Alwaan | لون / ألوان | Color / Colors |
-| A5dar / 5adra / 5odor | أخضر / خضرا / خضر | Green (M/F) |
-| A7mar / 7amra / 7omor | أحمر / حمرا / حمر | Red (M/F) |
-| Aswad / Sowda / Sood | أسود / سودة / سود | Black (M/F) |
-| Abyad / Baida / BeeD | أبيض / بيضا / بيض | White (M/F) |
-| A9/sfar / 9/safra / 9/sofor | أصفر / صفرا / صفر | Yellow (M/F) |
-| Azraq/2 / Zarq/2a / Zoro2 | أزرق / زرقا / زرق | Blue (M/F) |
-| Zahri / Zahriyye/a | زهري / زهرية | Pink (M/F) |
-| Lailaki / Lailakiyye/a | ليلكي / ليلكية | Purple (M/F) |
-| Benni / Benniyye/a | بني / بنية | Brown (M/F) |
+| A5dar / 5adra / 5odor | أخضر / خضرا / خضر | Green   |
+| A7mar / 7amra / 7omor | أحمر / حمرا / حمر | Red   |
+| Aswad / Sowda / Sood | أسود / سودة / سود | Black   |
+| Abyad / Baida / Beed | أبيض / بيضا / بيض | White   |
+| A9/sfar / 9/safra / 9/sofor | أصفر / صفرا / صفر | Yellow   |
+| Azraq/2 / Zarq/2a / Zoro2 | أزرق / زرقا / زرق | Blue   |
+| Zahri / Zahriyye/a | زهري / زهرية | Pink   |
+| Lailaki / Lailakiyye/a | ليلكي / ليلكية | Purple   |
+| Benni / Benniyye/a | بني / بنية | Brown   |
 | Beij | بيج | Beige |
-| Sakani / Sakaniyye/a | سكني / سكنية | Gray (M/F) |
-| Dahabi / Dahabiyye/a | دهبي / دهبية | Gold (M/F) |
-| Burd2aani / Burd2aaniyye/a | بردقاني / بردقانية | Orange (M/F) |
+| Sakani / Sakaniyye/a | سكني / سكنية | Gray   |
+| Dahabi / Dahabiyye/a | دهبي / دهبية | Gold   |
+| Burd2aani / Burd2aaniyye/a | بردقاني / بردقانية | Orange   |
 | Faate7 / Faat7a | فاتح / فاتحة | Light (shade) |
 | 8aameq / 8aam2a | غامق / غامقة | Dark (shade) |
 
