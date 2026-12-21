@@ -1,15 +1,41 @@
 {
  "rule": "AM-31",
- "updated": "2026-12-20T18:00:23-08:00",
+ "updated": "2026-12-21T11:31:19-08:00",
  "about": "Grammar the tutor added on her Tutor page: her words, Claude's rewrite as a rule with a letter-number, and her answer. Only her 'Yes, add it' adds the rule (scripts/tutor_grammar.py).",
- "waiting_for_tutor": 10,
+ "waiting_for_tutor": 5,
  "items": [
+  {
+   "sid": "cor820uss",
+   "text": "add it to the numbers rule not its own rule. before nouns the numbers 3-10 lose their ending.",
+   "example": "",
+   "at": "2026-12-21T19:31:30.530699+00:00",
+   "state": "waiting",
+   "versions": []
+  },
+  {
+   "sid": "77i6tduvz",
+   "text": "it's not just for sports/games. anything.",
+   "example": "",
+   "at": "2026-12-21T19:30:01.034673+00:00",
+   "state": "not_grammar",
+   "versions": [
+    {
+     "grammar": false,
+     "why": "This only says that some earlier rule is not limited to sports or games, and it names no word or pattern, so there is nothing to make a card from.",
+     "v": 1,
+     "made_at": "2026-12-21T19:31:13+00:00",
+     "model": "claude-sonnet-5-5",
+     "cost_usd": 0.011816,
+     "asked": null
+    }
+   ]
+  },
   {
    "sid": "heard-20261216-5331",
    "text": "But if I want to say I miss you, like now, it's a current state, therefore it's an adjective. So مشتاق I use.",
    "example": "",
    "at": "2026-12-17T04:33:41+00:00",
-   "state": "proposed",
+   "state": "added",
    "versions": [
     {
      "grammar": true,
@@ -77,7 +103,7 @@
    "text": "كان عندي influenza بس كنت influezed because influezed is a state, it's an adjective.",
    "example": "",
    "at": "2026-12-17T04:33:41+00:00",
-   "state": "proposed",
+   "state": "not_rule",
    "versions": [
     {
      "grammar": true,
@@ -209,7 +235,7 @@
    "text": "الكل I mean we treat it as one، يسمع dano.",
    "example": "",
    "at": "2026-12-06T03:58:36+00:00",
-   "state": "proposed",
+   "state": "added",
    "versions": [
     {
      "grammar": true,
@@ -289,7 +315,7 @@
    "text": "اللي بيعمله أو شو بيعمل.",
    "example": "",
    "at": "2026-12-06T03:58:36+00:00",
-   "state": "proposed",
+   "state": "not_rule",
    "versions": [
     {
      "grammar": true,
@@ -565,7 +591,7 @@
    "text": "Basbkha turns into khufit.",
    "example": "",
    "at": "2026-12-03T00:31:11+00:00",
-   "state": "proposed",
+   "state": "not_rule",
    "versions": [
     {
      "grammar": true,
@@ -3163,6 +3189,88 @@
     "id": "B24",
     "lid": "lmxnq1vtw9rsdt",
     "label": "Yes, add it"
+   }
+  },
+  {
+   "id": 113614,
+   "created_at": "2026-12-21T19:27:14.270464+00:00",
+   "kind": "grammar_no",
+   "word_key": "tgram:heard-20261216-3921:answer",
+   "payload": {
+    "v": 1,
+    "id": "B28",
+    "lid": "lmxxo2fdqk9zdj",
+    "label": "Not a rule"
+   }
+  },
+  {
+   "id": 113615,
+   "created_at": "2026-12-21T19:27:28.587324+00:00",
+   "kind": "grammar_yes",
+   "word_key": "tgram:heard-20261216-5331:answer",
+   "payload": {
+    "v": 1,
+    "id": "B27",
+    "lid": "lmxxo2qp78h25p",
+    "label": "Yes, add it"
+   }
+  },
+  {
+   "id": 113616,
+   "created_at": "2026-12-21T19:28:23.980945+00:00",
+   "kind": "grammar_yes",
+   "word_key": "tgram:heard-20261205-0223:answer",
+   "payload": {
+    "v": 1,
+    "id": "B26",
+    "lid": "lmxxo3xfm73qlw",
+    "label": "Yes, add it"
+   }
+  },
+  {
+   "id": 113617,
+   "created_at": "2026-12-21T19:28:37.180901+00:00",
+   "kind": "grammar_no",
+   "word_key": "tgram:heard-20261205-4258:answer",
+   "payload": {
+    "v": 1,
+    "id": "C13",
+    "lid": "lmxxo47mlzzv4x",
+    "label": "Not a rule"
+   }
+  },
+  {
+   "id": 113618,
+   "created_at": "2026-12-21T19:29:07.714288+00:00",
+   "kind": "grammar_no",
+   "word_key": "tgram:heard-20261201-5456:answer",
+   "payload": {
+    "v": 1,
+    "id": "B23",
+    "lid": "lmxxo4v4xbtel8",
+    "label": "Not a rule"
+   }
+  },
+  {
+   "id": 113619,
+   "created_at": "2026-12-21T19:30:01.034673+00:00",
+   "kind": "grammar_submit",
+   "word_key": "tgram:77i6tduvz",
+   "payload": {
+    "lid": "lmxxo60a2151vw",
+    "text": "it's not just for sports/games. anything.",
+    "example": ""
+   }
+  },
+  {
+   "id": 113620,
+   "created_at": "2026-12-21T19:31:30.530699+00:00",
+   "kind": "grammar_submit",
+   "word_key": "tgram:cor820uss",
+   "payload": {
+    "lid": "lmxxo7xbymvfqw",
+    "text": "add it to the numbers rule not its own rule. before nouns the numbers 3-10 lose their ending.",
+    "example": ""
    }
   }
  ]
