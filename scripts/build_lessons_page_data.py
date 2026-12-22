@@ -1144,6 +1144,8 @@ def build():
     except Exception as e:  # noqa: BLE001 - never stops a build; the credits wait for the next one
         print("heard_credits: not refreshed (%s)" % type(e).__name__)
     COVER = {}
+    _rv_p = os.path.join(DOCS, "data", "word-bank-review.json")
+    _rv_before = open(_rv_p, "rb").read() if os.path.exists(_rv_p) else None
     try:   # WS-30 / WS-31 (Medi 2026-10-09): every Arabic word of his judged; a repeat of the tutor's fix is not credited
         import word_coverage as WC
         _toks = WC.tokens_for_sheet(per)
@@ -1156,6 +1158,15 @@ def build():
         import traceback
         traceback.print_exc()
         print("word_coverage: not refreshed (%s)" % type(e).__name__)
+    # Guard 2026-12-21 (12-16: Word Bank audit 223 Correct, Lessons 222): the word scores above (run_node -> `scored`) were
+    # read from word-bank-review.json BEFORE word_coverage added this build's new WS-30 words to it (a second listen,
+    # TR-31, put مفرفطة on his 47:16 line). The Word Bank counted the new word, this page did not. When the overlay
+    # changed, build again once so both read the same file.
+    if (open(_rv_p, "rb").read() if os.path.exists(_rv_p) else None) != _rv_before and not os.environ.get("ANEES_COVER_REBUILD"):
+        print("word_coverage changed word-bank-review.json: building again so the word scores include it")
+        subprocess.run([sys.executable, os.path.abspath(__file__)], cwd=REPO, check=True,
+                       env={**os.environ, "ANEES_COVER_REBUILD": "1"})
+        return
     patches = (J(os.path.join(DOCS, "data", "word-bank-review.json")).get("patches") or {})
     EV = {e["id"]: e for e in J(os.path.join(DOCS, "data", "word-bank-evidence.json")).get("events", [])}
     for _a in J(os.path.join(DOCS, "data", "word-bank-review.json")).get("additions", []):
