@@ -1,16 +1,44 @@
 {
  "rule": "AM-31",
- "updated": "2026-12-21T11:31:19-08:00",
+ "updated": "2026-12-21T18:09:40-08:00",
  "about": "Grammar the tutor added on her Tutor page: her words, Claude's rewrite as a rule with a letter-number, and her answer. Only her 'Yes, add it' adds the rule (scripts/tutor_grammar.py).",
- "waiting_for_tutor": 5,
+ "waiting_for_tutor": 6,
  "items": [
   {
    "sid": "cor820uss",
    "text": "add it to the numbers rule not its own rule. before nouns the numbers 3-10 lose their ending.",
    "example": "",
    "at": "2026-12-21T19:31:30.530699+00:00",
-   "state": "waiting",
-   "versions": []
+   "state": "proposed",
+   "versions": [
+    {
+     "grammar": true,
+     "id": "E10",
+     "family": "E",
+     "name": "3-10 lose their ending",
+     "one_line": "Before a noun, the numbers 3 to 10 lose their ending.",
+     "formula": "number 3-10 without its ending + noun",
+     "examples": [
+      {
+       "arabizi": "talat sneen",
+       "arabic": "ثلاث سنين",
+       "english": "three years",
+       "hers": false
+      }
+     ],
+     "why": "English speakers learn the full number form (like talaate) and keep it in front of the noun, but Arabic shortens it there.",
+     "overlaps": {
+      "id": "E1",
+      "name": "number + noun",
+      "why": "Same numbers 3-10 before a noun, so it belongs with the number + noun rule."
+     },
+     "v": 1,
+     "made_at": "2026-12-22T02:08:57+00:00",
+     "model": "claude-sonnet-5-5",
+     "cost_usd": 0.017718,
+     "asked": null
+    }
+   ]
   },
   {
    "sid": "77i6tduvz",

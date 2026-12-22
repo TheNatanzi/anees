@@ -2198,6 +2198,35 @@
     "cost_usd": 0.011816,
     "asked": null
    }
+  ],
+  "cor820uss": [
+   {
+    "grammar": true,
+    "id": "E10",
+    "family": "E",
+    "name": "3-10 lose their ending",
+    "one_line": "Before a noun, the numbers 3 to 10 lose their ending.",
+    "formula": "number 3-10 without its ending + noun",
+    "examples": [
+     {
+      "arabizi": "talat sneen",
+      "arabic": "ثلاث سنين",
+      "english": "three years",
+      "hers": false
+     }
+    ],
+    "why": "English speakers learn the full number form (like talaate) and keep it in front of the noun, but Arabic shortens it there.",
+    "overlaps": {
+     "id": "E1",
+     "name": "number + noun",
+     "why": "Same numbers 3-10 before a noun, so it belongs with the number + noun rule."
+    },
+    "v": 1,
+    "made_at": "2026-12-22T02:08:57+00:00",
+    "model": "claude-sonnet-5-5",
+    "cost_usd": 0.017718,
+    "asked": null
+   }
   ]
  },
  "ids_given": [
@@ -2233,7 +2262,8 @@
   "C13",
   "C14",
   "B27",
-  "B28"
+  "B28",
+  "E10"
  ],
  "heard": {
   "heard-20261008-3614": {
